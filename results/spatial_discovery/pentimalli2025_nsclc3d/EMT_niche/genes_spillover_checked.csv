@@ -1,0 +1,37 @@
+cell_type,niche,gene,delta,patients_checked,delta_same_patients,delta_adjusted,retained,frac_patients_adjusted_same_direction,survives,composition_flag
+Fibroblasts,Inside EMT niche,FN1,0.529,6,0.529,0.462,0.87,1.0,True,False
+Fibroblasts,Inside EMT niche,IGFBP5,0.26,6,0.26,0.239,0.92,1.0,True,False
+Fibroblasts,Inside EMT niche,JUN,0.322,6,0.322,0.271,0.84,1.0,True,False
+Fibroblasts,Inside EMT niche,JUNB,0.335,6,0.335,0.278,0.83,1.0,True,False
+Fibroblasts,Inside EMT niche,PTGDS,-0.311,6,-0.311,-0.206,0.66,1.0,True,False
+Fibroblasts,Outside EMT niche,FN1,-0.529,6,-0.529,-0.462,0.87,1.0,True,False
+Fibroblasts,Outside EMT niche,IGFBP5,-0.26,6,-0.26,-0.239,0.92,1.0,True,False
+Fibroblasts,Outside EMT niche,JUN,-0.322,6,-0.322,-0.271,0.84,1.0,True,False
+Fibroblasts,Outside EMT niche,JUNB,-0.335,6,-0.335,-0.278,0.83,1.0,True,False
+Fibroblasts,Outside EMT niche,PTGDS,0.311,6,0.311,0.206,0.66,1.0,True,False
+Macrophages,Inside EMT niche,HLA.DQB1,-0.281,6,-0.281,-0.268,0.95,1.0,True,False
+Macrophages,Inside EMT niche,SPP1,0.969,6,0.969,0.716,0.74,1.0,True,False
+Macrophages,Inside EMT niche,VIM,0.282,6,0.282,0.265,0.94,1.0,True,False
+Macrophages,Outside EMT niche,HLA.DQB1,0.281,6,0.281,0.268,0.95,1.0,True,False
+Macrophages,Outside EMT niche,SPP1,-0.969,6,-0.969,-0.716,0.74,1.0,True,False
+Macrophages,Outside EMT niche,VIM,-0.282,6,-0.282,-0.265,0.94,1.0,True,False
+Monocytes,Inside EMT niche,FN1,0.289,6,0.289,0.224,0.77,1.0,True,False
+Monocytes,Inside EMT niche,SPP1,0.289,6,0.289,0.233,0.8,1.0,True,True
+Monocytes,Outside EMT niche,FN1,-0.289,6,-0.289,-0.224,0.77,1.0,True,False
+Monocytes,Outside EMT niche,SPP1,-0.289,6,-0.289,-0.233,0.8,1.0,True,True
+Regulatory T cells,Inside EMT niche,SPP1,0.278,6,0.278,0.227,0.82,1.0,True,True
+Regulatory T cells,Outside EMT niche,SPP1,-0.278,6,-0.278,-0.227,0.82,1.0,True,True
+Smooth muscle cells,Inside EMT niche,COL1A1,0.81,6,0.81,0.511,0.63,1.0,True,True
+Smooth muscle cells,Inside EMT niche,IGFBP7,-0.59,6,-0.59,-0.511,0.87,1.0,True,False
+Smooth muscle cells,Outside EMT niche,COL1A1,-0.81,6,-0.81,-0.511,0.63,1.0,True,True
+Smooth muscle cells,Outside EMT niche,IGFBP7,0.59,6,0.59,0.511,0.87,1.0,True,False
+Tumor cells,Inside EMT niche,JUNB,0.26,6,0.26,0.222,0.85,1.0,True,False
+Tumor cells,Inside EMT niche,NDRG1,0.301,6,0.301,0.284,0.95,1.0,True,False
+Tumor cells,Inside EMT niche,S100A6,-0.361,6,-0.361,-0.33,0.92,1.0,True,False
+Tumor cells,Outside EMT niche,JUNB,-0.26,6,-0.26,-0.222,0.85,1.0,True,False
+Tumor cells,Outside EMT niche,NDRG1,-0.301,6,-0.301,-0.284,0.95,1.0,True,False
+Tumor cells,Outside EMT niche,S100A6,0.361,6,0.361,0.33,0.92,1.0,True,False
+Vascular endothelium,Inside EMT niche,FLT1,0.425,6,0.425,0.403,0.95,1.0,True,False
+Vascular endothelium,Inside EMT niche,FOS,-0.302,6,-0.302,-0.249,0.82,1.0,True,False
+Vascular endothelium,Outside EMT niche,FLT1,-0.425,6,-0.425,-0.403,0.95,1.0,True,False
+Vascular endothelium,Outside EMT niche,FOS,0.302,6,0.302,0.249,0.82,1.0,True,False
