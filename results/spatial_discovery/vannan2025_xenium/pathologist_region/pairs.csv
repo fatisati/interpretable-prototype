@@ -1,40 +1,38 @@
 cell_type,niche,cells_in_niche_all_patients,patients_tested,cells_in,cells_out,tested,genes_changed,genes_changed_not_flagged,up_not_flagged,down_not_flagged,top_genes_not_flagged
-Alveolar FBs,Fibroblastic Focus,406,9,357,44148,True,9.0,9.0,6.0,3.0,"POSTN(+0.98), COL1A1(+0.65), PTGDS(-0.61), COL3A1(+0.55), CTHRC1(+0.32), CD44(-0.31), COL1A2(+0.27), SFRP4(+0.27)"
-Alveolar FBs,Muscularized Artery,901,7,857,24169,True,9.0,9.0,1.0,8.0,"ACTA2(+1.24), PTGDS(-0.80), LUM(-0.78), MEG3(-0.62), DCN(-0.53), COL1A2(-0.51), JCHAIN(-0.33), CD44(-0.28)"
 SMCs/Pericytes,Artery,4553,18,4456,30310,True,9.0,9.0,3.0,6.0,"ACTA2(+0.86), MEG3(-0.47), FN1(+0.37), COL1A2(-0.36), LUM(-0.32), SPARCL1(+0.29), CD44(-0.27), DCN(-0.26)"
-Alveolar FBs,Artery,1153,15,1080,53168,True,8.0,8.0,1.0,7.0,"ACTA2(+1.14), LUM(-0.70), PTGDS(-0.53), COL3A1(-0.42), COL1A2(-0.36), DCN(-0.32), PDGFRA(-0.32), CD44(-0.30)"
-CD8+ T-cells,Small Airway,367,6,291,7510,True,14.0,8.0,2.0,6.0,"COL1A2(-0.51), LUM(-0.51), GZMK(-0.50), PTGDS(-0.48), VIM(-0.37), XBP1(+0.35), ITGAE(+0.34), KLRG1(-0.31)"
-NK/NKT,Mixed Inflammation,453,10,410,6047,True,8.0,8.0,2.0,6.0,"HLA-DRA(+0.46), IL7R(+0.40), NKG7(-0.37), CCL5(-0.31), GNLY(-0.30), GZMA(-0.27), FGFBP2(-0.26), GZMB(-0.25)"
 SMCs/Pericytes,Muscularized Artery,7806,10,7790,20030,True,8.0,8.0,1.0,7.0,"ACTA2(+0.70), COL1A2(-0.53), COL3A1(-0.45), CD44(-0.42), MEG3(-0.40), DCN(-0.32), LUM(-0.32), PTGDS(-0.25)"
+Alveolar FBs,Artery,1153,15,1080,53168,True,8.0,7.0,0.0,7.0,"LUM(-0.70), PTGDS(-0.53), COL3A1(-0.42), COL1A2(-0.36), DCN(-0.32), PDGFRA(-0.32), CD44(-0.30)"
+Alveolar FBs,Muscularized Artery,901,7,857,24169,True,9.0,7.0,0.0,7.0,"PTGDS(-0.80), LUM(-0.78), MEG3(-0.62), DCN(-0.53), COL1A2(-0.51), CD44(-0.28), SOD2(-0.26)"
+CD8+ T-cells,Small Airway,367,6,291,7510,True,14.0,7.0,1.0,6.0,"COL1A2(-0.51), LUM(-0.51), GZMK(-0.50), PTGDS(-0.48), VIM(-0.37), ITGAE(+0.34), KLRG1(-0.31)"
+NK/NKT,Mixed Inflammation,453,10,410,6047,True,8.0,7.0,1.0,6.0,"IL7R(+0.40), NKG7(-0.37), CCL5(-0.31), GNLY(-0.30), GZMA(-0.27), FGFBP2(-0.26), GZMB(-0.25)"
 Activated Fibrotic FBs,Minimally Remodeled Alveoli,2739,13,2712,10291,True,5.0,5.0,1.0,4.0,"LUM(-0.52), PTGDS(-0.34), WNT5A(+0.33), SFRP2(-0.30), MEG3(-0.26)"
-Alveolar FBs,Mixed Inflammation,2032,13,1974,42459,True,5.0,5.0,3.0,2.0,"SOD2(+0.35), HLA-DRA(+0.33), CCN2(-0.32), PTGDS(+0.29), FN1(-0.28)"
+Alveolar FBs,Fibroblastic Focus,406,9,357,44148,True,9.0,5.0,3.0,2.0,"COL1A1(+0.65), PTGDS(-0.61), COL3A1(+0.55), CD44(-0.31), COL1A2(+0.27)"
 Interstitial Macrophages,Small Airway,1043,13,1013,29164,True,7.0,5.0,2.0,3.0,"FN1(-0.34), CCL18(-0.32), HERPUD1(+0.32), MRC1(-0.28), AXL(+0.28)"
 SMCs/Pericytes,Minimally Remodeled Alveoli,8125,16,8125,15771,True,5.0,5.0,3.0,2.0,"ACTA2(-0.78), MEG3(+0.46), SPARCL1(-0.36), PDGFRB(+0.32), EPAS1(+0.31)"
 Venous,Minimally Remodeled Alveoli,3667,15,3661,9221,True,5.0,5.0,1.0,4.0,"POSTN(-0.60), SPARCL1(-0.48), PLVAP(-0.34), ACKR1(-0.33), EPAS1(+0.27)"
-Alveolar FBs,Venule,599,10,561,59247,True,4.0,4.0,2.0,2.0,"ACTA2(+0.92), PTGDS(-0.54), LUM(-0.52), SPARCL1(+0.37)"
+Alveolar FBs,Mixed Inflammation,2032,13,1974,42459,True,5.0,4.0,2.0,2.0,"SOD2(+0.35), CCN2(-0.32), PTGDS(+0.29), FN1(-0.28)"
 Basal,Small Airway,4506,10,3879,8247,True,4.0,4.0,3.0,1.0,"SCGB1A1(+0.83), MMP7(-0.48), XBP1(+0.37), EPAS1(+0.32)"
 Activated Fibrotic FBs,Fibrosis,7536,17,7500,12344,True,3.0,3.0,3.0,0.0,"PTGDS(+0.30), SFRP2(+0.29), LUM(+0.29)"
+Alveolar FBs,Venule,599,10,561,59247,True,4.0,3.0,1.0,2.0,"PTGDS(-0.54), LUM(-0.52), SPARCL1(+0.37)"
 Basal,Remodeled Epithelium,3238,13,3187,7022,True,3.0,3.0,0.0,3.0,"SCGB1A1(-0.53), EPAS1(-0.27), XBP1(-0.26)"
 Activated Fibrotic FBs,Fibroblastic Focus,713,9,668,7913,True,2.0,2.0,2.0,0.0,"POSTN(+0.66), CTHRC1(+0.28)"
-CD4+ T-cells,Mixed Inflammation,7768,16,7718,23773,True,2.0,2.0,2.0,0.0,"CXCL13(+0.30), HLA-DRA(+0.26)"
-CD8+ T-cells,Mixed Inflammation,2669,14,2635,14537,True,2.0,2.0,2.0,0.0,"IL7R(+0.28), HLA-DRA(+0.25)"
 Capillary,Fibrosis,5953,16,5914,36577,True,2.0,2.0,1.0,1.0,"SPARCL1(+0.53), IL7R(-0.26)"
-Capillary,Venule,203,5,150,35398,True,2.0,2.0,0.0,2.0,"KDR(-0.39), HLA-DRA(-0.33)"
 Interstitial Macrophages,Fibrosis,13681,20,13648,29953,True,2.0,2.0,2.0,0.0,"MS4A7(+0.28), RNASE1(+0.25)"
 Interstitial Macrophages,Muscularized Artery,417,5,391,7075,True,2.0,2.0,2.0,0.0,"HLA-DRA(+0.28), MS4A7(+0.27)"
-Monocytes/MDMs,Minimally Remodeled Alveoli,3689,14,3597,4286,True,2.0,2.0,1.0,1.0,"EPAS1(+0.34), HLA-DRA(-0.27)"
 SMCs/Pericytes,Airway Smooth Muscle,660,6,610,13509,True,2.0,2.0,0.0,2.0,"EPAS1(-0.65), PDGFRB(-0.61)"
 SMCs/Pericytes,Venule,1257,13,1220,35577,True,2.0,2.0,1.0,1.0,"ACTA2(+0.64), MEG3(-0.39)"
 Venous,Fibrosis,19645,19,19600,9974,True,2.0,2.0,2.0,0.0,"POSTN(+0.49), ACKR1(+0.32)"
 Venous,Small Airway,976,11,949,18152,True,3.0,2.0,2.0,0.0,"COL15A1(+0.64), PLVAP(+0.57)"
 Alveolar FBs,Minimally Remodeled Alveoli,14320,16,14320,29606,True,1.0,1.0,0.0,1.0,MEG3(-0.30)
 Alveolar FBs,Small Airway,1269,14,1264,55132,True,2.0,1.0,1.0,0.0,MEG3(+0.50)
+CD4+ T-cells,Mixed Inflammation,7768,16,7718,23773,True,2.0,1.0,1.0,0.0,HLA-DRA(+0.26)
 CD8+ T-cells,Minimally Remodeled Alveoli,2557,14,2536,9120,True,1.0,1.0,1.0,0.0,FN1(+0.27)
+CD8+ T-cells,Mixed Inflammation,2669,14,2635,14537,True,2.0,1.0,1.0,0.0,IL7R(+0.28)
+Capillary,Venule,203,5,150,35398,True,2.0,1.0,0.0,1.0,KDR(-0.39)
 Inflammatory FBs,Fibrosis,4082,13,4030,2767,True,1.0,1.0,1.0,0.0,PTGDS(+0.26)
 Interstitial Macrophages,Minimally Remodeled Alveoli,8313,16,8313,22232,True,1.0,1.0,1.0,0.0,FN1(+0.32)
 Interstitial Macrophages,Remodeled Epithelium,4750,13,4700,29750,True,1.0,1.0,0.0,1.0,MRC1(-0.26)
-Neutrophils,Fibrosis,2914,10,2840,5612,True,1.0,1.0,1.0,0.0,SPARCL1(+0.27)
-Plasma,Mixed Inflammation,2131,12,2099,16036,True,1.0,1.0,1.0,0.0,HLA-DRA(+0.35)
+Monocytes/MDMs,Minimally Remodeled Alveoli,3689,14,3597,4286,True,2.0,1.0,0.0,1.0,HLA-DRA(-0.27)
 RASC,Small Airway,1038,6,963,3756,True,1.0,1.0,0.0,1.0,NAPSA(-0.34)
 SMCs/Pericytes,Mixed Inflammation,506,10,477,19926,True,2.0,1.0,0.0,1.0,FN1(-0.37)
 Venous,Artery,524,7,400,8672,True,1.0,1.0,0.0,1.0,KDR(-0.30)
@@ -123,12 +121,14 @@ Myofibroblasts,Small Airway,743,6,487,808,True,0.0,0.0,0.0,0.0,
 NK/NKT,Fibrosis,1977,10,1902,5744,True,0.0,0.0,0.0,0.0,
 NK/NKT,Minimally Remodeled Alveoli,4070,13,3632,3532,True,0.0,0.0,0.0,0.0,
 NK/NKT,Remodeled Epithelium,604,7,574,3735,True,0.0,0.0,0.0,0.0,
+Neutrophils,Fibrosis,2914,10,2840,5612,True,1.0,0.0,0.0,0.0,
 Neutrophils,Minimally Remodeled Alveoli,4385,11,3910,3819,True,0.0,0.0,0.0,0.0,
 Neutrophils,Remodeled Epithelium,1289,9,1271,6169,True,0.0,0.0,0.0,0.0,
 Neutrophils,Small Airway,390,5,333,4135,True,0.0,0.0,0.0,0.0,
 Plasma,Fibrosis,16134,18,16104,9892,True,0.0,0.0,0.0,0.0,
 Plasma,Microscopic Honeycombing,1037,6,1036,9034,True,0.0,0.0,0.0,0.0,
 Plasma,Minimally Remodeled Alveoli,1677,6,1560,8084,True,0.0,0.0,0.0,0.0,
+Plasma,Mixed Inflammation,2131,12,2099,16036,True,1.0,0.0,0.0,0.0,
 Plasma,Remodeled Epithelium,737,7,675,7097,True,0.0,0.0,0.0,0.0,
 Plasma,Severe Fibrosis,497,5,470,2981,True,0.0,0.0,0.0,0.0,
 Proliferating FBs,Fibrosis,1213,13,1157,2393,True,0.0,0.0,0.0,0.0,

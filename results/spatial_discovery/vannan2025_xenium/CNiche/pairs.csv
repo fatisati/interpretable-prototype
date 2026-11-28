@@ -1,0 +1,536 @@
+cell_type,niche,cells_in_niche_all_patients,patients_tested,cells_in,cells_out,tested,genes_changed,genes_changed_not_flagged,up_not_flagged,down_not_flagged,top_genes_not_flagged
+Proliferating FBs,C12,1042,21,917,8350,True,13.0,12.0,4.0,8.0,"ACTA2(+1.28), LUM(-0.71), MEG3(-0.67), COL3A1(-0.57), SPARCL1(+0.55), PTGDS(-0.47), COL1A2(-0.46), POSTN(-0.45)"
+Neutrophils,C11,945,14,862,17795,True,15.0,11.0,6.0,5.0,"CD44(+0.57), S100A8(-0.57), S100A9(-0.45), EPAS1(-0.36), S100A12(-0.36), CXCR4(+0.32), CD69(+0.30), PECAM1(-0.30)"
+CD8+ T-cells,C1,2586,16,2515,41091,True,17.0,10.0,1.0,9.0,"GZMK(-0.49), COL1A2(-0.45), LUM(-0.44), PTGDS(-0.44), COL3A1(-0.38), VIM(-0.34), FN1(-0.34), ITGAE(+0.33)"
+Activated Fibrotic FBs,C8,4086,21,3932,40347,True,8.0,8.0,3.0,5.0,"POSTN(-0.56), LUM(-0.45), CCN2(+0.42), SFRP2(-0.36), WNT5A(+0.35), COL1A1(-0.31), PTGDS(-0.30), ACTA2(+0.29)"
+Migratory DCs,C3,1875,19,1812,5229,True,9.0,8.0,4.0,4.0,"COL3A1(+0.39), LAMP3(-0.38), CCL22(-0.32), LYZ(+0.31), IL7R(-0.31), CCR7(-0.30), COL1A2(+0.30), CST3(+0.26)"
+Multiciliated,C1,45005,22,43072,1783,True,12.0,8.0,8.0,0.0,"SCGB1A1(+0.83), NUCB2(+0.41), XBP1(+0.40), AGR3(+0.36), EPCAM(+0.33), C20orf85(+0.30), WFDC2(+0.28), CCN2(+0.27)"
+Interstitial Macrophages,C10,3621,19,3554,83346,True,8.0,7.0,4.0,3.0,"RNASE1(+0.62), LYZ(-0.52), FN1(-0.48), MRC1(+0.44), CD14(+0.36), MS4A7(+0.31), VIM(-0.30)"
+Interstitial Macrophages,C11,8333,27,8271,107039,True,14.0,7.0,4.0,3.0,"VIM(+0.44), FN1(+0.41), LYZ(+0.33), CCL18(+0.31), MS4A7(-0.29), CD14(-0.25), RNASE1(-0.25)"
+Proliferating FBs,C3,4148,26,4064,6382,True,7.0,7.0,6.0,1.0,"COL3A1(+0.42), COL1A1(+0.42), POSTN(+0.37), ACTA2(-0.33), LUM(+0.30), MEG3(+0.30), COL1A2(+0.29)"
+Proliferating Myeloid,C11,2457,18,2339,3362,True,11.0,7.0,7.0,0.0,"FN1(+0.80), CCL18(+0.69), CD68(+0.45), MARCO(+0.39), VIM(+0.39), LYZ(+0.31), CD44(+0.28)"
+Tregs,C11,293,5,199,7341,True,10.0,7.0,4.0,3.0,"HLA-DRA(+0.53), IL7R(-0.48), PTGDS(-0.46), TNFRSF9(+0.45), LUM(-0.39), PKM(+0.39), VIM(+0.28)"
+AT2,C1,1884,16,1806,45642,True,9.0,6.0,0.0,6.0,"SFTPC(-1.16), PGC(-0.72), SFTPD(-0.59), NAPSA(-0.57), LAMP3(-0.41), ICAM1(-0.33)"
+Activated Fibrotic FBs,C10,401,8,301,18702,True,6.0,6.0,4.0,2.0,"POSTN(-0.80), SFRP2(+0.75), FN1(-0.49), DCN(+0.38), PTGDS(+0.35), SFRP4(+0.31)"
+Alveolar FBs,C12,9733,34,9725,213116,True,7.0,6.0,1.0,5.0,"LUM(-0.42), PTGDS(-0.36), COL3A1(-0.35), SPARCL1(+0.35), COL1A2(-0.32), MEG3(-0.30)"
+SMCs/Pericytes,C12,37101,35,37101,83361,True,6.0,6.0,2.0,4.0,"ACTA2(+0.81), MEG3(-0.46), COL1A2(-0.37), COL3A1(-0.30), SPARCL1(+0.28), LUM(-0.26)"
+Transitional AT2,C1,1154,12,1044,15783,True,6.0,6.0,1.0,5.0,"SFTPC(-0.96), PGC(-0.74), MMP7(+0.57), SFTPD(-0.52), NAPSA(-0.47), LAMP3(-0.29)"
+Venous,C12,3178,29,3098,91686,True,8.0,6.0,1.0,5.0,"POSTN(-0.60), PLVAP(-0.40), ACKR1(-0.33), COL15A1(-0.30), SPARCL1(-0.26), EPAS1(+0.25)"
+cDCs,C1,828,12,755,3875,True,13.0,6.0,1.0,5.0,"LYZ(-0.70), VIM(-0.64), HLA-DQA1(-0.40), HERPUD1(+0.38), CST3(-0.33), MRC1(-0.30)"
+Interstitial Macrophages,C1,6058,23,6002,86625,True,8.0,5.0,1.0,4.0,"MRC1(-0.36), FN1(-0.33), CCL18(-0.31), VIM(-0.29), AXL(+0.27)"
+Monocytes/MDMs,C11,1352,15,1233,17723,True,7.0,5.0,3.0,2.0,"FCN1(-0.59), PTPRC(-0.34), MRC1(+0.32), CD44(+0.30), VIM(+0.28)"
+SMCs/Pericytes,C8,18873,31,18823,92973,True,5.0,5.0,3.0,2.0,"ACTA2(-0.70), MEG3(+0.42), PDGFRB(+0.32), EPAS1(+0.30), SPARCL1(-0.30)"
+Venous,C8,8250,34,8250,88830,True,5.0,5.0,1.0,4.0,"POSTN(-0.51), SPARCL1(-0.35), PLVAP(-0.27), EPAS1(+0.27), ACKR1(-0.26)"
+CD4+ T-cells,C11,1071,12,945,55251,True,11.0,4.0,1.0,3.0,"IL7R(-0.73), PTGDS(-0.41), LUM(-0.40), HLA-DRA(+0.38)"
+Migratory DCs,C9,2920,21,2867,4215,True,4.0,4.0,4.0,0.0,"CCL22(+0.37), LAMP3(+0.34), IL7R(+0.29), CCR7(+0.26)"
+Neutrophils,C1,1450,11,1349,14638,True,6.0,4.0,0.0,4.0,"VIM(-0.42), LYZ(-0.31), S100A12(-0.29), EPAS1(-0.28)"
+RASC,C3,937,14,814,14841,True,4.0,4.0,1.0,3.0,"SCGB3A2(-0.33), XBP1(-0.30), NAPSA(+0.30), RNASE1(-0.26)"
+Activated Fibrotic FBs,C11,642,9,581,25650,True,3.0,3.0,0.0,3.0,"PTGDS(-0.47), SFRP2(-0.39), DCN(-0.34)"
+Activated Fibrotic FBs,C4,5068,25,5031,43779,True,3.0,3.0,2.0,1.0,"PTGDS(+0.41), POSTN(-0.41), SFRP2(+0.36)"
+Arteriole,C12,6594,28,6430,2555,True,3.0,3.0,2.0,1.0,"FN1(+0.44), CCN2(+0.43), FCN3(-0.27)"
+Arteriole,C4,538,12,405,4469,True,3.0,3.0,0.0,3.0,"FN1(-0.46), CCN2(-0.33), VEGFA(-0.29)"
+Capillary,C10,729,10,628,65261,True,3.0,3.0,1.0,2.0,"EPAS1(-0.35), FCN3(-0.33), SPARCL1(+0.26)"
+Capillary,C12,5115,32,5089,127324,True,4.0,3.0,1.0,2.0,"FN1(+0.48), FCN3(-0.30), IL7R(-0.29)"
+Inflammatory FBs,C10,633,10,566,10563,True,3.0,3.0,1.0,2.0,"FN1(-0.48), SFRP2(+0.44), CCN2(-0.32)"
+Multiciliated,C3,507,10,367,28605,True,3.0,3.0,0.0,3.0,"SCGB1A1(-0.77), NUCB2(-0.33), XBP1(-0.31)"
+Myofibroblasts,C3,1102,15,962,5064,True,3.0,3.0,2.0,1.0,"COL1A1(+0.34), SCGB1A1(-0.29), POSTN(+0.26)"
+RASC,C1,13072,20,12734,5071,True,5.0,3.0,1.0,2.0,"NAPSA(-0.37), XBP1(+0.37), ICAM1(-0.30)"
+SMCs/Pericytes,C3,15210,33,15188,104082,True,3.0,3.0,2.0,1.0,"COL3A1(+0.32), COL1A2(+0.27), ACTA2(-0.25)"
+Transitional AT2,C8,3876,26,3705,18978,True,3.0,3.0,1.0,2.0,"SFTPC(+0.44), SCGB3A2(-0.31), CEACAM6(-0.27)"
+Venous,C1,2427,17,2354,64936,True,4.0,3.0,2.0,1.0,"COL15A1(+0.34), PLVAP(+0.33), ACKR1(-0.25)"
+Venous,C2,2250,12,2168,51632,True,3.0,3.0,1.0,2.0,"POSTN(-0.42), ACKR1(-0.30), COL15A1(+0.26)"
+AT2,C11,1950,18,1837,52884,True,5.0,2.0,0.0,2.0,"SFTPC(-0.37), DMBT1(-0.27)"
+Alveolar FBs,C1,5921,25,5889,179315,True,4.0,2.0,1.0,1.0,"MEG3(+0.26), PTGDS(-0.25)"
+Alveolar FBs,C10,6979,24,6937,181468,True,3.0,2.0,1.0,1.0,"FN1(-0.66), DCN(+0.33)"
+Alveolar FBs,C3,52181,35,52181,171500,True,3.0,2.0,2.0,0.0,"COL3A1(+0.34), COL1A1(+0.32)"
+Arteriole,C8,1148,15,999,4877,True,2.0,2.0,1.0,1.0,"FCN3(+0.38), FN1(-0.36)"
+Basal,C1,27946,23,27724,8775,True,4.0,2.0,2.0,0.0,"SCGB1A1(+0.65), KRT15(+0.32)"
+Basal,C2,3561,12,3483,19352,True,7.0,2.0,1.0,1.0,"SCGB1A1(-0.49), SCGB3A2(+0.40)"
+Basal,C3,2248,20,2165,32697,True,7.0,2.0,0.0,2.0,"SCGB1A1(-0.52), XBP1(-0.30)"
+CD4+ T-cells,C10,628,9,499,40089,True,4.0,2.0,0.0,2.0,"HLA-DRA(-0.38), FN1(-0.27)"
+CD8+ T-cells,C2,789,7,713,21726,True,3.0,2.0,0.0,2.0,"PTGDS(-0.28), GZMK(-0.28)"
+Inflammatory FBs,C3,2104,19,1993,15910,True,2.0,2.0,2.0,0.0,"COL3A1(+0.34), COL1A1(+0.31)"
+Inflammatory FBs,C8,5840,23,5421,12949,True,2.0,2.0,0.0,2.0,"MEG3(-0.50), SFRP2(-0.34)"
+Interstitial Macrophages,C12,3138,30,3086,119412,True,3.0,2.0,1.0,1.0,"LYZ(-0.30), MRC1(+0.26)"
+Monocytes/MDMs,C8,16083,31,15991,20359,True,3.0,2.0,1.0,1.0,"S100A8(+0.30), HLA-DRA(-0.29)"
+NK/NKT,C9,2484,22,2410,15130,True,3.0,2.0,1.0,1.0,"IL7R(+0.30), FGFBP2(-0.25)"
+Neutrophils,C9,847,14,739,18326,True,3.0,2.0,0.0,2.0,"S100A9(-0.29), S100A8(-0.26)"
+Proliferating Myeloid,C4,683,15,530,5126,True,3.0,2.0,0.0,2.0,"FN1(-0.42), CCL18(-0.39)"
+Proliferating Myeloid,C8,2593,16,1853,4654,True,4.0,2.0,0.0,2.0,"HLA-DRA(-0.39), CCL18(-0.26)"
+RASC,C2,2282,16,2229,11988,True,4.0,2.0,1.0,1.0,"SCGB1A1(-0.32), NAPSA(+0.30)"
+SMCs/Pericytes,C5,1348,14,1215,65229,True,2.0,2.0,1.0,1.0,"ACTA2(-0.30), MEG3(+0.26)"
+Venous,C4,55901,34,55888,41877,True,2.0,2.0,2.0,0.0,"POSTN(+0.37), ACKR1(+0.34)"
+AT1,C2,713,9,598,4519,True,1.0,1.0,0.0,1.0,FN1(-0.25)
+AT1,C3,2090,24,2050,13250,True,1.0,1.0,0.0,1.0,RTKN2(-0.27)
+AT2,C2,7839,21,7781,58483,True,2.0,1.0,1.0,0.0,CEACAM6(+0.28)
+AT2,C8,56965,33,56945,42916,True,1.0,1.0,1.0,0.0,SFTPC(+0.28)
+AT2,C9,836,15,716,53757,True,1.0,1.0,0.0,1.0,SFTPC(-0.28)
+Activated Fibrotic FBs,C1,1295,13,1200,25615,True,1.0,1.0,1.0,0.0,WNT5A(+0.29)
+Activated Fibrotic FBs,C12,673,15,580,37211,True,1.0,1.0,0.0,1.0,POSTN(-0.50)
+Activated Fibrotic FBs,C3,29535,27,29456,19669,True,1.0,1.0,1.0,0.0,POSTN(+0.40)
+Activated Fibrotic FBs,C9,2449,18,2404,40829,True,1.0,1.0,1.0,0.0,PTGDS(+0.39)
+Adventitial FBs,C10,6157,22,6086,3042,True,1.0,1.0,1.0,0.0,SFRP2(+0.31)
+Alveolar FBs,C11,1004,12,868,119324,True,1.0,1.0,0.0,1.0,PTGDS(-0.46)
+Alveolar FBs,C2,3935,17,3877,142878,True,2.0,1.0,0.0,1.0,PTGDS(-0.26)
+Alveolar FBs,C9,14112,28,14089,190178,True,1.0,1.0,1.0,0.0,PTGDS(+0.27)
+B cells,C3,1906,19,1806,36830,True,4.0,1.0,0.0,1.0,CXCR4(-0.25)
+B cells,C4,5077,22,5008,35893,True,2.0,1.0,0.0,1.0,CXCL13(-0.29)
+Basal,C4,911,13,782,28928,True,2.0,1.0,0.0,1.0,SCGB1A1(-0.39)
+Basal,C5,694,8,602,18465,True,2.0,1.0,0.0,1.0,SCGB1A1(-0.37)
+CD8+ T-cells,C10,702,9,596,22420,True,1.0,1.0,0.0,1.0,FN1(-0.43)
+CD8+ T-cells,C3,9544,31,9506,47790,True,2.0,1.0,1.0,0.0,COL3A1(+0.36)
+Capillary,C4,11286,33,11262,119399,True,1.0,1.0,1.0,0.0,SPARCL1(+0.29)
+Capillary,C9,2572,17,2442,69427,True,1.0,1.0,1.0,0.0,SPARCL1(+0.30)
+Inflammatory FBs,C4,9340,27,9299,11587,True,1.0,1.0,1.0,0.0,MEG3(+0.31)
+Inflammatory FBs,C9,1107,12,971,12454,True,1.0,1.0,1.0,0.0,SOD2(+0.27)
+Interstitial Macrophages,C4,23429,33,23406,103522,True,2.0,1.0,1.0,0.0,MS4A7(+0.26)
+KRT5-/KRT17+,C3,2735,19,2576,1392,True,1.0,1.0,1.0,0.0,COL1A1(+0.28)
+Lymphatic,C10,1504,13,1388,6141,True,1.0,1.0,0.0,1.0,FABP4(-0.29)
+Mast,C1,1226,10,1055,16705,True,3.0,1.0,0.0,1.0,COL1A2(-0.30)
+Mast,C10,914,12,842,20025,True,2.0,1.0,0.0,1.0,FN1(-0.28)
+Mast,C9,2522,21,2464,29555,True,3.0,1.0,0.0,1.0,TPSAB1(-0.29)
+Monocytes/MDMs,C10,1066,10,954,15137,True,1.0,1.0,0.0,1.0,FN1(-0.28)
+Myofibroblasts,C1,3341,22,3301,3728,True,2.0,1.0,1.0,0.0,SCGB1A1(+0.62)
+NK/NKT,C8,11717,27,11110,11998,True,1.0,1.0,1.0,0.0,EPAS1(+0.39)
+Neutrophils,C3,2911,26,2816,28296,True,3.0,1.0,0.0,1.0,S100A8(-0.28)
+Neutrophils,C4,4980,25,4920,28683,True,3.0,1.0,1.0,0.0,VIM(+0.27)
+Neutrophils,C8,22412,30,21240,16227,True,1.0,1.0,1.0,0.0,EPAS1(+0.26)
+Plasma,C8,2289,21,2184,43879,True,1.0,1.0,0.0,1.0,XBP1(-0.26)
+Proliferating FBs,C4,1799,22,1709,6834,True,1.0,1.0,1.0,0.0,PTGDS(+0.26)
+Proliferating FBs,C8,1983,17,1740,5979,True,2.0,1.0,0.0,1.0,COL1A1(-0.29)
+Proliferating FBs,C9,374,7,262,2917,True,2.0,1.0,1.0,0.0,PTGDS(+0.38)
+SMCs/Pericytes,C1,1995,18,1902,82553,True,1.0,1.0,0.0,1.0,EPAS1(-0.27)
+SMCs/Pericytes,C2,1712,9,1597,54800,True,1.0,1.0,1.0,0.0,MEG3(+0.31)
+SMCs/Pericytes,C6,2023,23,1940,96600,True,1.0,1.0,0.0,1.0,ACTA2(-0.29)
+SMCs/Pericytes,C9,3250,23,3186,99045,True,1.0,1.0,0.0,1.0,ACTA2(-0.30)
+Subpleural FBs,C10,3592,10,3377,1076,True,1.0,1.0,0.0,1.0,COL3A1(-0.31)
+Subpleural FBs,C4,701,8,613,3654,True,2.0,1.0,1.0,0.0,COL3A1(+0.26)
+Transitional AT2,C2,12529,20,12466,9374,True,1.0,1.0,1.0,0.0,SCGB3A2(+0.36)
+Venous,C10,4502,16,4403,58465,True,1.0,1.0,1.0,0.0,PLVAP(+0.27)
+cDCs,C11,296,7,185,3469,True,2.0,1.0,1.0,0.0,CD44(+0.42)
+cDCs,C9,1285,17,1211,5231,True,1.0,1.0,1.0,0.0,LYZ(+0.30)
+AT1,C11,441,9,331,5920,True,0.0,0.0,0.0,0.0,
+AT1,C4,908,11,739,6321,True,0.0,0.0,0.0,0.0,
+AT1,C5,1255,11,1110,9427,True,0.0,0.0,0.0,0.0,
+AT1,C7,303,7,184,7499,True,0.0,0.0,0.0,0.0,
+AT1,C8,18270,30,17318,6644,True,0.0,0.0,0.0,0.0,
+AT2,C10,271,5,187,28941,True,0.0,0.0,0.0,0.0,
+AT2,C12,821,14,690,55410,True,0.0,0.0,0.0,0.0,
+AT2,C3,16339,33,16329,82642,True,0.0,0.0,0.0,0.0,
+AT2,C4,4592,29,4544,87208,True,0.0,0.0,0.0,0.0,
+AT2,C5,5887,22,5780,74833,True,0.0,0.0,0.0,0.0,
+AT2,C6,1468,22,1375,74688,True,0.0,0.0,0.0,0.0,
+AT2,C7,1425,15,1262,67821,True,0.0,0.0,0.0,0.0,
+Activated Fibrotic FBs,C2,1595,12,1514,24671,True,0.0,0.0,0.0,0.0,
+Activated Fibrotic FBs,C5,1041,10,868,26926,True,0.0,0.0,0.0,0.0,
+Activated Fibrotic FBs,C6,1484,19,1429,44354,True,0.0,0.0,0.0,0.0,
+Activated Fibrotic FBs,C7,1155,17,1087,43542,True,0.0,0.0,0.0,0.0,
+Adventitial FBs,C12,395,7,225,4101,True,0.0,0.0,0.0,0.0,
+Adventitial FBs,C3,565,13,437,5892,True,0.0,0.0,0.0,0.0,
+Adventitial FBs,C4,1413,19,1318,7325,True,0.0,0.0,0.0,0.0,
+Alveolar FBs,C4,75108,35,75108,148573,True,0.0,0.0,0.0,0.0,
+Alveolar FBs,C5,3789,22,3698,180961,True,0.0,0.0,0.0,0.0,
+Alveolar FBs,C6,6803,27,6734,198152,True,0.0,0.0,0.0,0.0,
+Alveolar FBs,C7,4970,25,4897,196910,True,0.0,0.0,0.0,0.0,
+Alveolar FBs,C8,39146,33,39121,177934,True,0.0,0.0,0.0,0.0,
+Alveolar Macrophages,C11,13866,26,13756,9472,True,0.0,0.0,0.0,0.0,
+Alveolar Macrophages,C3,2703,21,2599,18369,True,0.0,0.0,0.0,0.0,
+Alveolar Macrophages,C4,663,11,537,14133,True,0.0,0.0,0.0,0.0,
+Alveolar Macrophages,C5,477,6,350,7212,True,0.0,0.0,0.0,0.0,
+Alveolar Macrophages,C8,6955,25,6355,18309,True,0.0,0.0,0.0,0.0,
+Arteriole,C3,409,7,203,2733,True,0.0,0.0,0.0,0.0,
+B cells,C6,2232,15,2145,35879,True,0.0,0.0,0.0,0.0,
+B cells,C7,2287,14,2219,33676,True,0.0,0.0,0.0,0.0,
+B cells,C8,565,6,273,10969,True,0.0,0.0,0.0,0.0,
+B cells,C9,28942,25,28922,12416,True,0.0,0.0,0.0,0.0,
+Basal,C6,437,6,347,18468,True,0.0,0.0,0.0,0.0,
+CD4+ T-cells,C1,1250,12,1114,50387,True,2.0,0.0,0.0,0.0,
+CD4+ T-cells,C12,1252,23,1133,78415,True,0.0,0.0,0.0,0.0,
+CD4+ T-cells,C2,854,7,714,27581,True,0.0,0.0,0.0,0.0,
+CD4+ T-cells,C3,13026,33,13001,77573,True,0.0,0.0,0.0,0.0,
+CD4+ T-cells,C4,18111,32,18075,72209,True,1.0,0.0,0.0,0.0,
+CD4+ T-cells,C5,729,10,571,37703,True,0.0,0.0,0.0,0.0,
+CD4+ T-cells,C6,6053,25,6002,80135,True,0.0,0.0,0.0,0.0,
+CD4+ T-cells,C7,5521,22,5471,76167,True,0.0,0.0,0.0,0.0,
+CD4+ T-cells,C8,7150,28,7075,66783,True,0.0,0.0,0.0,0.0,
+CD4+ T-cells,C9,35584,29,35564,53166,True,0.0,0.0,0.0,0.0,
+CD8+ T-cells,C11,330,5,201,17552,True,0.0,0.0,0.0,0.0,
+CD8+ T-cells,C12,988,14,791,44221,True,0.0,0.0,0.0,0.0,
+CD8+ T-cells,C4,13419,29,13377,43792,True,1.0,0.0,0.0,0.0,
+CD8+ T-cells,C5,451,6,315,16994,True,0.0,0.0,0.0,0.0,
+CD8+ T-cells,C6,3459,24,3411,51330,True,0.0,0.0,0.0,0.0,
+CD8+ T-cells,C7,2491,19,2415,48695,True,0.0,0.0,0.0,0.0,
+CD8+ T-cells,C8,3911,27,3836,45841,True,0.0,0.0,0.0,0.0,
+CD8+ T-cells,C9,19419,28,19408,37255,True,0.0,0.0,0.0,0.0,
+Capillary,C1,1477,11,1325,48139,True,2.0,0.0,0.0,0.0,
+Capillary,C11,943,13,830,49381,True,0.0,0.0,0.0,0.0,
+Capillary,C2,2489,13,2399,52074,True,2.0,0.0,0.0,0.0,
+Capillary,C3,17589,34,17586,119040,True,0.0,0.0,0.0,0.0,
+Capillary,C5,4909,17,4777,94810,True,0.0,0.0,0.0,0.0,
+Capillary,C6,2463,20,2339,89566,True,0.0,0.0,0.0,0.0,
+Capillary,C7,2477,19,2353,96788,True,0.0,0.0,0.0,0.0,
+Capillary,C8,84678,32,84656,50913,True,0.0,0.0,0.0,0.0,
+Goblet,C1,16128,9,12963,483,True,0.0,0.0,0.0,0.0,
+Inflammatory FBs,C12,705,12,541,12892,True,0.0,0.0,0.0,0.0,
+Inflammatory FBs,C6,479,6,252,8778,True,0.0,0.0,0.0,0.0,
+Inflammatory FBs,C7,457,10,333,11612,True,0.0,0.0,0.0,0.0,
+Interstitial Macrophages,C2,2831,17,2797,79679,True,1.0,0.0,0.0,0.0,
+Interstitial Macrophages,C3,33135,35,33135,95034,True,0.0,0.0,0.0,0.0,
+Interstitial Macrophages,C5,3202,22,3104,101687,True,0.0,0.0,0.0,0.0,
+Interstitial Macrophages,C6,4275,27,4220,111898,True,0.0,0.0,0.0,0.0,
+Interstitial Macrophages,C7,3338,24,3284,108372,True,0.0,0.0,0.0,0.0,
+Interstitial Macrophages,C8,25699,34,25685,100493,True,0.0,0.0,0.0,0.0,
+Interstitial Macrophages,C9,11110,28,11098,102183,True,0.0,0.0,0.0,0.0,
+KRT5-/KRT17+,C11,418,6,324,1127,True,0.0,0.0,0.0,0.0,
+KRT5-/KRT17+,C2,314,6,246,1107,True,0.0,0.0,0.0,0.0,
+Lymphatic,C12,461,9,305,7080,True,0.0,0.0,0.0,0.0,
+Lymphatic,C3,1653,17,1491,8515,True,0.0,0.0,0.0,0.0,
+Lymphatic,C4,7006,30,6957,6347,True,0.0,0.0,0.0,0.0,
+Lymphatic,C6,314,6,182,5030,True,0.0,0.0,0.0,0.0,
+Lymphatic,C7,314,5,193,4774,True,0.0,0.0,0.0,0.0,
+Lymphatic,C8,955,13,816,5399,True,0.0,0.0,0.0,0.0,
+Lymphatic,C9,1115,13,970,7458,True,1.0,0.0,0.0,0.0,
+Macrophages - IFN-activated,C11,593,7,482,14272,True,0.0,0.0,0.0,0.0,
+Macrophages - IFN-activated,C3,7301,6,7148,7530,True,0.0,0.0,0.0,0.0,
+Mast,C12,969,17,820,26664,True,1.0,0.0,0.0,0.0,
+Mast,C2,716,7,619,10208,True,0.0,0.0,0.0,0.0,
+Mast,C3,5936,28,5887,29906,True,2.0,0.0,0.0,0.0,
+Mast,C4,18609,30,18554,18008,True,0.0,0.0,0.0,0.0,
+Mast,C6,1285,17,1136,27660,True,0.0,0.0,0.0,0.0,
+Mast,C7,889,15,778,25785,True,0.0,0.0,0.0,0.0,
+Mast,C8,3650,28,3613,27540,True,0.0,0.0,0.0,0.0,
+Migratory DCs,C4,863,14,749,5247,True,0.0,0.0,0.0,0.0,
+Migratory DCs,C6,552,7,432,4442,True,0.0,0.0,0.0,0.0,
+Migratory DCs,C7,512,5,401,3736,True,0.0,0.0,0.0,0.0,
+Migratory DCs,C8,323,5,131,1328,True,0.0,0.0,0.0,0.0,
+Monocytes/MDMs,C1,396,6,254,8420,True,0.0,0.0,0.0,0.0,
+Monocytes/MDMs,C12,897,15,712,22955,True,0.0,0.0,0.0,0.0,
+Monocytes/MDMs,C2,582,5,498,8930,True,0.0,0.0,0.0,0.0,
+Monocytes/MDMs,C3,5485,27,5399,25803,True,1.0,0.0,0.0,0.0,
+Monocytes/MDMs,C4,6107,27,6063,24654,True,0.0,0.0,0.0,0.0,
+Monocytes/MDMs,C5,1380,8,1242,14218,True,0.0,0.0,0.0,0.0,
+Monocytes/MDMs,C6,870,17,767,24548,True,0.0,0.0,0.0,0.0,
+Monocytes/MDMs,C7,718,13,613,22272,True,0.0,0.0,0.0,0.0,
+Monocytes/MDMs,C9,1891,19,1835,19638,True,0.0,0.0,0.0,0.0,
+Multiciliated,C8,363,6,173,7436,True,0.0,0.0,0.0,0.0,
+Myofibroblasts,C2,1171,7,1049,2439,True,0.0,0.0,0.0,0.0,
+Myofibroblasts,C4,667,13,541,5596,True,1.0,0.0,0.0,0.0,
+Myofibroblasts,C8,584,11,445,4856,True,0.0,0.0,0.0,0.0,
+NK/NKT,C1,277,5,155,7354,True,0.0,0.0,0.0,0.0,
+NK/NKT,C10,259,6,190,6820,True,1.0,0.0,0.0,0.0,
+NK/NKT,C12,533,9,336,12751,True,0.0,0.0,0.0,0.0,
+NK/NKT,C2,670,5,585,7016,True,0.0,0.0,0.0,0.0,
+NK/NKT,C3,2972,26,2927,19087,True,0.0,0.0,0.0,0.0,
+NK/NKT,C4,3434,26,3353,17604,True,1.0,0.0,0.0,0.0,
+NK/NKT,C5,846,6,729,9301,True,0.0,0.0,0.0,0.0,
+NK/NKT,C6,872,11,673,14785,True,0.0,0.0,0.0,0.0,
+NK/NKT,C7,853,11,708,15000,True,0.0,0.0,0.0,0.0,
+Neutrophils,C10,1914,8,1810,11006,True,0.0,0.0,0.0,0.0,
+Neutrophils,C12,955,16,794,23662,True,0.0,0.0,0.0,0.0,
+Neutrophils,C2,469,5,382,9047,True,0.0,0.0,0.0,0.0,
+Neutrophils,C5,1142,7,982,12836,True,0.0,0.0,0.0,0.0,
+Neutrophils,C6,579,12,450,21698,True,0.0,0.0,0.0,0.0,
+Neutrophils,C7,575,8,399,18084,True,0.0,0.0,0.0,0.0,
+Plasma,C1,566,8,455,39623,True,0.0,0.0,0.0,0.0,
+Plasma,C10,1148,9,1066,36658,True,0.0,0.0,0.0,0.0,
+Plasma,C12,1193,14,1046,59827,True,0.0,0.0,0.0,0.0,
+Plasma,C2,410,5,363,29013,True,0.0,0.0,0.0,0.0,
+Plasma,C3,5372,25,5313,61757,True,0.0,0.0,0.0,0.0,
+Plasma,C4,44224,29,44179,25678,True,0.0,0.0,0.0,0.0,
+Plasma,C5,248,5,144,20622,True,0.0,0.0,0.0,0.0,
+Plasma,C6,4044,19,3951,62579,True,0.0,0.0,0.0,0.0,
+Plasma,C7,2235,16,2153,62120,True,0.0,0.0,0.0,0.0,
+Plasma,C9,8428,24,8377,60316,True,0.0,0.0,0.0,0.0,
+Proliferating FBs,C10,278,5,159,3102,True,0.0,0.0,0.0,0.0,
+Proliferating FBs,C7,377,9,291,5831,True,0.0,0.0,0.0,0.0,
+Proliferating Myeloid,C1,428,6,313,1976,True,0.0,0.0,0.0,0.0,
+Proliferating Myeloid,C3,1362,20,1242,5665,True,1.0,0.0,0.0,0.0,
+Proliferating Myeloid,C5,429,5,342,2496,True,0.0,0.0,0.0,0.0,
+Proliferating Myeloid,C7,293,6,179,3138,True,0.0,0.0,0.0,0.0,
+Proliferating Myeloid,C9,425,7,306,2231,True,0.0,0.0,0.0,0.0,
+RASC,C4,510,5,415,8793,True,0.0,0.0,0.0,0.0,
+RASC,C5,521,8,439,12265,True,0.0,0.0,0.0,0.0,
+RASC,C8,541,7,327,9280,True,0.0,0.0,0.0,0.0,
+SMCs/Pericytes,C10,3854,18,3744,83206,True,0.0,0.0,0.0,0.0,
+SMCs/Pericytes,C11,380,6,249,17370,True,0.0,0.0,0.0,0.0,
+SMCs/Pericytes,C4,32677,34,32666,87037,True,0.0,0.0,0.0,0.0,
+SMCs/Pericytes,C7,2039,20,1955,95533,True,0.0,0.0,0.0,0.0,
+SPP1+ Macrophages,C1,1048,11,977,11882,True,0.0,0.0,0.0,0.0,
+SPP1+ Macrophages,C11,16924,24,16836,9291,True,0.0,0.0,0.0,0.0,
+SPP1+ Macrophages,C2,681,5,589,7941,True,0.0,0.0,0.0,0.0,
+SPP1+ Macrophages,C3,2868,24,2774,23236,True,0.0,0.0,0.0,0.0,
+SPP1+ Macrophages,C4,539,8,369,8810,True,0.0,0.0,0.0,0.0,
+SPP1+ Macrophages,C5,912,9,809,13338,True,0.0,0.0,0.0,0.0,
+SPP1+ Macrophages,C7,354,5,233,11241,True,0.0,0.0,0.0,0.0,
+SPP1+ Macrophages,C8,3190,20,2783,18432,True,0.0,0.0,0.0,0.0,
+Secretory,C1,6449,5,3801,392,True,0.0,0.0,0.0,0.0,
+Transitional AT2,C11,439,6,341,11675,True,0.0,0.0,0.0,0.0,
+Transitional AT2,C3,2546,22,2467,19639,True,0.0,0.0,0.0,0.0,
+Transitional AT2,C4,843,13,729,18084,True,0.0,0.0,0.0,0.0,
+Transitional AT2,C5,1155,12,1038,15816,True,0.0,0.0,0.0,0.0,
+Transitional AT2,C7,361,5,258,13523,True,0.0,0.0,0.0,0.0,
+Tregs,C3,1751,21,1711,11948,True,2.0,0.0,0.0,0.0,
+Tregs,C4,4101,23,4075,9932,True,0.0,0.0,0.0,0.0,
+Tregs,C6,805,12,682,10939,True,0.0,0.0,0.0,0.0,
+Tregs,C7,720,10,628,10360,True,0.0,0.0,0.0,0.0,
+Tregs,C8,730,11,591,9446,True,0.0,0.0,0.0,0.0,
+Tregs,C9,4991,23,4960,9108,True,0.0,0.0,0.0,0.0,
+Venous,C11,322,6,218,21590,True,0.0,0.0,0.0,0.0,
+Venous,C3,10008,30,9968,85333,True,0.0,0.0,0.0,0.0,
+Venous,C5,936,12,764,41831,True,0.0,0.0,0.0,0.0,
+Venous,C6,2783,23,2698,86274,True,0.0,0.0,0.0,0.0,
+Venous,C7,2010,20,1905,80948,True,0.0,0.0,0.0,0.0,
+Venous,C9,5454,25,5428,85371,True,0.0,0.0,0.0,0.0,
+cDCs,C3,2318,23,2272,5168,True,0.0,0.0,0.0,0.0,
+cDCs,C4,1159,18,1082,5511,True,0.0,0.0,0.0,0.0,
+cDCs,C6,412,5,217,2471,True,0.0,0.0,0.0,0.0,
+cDCs,C8,544,11,354,4740,True,0.0,0.0,0.0,0.0,
+AT1,C1,234,2,135,2198,False,,,,,
+AT1,C10,51,0,0,0,False,,,,,
+AT1,C12,306,4,131,7927,False,,,,,
+AT1,C6,270,4,102,4909,False,,,,,
+AT1,C9,142,1,45,1573,False,,,,,
+Adventitial FBs,C1,189,3,82,1247,False,,,,,
+Adventitial FBs,C11,7,0,0,0,False,,,,,
+Adventitial FBs,C2,59,1,30,868,False,,,,,
+Adventitial FBs,C5,56,1,29,453,False,,,,,
+Adventitial FBs,C6,76,0,0,0,False,,,,,
+Adventitial FBs,C7,120,0,0,0,False,,,,,
+Adventitial FBs,C8,285,4,162,1852,False,,,,,
+Adventitial FBs,C9,134,1,27,183,False,,,,,
+Alveolar Macrophages,C1,157,2,86,2935,False,,,,,
+Alveolar Macrophages,C10,21,0,0,0,False,,,,,
+Alveolar Macrophages,C12,152,1,23,908,False,,,,,
+Alveolar Macrophages,C2,294,2,181,3016,False,,,,,
+Alveolar Macrophages,C6,239,3,80,2125,False,,,,,
+Alveolar Macrophages,C7,225,2,63,4125,False,,,,,
+Alveolar Macrophages,C9,128,1,20,1338,False,,,,,
+Arteriole,C1,38,0,0,0,False,,,,,
+Arteriole,C10,45,0,0,0,False,,,,,
+Arteriole,C11,20,0,0,0,False,,,,,
+Arteriole,C2,51,0,0,0,False,,,,,
+Arteriole,C5,87,1,52,1048,False,,,,,
+Arteriole,C6,91,0,0,0,False,,,,,
+Arteriole,C7,113,0,0,0,False,,,,,
+Arteriole,C9,120,1,21,733,False,,,,,
+B cells,C1,149,2,48,11232,False,,,,,
+B cells,C10,124,2,61,2344,False,,,,,
+B cells,C11,61,0,0,0,False,,,,,
+B cells,C12,177,1,28,2212,False,,,,,
+B cells,C2,82,1,28,1106,False,,,,,
+B cells,C5,90,1,47,4198,False,,,,,
+Basal,C10,44,0,0,0,False,,,,,
+Basal,C11,189,4,108,11469,False,,,,,
+Basal,C12,57,0,0,0,False,,,,,
+Basal,C7,237,3,106,11689,False,,,,,
+Basal,C8,421,4,178,15570,False,,,,,
+Basal,C9,280,3,148,6463,False,,,,,
+Basophils,C1,664,3,372,145,False,,,,,
+Basophils,C10,1,0,0,0,False,,,,,
+Basophils,C11,2,0,0,0,False,,,,,
+Basophils,C12,4,0,0,0,False,,,,,
+Basophils,C2,89,1,42,130,False,,,,,
+Basophils,C3,63,0,0,0,False,,,,,
+Basophils,C4,76,0,0,0,False,,,,,
+Basophils,C5,31,0,0,0,False,,,,,
+Basophils,C6,15,0,0,0,False,,,,,
+Basophils,C7,6,0,0,0,False,,,,,
+Basophils,C8,77,0,0,0,False,,,,,
+Basophils,C9,6,0,0,0,False,,,,,
+Goblet,C10,9,0,0,0,False,,,,,
+Goblet,C11,34,0,0,0,False,,,,,
+Goblet,C12,5,0,0,0,False,,,,,
+Goblet,C2,126,1,98,802,False,,,,,
+Goblet,C3,122,1,47,2326,False,,,,,
+Goblet,C4,69,1,34,2339,False,,,,,
+Goblet,C5,43,0,0,0,False,,,,,
+Goblet,C6,41,0,0,0,False,,,,,
+Goblet,C7,48,0,0,0,False,,,,,
+Goblet,C8,91,2,50,2203,False,,,,,
+Goblet,C9,13,0,0,0,False,,,,,
+Inflammatory FBs,C1,242,3,149,4270,False,,,,,
+Inflammatory FBs,C11,44,0,0,0,False,,,,,
+Inflammatory FBs,C2,400,3,311,3441,False,,,,,
+Inflammatory FBs,C5,378,4,278,3844,False,,,,,
+KRT5-/KRT17+,C1,133,0,0,0,False,,,,,
+KRT5-/KRT17+,C10,6,0,0,0,False,,,,,
+KRT5-/KRT17+,C12,11,0,0,0,False,,,,,
+KRT5-/KRT17+,C4,57,0,0,0,False,,,,,
+KRT5-/KRT17+,C5,169,2,78,677,False,,,,,
+KRT5-/KRT17+,C6,100,0,0,0,False,,,,,
+KRT5-/KRT17+,C7,60,1,21,292,False,,,,,
+KRT5-/KRT17+,C8,210,2,55,332,False,,,,,
+KRT5-/KRT17+,C9,28,0,0,0,False,,,,,
+Langerhans cells,C1,4,0,0,0,False,,,,,
+Langerhans cells,C11,2,0,0,0,False,,,,,
+Langerhans cells,C2,105,0,0,0,False,,,,,
+Langerhans cells,C3,12,0,0,0,False,,,,,
+Langerhans cells,C4,5,0,0,0,False,,,,,
+Langerhans cells,C5,9,0,0,0,False,,,,,
+Langerhans cells,C6,3,0,0,0,False,,,,,
+Langerhans cells,C7,1,0,0,0,False,,,,,
+Langerhans cells,C8,29,0,0,0,False,,,,,
+Langerhans cells,C9,5,0,0,0,False,,,,,
+Lymphatic,C1,60,0,0,0,False,,,,,
+Lymphatic,C11,12,0,0,0,False,,,,,
+Lymphatic,C2,29,0,0,0,False,,,,,
+Lymphatic,C5,114,2,75,919,False,,,,,
+Macrophages - IFN-activated,C1,192,1,144,10922,False,,,,,
+Macrophages - IFN-activated,C10,78,1,61,11005,False,,,,,
+Macrophages - IFN-activated,C12,204,3,174,14246,False,,,,,
+Macrophages - IFN-activated,C2,636,2,609,13422,False,,,,,
+Macrophages - IFN-activated,C4,1323,3,1198,13222,False,,,,,
+Macrophages - IFN-activated,C5,195,4,176,14055,False,,,,,
+Macrophages - IFN-activated,C6,1229,2,1194,12837,False,,,,,
+Macrophages - IFN-activated,C7,852,2,828,13203,False,,,,,
+Macrophages - IFN-activated,C8,2239,4,2048,12183,False,,,,,
+Macrophages - IFN-activated,C9,829,3,755,13665,False,,,,,
+Mast,C11,148,1,32,1776,False,,,,,
+Mast,C5,443,4,276,5094,False,,,,,
+Mesothelial,C1,5,0,0,0,False,,,,,
+Mesothelial,C10,177,2,148,96,False,,,,,
+Mesothelial,C11,1,0,0,0,False,,,,,
+Mesothelial,C2,1,0,0,0,False,,,,,
+Mesothelial,C3,41,1,38,103,False,,,,,
+Mesothelial,C4,4,0,0,0,False,,,,,
+Mesothelial,C5,1,0,0,0,False,,,,,
+Mesothelial,C6,1,0,0,0,False,,,,,
+Mesothelial,C8,64,1,35,68,False,,,,,
+Migratory DCs,C1,62,0,0,0,False,,,,,
+Migratory DCs,C10,56,0,0,0,False,,,,,
+Migratory DCs,C11,79,0,0,0,False,,,,,
+Migratory DCs,C12,74,0,0,0,False,,,,,
+Migratory DCs,C2,76,1,33,372,False,,,,,
+Migratory DCs,C5,70,0,0,0,False,,,,,
+Multiciliated,C10,22,0,0,0,False,,,,,
+Multiciliated,C11,126,2,56,7842,False,,,,,
+Multiciliated,C12,26,0,0,0,False,,,,,
+Multiciliated,C2,252,4,175,4743,False,,,,,
+Multiciliated,C4,319,2,158,8885,False,,,,,
+Multiciliated,C5,136,1,27,3721,False,,,,,
+Multiciliated,C6,76,1,20,10864,False,,,,,
+Multiciliated,C7,135,1,64,10820,False,,,,,
+Multiciliated,C9,91,1,43,10841,False,,,,,
+Myofibroblasts,C10,76,1,20,457,False,,,,,
+Myofibroblasts,C11,55,0,0,0,False,,,,,
+Myofibroblasts,C12,116,1,38,1656,False,,,,,
+Myofibroblasts,C5,187,1,72,1592,False,,,,,
+Myofibroblasts,C6,106,1,25,1669,False,,,,,
+Myofibroblasts,C7,120,2,58,3300,False,,,,,
+Myofibroblasts,C9,168,1,100,1594,False,,,,,
+NK/NKT,C11,205,3,84,2894,False,,,,,
+PNEC,C1,260,1,30,46,False,,,,,
+PNEC,C11,3,0,0,0,False,,,,,
+PNEC,C2,40,0,0,0,False,,,,,
+PNEC,C3,18,0,0,0,False,,,,,
+PNEC,C4,8,0,0,0,False,,,,,
+PNEC,C5,6,0,0,0,False,,,,,
+PNEC,C8,47,0,0,0,False,,,,,
+PNEC,C9,1,0,0,0,False,,,,,
+Plasma,C11,77,0,0,0,False,,,,,
+Proliferating AT2,C1,55,1,23,252,False,,,,,
+Proliferating AT2,C10,4,0,0,0,False,,,,,
+Proliferating AT2,C11,6,0,0,0,False,,,,,
+Proliferating AT2,C12,1,0,0,0,False,,,,,
+Proliferating AT2,C2,93,1,61,214,False,,,,,
+Proliferating AT2,C5,1846,1,188,87,False,,,,,
+Proliferating AT2,C6,4,0,0,0,False,,,,,
+Proliferating AT2,C7,11,0,0,0,False,,,,,
+Proliferating Airway,C1,362,2,107,70,False,,,,,
+Proliferating Airway,C11,3,0,0,0,False,,,,,
+Proliferating Airway,C2,41,1,24,109,False,,,,,
+Proliferating Airway,C3,16,0,0,0,False,,,,,
+Proliferating Airway,C4,1,0,0,0,False,,,,,
+Proliferating Airway,C5,44,1,20,113,False,,,,,
+Proliferating Airway,C6,2,0,0,0,False,,,,,
+Proliferating Airway,C7,2,0,0,0,False,,,,,
+Proliferating B cells,C1,1,0,0,0,False,,,,,
+Proliferating B cells,C12,1,0,0,0,False,,,,,
+Proliferating B cells,C2,1,0,0,0,False,,,,,
+Proliferating B cells,C3,9,0,0,0,False,,,,,
+Proliferating B cells,C4,13,0,0,0,False,,,,,
+Proliferating B cells,C6,13,0,0,0,False,,,,,
+Proliferating B cells,C7,119,2,101,156,False,,,,,
+Proliferating B cells,C8,2,0,0,0,False,,,,,
+Proliferating B cells,C9,162,2,131,126,False,,,,,
+Proliferating FBs,C1,232,4,128,1377,False,,,,,
+Proliferating FBs,C11,126,1,78,870,False,,,,,
+Proliferating FBs,C2,126,1,48,408,False,,,,,
+Proliferating FBs,C5,480,4,388,2471,False,,,,,
+Proliferating FBs,C6,261,3,85,1889,False,,,,,
+Proliferating Myeloid,C10,144,3,84,2258,False,,,,,
+Proliferating Myeloid,C12,171,1,42,1146,False,,,,,
+Proliferating Myeloid,C2,132,1,59,519,False,,,,,
+Proliferating Myeloid,C6,200,2,53,912,False,,,,,
+Proliferating NK/NKT,C1,1,0,0,0,False,,,,,
+Proliferating NK/NKT,C12,1,0,0,0,False,,,,,
+Proliferating NK/NKT,C2,2,0,0,0,False,,,,,
+Proliferating NK/NKT,C3,18,0,0,0,False,,,,,
+Proliferating NK/NKT,C4,7,0,0,0,False,,,,,
+Proliferating NK/NKT,C5,9,0,0,0,False,,,,,
+Proliferating NK/NKT,C6,5,0,0,0,False,,,,,
+Proliferating NK/NKT,C7,6,0,0,0,False,,,,,
+Proliferating NK/NKT,C8,57,0,0,0,False,,,,,
+Proliferating NK/NKT,C9,5,0,0,0,False,,,,,
+Proliferating T-cells,C1,5,0,0,0,False,,,,,
+Proliferating T-cells,C10,5,0,0,0,False,,,,,
+Proliferating T-cells,C11,12,0,0,0,False,,,,,
+Proliferating T-cells,C12,3,0,0,0,False,,,,,
+Proliferating T-cells,C2,2,0,0,0,False,,,,,
+Proliferating T-cells,C5,19,0,0,0,False,,,,,
+Proliferating T-cells,C6,20,0,0,0,False,,,,,
+Proliferating T-cells,C7,1813,0,0,0,False,,,,,
+RASC,C10,12,0,0,0,False,,,,,
+RASC,C11,151,1,34,3707,False,,,,,
+RASC,C12,17,0,0,0,False,,,,,
+RASC,C6,129,1,23,2792,False,,,,,
+RASC,C7,102,0,0,0,False,,,,,
+RASC,C9,63,0,0,0,False,,,,,
+SPP1+ Macrophages,C10,69,0,0,0,False,,,,,
+SPP1+ Macrophages,C12,78,0,0,0,False,,,,,
+SPP1+ Macrophages,C6,233,3,95,7255,False,,,,,
+SPP1+ Macrophages,C9,582,4,428,7956,False,,,,,
+Secretory,C10,3,0,0,0,False,,,,,
+Secretory,C11,18,0,0,0,False,,,,,
+Secretory,C12,3,0,0,0,False,,,,,
+Secretory,C2,308,3,237,2023,False,,,,,
+Secretory,C3,36,0,0,0,False,,,,,
+Secretory,C4,29,0,0,0,False,,,,,
+Secretory,C5,47,0,0,0,False,,,,,
+Secretory,C6,20,0,0,0,False,,,,,
+Secretory,C7,21,0,0,0,False,,,,,
+Secretory,C8,45,0,0,0,False,,,,,
+Secretory,C9,19,0,0,0,False,,,,,
+Subpleural FBs,C1,8,0,0,0,False,,,,,
+Subpleural FBs,C11,3,0,0,0,False,,,,,
+Subpleural FBs,C12,129,2,54,1984,False,,,,,
+Subpleural FBs,C2,24,0,0,0,False,,,,,
+Subpleural FBs,C3,134,1,38,1529,False,,,,,
+Subpleural FBs,C5,13,0,0,0,False,,,,,
+Subpleural FBs,C6,33,0,0,0,False,,,,,
+Subpleural FBs,C7,45,0,0,0,False,,,,,
+Subpleural FBs,C8,140,3,98,2235,False,,,,,
+Subpleural FBs,C9,83,0,0,0,False,,,,,
+Transitional AT2,C10,32,0,0,0,False,,,,,
+Transitional AT2,C12,97,0,0,0,False,,,,,
+Transitional AT2,C6,381,3,199,12127,False,,,,,
+Transitional AT2,C9,167,2,43,4910,False,,,,,
+Tregs,C1,216,3,100,5584,False,,,,,
+Tregs,C10,227,4,152,5562,False,,,,,
+Tregs,C12,310,4,165,6808,False,,,,,
+Tregs,C2,172,3,109,2433,False,,,,,
+Tregs,C5,90,0,0,0,False,,,,,
+cDCs,C10,110,2,46,1448,False,,,,,
+cDCs,C12,119,0,0,0,False,,,,,
+cDCs,C2,349,4,279,1551,False,,,,,
+cDCs,C5,132,1,32,666,False,,,,,
+cDCs,C7,261,3,132,2111,False,,,,,
+pDCs,C1,13,0,0,0,False,,,,,
+pDCs,C10,6,0,0,0,False,,,,,
+pDCs,C11,8,0,0,0,False,,,,,
+pDCs,C12,6,0,0,0,False,,,,,
+pDCs,C2,15,0,0,0,False,,,,,
+pDCs,C5,22,0,0,0,False,,,,,
+pDCs,C6,2238,2,703,61,False,,,,,
+pDCs,C7,101,1,36,435,False,,,,,
+pDCs,C8,3,0,0,0,False,,,,,

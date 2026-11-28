@@ -1,5 +1,5 @@
 cell_type,niche,gene,delta,fdr,patients,frac_patients_same_direction,spillover_flag,top_expressing_type
-Basal epithelial cells,Airways,COL1A1,-0.366,,4,1.0,False,Fibroblasts
+Basal epithelial cells,Airways,COL1A1,-0.366,,4,1.0,True,Fibroblasts
 Basal epithelial cells,Airways,EZR,0.294,,4,1.0,False,Respiratory epithelium
 Basal epithelial cells,Airways,GSTP1,0.28,,4,1.0,False,Respiratory epithelium
 Basal epithelial cells,Airways,KRT17,0.462,,4,1.0,False,Basal epithelial cells
@@ -13,8 +13,8 @@ Cytotoxic T cells,Alveolar spaces,COL1A1,-0.387,,4,1.0,False,Fibroblasts
 Cytotoxic T cells,DC islands,CD74,0.413,,4,1.0,False,Macrophages
 Cytotoxic T cells,Desmoplastic stroma,COL1A1,0.342,,4,1.0,False,Fibroblasts
 Cytotoxic T cells,Macrophage islands,CD74,0.45,,4,1.0,False,Macrophages
-Cytotoxic T cells,Macrophage islands,HLA.DQA1,0.267,,4,1.0,False,Macrophages
-Cytotoxic T cells,Macrophage islands,HLA.DRB1,0.251,,4,1.0,False,Macrophages
+Cytotoxic T cells,Macrophage islands,HLA.DQA1,0.267,,4,1.0,True,Macrophages
+Cytotoxic T cells,Macrophage islands,HLA.DRB1,0.251,,4,1.0,True,Macrophages
 Cytotoxic T cells,Smooth muscle structures,COL1A1,-0.368,,4,1.0,False,Fibroblasts
 Cytotoxic T cells,Tumor core,S100A6,0.351,,4,1.0,False,Tumor cells
 Cytotoxic T cells,Tumor surface,S100A6,0.298,,4,1.0,False,Tumor cells
@@ -31,15 +31,15 @@ Fibroblasts,Alveolar spaces,COL1A2,-0.327,,4,1.0,False,Fibroblasts
 Fibroblasts,Alveolar spaces,COL3A1,-0.517,,4,1.0,False,Fibroblasts
 Fibroblasts,Alveolar spaces,IGFBP7,0.318,,4,1.0,False,Pericytes
 Fibroblasts,Alveolar spaces,MGP,0.273,,4,1.0,False,Smooth muscle cells
-Fibroblasts,DC islands,CCL19,0.318,,4,1.0,False,Dendritic cells
-Fibroblasts,DC islands,CD74,0.384,,4,1.0,False,Macrophages
+Fibroblasts,DC islands,CCL19,0.318,,4,1.0,True,Dendritic cells
+Fibroblasts,DC islands,CD74,0.384,,4,1.0,True,Macrophages
 Fibroblasts,DC islands,FOS,-0.331,,4,1.0,False,Fibroblasts
 Fibroblasts,DC islands,HLA.B,0.29,,4,1.0,False,Tumor cells
-Fibroblasts,DC islands,HLA.C,0.268,,4,1.0,False,Tumor cells
+Fibroblasts,DC islands,HLA.C,0.268,,4,1.0,True,Tumor cells
 Fibroblasts,DC islands,TIMP1,0.461,,4,1.0,False,Pericytes
 Fibroblasts,Desmoplastic stroma,COL1A1,0.283,,4,1.0,False,Fibroblasts
 Fibroblasts,Desmoplastic stroma,COL1A2,0.274,,4,1.0,False,Fibroblasts
-Fibroblasts,Macrophage islands,CD74,0.292,,4,1.0,False,Macrophages
+Fibroblasts,Macrophage islands,CD74,0.292,,4,1.0,True,Macrophages
 Fibroblasts,Macrophage islands,TIMP1,0.31,,4,1.0,False,Pericytes
 Fibroblasts,Smooth muscle structures,COL1A1,-0.675,,4,1.0,False,Fibroblasts
 Fibroblasts,Smooth muscle structures,COL1A2,-0.55,,4,1.0,False,Fibroblasts
@@ -52,7 +52,7 @@ Fibroblasts,Tumor core,IGFBP7,-0.265,,4,1.0,False,Pericytes
 Fibroblasts,Tumor core,PTGDS,-0.374,,4,1.0,False,B cells
 Fibroblasts,Tumor surface,FN1,0.438,,4,1.0,False,Fibroblasts
 Fibroblasts,Tumor surface,PTGDS,-0.319,,4,1.0,False,B cells
-Lymphatic endothelial cells,T cell aggregates,CD74,0.259,,4,1.0,False,Macrophages
+Lymphatic endothelial cells,T cell aggregates,CD74,0.259,,4,1.0,True,Macrophages
 Macrophages,Airways,HLA.A,-0.306,,4,1.0,False,Tumor cells
 Macrophages,Macrophage islands,CD68,0.289,,4,1.0,False,Macrophages
 Macrophages,Macrophage islands,SPP1,0.325,,4,1.0,False,Macrophages
@@ -66,7 +66,7 @@ Plasma cells,Airways,COL1A1,-0.424,,4,1.0,False,Fibroblasts
 Plasma cells,Airways,COL3A1,-0.276,,4,1.0,False,Fibroblasts
 Regulatory T cells,Desmoplastic stroma,COL1A1,0.377,,4,1.0,False,Fibroblasts
 Regulatory T cells,Macrophage islands,COL1A1,-0.458,,4,1.0,False,Fibroblasts
-Regulatory T cells,Macrophage islands,COL3A1,-0.302,,4,1.0,False,Fibroblasts
+Regulatory T cells,Macrophage islands,COL3A1,-0.302,,4,1.0,True,Fibroblasts
 Regulatory T cells,Macrophage islands,HLA.DQA1,0.301,,4,1.0,False,Macrophages
 Regulatory T cells,Tumor surface,S100A6,0.294,,4,1.0,False,Tumor cells
 Respiratory epithelium,Airways,B2M,0.475,,4,1.0,False,Dendritic cells
@@ -82,15 +82,15 @@ Respiratory epithelium,Airways,TUBB4B,0.358,,4,1.0,False,Respiratory epithelium
 Respiratory epithelium,Airways,XBP1,0.274,,4,1.0,False,Plasma cells
 Smooth muscle cells,Airways,ACTG2,0.316,,4,1.0,False,Smooth muscle cells
 Smooth muscle cells,Airways,C11orf96,-0.271,,4,1.0,False,Smooth muscle cells
-Smooth muscle cells,Airways,COL1A1,-0.38,,4,1.0,False,Fibroblasts
+Smooth muscle cells,Airways,COL1A1,-0.38,,4,1.0,True,Fibroblasts
 Smooth muscle cells,Airways,MYH11,0.294,,4,1.0,False,Smooth muscle cells
 Smooth muscle cells,Airways,TPM2,0.414,,4,1.0,False,Smooth muscle cells
 Smooth muscle cells,Alveolar spaces,FOS,0.361,,4,1.0,False,Fibroblasts
 Smooth muscle cells,Alveolar spaces,TAGLN,-0.532,,4,1.0,False,Smooth muscle cells
-Smooth muscle cells,Desmoplastic stroma,COL1A1,0.612,,4,1.0,False,Fibroblasts
-Smooth muscle cells,Desmoplastic stroma,COL1A2,0.266,,4,1.0,False,Fibroblasts
-Smooth muscle cells,Desmoplastic stroma,COL3A1,0.377,,4,1.0,False,Fibroblasts
-Smooth muscle cells,Smooth muscle structures,COL1A1,-0.388,,4,1.0,False,Fibroblasts
+Smooth muscle cells,Desmoplastic stroma,COL1A1,0.612,,4,1.0,True,Fibroblasts
+Smooth muscle cells,Desmoplastic stroma,COL1A2,0.266,,4,1.0,True,Fibroblasts
+Smooth muscle cells,Desmoplastic stroma,COL3A1,0.377,,4,1.0,True,Fibroblasts
+Smooth muscle cells,Smooth muscle structures,COL1A1,-0.388,,4,1.0,True,Fibroblasts
 Smooth muscle cells,Smooth muscle structures,TAGLN,0.363,,4,1.0,False,Smooth muscle cells
 Smooth muscle cells,T cell aggregates,COL1A1,0.537,,4,1.0,False,Fibroblasts
 Smooth muscle cells,T cell aggregates,MYH11,-0.282,,4,1.0,False,Smooth muscle cells
@@ -122,9 +122,9 @@ Tumor cells,Vascular stroma,MALAT1,-0.338,,4,1.0,False,Dendritic cells
 Vascular endothelium,Alveolar spaces,COL4A1,-0.294,,4,1.0,False,Vascular endothelium
 Vascular endothelium,Alveolar spaces,FLT1,-0.259,,4,1.0,False,Vascular endothelium
 Vascular endothelium,Alveolar spaces,IGFBP7,-0.501,,4,1.0,False,Pericytes
-Vascular endothelium,T cell aggregates,CD74,0.459,,4,1.0,False,Macrophages
+Vascular endothelium,T cell aggregates,CD74,0.459,,4,1.0,True,Macrophages
 Vascular endothelium,Tumor surface,COL1A1,0.425,,4,1.0,False,Fibroblasts
-Vascular endothelium,Vascular stroma,CD74,-0.335,,4,1.0,False,Macrophages
+Vascular endothelium,Vascular stroma,CD74,-0.335,,4,1.0,True,Macrophages
 Vascular endothelium,Vascular stroma,COL4A1,0.326,,4,1.0,False,Vascular endothelium
 Vascular endothelium,Vascular stroma,COL4A2,0.252,,4,1.0,False,Pericytes
 Vascular endothelium,Vascular stroma,FLT1,0.254,,4,1.0,False,Vascular endothelium

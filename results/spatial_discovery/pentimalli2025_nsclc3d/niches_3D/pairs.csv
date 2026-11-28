@@ -1,30 +1,26 @@
 cell_type,niche,cells_in_niche_all_patients,patients_tested,cells_in,cells_out,tested,genes_changed,genes_changed_not_flagged,up_not_flagged,down_not_flagged,top_genes_not_flagged
 Respiratory epithelium,Airways,11981,4,11981,200,True,11.0,11.0,11.0,0.0,"SCGB3A1(+1.09), SLPI(+0.56), EZR(+0.53), MZT2A(+0.50), IGFBP7(+0.49), B2M(+0.48), PIGR(+0.39), NEAT1(+0.36)"
-Basal epithelial cells,Airways,3593,4,3593,196,True,8.0,8.0,7.0,1.0,"SCGB3A1(+0.60), KRT17(+0.46), COL1A1(-0.37), MMP1(+0.30), EZR(+0.29), SLPI(+0.29), NEAT1(+0.29), GSTP1(+0.28)"
 Fibroblasts,Airways,3203,4,3203,53688,True,8.0,8.0,2.0,6.0,"COL1A1(-0.76), COL3A1(-0.60), COL1A2(-0.57), PTGDS(+0.52), FN1(-0.39), LUM(-0.28), MGP(+0.27), THBS2(-0.25)"
+Basal epithelial cells,Airways,3593,4,3593,196,True,8.0,7.0,7.0,0.0,"SCGB3A1(+0.60), KRT17(+0.46), MMP1(+0.30), EZR(+0.29), SLPI(+0.29), NEAT1(+0.29), GSTP1(+0.28)"
 Tumor cells,Airways,275,4,275,38528,True,7.0,7.0,0.0,7.0,"MALAT1(-0.61), HLA.A(-0.56), HLA.C(-0.44), MZT2A(-0.38), CLDN4(-0.35), VEGFA(-0.35), LGALS3BP(-0.27)"
-Fibroblasts,DC islands,443,4,443,56448,True,6.0,6.0,5.0,1.0,"TIMP1(+0.46), CD74(+0.38), FOS(-0.33), CCL19(+0.32), HLA.B(+0.29), HLA.C(+0.27)"
 Fibroblasts,Alveolar spaces,1912,4,1912,54979,True,5.0,5.0,2.0,3.0,"COL1A1(-0.55), COL3A1(-0.52), COL1A2(-0.33), IGFBP7(+0.32), MGP(+0.27)"
 Fibroblasts,Smooth muscle structures,1266,4,1266,55625,True,5.0,5.0,2.0,3.0,"COL1A1(-0.67), COL3A1(-0.57), COL1A2(-0.55), TIMP1(+0.39), MGP(+0.28)"
-Smooth muscle cells,Airways,850,4,850,4582,True,5.0,5.0,3.0,2.0,"TPM2(+0.41), COL1A1(-0.38), ACTG2(+0.32), MYH11(+0.29), C11orf96(-0.27)"
 Fibroblasts,Tumor core,2934,4,2934,53957,True,4.0,4.0,2.0,2.0,"FN1(+0.60), PTGDS(-0.37), IGFBP5(+0.31), IGFBP7(-0.26)"
+Smooth muscle cells,Airways,850,4,850,4582,True,5.0,4.0,3.0,1.0,"TPM2(+0.41), ACTG2(+0.32), MYH11(+0.29), C11orf96(-0.27)"
 Smooth muscle cells,Tumor surface,158,4,158,5274,True,4.0,4.0,2.0,2.0,"COL1A1(+0.76), CLU(-0.38), COL3A1(+0.36), MYH11(-0.33)"
-Vascular endothelium,Vascular stroma,3980,4,3980,4358,True,4.0,4.0,3.0,1.0,"CD74(-0.33), COL4A1(+0.33), FLT1(+0.25), COL4A2(+0.25)"
-Cytotoxic T cells,Macrophage islands,298,4,298,21540,True,3.0,3.0,3.0,0.0,"CD74(+0.45), HLA.DQA1(+0.27), HLA.DRB1(+0.25)"
-Regulatory T cells,Macrophage islands,140,4,140,3875,True,3.0,3.0,1.0,2.0,"COL1A1(-0.46), COL3A1(-0.30), HLA.DQA1(+0.30)"
-Smooth muscle cells,Desmoplastic stroma,451,4,451,4981,True,3.0,3.0,3.0,0.0,"COL1A1(+0.61), COL3A1(+0.38), COL1A2(+0.27)"
+Fibroblasts,DC islands,443,4,443,56448,True,6.0,3.0,2.0,1.0,"TIMP1(+0.46), FOS(-0.33), HLA.B(+0.29)"
 Smooth muscle cells,T cell aggregates,215,4,215,5217,True,3.0,3.0,1.0,2.0,"COL1A1(+0.54), TAGLN(-0.53), MYH11(-0.28)"
 Tumor cells,T cell aggregates,1079,4,1079,37724,True,3.0,3.0,0.0,3.0,"MALAT1(-0.37), VEGFA(-0.28), CLDN4(-0.26)"
 Vascular endothelium,Alveolar spaces,1244,4,1244,7094,True,3.0,3.0,0.0,3.0,"IGFBP7(-0.50), COL4A1(-0.29), FLT1(-0.26)"
+Vascular endothelium,Vascular stroma,3980,4,3980,4358,True,4.0,3.0,3.0,0.0,"COL4A1(+0.33), FLT1(+0.25), COL4A2(+0.25)"
 Fibroblasts,Desmoplastic stroma,23051,4,23051,33840,True,2.0,2.0,2.0,0.0,"COL1A1(+0.28), COL1A2(+0.27)"
-Fibroblasts,Macrophage islands,521,4,521,56370,True,2.0,2.0,2.0,0.0,"TIMP1(+0.31), CD74(+0.29)"
 Fibroblasts,Tumor surface,6584,4,6584,50307,True,2.0,2.0,1.0,1.0,"FN1(+0.44), PTGDS(-0.32)"
 Macrophages,Macrophage islands,2866,4,2866,30603,True,2.0,2.0,2.0,0.0,"SPP1(+0.32), CD68(+0.29)"
 Macrophages,Tumor core,1641,4,1641,31828,True,2.0,2.0,2.0,0.0,"S100A6(+0.34), SPP1(+0.26)"
 Monocytes,Tumor surface,544,4,544,6290,True,2.0,2.0,1.0,1.0,"FN1(+0.29), S100A9(-0.29)"
 Plasma cells,Airways,313,4,313,6309,True,2.0,2.0,0.0,2.0,"COL1A1(-0.42), COL3A1(-0.28)"
+Regulatory T cells,Macrophage islands,140,4,140,3875,True,3.0,2.0,1.0,1.0,"COL1A1(-0.46), HLA.DQA1(+0.30)"
 Smooth muscle cells,Alveolar spaces,300,4,300,5132,True,2.0,2.0,1.0,1.0,"TAGLN(-0.53), FOS(+0.36)"
-Smooth muscle cells,Smooth muscle structures,2525,4,2525,2907,True,2.0,2.0,1.0,1.0,"COL1A1(-0.39), TAGLN(+0.36)"
 Smooth muscle cells,Vascular stroma,857,4,857,4575,True,2.0,2.0,1.0,1.0,"TAGLN(-0.36), TIMP1(+0.32)"
 Tumor cells,Desmoplastic stroma,4586,4,4586,34217,True,2.0,2.0,1.0,1.0,"MALAT1(-0.29), KRT19(+0.28)"
 Tumor cells,Smooth muscle structures,174,4,174,38629,True,2.0,2.0,0.0,2.0,"MALAT1(-0.63), CLDN4(-0.32)"
@@ -33,20 +29,21 @@ Cytotoxic T cells,Airways,1416,4,1416,20422,True,1.0,1.0,0.0,1.0,COL1A1(-0.28)
 Cytotoxic T cells,Alveolar spaces,939,4,939,20899,True,1.0,1.0,0.0,1.0,COL1A1(-0.39)
 Cytotoxic T cells,DC islands,369,4,369,21469,True,1.0,1.0,1.0,0.0,CD74(+0.41)
 Cytotoxic T cells,Desmoplastic stroma,4272,4,4272,17566,True,1.0,1.0,1.0,0.0,COL1A1(+0.34)
+Cytotoxic T cells,Macrophage islands,298,4,298,21540,True,3.0,1.0,1.0,0.0,CD74(+0.45)
 Cytotoxic T cells,Smooth muscle structures,950,4,950,20888,True,1.0,1.0,0.0,1.0,COL1A1(-0.37)
 Cytotoxic T cells,Tumor core,308,4,308,21530,True,1.0,1.0,1.0,0.0,S100A6(+0.35)
 Cytotoxic T cells,Tumor surface,1588,4,1588,20250,True,1.0,1.0,1.0,0.0,S100A6(+0.30)
-Lymphatic endothelial cells,T cell aggregates,484,4,484,2195,True,1.0,1.0,1.0,0.0,CD74(+0.26)
+Fibroblasts,Macrophage islands,521,4,521,56370,True,2.0,1.0,1.0,0.0,TIMP1(+0.31)
 Macrophages,Airways,2002,4,2002,31467,True,1.0,1.0,0.0,1.0,HLA.A(-0.31)
 Pericytes,Alveolar spaces,400,4,400,5838,True,1.0,1.0,0.0,1.0,COL1A1(-0.41)
 Pericytes,Smooth muscle structures,210,4,210,6028,True,1.0,1.0,0.0,1.0,COL1A2(-0.34)
 Regulatory T cells,Desmoplastic stroma,936,4,936,3079,True,1.0,1.0,1.0,0.0,COL1A1(+0.38)
 Regulatory T cells,Tumor surface,708,4,708,3307,True,1.0,1.0,1.0,0.0,S100A6(+0.29)
+Smooth muscle cells,Smooth muscle structures,2525,4,2525,2907,True,2.0,1.0,1.0,0.0,TAGLN(+0.36)
 Tumor cells,Alveolar spaces,878,4,878,37925,True,1.0,1.0,0.0,1.0,MALAT1(-0.32)
 Tumor cells,DC islands,494,4,494,38309,True,1.0,1.0,1.0,0.0,CD74(+0.28)
 Tumor cells,Macrophage islands,514,4,514,38289,True,1.0,1.0,0.0,1.0,COL1A1(-0.28)
 Tumor cells,Vascular stroma,1307,4,1307,37496,True,1.0,1.0,0.0,1.0,MALAT1(-0.34)
-Vascular endothelium,T cell aggregates,1058,4,1058,7280,True,1.0,1.0,1.0,0.0,CD74(+0.46)
 Vascular endothelium,Tumor surface,191,4,191,8147,True,1.0,1.0,1.0,0.0,COL1A1(+0.43)
 Alveolar cells,Airways,119,4,119,2375,True,0.0,0.0,0.0,0.0,
 Alveolar cells,Alveolar spaces,1892,4,1892,602,True,0.0,0.0,0.0,0.0,
@@ -77,6 +74,7 @@ Lymphatic endothelial cells,Airways,231,4,231,2448,True,0.0,0.0,0.0,0.0,
 Lymphatic endothelial cells,DC islands,122,4,122,2557,True,0.0,0.0,0.0,0.0,
 Lymphatic endothelial cells,Desmoplastic stroma,1098,4,1098,1581,True,0.0,0.0,0.0,0.0,
 Lymphatic endothelial cells,Smooth muscle structures,120,4,120,2559,True,0.0,0.0,0.0,0.0,
+Lymphatic endothelial cells,T cell aggregates,484,4,484,2195,True,1.0,0.0,0.0,0.0,
 Lymphatic endothelial cells,Vascular stroma,423,4,423,2256,True,0.0,0.0,0.0,0.0,
 Macrophages,Alveolar spaces,2000,4,2000,31469,True,0.0,0.0,0.0,0.0,
 Macrophages,DC islands,425,4,425,33044,True,0.0,0.0,0.0,0.0,
@@ -113,11 +111,13 @@ Regulatory T cells,Smooth muscle structures,116,4,116,3899,True,0.0,0.0,0.0,0.0,
 Regulatory T cells,T cell aggregates,930,4,930,3085,True,0.0,0.0,0.0,0.0,
 Regulatory T cells,Tumor core,144,4,144,3871,True,0.0,0.0,0.0,0.0,
 Regulatory T cells,Vascular stroma,515,4,515,3500,True,0.0,0.0,0.0,0.0,
+Smooth muscle cells,Desmoplastic stroma,451,4,451,4981,True,3.0,0.0,0.0,0.0,
 Tumor cells,Tumor core,15026,4,15026,23777,True,0.0,0.0,0.0,0.0,
 Tumor cells,Tumor surface,14470,4,14470,24333,True,0.0,0.0,0.0,0.0,
 Vascular endothelium,Airways,745,4,745,7593,True,0.0,0.0,0.0,0.0,
 Vascular endothelium,Desmoplastic stroma,685,4,685,7653,True,0.0,0.0,0.0,0.0,
 Vascular endothelium,Smooth muscle structures,357,4,357,7981,True,0.0,0.0,0.0,0.0,
+Vascular endothelium,T cell aggregates,1058,4,1058,7280,True,1.0,0.0,0.0,0.0,
 Alveolar cells,DC islands,5,0,0,0,False,,,,,
 Alveolar cells,Desmoplastic stroma,46,0,0,0,False,,,,,
 Alveolar cells,Macrophage islands,16,0,0,0,False,,,,,

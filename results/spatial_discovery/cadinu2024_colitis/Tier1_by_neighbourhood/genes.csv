@@ -1,0 +1,298 @@
+cell_type,niche,gene,delta,fdr,patients,frac_patients_same_direction,spillover_flag,top_expressing_type
+Endothelial,FOL1,Igfbp5,-0.291,0.014765370637178421,11,1.0,False,Fibroblast
+Endothelial,FOL1,Madcam1,0.317,0.006275631487369537,11,1.0,False,Endothelial
+Endothelial,FOL1,Timp3,-0.418,0.006275631487369537,11,1.0,False,Endothelial
+Endothelial,ME1,Tagln,0.262,0.016061337664723396,11,1.0,True,Smooth Muscle Cells
+Endothelial,ME2,Flt4,0.257,0.00913973804563284,12,1.0,False,Endothelial
+Endothelial,ME2,Tagln,0.27,0.0009812794160097837,12,1.0,True,Smooth Muscle Cells
+Endothelial,ME2,Timp3,0.297,0.0010118455393239856,12,1.0,False,Endothelial
+Endothelial,MES1,Ccl21a,-0.394,0.00011709726823028177,13,1.0,False,Endothelial
+Endothelial,MES1,Cldn5,0.361,0.002610132796689868,13,0.92,False,Endothelial
+Endothelial,MES1,Il6st,0.484,0.0004756625567097217,13,1.0,False,Endothelial
+Endothelial,MES1,Clu,0.486,0.0027137340512126684,13,1.0,False,Adipose
+Endothelial,MU1,Flt4,-0.273,0.00900223571807146,12,0.92,False,Endothelial
+Endothelial,MU2,Ccl21a,-0.418,0.0004443515499588102,8,1.0,False,Endothelial
+Endothelial,MU2,Cd34,0.363,0.0011149428319185972,8,1.0,False,Endothelial
+Endothelial,MU2,Cldn5,-0.418,0.00045875294017605484,8,1.0,False,Endothelial
+Endothelial,MU2,Cxcl12,0.313,0.0004443515499588102,8,1.0,False,Fibroblast
+Endothelial,MU2,Flt4,-0.453,0.0004443515499588102,8,1.0,False,Endothelial
+Endothelial,MU2,Igfbp5,-0.435,0.00082275306340307,8,1.0,False,Fibroblast
+Endothelial,MU2,Lyve1,-0.393,0.0011149428319185972,8,1.0,False,Endothelial
+Endothelial,MU2,Sparc,0.454,0.0032690209336578846,8,1.0,False,Adipose
+Endothelial,MU2,Tagln,-0.3,0.0032690209336578846,8,1.0,True,Smooth Muscle Cells
+Endothelial,MU2,Timp3,-0.295,0.004989217035472393,8,1.0,False,Endothelial
+Endothelial,MU2,Acvrl1,0.279,0.0032690209336578846,8,1.0,False,Endothelial
+Endothelial,MU3,Ccl21a,-0.434,2.2238769815885462e-05,11,1.0,False,Endothelial
+Endothelial,MU3,Cd34,0.452,0.0002147509076166898,11,1.0,False,Endothelial
+Endothelial,MU3,Cldn5,-0.508,2.6946318030240946e-05,11,1.0,False,Endothelial
+Endothelial,MU3,Dlc1,0.327,2.2238769815885462e-05,11,1.0,False,Adipose
+Endothelial,MU3,Flt4,-0.425,2.2238769815885462e-05,11,1.0,False,Endothelial
+Endothelial,MU3,Fmo2,0.267,9.103130287257954e-05,11,1.0,False,ICC
+Endothelial,MU3,Igfbp5,-0.49,0.00014130664931144565,11,1.0,False,Fibroblast
+Endothelial,MU3,Kdr,0.368,6.067466165404767e-05,11,1.0,False,Endothelial
+Endothelial,MU3,Lyve1,-0.386,0.00020216935081407428,11,1.0,False,Endothelial
+Endothelial,MU3,Sparc,0.597,3.28477326547727e-05,11,1.0,False,Adipose
+Endothelial,MU3,Tagln,-0.371,0.001117671257816255,11,1.0,True,Smooth Muscle Cells
+Endothelial,MU3,Timp2,-0.297,0.0003094918793067336,11,1.0,False,EntericNervous
+Endothelial,MU3,Timp3,-0.366,0.001275350572541356,11,1.0,False,Endothelial
+Endothelial,MU3,Acvrl1,0.368,2.6796100428327918e-05,11,1.0,False,Endothelial
+Endothelial,MU3,Col15a1,0.258,0.0001828263484640047,11,1.0,False,Adipose
+Endothelial,MU4,Cldn5,-0.501,0.04640082269906998,6,1.0,False,Endothelial
+Endothelial,MU4,Igfbp5,-0.441,0.028324542567133904,6,1.0,False,Fibroblast
+Endothelial,MU4,Lyve1,-0.341,0.033456895500421524,6,1.0,False,Endothelial
+Endothelial,MU4,Timp2,-0.322,0.020543834194540977,6,1.0,False,EntericNervous
+Endothelial,MU7,Cldn5,-0.301,0.04861358925700188,7,1.0,False,Endothelial
+Endothelial,MU7,Flt4,-0.367,0.0299876369535923,7,1.0,False,Endothelial
+Endothelial,SM1,Ccl21a,0.359,0.030790921300649643,12,0.83,False,Endothelial
+Endothelial,SM1,Cldn5,0.32,0.002166289370507002,12,1.0,False,Endothelial
+Endothelial,SM1,Flt4,0.404,0.0027390101458877325,12,1.0,False,Endothelial
+Endothelial,SM1,Igfbp5,0.353,0.020925110206007957,12,0.83,False,Fibroblast
+Endothelial,SM1,Lyve1,0.408,0.0016068570548668504,12,1.0,False,Endothelial
+Endothelial,SM1,Sparc,-0.262,0.013866882771253586,12,0.83,False,Adipose
+Endothelial,SM1,Tagln,0.286,9.219485218636692e-05,12,1.0,True,Smooth Muscle Cells
+Endothelial,SM1,Timp3,0.333,0.0028349412605166435,12,0.92,False,Endothelial
+Endothelial,SM2,Ccl21a,0.945,0.02089671604335308,8,1.0,False,Endothelial
+Endothelial,SM2,Esam,-0.256,0.00048196068382821977,8,1.0,False,Endothelial
+Endothelial,SM2,Flt4,0.469,0.03919951245188713,8,1.0,False,Endothelial
+Endothelial,SM2,Sparc,-0.507,0.003638454480096698,8,1.0,False,Adipose
+Endothelial,SM3,Cldn5,0.261,0.0032373764552176,11,1.0,False,Endothelial
+Endothelial,SM3,Flt4,0.413,0.021620018407702446,11,0.91,False,Endothelial
+EntericNervous,ME1,Col16a1,0.259,0.004873091820627451,12,0.92,False,EntericNervous
+EntericNervous,ME1,Col18a1,0.384,0.0013625869760289788,12,1.0,False,EntericNervous
+EntericNervous,ME1,Dkk3,-0.288,0.008492238819599152,12,0.92,False,ICC
+EntericNervous,ME1,Lbh,0.324,0.006887704599648714,12,0.92,False,ICC
+EntericNervous,ME1,Nos1,-0.394,0.0011731807608157396,12,1.0,False,EntericNervous
+EntericNervous,ME1,Sfrp1,0.484,0.0020797743927687407,12,0.92,False,EntericNervous
+EntericNervous,ME1,Sparc,0.462,0.0015309860464185476,12,1.0,False,Adipose
+EntericNervous,ME1,Tubb3,-0.325,0.0025543563533574343,12,0.92,False,EntericNervous
+EntericNervous,ME1,Tubb2a,-0.256,0.0020797743927687407,12,1.0,False,EntericNervous
+EntericNervous,ME2,Col1a2,-0.267,0.0007417202577926219,14,0.93,False,Fibroblast
+EntericNervous,ME2,Dkk3,0.565,4.532976618065732e-06,14,1.0,False,ICC
+EntericNervous,ME2,Gfap,0.309,0.000723988632671535,14,0.93,False,EntericNervous
+EntericNervous,ME2,Hand2,0.448,6.039966251591977e-07,14,1.0,False,EntericNervous
+EntericNervous,ME2,Lbh,-0.295,8.826185512589291e-05,14,0.93,False,ICC
+EntericNervous,ME2,Nos1,0.352,0.0027710115537047386,14,0.93,False,EntericNervous
+EntericNervous,ME2,Tagln,0.3,0.0002700800832826644,14,0.93,True,Smooth Muscle Cells
+EntericNervous,ME2,Tubb3,0.384,1.0733196177170612e-05,14,1.0,False,EntericNervous
+EntericNervous,ME2,Tubb2a,0.288,1.0733196177170612e-05,14,1.0,False,EntericNervous
+EntericNervous,MES1,Col1a2,0.53,0.00032211377401836216,9,1.0,True,Fibroblast
+EntericNervous,MES1,Dkk3,-0.47,0.00015093971160240471,9,1.0,False,ICC
+EntericNervous,MES1,Gfap,-0.407,0.0014611257938668132,9,1.0,False,EntericNervous
+EntericNervous,MES1,Gfra3,0.359,0.0004136587667744607,9,1.0,False,EntericNervous
+EntericNervous,MES1,Hand2,-0.501,7.651819760212675e-05,9,1.0,False,EntericNervous
+EntericNervous,MES1,Igfbp5,0.255,0.0036822764668613672,9,1.0,True,Fibroblast
+EntericNervous,MES1,Igfbp6,0.587,0.0003861823061015457,9,1.0,False,Fibroblast
+EntericNervous,MES1,Mpz,0.555,0.0014444543048739433,9,1.0,False,EntericNervous
+EntericNervous,MES1,Ncam1,-0.287,0.00021173579443711787,9,1.0,False,EntericNervous
+EntericNervous,MES1,Nos1,-0.392,7.651819760212675e-05,9,1.0,False,EntericNervous
+EntericNervous,MES1,Sparc,0.588,0.0027342610992491245,9,1.0,False,Adipose
+EntericNervous,MES1,Tagln,-0.41,0.0007506642723456025,9,1.0,True,Smooth Muscle Cells
+EntericNervous,MES1,Tgfbr3,0.355,0.0006165523082017899,9,1.0,False,Adipose
+EntericNervous,MES1,Tubb3,-0.403,0.00015093971160240471,9,1.0,False,EntericNervous
+EntericNervous,MES1,Apod,0.703,0.0007506642723456025,9,1.0,False,EntericNervous
+EntericNervous,MES1,Tubb2a,-0.31,0.00015093971160240471,9,1.0,False,EntericNervous
+EntericNervous,MES3,Dkk3,-0.406,0.027800586074590683,5,1.0,False,ICC
+EntericNervous,MES3,Gfap,-0.385,0.04729481041431427,5,1.0,False,EntericNervous
+EntericNervous,MES3,Hand2,-0.491,0.027800586074590683,5,1.0,False,EntericNervous
+EntericNervous,MES3,Ncam1,-0.262,0.028759507462382317,5,1.0,False,EntericNervous
+EntericNervous,MES3,Nos1,-0.469,0.027800586074590683,5,1.0,False,EntericNervous
+EntericNervous,MES3,Tubb3,-0.421,0.028759507462382317,5,1.0,False,EntericNervous
+EntericNervous,MES3,Apod,0.585,0.03797679394483566,5,1.0,False,EntericNervous
+EntericNervous,MES3,Tubb2a,-0.344,0.028759507462382317,5,1.0,False,EntericNervous
+EntericNervous,MU1,Dkk3,-0.355,0.0008986637112684548,10,1.0,False,ICC
+EntericNervous,MU1,Gfap,-0.302,0.015044397674500942,10,1.0,False,EntericNervous
+EntericNervous,MU1,Hand2,-0.313,0.008896144106984138,10,0.9,False,EntericNervous
+EntericNervous,MU1,Tagln,-0.357,0.006641410291194916,10,1.0,True,Smooth Muscle Cells
+EntericNervous,MU1,Tubb3,-0.346,0.0012626913376152515,10,1.0,False,EntericNervous
+EntericNervous,MU2,Dkk3,-0.275,0.013140750117599964,7,1.0,False,ICC
+EntericNervous,MU2,Hand2,-0.308,0.013140750117599964,7,1.0,False,EntericNervous
+EntericNervous,MU2,Tagln,-0.514,0.030273307114839554,7,1.0,True,Smooth Muscle Cells
+EntericNervous,MU2,Tubb3,-0.337,0.02756231278181076,7,1.0,False,EntericNervous
+EntericNervous,MU4,Fgfr1,-0.335,0.0472436286509037,5,1.0,False,ICC
+EntericNervous,MU4,Hand2,-0.44,0.04843103885650635,5,1.0,False,EntericNervous
+EntericNervous,MU4,Tubb3,-0.329,0.04313599690794945,5,1.0,False,EntericNervous
+EntericNervous,MU7,Dkk3,-0.443,0.029453415423631668,5,1.0,False,ICC
+EntericNervous,MU7,Hand2,-0.43,0.03228000923991203,5,1.0,False,EntericNervous
+EntericNervous,SM1,Dkk3,-0.35,0.013905646279454231,9,0.89,False,ICC
+EntericNervous,SM1,Nos1,-0.328,0.007120531052350998,9,1.0,False,EntericNervous
+Epithelial,MU1,Bmp2,-0.251,0.00028633602778427303,14,1.0,False,Epithelial
+Epithelial,MU1,Fos,-0.333,0.0004145563580095768,14,1.0,False,Epithelial
+Epithelial,MU1,Muc4,0.309,0.0021634893491864204,14,0.86,False,Epithelial
+Epithelial,MU1,Vil1,-0.25,0.0011153173400089145,14,0.93,False,Epithelial
+Epithelial,MU1,Mki67,0.562,3.2745492717367597e-06,14,1.0,False,Epithelial
+Epithelial,MU2,Fos,-0.257,0.03286738321185112,12,1.0,False,Epithelial
+Epithelial,MU3,Bmp2,0.385,0.0003635541070252657,12,1.0,False,Epithelial
+Epithelial,MU3,Edn1,0.287,0.0003635541070252657,12,1.0,False,Epithelial
+Epithelial,MU3,Il22ra1,0.33,0.00016839458839967847,12,1.0,False,Epithelial
+Epithelial,MU3,Nlrp9b,0.301,0.0003635541070252657,12,1.0,False,Epithelial
+Epithelial,MU3,Rorc,0.466,0.00016839458839967847,12,1.0,False,Epithelial
+Epithelial,MU3,Mki67,-0.271,0.002336159348487854,12,1.0,False,Epithelial
+Epithelial,MU4,Egr1,0.447,0.010749541223049164,11,0.91,False,ICC
+Epithelial,MU4,Fos,0.69,0.004560250323265791,11,1.0,False,Epithelial
+Epithelial,MU4,Hbegf,0.296,0.007616632152348757,11,1.0,False,Epithelial
+Epithelial,MU4,Rorc,0.277,0.013076791539788246,11,1.0,False,Epithelial
+Epithelial,MU6,Myc,-0.295,0.02360253781080246,10,1.0,False,Epithelial
+Epithelial,MU6,Oasl1,0.595,0.024609390646219254,10,1.0,False,Epithelial
+Epithelial,MU6,Mki67,-0.256,0.02360253781080246,10,1.0,False,Epithelial
+Epithelial,MU8,Vil1,-0.803,0.047016456723213196,5,1.0,False,Epithelial
+Epithelial,SM1,Fzd5,-0.254,0.024810394272208214,7,1.0,False,Epithelial
+Fibroblast,FOL1,C3,0.59,0.010381600819528103,11,1.0,False,Adipose
+Fibroblast,FOL1,Igfbp5,-0.344,0.014378469437360764,11,1.0,False,Fibroblast
+Fibroblast,FOL1,Sparc,-0.291,0.00885260570794344,11,0.91,False,Adipose
+Fibroblast,FOL1,Clu,0.837,0.0018462411826476455,11,1.0,True,Adipose
+Fibroblast,ME1,Adamdec1,-0.275,0.0018515646224841475,13,1.0,False,Fibroblast
+Fibroblast,ME1,Dpt,0.379,0.0005739735206589103,13,0.85,False,Adipose
+Fibroblast,ME1,Sfrp1,0.29,0.00022514804732054472,13,1.0,False,EntericNervous
+Fibroblast,ME1,Tagln,0.361,3.011035187228117e-05,13,1.0,True,Smooth Muscle Cells
+Fibroblast,ME2,Adamdec1,-0.305,0.0021776771172881126,13,1.0,False,Fibroblast
+Fibroblast,ME2,C3,0.906,0.0004083395760972053,13,1.0,False,Adipose
+Fibroblast,ME2,Igfbp5,-0.313,0.002657020464539528,13,1.0,False,Fibroblast
+Fibroblast,ME2,Igfbp6,0.291,0.001158029423095286,13,1.0,False,Fibroblast
+Fibroblast,ME2,Tagln,0.25,1.7832750017987564e-05,13,1.0,True,Smooth Muscle Cells
+Fibroblast,ME3,C3,0.839,0.022639360278844833,7,1.0,False,Adipose
+Fibroblast,ME3,Thbs1,0.253,0.049264226108789444,7,1.0,False,Smooth Muscle Cells
+Fibroblast,MES1,Adamdec1,-0.274,0.002235724590718746,15,1.0,False,Fibroblast
+Fibroblast,MES1,C3,0.765,0.0001586946746101603,15,0.93,False,Adipose
+Fibroblast,MES1,Sparc,0.259,0.02093769609928131,15,0.87,False,Adipose
+Fibroblast,MES2,Col1a2,0.628,0.030226340517401695,7,1.0,False,Fibroblast
+Fibroblast,MES2,Sparc,0.571,0.04386051371693611,7,1.0,False,Adipose
+Fibroblast,MES3,Adamdec1,-0.286,0.02765871398150921,7,1.0,False,Fibroblast
+Fibroblast,MES3,Tcf21,-0.272,0.01775951124727726,7,1.0,False,ICC
+Fibroblast,MU1,C3,-0.424,0.0012652789009734988,14,1.0,False,Adipose
+Fibroblast,MU2,Adamdec1,0.516,0.00046800385462120175,11,1.0,False,Fibroblast
+Fibroblast,MU2,C3,-0.505,0.002750193001702428,11,1.0,False,Adipose
+Fibroblast,MU3,Adamdec1,0.594,6.345789734041318e-05,12,1.0,False,Fibroblast
+Fibroblast,MU3,C3,-0.511,0.0018228543922305107,12,1.0,False,Adipose
+Fibroblast,MU3,Igfbp5,-0.261,0.01980411820113659,12,0.92,False,Fibroblast
+Fibroblast,MU3,Plau,0.253,0.00012066002091160044,12,1.0,False,Fibroblast
+Fibroblast,MU4,C3,-0.372,0.03028297983109951,7,1.0,False,Adipose
+Fibroblast,MU6,C3,-0.657,0.041291676461696625,8,1.0,False,Adipose
+Fibroblast,MU7,C3,-0.686,0.03659941628575325,8,1.0,False,Adipose
+Fibroblast,MU7,Col18a1,0.359,0.02505762316286564,8,1.0,False,EntericNervous
+Fibroblast,MU8,C3,-0.477,0.031171215698122978,7,0.86,False,Adipose
+Fibroblast,MU8,Col1a2,-0.529,0.013859998434782028,7,1.0,False,Fibroblast
+Fibroblast,MU8,Igfbp5,0.866,0.013859998434782028,7,1.0,False,Fibroblast
+Fibroblast,SM3,C3,0.697,0.009464570321142673,12,1.0,False,Adipose
+ICC,ME1,Fmo2,-0.433,0.02166757546365261,11,1.0,False,ICC
+ICC,ME2,Fmo2,0.677,0.0032039256766438484,10,1.0,False,ICC
+ICC,ME2,Foxf2,-0.258,7.023690704954788e-05,10,1.0,False,ICC
+ICC,ME2,Grem2,-0.518,0.009694782085716724,10,1.0,False,ICC
+ICC,ME2,Igfbp5,-0.307,0.029387477785348892,10,0.9,False,Fibroblast
+ICC,ME2,Lbh,-0.532,0.0032039256766438484,10,1.0,False,ICC
+ICC,ME2,Tnc,0.502,0.009694782085716724,10,1.0,False,ICC
+Immune,FOL1,Adgre1,-0.257,0.002102865371853113,11,1.0,False,Immune
+Immune,FOL1,Ccr6,0.32,5.018062438466586e-05,11,1.0,False,Immune
+Immune,FOL1,Cd19,0.535,5.420904926722869e-06,11,1.0,False,Immune
+Immune,FOL1,Cd22,0.519,4.3797012040158734e-05,11,1.0,False,Immune
+Immune,FOL1,Cd68,-0.399,0.0038535615894943476,11,1.0,False,Immune
+Immune,FOL1,Cd79a,0.561,0.00025150980218313634,11,1.0,False,Immune
+Immune,FOL1,Cd79b,0.599,1.514104769739788e-05,11,1.0,False,Immune
+Immune,FOL1,Cr2,0.267,0.00011823781824205071,11,1.0,False,Immune
+Immune,FOL1,Csf1r,-0.387,0.0015440303832292557,11,1.0,False,Immune
+Immune,FOL1,Cxcr5,0.288,1.6478708857903257e-05,11,1.0,False,Immune
+Immune,FOL1,Ets1,0.386,1.514104769739788e-05,11,1.0,False,Endothelial
+Immune,FOL1,Fcer2a,0.347,7.087088306434453e-05,11,1.0,False,Immune
+Immune,FOL1,Il21r,0.329,7.992431250158916e-08,11,1.0,False,Immune
+Immune,FOL1,Itgam,-0.279,5.50092154298909e-05,11,1.0,False,Immune
+Immune,FOL1,Lbh,0.271,0.0012472063535824418,11,0.91,False,ICC
+Immune,FOL1,Ltb,0.315,5.3640334954252467e-05,11,1.0,False,Immune
+Immune,FOL1,Mrc1,-0.306,0.0108029181137681,11,1.0,False,Immune
+Immune,FOL1,Pou2af1,0.271,0.004674745257943869,11,0.91,False,Immune
+Immune,FOL1,Ptprc,0.266,0.003452191362157464,11,0.91,False,Immune
+Immune,FOL1,Sirpa,-0.262,0.0012630170676857233,11,1.0,False,Immune
+Immune,FOL1,Snn,0.364,3.861783261527307e-05,11,1.0,False,Immune
+Immune,FOL1,Syk,0.309,0.00061073899269104,11,1.0,False,Immune
+Immune,FOL1,Tnfrsf13c,0.357,3.2671159715391695e-05,11,1.0,False,Immune
+Immune,FOL1,Clu,0.827,5.018062438466586e-05,11,1.0,False,Adipose
+Immune,FOL1,Icosl,0.323,3.861783261527307e-05,11,1.0,False,Immune
+Immune,LUM,Acod1,0.997,0.020447468385100365,7,1.0,False,Immune
+Immune,LUM,Cd14,1.104,0.0013243489665910602,7,1.0,False,Immune
+Immune,LUM,Cxcl2,0.677,0.00969634111970663,7,1.0,False,Immune
+Immune,LUM,Dusp1,0.339,0.03243467956781387,7,1.0,False,Endothelial
+Immune,LUM,Ier3,0.332,0.002263326197862625,7,1.0,False,Endothelial
+Immune,LUM,Il1b,1.204,0.007243723142892122,7,1.0,False,Immune
+Immune,LUM,Il1rn,0.285,0.011300443671643734,7,1.0,False,Epithelial
+Immune,LUM,Mmp9,0.313,0.012088973075151443,7,1.0,False,Immune
+Immune,LUM,Nlrp3,0.265,0.04077332094311714,7,1.0,False,Immune
+Immune,LUM,Thbs1,0.406,0.04941842705011368,7,1.0,False,Smooth Muscle Cells
+Immune,ME1,Adgre1,0.252,0.019796893000602722,11,0.91,False,Immune
+Immune,ME1,Csf1r,0.327,0.02641173265874386,11,1.0,False,Immune
+Immune,ME1,Mrc1,0.348,0.00786324217915535,11,1.0,False,Immune
+Immune,ME1,Tagln,0.443,0.006146239582449198,11,1.0,True,Smooth Muscle Cells
+Immune,ME2,Adgre1,0.306,0.0012112210970371962,13,1.0,False,Immune
+Immune,ME2,Cd163,0.295,0.001378430868498981,13,1.0,False,Immune
+Immune,ME2,Csf1r,0.513,5.0953764002770185e-05,13,1.0,False,Immune
+Immune,ME2,Mrc1,0.542,5.0953764002770185e-05,13,1.0,False,Immune
+Immune,ME2,Tagln,0.275,0.00048118640552274883,13,1.0,True,Smooth Muscle Cells
+Immune,ME3,Itgam,0.353,0.011684578843414783,6,1.0,False,Immune
+Immune,MES1,Cd163,0.312,8.131099457386881e-05,13,1.0,False,Immune
+Immune,MES1,Clec10a,0.418,0.00011069921310991049,13,1.0,False,ICC
+Immune,MES1,Csf1r,0.332,0.003662767820060253,13,1.0,False,Immune
+Immune,MES1,Ednrb,0.257,0.0002725872618611902,13,1.0,False,Endothelial
+Immune,MES1,Fcna,0.323,0.0014023126568645239,13,1.0,False,Immune
+Immune,MES1,Fgfr1,0.286,0.0002725872618611902,13,1.0,True,ICC
+Immune,MES1,Itgam,0.354,0.0011933413334190845,13,1.0,False,Immune
+Immune,MES1,Lifr,0.275,8.131099457386881e-05,13,1.0,False,Endothelial
+Immune,MES1,Mrc1,0.471,0.00028343635494820774,13,1.0,False,Immune
+Immune,MES2,Il1b,-0.352,0.0349295437335968,6,1.0,False,Immune
+Immune,MES2,Itgam,0.457,0.03632207587361336,6,1.0,False,Immune
+Immune,MES2,Mrc1,0.449,0.04222124069929123,6,1.0,False,Immune
+Immune,MU3,Itgax,0.286,0.0016813379479572177,11,1.0,False,Immune
+Immune,SM1,Mrc1,0.261,0.03790324553847313,10,0.9,False,Immune
+Smooth Muscle Cells,FOL1,Flnc,-0.618,0.01466695312410593,10,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,FOL1,Itga5,-0.322,0.004000877495855093,10,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,FOL1,Tagln,-1.19,0.022251294925808907,10,0.9,False,Smooth Muscle Cells
+Smooth Muscle Cells,FOL1,Tnnt2,-0.272,0.02237619459629059,10,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,FOL1,Vcl,-0.263,0.025191282853484154,10,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,ME1,Flnc,0.359,0.0006992978160269558,14,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,ME1,Tagln,0.597,9.801745909499004e-05,14,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,ME1,Thbs1,-0.257,0.0013922355137765408,14,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,ME2,Fmo2,0.269,0.0006399356643669307,14,1.0,True,ICC
+Smooth Muscle Cells,ME2,Grem1,-0.299,0.002698139986023307,14,0.93,False,Smooth Muscle Cells
+Smooth Muscle Cells,ME2,Tagln,0.5,0.000423813471570611,14,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,ME2,Tnnt2,0.738,0.00010245504381600767,14,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,MES1,Flnc,-0.587,0.0026524439454078674,12,0.92,False,Smooth Muscle Cells
+Smooth Muscle Cells,MES1,Grem1,-0.399,0.0034362664446234703,12,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,MES1,Itga5,-0.316,0.0009418743429705501,12,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,MES1,Tagln,-0.392,0.0033448582980781794,12,0.92,False,Smooth Muscle Cells
+Smooth Muscle Cells,MES2,Grem1,-0.479,0.043395839631557465,7,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,MU1,Flnc,-0.488,0.0030481016729027033,13,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,MU1,Grem1,-0.28,0.0018399783875793219,13,0.92,False,Smooth Muscle Cells
+Smooth Muscle Cells,MU1,Igfbp5,-0.279,0.0314139761030674,13,0.85,False,Fibroblast
+Smooth Muscle Cells,MU1,Itga5,-0.302,0.0007571662426926196,13,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,MU1,Tagln,-0.882,0.0010757958516478539,13,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,MU1,Tnnt2,-0.282,0.0025816161651164293,13,0.92,False,Smooth Muscle Cells
+Smooth Muscle Cells,MU2,Flnc,-0.712,0.000266064889729023,11,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,MU2,Grem1,-0.448,0.00027390828472562134,11,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,MU2,Grem2,-0.264,0.0030013357754796743,11,1.0,False,ICC
+Smooth Muscle Cells,MU2,Igfbp5,-0.402,0.01245031226426363,11,1.0,False,Fibroblast
+Smooth Muscle Cells,MU2,Il6st,-0.264,0.000266064889729023,11,1.0,False,Endothelial
+Smooth Muscle Cells,MU2,Itga5,-0.348,0.00015717184578534216,11,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,MU2,Tagln,-1.272,0.000266064889729023,11,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,MU2,Tnnt2,-0.328,0.004120845813304186,11,0.91,False,Smooth Muscle Cells
+Smooth Muscle Cells,MU3,Flnc,-0.684,0.0003766458248719573,11,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,MU3,Grem1,-0.442,0.0005187085480429232,11,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,MU3,Grem2,-0.268,0.0022492804564535618,11,1.0,False,ICC
+Smooth Muscle Cells,MU3,Igfbp5,-0.39,0.00969479139894247,11,1.0,False,Fibroblast
+Smooth Muscle Cells,MU3,Il6st,-0.282,0.0014635197585448623,11,1.0,False,Endothelial
+Smooth Muscle Cells,MU3,Itga5,-0.364,0.00033358391374349594,11,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,MU3,Plau,0.26,0.0010511769214645028,11,1.0,False,Fibroblast
+Smooth Muscle Cells,MU3,Tagln,-1.39,0.0003382030699867755,11,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,MU3,Tnnt2,-0.327,0.001413065823726356,11,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,MU4,Flnc,-0.695,0.023833224549889565,7,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,MU4,Grem1,-0.415,0.00014229031512513757,7,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,MU4,Itga5,-0.327,0.030791902914643288,7,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,MU4,Tagln,-1.39,0.023833224549889565,7,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,MU4,Tnnt2,-0.314,0.03626216948032379,7,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,MU4,Vcl,-0.291,0.016343161463737488,7,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,MU7,Grem1,-0.471,0.026275593787431717,7,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,MU8,Tagln,-1.284,0.0447249636054039,7,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,SM1,Grem1,0.264,0.011251566931605339,12,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,SM1,Grem2,0.319,0.0043133883737027645,12,1.0,False,ICC
+Smooth Muscle Cells,SM2,Grem1,0.331,0.03846687451004982,9,0.89,False,Smooth Muscle Cells
+Smooth Muscle Cells,SM2,Igfbp5,-0.313,0.03898259624838829,9,0.89,False,Fibroblast
+Smooth Muscle Cells,SM2,Lbh,0.621,0.011571855284273624,9,1.0,False,ICC
+Smooth Muscle Cells,SM2,Tagln,-0.882,0.009375753812491894,9,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,SM2,Thbs1,1.053,0.009025790728628635,9,1.0,False,Smooth Muscle Cells
+Smooth Muscle Cells,SM2,Tnc,0.407,0.009375753812491894,9,1.0,False,ICC
+Smooth Muscle Cells,SM2,Tnnt2,-0.26,0.009375753812491894,9,1.0,False,Smooth Muscle Cells
