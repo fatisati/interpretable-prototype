@@ -1,0 +1,147 @@
+cell_type,niche,gene,delta,patients_checked,delta_same_patients,delta_adjusted,retained,frac_patients_adjusted_same_direction,survives,composition_flag
+Activated Fibrotic FBs,Fibroblastic Focus,CTHRC1,0.281,9,0.281,0.196,0.7,1.0,True,False
+Activated Fibrotic FBs,Fibroblastic Focus,POSTN,0.661,9,0.661,0.302,0.46,0.89,False,False
+Activated Fibrotic FBs,Fibrosis,LUM,0.29,17,0.29,0.211,0.73,0.94,True,False
+Activated Fibrotic FBs,Fibrosis,PTGDS,0.3,17,0.3,0.199,0.66,0.76,True,False
+Activated Fibrotic FBs,Fibrosis,SFRP2,0.291,17,0.291,0.153,0.53,0.82,True,False
+Activated Fibrotic FBs,Minimally Remodeled Alveoli,LUM,-0.524,13,-0.524,-0.425,0.81,0.77,True,False
+Activated Fibrotic FBs,Minimally Remodeled Alveoli,MEG3,-0.258,13,-0.258,-0.228,0.88,0.92,True,False
+Activated Fibrotic FBs,Minimally Remodeled Alveoli,PTGDS,-0.344,13,-0.344,-0.373,1.08,0.85,True,False
+Activated Fibrotic FBs,Minimally Remodeled Alveoli,SFRP2,-0.297,13,-0.297,-0.142,0.48,0.85,False,False
+Activated Fibrotic FBs,Minimally Remodeled Alveoli,WNT5A,0.328,13,0.328,0.33,1.01,0.77,True,False
+Alveolar FBs,Artery,ACTA2,1.136,14,1.197,0.999,0.83,1.0,True,True
+Alveolar FBs,Artery,CD44,-0.3,15,-0.3,-0.197,0.66,1.0,True,False
+Alveolar FBs,Artery,COL1A2,-0.36,15,-0.36,-0.378,1.05,0.8,True,False
+Alveolar FBs,Artery,COL3A1,-0.423,15,-0.423,-0.444,1.05,0.93,True,False
+Alveolar FBs,Artery,DCN,-0.323,15,-0.323,-0.342,1.06,0.93,True,False
+Alveolar FBs,Artery,LUM,-0.703,15,-0.703,-0.614,0.87,1.0,True,False
+Alveolar FBs,Artery,PDGFRA,-0.319,15,-0.319,-0.324,1.01,1.0,True,False
+Alveolar FBs,Artery,PTGDS,-0.528,15,-0.528,-0.39,0.74,0.93,True,False
+Alveolar FBs,Fibroblastic Focus,CD44,-0.306,9,-0.306,-0.267,0.87,1.0,True,False
+Alveolar FBs,Fibroblastic Focus,COL1A1,0.648,9,0.648,0.31,0.48,0.89,False,False
+Alveolar FBs,Fibroblastic Focus,COL1A2,0.268,9,0.268,0.136,0.51,0.89,True,False
+Alveolar FBs,Fibroblastic Focus,COL3A1,0.553,9,0.553,0.266,0.48,0.89,False,False
+Alveolar FBs,Fibroblastic Focus,CTHRC1,0.315,9,0.315,0.281,0.89,1.0,True,True
+Alveolar FBs,Fibroblastic Focus,EPAS1,-0.254,9,-0.254,-0.135,0.53,1.0,True,True
+Alveolar FBs,Fibroblastic Focus,POSTN,0.978,9,0.978,0.703,0.72,1.0,True,True
+Alveolar FBs,Fibroblastic Focus,PTGDS,-0.614,9,-0.614,-0.437,0.71,1.0,True,False
+Alveolar FBs,Fibroblastic Focus,SFRP4,0.266,9,0.266,0.165,0.62,1.0,True,True
+Alveolar FBs,Minimally Remodeled Alveoli,MEG3,-0.297,16,-0.297,-0.277,0.93,0.94,True,False
+Alveolar FBs,Mixed Inflammation,CCN2,-0.323,13,-0.323,-0.165,0.51,0.85,True,False
+Alveolar FBs,Mixed Inflammation,FN1,-0.278,13,-0.278,-0.217,0.78,0.85,True,False
+Alveolar FBs,Mixed Inflammation,HLA-DRA,0.333,13,0.333,0.183,0.55,1.0,True,True
+Alveolar FBs,Mixed Inflammation,PTGDS,0.287,13,0.287,0.191,0.67,0.92,True,False
+Alveolar FBs,Mixed Inflammation,SOD2,0.349,13,0.349,0.317,0.91,1.0,True,False
+Alveolar FBs,Muscularized Artery,ACTA2,1.238,7,1.238,0.896,0.72,1.0,True,True
+Alveolar FBs,Muscularized Artery,CD44,-0.277,7,-0.277,-0.202,0.73,1.0,True,False
+Alveolar FBs,Muscularized Artery,COL1A2,-0.507,7,-0.507,-0.589,1.16,1.0,True,False
+Alveolar FBs,Muscularized Artery,DCN,-0.531,7,-0.531,-0.473,0.89,0.86,True,False
+Alveolar FBs,Muscularized Artery,JCHAIN,-0.331,7,-0.331,-0.066,0.2,1.0,False,True
+Alveolar FBs,Muscularized Artery,LUM,-0.785,7,-0.785,-0.602,0.77,1.0,True,False
+Alveolar FBs,Muscularized Artery,MEG3,-0.619,7,-0.619,-0.555,0.9,1.0,True,False
+Alveolar FBs,Muscularized Artery,PTGDS,-0.797,7,-0.797,-0.469,0.59,1.0,True,False
+Alveolar FBs,Muscularized Artery,SOD2,-0.257,7,-0.257,-0.221,0.86,1.0,True,False
+Alveolar FBs,Small Airway,MEG3,0.5,14,0.5,0.48,0.96,1.0,True,False
+Alveolar FBs,Small Airway,SCGB1A1,0.484,14,0.484,0.287,0.59,1.0,True,True
+Alveolar FBs,Venule,ACTA2,0.924,10,0.924,0.707,0.76,0.9,True,True
+Alveolar FBs,Venule,LUM,-0.522,10,-0.522,-0.446,0.85,1.0,True,False
+Alveolar FBs,Venule,PTGDS,-0.543,10,-0.543,-0.468,0.86,1.0,True,False
+Alveolar FBs,Venule,SPARCL1,0.369,10,0.369,0.269,0.73,0.9,True,False
+Basal,Remodeled Epithelium,EPAS1,-0.274,13,-0.274,-0.258,0.94,0.92,True,False
+Basal,Remodeled Epithelium,SCGB1A1,-0.532,13,-0.532,-0.159,0.3,0.85,False,False
+Basal,Remodeled Epithelium,XBP1,-0.265,13,-0.265,-0.106,0.4,0.62,False,False
+Basal,Small Airway,EPAS1,0.325,10,0.325,0.302,0.93,0.9,True,False
+Basal,Small Airway,MMP7,-0.476,10,-0.476,-0.313,0.66,1.0,True,False
+Basal,Small Airway,SCGB1A1,0.83,9,0.769,0.246,0.32,1.0,False,False
+Basal,Small Airway,XBP1,0.367,10,0.367,0.202,0.55,0.9,True,False
+CD4+ T-cells,Mixed Inflammation,CXCL13,0.301,16,0.301,0.051,0.17,0.62,False,True
+CD4+ T-cells,Mixed Inflammation,HLA-DRA,0.262,16,0.262,0.088,0.33,0.75,False,False
+CD8+ T-cells,Minimally Remodeled Alveoli,FN1,0.27,14,0.27,0.216,0.8,0.86,True,False
+CD8+ T-cells,Mixed Inflammation,HLA-DRA,0.251,14,0.251,0.105,0.42,0.86,False,True
+CD8+ T-cells,Mixed Inflammation,IL7R,0.282,14,0.282,0.084,0.3,0.64,False,False
+CD8+ T-cells,Small Airway,AGR3,0.273,6,0.273,0.16,0.59,1.0,True,True
+CD8+ T-cells,Small Airway,COL1A2,-0.514,6,-0.514,-0.348,0.68,1.0,True,False
+CD8+ T-cells,Small Airway,EPCAM,0.276,6,0.276,0.149,0.54,1.0,True,True
+CD8+ T-cells,Small Airway,GZMK,-0.496,6,-0.496,-0.476,0.96,1.0,True,False
+CD8+ T-cells,Small Airway,ITGAE,0.341,6,0.341,0.34,1.0,1.0,True,False
+CD8+ T-cells,Small Airway,KLRG1,-0.305,6,-0.305,-0.289,0.95,1.0,True,False
+CD8+ T-cells,Small Airway,KRT18,0.254,6,0.254,0.169,0.67,1.0,True,True
+CD8+ T-cells,Small Airway,LUM,-0.512,6,-0.512,-0.271,0.53,1.0,True,False
+CD8+ T-cells,Small Airway,MGST1,0.275,6,0.275,0.223,0.81,0.83,True,True
+CD8+ T-cells,Small Airway,PTGDS,-0.476,6,-0.476,-0.231,0.48,1.0,False,False
+CD8+ T-cells,Small Airway,SCGB1A1,1.045,6,1.045,0.541,0.52,0.83,True,True
+CD8+ T-cells,Small Airway,VIM,-0.366,6,-0.366,-0.249,0.68,0.83,True,False
+CD8+ T-cells,Small Airway,WFDC2,0.269,6,0.269,0.039,0.14,0.67,False,True
+CD8+ T-cells,Small Airway,XBP1,0.355,6,0.355,0.224,0.63,1.0,True,True
+Capillary,Fibrosis,IL7R,-0.258,16,-0.258,-0.245,0.95,0.81,True,False
+Capillary,Fibrosis,SPARCL1,0.531,16,0.531,0.441,0.83,0.94,True,False
+Capillary,Venule,HLA-DRA,-0.332,5,-0.332,-0.312,0.94,1.0,True,True
+Capillary,Venule,KDR,-0.392,5,-0.392,-0.4,1.02,1.0,True,False
+Inflammatory FBs,Fibrosis,PTGDS,0.255,13,0.255,0.199,0.78,0.85,True,False
+Interstitial Macrophages,Fibrosis,MS4A7,0.285,20,0.285,0.301,1.06,0.95,True,False
+Interstitial Macrophages,Fibrosis,RNASE1,0.252,20,0.252,0.261,1.04,0.9,True,False
+Interstitial Macrophages,Large Airway,SCGB1A1,0.842,5,0.842,0.21,0.25,0.8,False,True
+Interstitial Macrophages,Minimally Remodeled Alveoli,FN1,0.324,16,0.324,0.269,0.83,0.88,True,False
+Interstitial Macrophages,Muscularized Artery,HLA-DRA,0.275,5,0.275,0.308,1.12,1.0,True,False
+Interstitial Macrophages,Muscularized Artery,MS4A7,0.269,5,0.269,0.376,1.4,1.0,True,False
+Interstitial Macrophages,Remodeled Epithelium,MRC1,-0.262,13,-0.262,-0.268,1.02,1.0,True,False
+Interstitial Macrophages,Small Airway,AXL,0.277,13,0.277,0.26,0.94,1.0,True,False
+Interstitial Macrophages,Small Airway,CCL18,-0.325,13,-0.325,-0.164,0.5,0.92,True,False
+Interstitial Macrophages,Small Airway,FN1,-0.336,13,-0.336,-0.171,0.51,0.77,True,False
+Interstitial Macrophages,Small Airway,HERPUD1,0.321,13,0.321,0.338,1.05,0.85,True,False
+Interstitial Macrophages,Small Airway,MRC1,-0.278,13,-0.278,-0.262,0.94,0.92,True,False
+Interstitial Macrophages,Small Airway,SCGB1A1,0.772,13,0.772,0.452,0.59,1.0,True,True
+Interstitial Macrophages,Small Airway,SCGB3A2,0.271,13,0.271,0.142,0.52,0.69,True,True
+Monocytes/MDMs,Minimally Remodeled Alveoli,EPAS1,0.341,14,0.341,0.241,0.71,0.93,True,True
+Monocytes/MDMs,Minimally Remodeled Alveoli,HLA-DRA,-0.275,14,-0.275,-0.285,1.04,0.86,True,False
+NK/NKT,Mixed Inflammation,CCL5,-0.306,10,-0.306,-0.316,1.03,1.0,True,False
+NK/NKT,Mixed Inflammation,FGFBP2,-0.262,10,-0.262,-0.266,1.02,1.0,True,False
+NK/NKT,Mixed Inflammation,GNLY,-0.302,10,-0.302,-0.329,1.09,1.0,True,False
+NK/NKT,Mixed Inflammation,GZMA,-0.274,10,-0.274,-0.265,0.97,0.8,True,False
+NK/NKT,Mixed Inflammation,GZMB,-0.254,10,-0.254,-0.259,1.02,1.0,True,False
+NK/NKT,Mixed Inflammation,HLA-DRA,0.457,9,0.428,0.205,0.48,0.89,False,True
+NK/NKT,Mixed Inflammation,IL7R,0.4,9,0.343,0.139,0.41,0.67,False,False
+NK/NKT,Mixed Inflammation,NKG7,-0.373,10,-0.373,-0.372,1.0,1.0,True,False
+Neutrophils,Fibrosis,SPARCL1,0.272,10,0.272,0.164,0.6,0.9,True,True
+Plasma,Mixed Inflammation,HLA-DRA,0.355,12,0.355,0.215,0.61,1.0,True,True
+RASC,Small Airway,NAPSA,-0.343,6,-0.343,-0.215,0.63,1.0,True,False
+SMCs/Pericytes,Airway Smooth Muscle,EPAS1,-0.649,6,-0.649,-0.566,0.87,1.0,True,False
+SMCs/Pericytes,Airway Smooth Muscle,PDGFRB,-0.605,6,-0.605,-0.572,0.94,1.0,True,False
+SMCs/Pericytes,Artery,ACTA2,0.859,18,0.859,0.632,0.74,0.94,True,False
+SMCs/Pericytes,Artery,CD44,-0.273,18,-0.273,-0.247,0.9,1.0,True,False
+SMCs/Pericytes,Artery,COL1A2,-0.362,18,-0.362,-0.345,0.95,0.89,True,False
+SMCs/Pericytes,Artery,COL3A1,-0.255,18,-0.255,-0.24,0.94,0.72,True,False
+SMCs/Pericytes,Artery,DCN,-0.259,18,-0.259,-0.216,0.84,0.94,True,False
+SMCs/Pericytes,Artery,FN1,0.367,18,0.367,0.282,0.77,0.78,True,False
+SMCs/Pericytes,Artery,LUM,-0.317,18,-0.317,-0.233,0.74,0.83,True,False
+SMCs/Pericytes,Artery,MEG3,-0.467,18,-0.467,-0.413,0.88,0.94,True,False
+SMCs/Pericytes,Artery,SPARCL1,0.294,18,0.294,0.198,0.67,0.67,True,False
+SMCs/Pericytes,Minimally Remodeled Alveoli,ACTA2,-0.783,16,-0.783,-0.585,0.75,0.88,True,False
+SMCs/Pericytes,Minimally Remodeled Alveoli,EPAS1,0.305,16,0.305,0.234,0.77,0.94,True,False
+SMCs/Pericytes,Minimally Remodeled Alveoli,MEG3,0.459,16,0.459,0.411,0.89,0.81,True,False
+SMCs/Pericytes,Minimally Remodeled Alveoli,PDGFRB,0.318,16,0.318,0.286,0.9,1.0,True,False
+SMCs/Pericytes,Minimally Remodeled Alveoli,SPARCL1,-0.359,16,-0.359,-0.281,0.78,0.88,True,False
+SMCs/Pericytes,Mixed Inflammation,FN1,-0.366,10,-0.366,-0.233,0.64,0.9,True,False
+SMCs/Pericytes,Mixed Inflammation,HLA-DRA,0.3,10,0.3,0.197,0.66,0.9,True,True
+SMCs/Pericytes,Muscularized Artery,ACTA2,0.695,10,0.695,0.443,0.64,1.0,True,False
+SMCs/Pericytes,Muscularized Artery,CD44,-0.416,10,-0.416,-0.354,0.85,1.0,True,False
+SMCs/Pericytes,Muscularized Artery,COL1A2,-0.534,10,-0.534,-0.437,0.82,1.0,True,False
+SMCs/Pericytes,Muscularized Artery,COL3A1,-0.445,10,-0.445,-0.368,0.83,0.9,True,False
+SMCs/Pericytes,Muscularized Artery,DCN,-0.322,10,-0.322,-0.249,0.77,0.9,True,False
+SMCs/Pericytes,Muscularized Artery,LUM,-0.319,10,-0.319,-0.212,0.66,1.0,True,False
+SMCs/Pericytes,Muscularized Artery,MEG3,-0.404,10,-0.404,-0.354,0.88,1.0,True,False
+SMCs/Pericytes,Muscularized Artery,PTGDS,-0.254,10,-0.254,-0.142,0.56,1.0,True,False
+SMCs/Pericytes,Venule,ACTA2,0.638,13,0.638,0.445,0.7,1.0,True,False
+SMCs/Pericytes,Venule,MEG3,-0.387,13,-0.387,-0.356,0.92,0.92,True,False
+Venous,Artery,KDR,-0.305,7,-0.305,-0.256,0.84,1.0,True,False
+Venous,Fibrosis,ACKR1,0.317,19,0.317,0.28,0.88,0.95,True,False
+Venous,Fibrosis,POSTN,0.493,18,0.464,0.454,0.98,0.94,True,False
+Venous,Minimally Remodeled Alveoli,ACKR1,-0.331,15,-0.331,-0.304,0.92,0.87,True,False
+Venous,Minimally Remodeled Alveoli,EPAS1,0.265,15,0.265,0.191,0.72,0.8,True,False
+Venous,Minimally Remodeled Alveoli,PLVAP,-0.341,15,-0.341,-0.319,0.93,0.87,True,False
+Venous,Minimally Remodeled Alveoli,POSTN,-0.596,15,-0.596,-0.538,0.9,1.0,True,False
+Venous,Minimally Remodeled Alveoli,SPARCL1,-0.477,15,-0.477,-0.469,0.98,0.93,True,False
+Venous,Mixed Inflammation,CD34,0.288,10,0.288,0.31,1.07,1.0,True,False
+Venous,Small Airway,COL15A1,0.636,11,0.636,0.63,0.99,1.0,True,False
+Venous,Small Airway,PLVAP,0.568,11,0.568,0.536,0.94,0.91,True,False
+Venous,Small Airway,SCGB1A1,0.38,11,0.38,0.171,0.45,0.91,False,True

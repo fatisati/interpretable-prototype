@@ -1,0 +1,25 @@
+rank,cell_type,region,genes_in_candidate,genes_surviving,surviving,not_surviving
+1,SMCs/Pericytes,Artery,9,9,"ACTA2(+0.63, kept 74%), MEG3(-0.41, kept 88%), COL1A2(-0.34, kept 95%), FN1(+0.28, kept 77%), CD44(-0.25, kept 90%), COL3A1(-0.24, kept 94%), LUM(-0.23, kept 74%), DCN(-0.22, kept 84%), SPARCL1(+0.20, kept 67%)",
+2,SMCs/Pericytes,Muscularized Artery,8,8,"ACTA2(+0.44, kept 64%), COL1A2(-0.44, kept 82%), COL3A1(-0.37, kept 83%), CD44(-0.35, kept 85%), MEG3(-0.35, kept 88%), DCN(-0.25, kept 77%), LUM(-0.21, kept 66%), PTGDS(-0.14, kept 56%)",
+3,Alveolar FBs,Artery,7,7,"LUM(-0.61, kept 87%), COL3A1(-0.44, kept 105%), PTGDS(-0.39, kept 74%), COL1A2(-0.38, kept 105%), DCN(-0.34, kept 106%), PDGFRA(-0.32, kept 101%), CD44(-0.20, kept 66%)",
+4,Alveolar FBs,Muscularized Artery,7,7,"LUM(-0.60, kept 77%), COL1A2(-0.59, kept 116%), MEG3(-0.56, kept 90%), DCN(-0.47, kept 89%), PTGDS(-0.47, kept 59%), SOD2(-0.22, kept 86%), CD44(-0.20, kept 73%)",
+5,CD8+ T-cells,Small Airway,7,6,"GZMK(-0.48, kept 96%), COL1A2(-0.35, kept 68%), ITGAE(+0.34, kept 100%), KLRG1(-0.29, kept 95%), LUM(-0.27, kept 53%), VIM(-0.25, kept 68%)","PTGDS(-0.23, kept 48%)"
+6,NK/NKT,Mixed Inflammation,7,6,"NKG7(-0.37, kept 100%), GNLY(-0.33, kept 109%), CCL5(-0.32, kept 103%), FGFBP2(-0.27, kept 102%), GZMA(-0.27, kept 97%), GZMB(-0.26, kept 102%)","IL7R(+0.14, kept 41%)"
+7,Activated Fibrotic FBs,Minimally Remodeled Alveoli,5,4,"LUM(-0.42, kept 81%), PTGDS(-0.37, kept 108%), WNT5A(+0.33, kept 101%), MEG3(-0.23, kept 88%)","SFRP2(-0.14, kept 48%)"
+8,Alveolar FBs,Fibroblastic Focus,5,3,"PTGDS(-0.44, kept 71%), CD44(-0.27, kept 87%), COL1A2(+0.14, kept 51%)","COL1A1(+0.31, kept 48%), COL3A1(+0.27, kept 48%)"
+9,Interstitial Macrophages,Small Airway,5,5,"HERPUD1(+0.34, kept 105%), MRC1(-0.26, kept 94%), AXL(+0.26, kept 94%), FN1(-0.17, kept 51%), CCL18(-0.16, kept 50%)",
+10,SMCs/Pericytes,Minimally Remodeled Alveoli,5,5,"ACTA2(-0.58, kept 75%), MEG3(+0.41, kept 89%), PDGFRB(+0.29, kept 90%), SPARCL1(-0.28, kept 78%), EPAS1(+0.23, kept 77%)",
+11,Venous,Minimally Remodeled Alveoli,5,5,"POSTN(-0.54, kept 90%), SPARCL1(-0.47, kept 98%), PLVAP(-0.32, kept 93%), ACKR1(-0.30, kept 92%), EPAS1(+0.19, kept 72%)",
+12,Alveolar FBs,Mixed Inflammation,4,4,"SOD2(+0.32, kept 91%), FN1(-0.22, kept 78%), PTGDS(+0.19, kept 67%), CCN2(-0.17, kept 51%)",
+13,Basal,Small Airway,4,3,"MMP7(-0.31, kept 66%), EPAS1(+0.30, kept 93%), XBP1(+0.20, kept 55%)","SCGB1A1(+0.25, kept 32%)"
+14,Activated Fibrotic FBs,Fibrosis,3,3,"LUM(+0.21, kept 73%), PTGDS(+0.20, kept 66%), SFRP2(+0.15, kept 53%)",
+15,Alveolar FBs,Venule,3,3,"PTGDS(-0.47, kept 86%), LUM(-0.45, kept 85%), SPARCL1(+0.27, kept 73%)",
+16,Basal,Remodeled Epithelium,3,1,"EPAS1(-0.26, kept 94%)","SCGB1A1(-0.16, kept 30%), XBP1(-0.11, kept 40%)"
+17,Activated Fibrotic FBs,Fibroblastic Focus,2,1,"CTHRC1(+0.20, kept 70%)","POSTN(+0.30, kept 46%)"
+18,Capillary,Fibrosis,2,2,"SPARCL1(+0.44, kept 83%), IL7R(-0.24, kept 95%)",
+19,Interstitial Macrophages,Fibrosis,2,2,"MS4A7(+0.30, kept 106%), RNASE1(+0.26, kept 104%)",
+20,Interstitial Macrophages,Muscularized Artery,2,2,"MS4A7(+0.38, kept 140%), HLA-DRA(+0.31, kept 112%)",
+21,SMCs/Pericytes,Airway Smooth Muscle,2,2,"PDGFRB(-0.57, kept 94%), EPAS1(-0.57, kept 87%)",
+22,SMCs/Pericytes,Venule,2,2,"ACTA2(+0.45, kept 70%), MEG3(-0.36, kept 92%)",
+23,Venous,Fibrosis,2,2,"POSTN(+0.45, kept 98%), ACKR1(+0.28, kept 88%)",
+24,Venous,Small Airway,2,2,"COL15A1(+0.63, kept 99%), PLVAP(+0.54, kept 94%)",
