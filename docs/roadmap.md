@@ -4,6 +4,21 @@ Status: draft for Fatemeh's review. Written from the planning discussion of 2026
 Source material for every dataset and method named here: `docs/spatial-search/` (four
 reports; fields marked "unverified" there have not been checked against the data files).
 
+## Status (updated 2026-11-28, evening)
+
+Done on the Mac Studio, branch `spatial-discovery` (details: `results/spatial_discovery/README.md`):
+- All four tier-1 datasets downloaded, converted and audited (`datasets/*.md`).
+- Published-findings lists for the four papers (`discovery/controls/`).
+- Single-cell niche ground truth on all four (`discovery/niche_ground_truth.py`).
+- First look at Gate 1 on NSCLC and Vannan (`discovery/niche_mixing_check.py`): expression-only
+  groups separate niche states partly (lift about 1.8 where single cells show a change),
+  BANKSY at lambda 0.2 roughly doubles that without losing cell-type purity, and that gain
+  vanishes when coordinates are shuffled. So the claim "expression-only methods mix niche
+  states completely" does not hold; "they separate them only partly" does.
+- Vannan: 24 candidate niche states ranked, then assessed against the literature.
+
+Not started: v0 health test, scProto runs, SEACells / scVIVA / MetaQ baselines, planted-effect harness.
+
 ## Goal and dates
 
 - **First target:** an ML conference paper. ICML 2027: abstract 14 Jan 2027, paper 22 Jan 2027
@@ -95,10 +110,10 @@ ICLR 2025 workshop version of scProto.
 
 | Tier | Dataset | Role | State on the Mac Studio |
 |---|---|---|---|
-| 1 | Pentimalli 2025, CosMx NSCLC 3D (Zenodo 15240431); 340,644 cells, 960 genes, 10 niches | Development set (the loss was tuned on one slide of it) | downloading 2026-11-28 |
-| 1 | Vannan 2025, Xenium lung fibrosis (GSE250346); 1.6M cells, 343 genes, pathologist regions | Held-out test | downloading 2026-11-28 |
-| 1 | Cadinu 2024, MERFISH mouse colitis (Dryad rjdfn2zh3); 1.35M cells, 940 genes, 25 neighbourhood labels deposited | Test; replication in Pokatayev 2026 human IBD | downloading 2026-11-28 |
-| 1 | Zeng 2023, STARmap PLUS Alzheimer's model (Zenodo 7332091); 72k cells, 2,766 genes, plaque coordinates | Test with a niche label independent of expression | downloading 2026-11-28 |
+| 1 | Pentimalli 2025, CosMx NSCLC 3D (Zenodo 15240431); 340,644 cells, 960 genes, 10 niches | Development set (the loss was tuned on one slide of it) | converted and audited 2026-11-28 |
+| 1 | Vannan 2025, Xenium lung fibrosis (GSE250346); 1.6M cells, 343 genes, pathologist regions | Held-out test | converted and audited 2026-11-28 |
+| 1 | Cadinu 2024, MERFISH mouse colitis (Dryad rjdfn2zh3); 1.35M cells, 940 genes, 25 neighbourhood labels deposited | Test; replication in Pokatayev 2026 human IBD | converted and audited 2026-11-28 |
+| 1 | Zeng 2023, STARmap PLUS Alzheimer's model (Zenodo 7332091); 72k cells, 2,766 genes, plaque coordinates | Test with a niche label independent of expression | converted and audited 2026-11-28 |
 | 2 | Sun 2025 and Androvic 2023 brain MERFISH | T-cell proximity state, reported by three groups | not downloaded |
 | 2 | Oliveira 2025 colorectal (Visium HD + Xenium); Schott 2024 head and neck (Open-ST) | Whole transcriptome, so new markers are possible | not downloaded |
 | 2 | Reck 2025 kidney CosMx; Magen 2023 liver MERFISH; Yeh 2024 ovarian | Annotated objects, large cohorts | not downloaded |

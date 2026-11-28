@@ -1,0 +1,124 @@
+# Spatial discovery track: what we have so far (2026-11-28)
+
+Handwritten notes on the generated files in this folder. Plan: `docs/roadmap.md`. Commands:
+`docs/runbook.md`, sections 6 and 7. Everything here was run on the Mac Studio in the conda env
+`scproto-spatial`; each folder's `run.json` holds the exact command, commit and package versions.
+
+No scProto run is involved yet. This is the ground truth and the baseline picture that scProto
+will be scored against.
+
+## 1. Single-cell ground truth: which cell types change by niche
+
+Script: `discovery/niche_ground_truth.py`. Within each patient, cells of one type inside a niche
+are compared with the same type elsewhere; differences are tested across patients.
+
+| Dataset | Niche label | Rule | Pairs testable | Pairs with a change |
+|---|---|---|---|---|
+| Vannan lung fibrosis | pathologist H&E regions | across 35 patients | 162 | 38 |
+| Vannan lung fibrosis | paper's cell-composition niches (CNiche) | across patients | 286 | 110 |
+| Vannan lung fibrosis | paper's transcript niches (TNiche) | across patients | 181 | 161 |
+| Pentimalli NSCLC | paper's 3D niches | every one of 4 sections | 119 | 46 |
+| Pentimalli NSCLC | paper's EMT niche | every one of 4 sections | 24 | 12 |
+| Cadinu colitis | neighbourhoods, broad cell types | across 15 mice | 93 | 66 |
+| Cadinu colitis | neighbourhoods, fine cell types | across 15 mice | 333 | 68 |
+| Zeng Alzheimer's model | plaque distance rings | every one of 4 mice | 33 | 1 |
+| Zeng Alzheimer's model | plaque distance rings | combined over 4 mice, effect floor 0.1 | 33 | 13 |
+
+What to take from it:
+
+- **Niche-dependent expression within a labelled cell type is common** in all four datasets.
+- **The niche label matters more than the method.** On Vannan the transcript-based niches give
+  161 of 181 pairs, and many are neighbours' transcripts (collagen "up" in B and T cells in the
+  fibrotic niche). Pathologist regions give 38 of 162. Use pathologist regions as the label.
+- **The spillover flag is weak.** It catches a gene that is mainly another type's marker and
+  moves with that type's abundance. It misses collagen in T cells in the transcript niches, and
+  Gfap "up" in endothelial cells near plaques, which the Zeng paper itself calls spillover. It
+  also removes real induced genes (POSTN and CTHRC1 in alveolar fibroblasts in fibroblastic
+  foci are flagged). A per-cell neighbour-based test is needed before any claim.
+- **With broad labels, "change" is often composition.** Colitis `Immune` cells in follicles show
+  B-cell genes up because follicles hold B cells. Only fine labels, or checks of the kind in
+  section 4, separate a state from a mix of subtypes.
+- **Sparse data needs pooling.** Zeng has a median of 175 counts per cell and 4 diseased mice;
+  no single mouse passes alone. Combined over mice, the known near-plaque states appear. This
+  is the setting where averaging cells should help most.
+
+## 2. Check against what the papers reported
+
+Lists of published findings: `discovery/controls/` (written from the paper texts only, by
+agents that were not shown these results).
+
+| Paper claim | Reported genes found by the screen (same direction) | Wrong direction |
+|---|---|---|
+| Zeng: microglia within 10 um of plaques | 6 of 10 (C1qa, Cd9, Apoe, Trem2, Cst7, Cd63) | 0 |
+| Zeng: astrocytes at 10-20 um | 2 of 3 (Gfap, Vim) | 0 |
+| Zeng: oligodendrocytes at 10-20 um | 0 of 7 | 0 |
+| NSCLC: macrophages inside the EMT niche | 3 of 4 (SPP1, VIM up; HLA-DQB1 down) | 0 |
+| NSCLC: fibroblasts inside the EMT niche | 5 of 17 (IGFBP5, FN1, JUN, JUNB up; PTGDS down) | 0 |
+| NSCLC: tumor cells inside the EMT niche | 2 of 15 (NDRG1, JUNB) | 0 |
+| NSCLC: tumor cells, desmoplastic stroma vs core | 2 of 19 (KRT19 up; MALAT1 down) | 0 |
+| Colitis: venous endothelium in MU8 | not testable (MU8 has cells in only 4 mice) | |
+| Colitis: Lyve1+ macrophages, SM2 vs SM1 | 0 of 2 | 0 |
+
+The screen is conservative: it never contradicts a paper, and it recovers a third to a half of
+the genes for immune and stromal states, fewer for tumor cells. Reasons it finds fewer genes
+than the papers: the papers test cell against cell (every cell counts as a replicate), compare
+two niches directly where we compare one niche with all others, and read many genes off volcano
+plots; our effect floor is 0.25 log units.
+
+**Vannan is different:** the paper names genes almost only for states it gave their own
+cell-type label, and reports nearly no within-label differences by region in the main text.
+So most of the 38 pathologist-region pairs are not in the paper. The ranked list is
+`vannan2025_xenium/candidates_ranked_before_literature.csv` (24 pairs with at least 2 genes);
+the literature assessment, done after the ranking was committed, is
+`vannan2025_xenium/candidates_literature.md`.
+
+## 3. Do expression-only groups mix niches? (first look at Gate 1)
+
+Script: `discovery/niche_mixing_check.py`, one sample at a time. Cells are grouped into about
+n/75 groups by Leiden. "Lift" = how much more often same-type cells from the same niche share a
+group than chance (1 = the grouping ignores the niche). Median over (cell type, niche) pairs:
+
+| Sample | Grouping | Lift, pairs that change | Lift, pairs that do not | Cell-type purity |
+|---|---|---|---|---|
+| NSCLC section 28 | expression PCA | 1.77 | 1.28 | 0.82 |
+| | BANKSY lambda 0.2 | 3.65 | 1.79 | 0.88 |
+| | BANKSY lambda 0.8 | 7.96 | 3.41 | 0.58 |
+| | BANKSY 0.2, coordinates shuffled within cell type | 1.54 | 1.12 | 0.91 |
+| | BANKSY 0.8, coordinates shuffled within cell type | 1.01 | 1.00 | 0.68 |
+| Vannan VUILD106MA | expression PCA | 1.83 | 1.04 | 0.68 |
+| | BANKSY lambda 0.2 | 3.38 | 1.11 | 0.76 |
+| | BANKSY lambda 0.8 | 12.17 | 1.30 | 0.38 |
+| | BANKSY 0.2, shuffled | 1.64 | 1.02 | 0.79 |
+| | BANKSY 0.8, shuffled | 0.99 | 1.00 | 0.44 |
+| Vannan VUILD110LA | expression PCA | 1.90 | 1.44 | 0.67 |
+| | BANKSY lambda 0.2 | 4.04 | 1.91 | 0.73 |
+| | BANKSY lambda 0.8 | 4.99 | 3.35 | 0.37 |
+| | BANKSY 0.2, shuffled | 1.84 | 1.30 | 0.76 |
+| | BANKSY 0.8, shuffled | 1.03 | 1.01 | 0.44 |
+
+Reading:
+
+- **Expression-only groups are not blind to the niche.** Where single cells show a change, the
+  lift is about 1.8 to 1.9, against 1.0 to 1.4 where they do not. So "expression-only methods
+  put all cells of a type together" is too strong a claim. The honest version: they separate
+  niche states partly.
+- **There is headroom.** BANKSY at lambda 0.2 doubles the lift on the pairs that change and
+  does not lose cell-type purity. At lambda 0.8 purity collapses (0.37 to 0.58): groups become
+  patches of tissue, not cell states.
+- **Almost all of BANKSY's gain is position, not expression.** With coordinates shuffled among
+  cells of one type, lambda 0.2 falls back to the expression-PCA level and lambda 0.8 to 1.0.
+  That is expected, since BANKSY uses position directly. For scProto the question is whether a
+  model that assigns cells from expression alone can keep part of this gain; the shuffled rows
+  are the floor and the unshuffled BANKSY rows the ceiling.
+
+Limits of this check: one sample each; Leiden groups of 75 cells are a stand-in, not SEACells
+or MetaQ; few pairs per sample have at least 50 cells; the "pairs that change" come from the
+conservative screen in section 1.
+
+## 4. What is not done
+
+- No scProto run, no SEACells, no scVIVA: those belong to the baseline pipeline.
+- No per-cell spillover test; no second-cohort replication of any candidate.
+- Supplementary tables and figures of the four papers were not read, so the control lists are
+  lower bounds.
+- Colitis: 50 of the 990 features may be blank controls (not checked); day 35 not merged.
