@@ -1,0 +1,49 @@
+{
+  "params": {
+    "h5ad": "datasets/processed/vannan2025_xenium/vannan2025_xenium.h5ad",
+    "cell_type": "final_CT",
+    "niche": "path_region",
+    "sample_col": "sample",
+    "sample": "VUILD110LA",
+    "out": "results/spatial_discovery/vannan2025_xenium/niche_mixing_VUILD110LA",
+    "exclude_niche": [
+      "",
+      "multiple"
+    ],
+    "truth_pairs": "results/spatial_discovery/vannan2025_xenium/pathologist_region/pairs.csv",
+    "lambdas": [
+      0.2,
+      0.8
+    ],
+    "cells_per_group": 75,
+    "min_cells": 50,
+    "seed": 0,
+    "shuffle_null": true
+  },
+  "n_cells": 122815,
+  "target_groups": 1637,
+  "environment": {
+    "python": "3.11.18",
+    "anndata": "0.12.19",
+    "scanpy": "1.11.5",
+    "pybanksy": "1.3.5",
+    "leidenalg": "0.12.0",
+    "igraph": "1.0.0",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1"
+  },
+  "run_history": [
+    {
+      "script": "discovery/niche_mixing_check.py",
+      "command": "python discovery/niche_mixing_check.py --h5ad datasets/processed/vannan2025_xenium/vannan2025_xenium.h5ad --cell-type final_CT --niche path_region --sample-col sample --sample VUILD110LA --truth-pairs results/spatial_discovery/vannan2025_xenium/pathologist_region/pairs.csv --shuffle-null --out results/spatial_discovery/vannan2025_xenium/niche_mixing_VUILD110LA",
+      "git_commit": "27279e772ede0dbe8a2d7ac4a7334aefe3283def",
+      "git_dirty": false,
+      "git_dirty_files": [],
+      "script_committed": true,
+      "started_at": "2026-11-28T16:03:35-05:00",
+      "finished_at": "2026-11-28T16:05:30-05:00"
+    }
+  ]
+}
