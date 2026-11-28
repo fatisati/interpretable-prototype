@@ -1,0 +1,147 @@
+cell_type,niche,gene,delta,fdr,patients,frac_patients_same_direction,spillover_flag,top_expressing_type
+Activated Fibrotic FBs,Fibroblastic Focus,CTHRC1,0.281,0.016409561038017273,9,1.0,False,Activated Fibrotic FBs
+Activated Fibrotic FBs,Fibroblastic Focus,POSTN,0.661,0.015220008790493011,9,1.0,False,Venous
+Activated Fibrotic FBs,Fibrosis,LUM,0.29,0.0020389475394040346,17,0.94,False,Activated Fibrotic FBs
+Activated Fibrotic FBs,Fibrosis,PTGDS,0.3,0.0028301947750151157,17,0.88,False,Inflammatory FBs
+Activated Fibrotic FBs,Fibrosis,SFRP2,0.291,0.0020389475394040346,17,0.82,False,Adventitial FBs
+Activated Fibrotic FBs,Minimally Remodeled Alveoli,LUM,-0.524,0.01925569772720337,13,0.77,False,Activated Fibrotic FBs
+Activated Fibrotic FBs,Minimally Remodeled Alveoli,MEG3,-0.258,0.03749748319387436,13,0.92,False,Subpleural FBs
+Activated Fibrotic FBs,Minimally Remodeled Alveoli,PTGDS,-0.344,0.031832918524742126,13,0.77,False,Inflammatory FBs
+Activated Fibrotic FBs,Minimally Remodeled Alveoli,SFRP2,-0.297,0.03554344177246094,13,0.92,False,Adventitial FBs
+Activated Fibrotic FBs,Minimally Remodeled Alveoli,WNT5A,0.328,0.01925569772720337,13,0.77,False,Myofibroblasts
+Alveolar FBs,Artery,ACTA2,1.136,7.052381988614798e-05,15,1.0,False,SMCs/Pericytes
+Alveolar FBs,Artery,CD44,-0.3,7.052381988614798e-05,15,1.0,False,Tregs
+Alveolar FBs,Artery,COL1A2,-0.36,0.04515429586172104,15,0.8,False,Activated Fibrotic FBs
+Alveolar FBs,Artery,COL3A1,-0.423,0.030572539195418358,15,0.8,False,Activated Fibrotic FBs
+Alveolar FBs,Artery,DCN,-0.323,0.009866044856607914,15,0.87,False,Adventitial FBs
+Alveolar FBs,Artery,LUM,-0.703,8.698396413819864e-05,15,1.0,False,Activated Fibrotic FBs
+Alveolar FBs,Artery,PDGFRA,-0.319,7.052381988614798e-05,15,1.0,False,Inflammatory FBs
+Alveolar FBs,Artery,PTGDS,-0.528,0.0006011003279127181,15,0.93,False,Inflammatory FBs
+Alveolar FBs,Fibroblastic Focus,CD44,-0.306,0.0007530420552939177,9,1.0,False,Tregs
+Alveolar FBs,Fibroblastic Focus,COL1A1,0.648,0.0031848219223320484,9,1.0,False,Activated Fibrotic FBs
+Alveolar FBs,Fibroblastic Focus,COL1A2,0.268,0.015953972935676575,9,0.89,False,Activated Fibrotic FBs
+Alveolar FBs,Fibroblastic Focus,COL3A1,0.553,0.00749308941885829,9,0.89,False,Activated Fibrotic FBs
+Alveolar FBs,Fibroblastic Focus,CTHRC1,0.315,0.00032550215837545693,9,1.0,False,Activated Fibrotic FBs
+Alveolar FBs,Fibroblastic Focus,EPAS1,-0.254,0.012291882187128067,9,0.89,False,Arteriole
+Alveolar FBs,Fibroblastic Focus,POSTN,0.978,0.0025861391332000494,9,0.89,False,Venous
+Alveolar FBs,Fibroblastic Focus,PTGDS,-0.614,0.001242254045791924,9,1.0,False,Inflammatory FBs
+Alveolar FBs,Fibroblastic Focus,SFRP4,0.266,0.004202341660857201,9,1.0,False,Adventitial FBs
+Alveolar FBs,Minimally Remodeled Alveoli,MEG3,-0.297,0.006059727165848017,16,0.94,False,Subpleural FBs
+Alveolar FBs,Mixed Inflammation,CCN2,-0.323,0.009897392243146896,13,0.92,False,Multiciliated
+Alveolar FBs,Mixed Inflammation,FN1,-0.278,0.01188486535102129,13,0.85,False,Inflammatory FBs
+Alveolar FBs,Mixed Inflammation,HLA-DRA,0.333,0.0008980488637462258,13,1.0,False,cDCs
+Alveolar FBs,Mixed Inflammation,PTGDS,0.287,0.0008754568407312036,13,1.0,False,Inflammatory FBs
+Alveolar FBs,Mixed Inflammation,SOD2,0.349,0.0017428906867280602,13,1.0,False,Mesothelial
+Alveolar FBs,Muscularized Artery,ACTA2,1.238,0.007761459331959486,7,1.0,False,SMCs/Pericytes
+Alveolar FBs,Muscularized Artery,CD44,-0.277,0.020751236006617546,7,1.0,False,Tregs
+Alveolar FBs,Muscularized Artery,COL1A2,-0.507,0.013449017889797688,7,1.0,False,Activated Fibrotic FBs
+Alveolar FBs,Muscularized Artery,DCN,-0.531,0.02478545904159546,7,0.86,False,Adventitial FBs
+Alveolar FBs,Muscularized Artery,JCHAIN,-0.331,0.012469510547816753,7,1.0,False,Plasma
+Alveolar FBs,Muscularized Artery,LUM,-0.785,0.014710560441017151,7,1.0,False,Activated Fibrotic FBs
+Alveolar FBs,Muscularized Artery,MEG3,-0.619,0.007761459331959486,7,1.0,False,Subpleural FBs
+Alveolar FBs,Muscularized Artery,PTGDS,-0.797,0.014896519482135773,7,1.0,False,Inflammatory FBs
+Alveolar FBs,Muscularized Artery,SOD2,-0.257,0.02918790839612484,7,1.0,False,Mesothelial
+Alveolar FBs,Small Airway,MEG3,0.5,0.003213227493688464,14,1.0,False,Subpleural FBs
+Alveolar FBs,Small Airway,SCGB1A1,0.484,0.00476800324395299,14,0.93,True,Goblet
+Alveolar FBs,Venule,ACTA2,0.924,0.006143229082226753,10,0.9,False,SMCs/Pericytes
+Alveolar FBs,Venule,LUM,-0.522,0.00933060608804226,10,1.0,False,Activated Fibrotic FBs
+Alveolar FBs,Venule,PTGDS,-0.543,0.012657522223889828,10,0.9,False,Inflammatory FBs
+Alveolar FBs,Venule,SPARCL1,0.369,0.02710861898958683,10,1.0,False,Venous
+Basal,Remodeled Epithelium,EPAS1,-0.274,0.032984163612127304,13,0.92,False,Arteriole
+Basal,Remodeled Epithelium,SCGB1A1,-0.532,0.04437969624996185,13,0.85,False,Goblet
+Basal,Remodeled Epithelium,XBP1,-0.265,0.03715388849377632,13,0.92,False,Plasma
+Basal,Small Airway,EPAS1,0.325,0.014177989214658737,10,0.9,False,Arteriole
+Basal,Small Airway,MMP7,-0.476,0.02490510791540146,10,1.0,False,RASC
+Basal,Small Airway,SCGB1A1,0.83,0.007167588919401169,10,1.0,False,Goblet
+Basal,Small Airway,XBP1,0.367,0.010872715152800083,10,1.0,False,Plasma
+CD4+ T-cells,Mixed Inflammation,CXCL13,0.301,0.003028568346053362,16,0.81,False,Proliferating B cells
+CD4+ T-cells,Mixed Inflammation,HLA-DRA,0.262,0.0020534403156489134,16,0.94,False,cDCs
+CD8+ T-cells,Minimally Remodeled Alveoli,FN1,0.27,0.03130463510751724,14,0.93,False,Inflammatory FBs
+CD8+ T-cells,Mixed Inflammation,HLA-DRA,0.251,0.0008170322398655117,14,1.0,False,cDCs
+CD8+ T-cells,Mixed Inflammation,IL7R,0.282,0.0063071828335523605,14,0.86,False,CD4+ T-cells
+CD8+ T-cells,Small Airway,AGR3,0.273,0.02189513109624386,6,1.0,True,Multiciliated
+CD8+ T-cells,Small Airway,COL1A2,-0.514,0.040848203003406525,6,1.0,False,Activated Fibrotic FBs
+CD8+ T-cells,Small Airway,EPCAM,0.276,0.007453461177647114,6,1.0,True,Multiciliated
+CD8+ T-cells,Small Airway,GZMK,-0.496,0.024858223274350166,6,1.0,False,CD8+ T-cells
+CD8+ T-cells,Small Airway,ITGAE,0.341,0.02457689680159092,6,1.0,False,CD8+ T-cells
+CD8+ T-cells,Small Airway,KLRG1,-0.305,0.015483232215046883,6,1.0,False,Mast
+CD8+ T-cells,Small Airway,KRT18,0.254,0.030551662668585777,6,1.0,True,Mesothelial
+CD8+ T-cells,Small Airway,LUM,-0.512,0.042687758803367615,6,1.0,False,Activated Fibrotic FBs
+CD8+ T-cells,Small Airway,MGST1,0.275,0.042687758803367615,6,1.0,True,Proliferating Airway
+CD8+ T-cells,Small Airway,PTGDS,-0.476,0.013410056941211224,6,1.0,False,Inflammatory FBs
+CD8+ T-cells,Small Airway,SCGB1A1,1.045,0.007453461177647114,6,1.0,True,Goblet
+CD8+ T-cells,Small Airway,VIM,-0.366,0.022238625213503838,6,1.0,False,Lymphatic
+CD8+ T-cells,Small Airway,WFDC2,0.269,0.022238625213503838,6,1.0,True,Goblet
+CD8+ T-cells,Small Airway,XBP1,0.355,0.02189513109624386,6,1.0,False,Plasma
+Capillary,Fibrosis,IL7R,-0.258,0.03052271530032158,16,0.81,False,CD4+ T-cells
+Capillary,Fibrosis,SPARCL1,0.531,0.002849658252671361,16,1.0,False,Venous
+Capillary,Venule,HLA-DRA,-0.332,0.036524705588817596,5,1.0,False,cDCs
+Capillary,Venule,KDR,-0.392,0.03704766929149628,5,1.0,False,Lymphatic
+Inflammatory FBs,Fibrosis,PTGDS,0.255,0.049392085522413254,13,0.85,False,Inflammatory FBs
+Interstitial Macrophages,Fibrosis,MS4A7,0.285,0.0008746521198190749,20,0.9,False,Alveolar Macrophages
+Interstitial Macrophages,Fibrosis,RNASE1,0.252,0.034195736050605774,20,0.85,False,RASC
+Interstitial Macrophages,Large Airway,SCGB1A1,0.842,0.03400837630033493,5,1.0,True,Goblet
+Interstitial Macrophages,Minimally Remodeled Alveoli,FN1,0.324,0.015933925285935402,16,0.94,False,Inflammatory FBs
+Interstitial Macrophages,Muscularized Artery,HLA-DRA,0.275,0.029519159346818924,5,1.0,False,cDCs
+Interstitial Macrophages,Muscularized Artery,MS4A7,0.269,0.029519159346818924,5,1.0,False,Alveolar Macrophages
+Interstitial Macrophages,Remodeled Epithelium,MRC1,-0.262,0.00768863083794713,13,1.0,False,Alveolar Macrophages
+Interstitial Macrophages,Small Airway,AXL,0.277,0.0018201757920905948,13,1.0,False,Langerhans cells
+Interstitial Macrophages,Small Airway,CCL18,-0.325,0.017692651599645615,13,0.92,False,Alveolar Macrophages
+Interstitial Macrophages,Small Airway,FN1,-0.336,0.017692651599645615,13,0.85,False,Inflammatory FBs
+Interstitial Macrophages,Small Airway,HERPUD1,0.321,0.02214212343096733,13,0.85,False,Plasma
+Interstitial Macrophages,Small Airway,MRC1,-0.278,0.008844718337059021,13,0.92,False,Alveolar Macrophages
+Interstitial Macrophages,Small Airway,SCGB1A1,0.772,0.0018201757920905948,13,1.0,True,Goblet
+Interstitial Macrophages,Small Airway,SCGB3A2,0.271,0.03974275290966034,13,0.77,True,RASC
+Monocytes/MDMs,Minimally Remodeled Alveoli,EPAS1,0.341,0.012136162258684635,14,0.86,False,Arteriole
+Monocytes/MDMs,Minimally Remodeled Alveoli,HLA-DRA,-0.275,0.03991394862532616,14,0.86,False,cDCs
+NK/NKT,Mixed Inflammation,CCL5,-0.306,0.03581283241510391,10,1.0,False,CD8+ T-cells
+NK/NKT,Mixed Inflammation,FGFBP2,-0.262,0.03581283241510391,10,0.9,False,Proliferating NK/NKT
+NK/NKT,Mixed Inflammation,GNLY,-0.302,0.049399230629205704,10,0.9,False,Proliferating NK/NKT
+NK/NKT,Mixed Inflammation,GZMA,-0.274,0.03581283241510391,10,0.9,False,Proliferating NK/NKT
+NK/NKT,Mixed Inflammation,GZMB,-0.254,0.028627466410398483,10,1.0,False,pDCs
+NK/NKT,Mixed Inflammation,HLA-DRA,0.457,0.010555094107985497,10,1.0,False,cDCs
+NK/NKT,Mixed Inflammation,IL7R,0.4,0.03581283241510391,10,0.9,False,CD4+ T-cells
+NK/NKT,Mixed Inflammation,NKG7,-0.373,0.010555094107985497,10,1.0,False,Proliferating NK/NKT
+Neutrophils,Fibrosis,SPARCL1,0.272,0.042018428444862366,10,1.0,False,Venous
+Plasma,Mixed Inflammation,HLA-DRA,0.355,0.0014036628417670727,12,1.0,False,cDCs
+RASC,Small Airway,NAPSA,-0.343,0.04655573144555092,6,1.0,False,AT2
+SMCs/Pericytes,Airway Smooth Muscle,EPAS1,-0.649,0.048104096204042435,6,1.0,False,Arteriole
+SMCs/Pericytes,Airway Smooth Muscle,PDGFRB,-0.605,0.048104096204042435,6,1.0,False,SMCs/Pericytes
+SMCs/Pericytes,Artery,ACTA2,0.859,4.473316948860884e-05,18,1.0,False,SMCs/Pericytes
+SMCs/Pericytes,Artery,CD44,-0.273,1.7117006791522726e-05,18,1.0,False,Tregs
+SMCs/Pericytes,Artery,COL1A2,-0.362,0.01111295260488987,18,0.89,False,Activated Fibrotic FBs
+SMCs/Pericytes,Artery,COL3A1,-0.255,0.03271717205643654,18,0.78,False,Activated Fibrotic FBs
+SMCs/Pericytes,Artery,DCN,-0.259,0.00013338212738744915,18,0.94,False,Adventitial FBs
+SMCs/Pericytes,Artery,FN1,0.367,0.005276656709611416,18,0.83,False,Inflammatory FBs
+SMCs/Pericytes,Artery,LUM,-0.317,0.00023763625358697027,18,1.0,False,Activated Fibrotic FBs
+SMCs/Pericytes,Artery,MEG3,-0.467,4.473316948860884e-05,18,1.0,False,Subpleural FBs
+SMCs/Pericytes,Artery,SPARCL1,0.294,0.025407500565052032,18,0.72,False,Venous
+SMCs/Pericytes,Minimally Remodeled Alveoli,ACTA2,-0.783,0.0024168691597878933,16,0.88,False,SMCs/Pericytes
+SMCs/Pericytes,Minimally Remodeled Alveoli,EPAS1,0.305,0.0024168691597878933,16,0.88,False,Arteriole
+SMCs/Pericytes,Minimally Remodeled Alveoli,MEG3,0.459,0.003841358469799161,16,0.88,False,Subpleural FBs
+SMCs/Pericytes,Minimally Remodeled Alveoli,PDGFRB,0.318,0.0014006099663674831,16,1.0,False,SMCs/Pericytes
+SMCs/Pericytes,Minimally Remodeled Alveoli,SPARCL1,-0.359,0.0024168691597878933,16,0.94,False,Venous
+SMCs/Pericytes,Mixed Inflammation,FN1,-0.366,0.027242235839366913,10,1.0,False,Inflammatory FBs
+SMCs/Pericytes,Mixed Inflammation,HLA-DRA,0.3,0.00825874786823988,10,1.0,True,cDCs
+SMCs/Pericytes,Muscularized Artery,ACTA2,0.695,0.0008450128952972591,10,1.0,False,SMCs/Pericytes
+SMCs/Pericytes,Muscularized Artery,CD44,-0.416,0.0014371339930221438,10,1.0,False,Tregs
+SMCs/Pericytes,Muscularized Artery,COL1A2,-0.534,0.002343755913898349,10,1.0,False,Activated Fibrotic FBs
+SMCs/Pericytes,Muscularized Artery,COL3A1,-0.445,0.006922507658600807,10,1.0,False,Activated Fibrotic FBs
+SMCs/Pericytes,Muscularized Artery,DCN,-0.322,0.004481550771743059,10,0.9,False,Adventitial FBs
+SMCs/Pericytes,Muscularized Artery,LUM,-0.319,0.002405985025689006,10,1.0,False,Activated Fibrotic FBs
+SMCs/Pericytes,Muscularized Artery,MEG3,-0.404,0.0037228052970021963,10,1.0,False,Subpleural FBs
+SMCs/Pericytes,Muscularized Artery,PTGDS,-0.254,0.0022863999474793673,10,1.0,False,Inflammatory FBs
+SMCs/Pericytes,Venule,ACTA2,0.638,0.007235398516058922,13,1.0,False,SMCs/Pericytes
+SMCs/Pericytes,Venule,MEG3,-0.387,0.017639456316828728,13,0.92,False,Subpleural FBs
+Venous,Artery,KDR,-0.305,0.04344350844621658,7,1.0,False,Lymphatic
+Venous,Fibrosis,ACKR1,0.317,0.0009974631248041987,19,0.89,False,Venous
+Venous,Fibrosis,POSTN,0.493,0.0009818312246352434,19,0.95,False,Venous
+Venous,Minimally Remodeled Alveoli,ACKR1,-0.331,0.03446580842137337,15,0.87,False,Venous
+Venous,Minimally Remodeled Alveoli,EPAS1,0.265,0.04495973885059357,15,0.87,False,Arteriole
+Venous,Minimally Remodeled Alveoli,PLVAP,-0.341,0.04536578804254532,15,0.93,False,Venous
+Venous,Minimally Remodeled Alveoli,POSTN,-0.596,0.0028796799015253782,15,1.0,False,Venous
+Venous,Minimally Remodeled Alveoli,SPARCL1,-0.477,0.007130146026611328,15,0.93,False,Venous
+Venous,Mixed Inflammation,CD34,0.288,0.03204545006155968,10,1.0,False,Venous
+Venous,Small Airway,COL15A1,0.636,0.006539166904985905,11,1.0,False,Venous
+Venous,Small Airway,PLVAP,0.568,0.042731765657663345,11,0.91,False,Venous
+Venous,Small Airway,SCGB1A1,0.38,0.042731765657663345,11,1.0,True,Goblet
