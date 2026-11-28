@@ -26,6 +26,12 @@ Method, per pair:
   3. Across patients (at least --min-patients): one-sample t-test of delta against 0,
      Benjamini-Hochberg over genes within the pair.
   4. A gene "changes" if FDR < 0.05 and |mean delta| >= --min-delta.
+     With fewer than about 5 patients this test has no power. Use --rule every-sample
+     instead: within each sample, Welch t-test over cells (inside vs outside), BH over
+     genes; a gene "changes" if it is significant with the same sign in EVERY tested
+     sample and |mean delta| >= --min-delta. This is a replication rule, not a population
+     test: it says the difference is repeatable across the samples at hand. If the samples
+     are sections of one tumor or one animal, it says nothing about other individuals.
   5. Spillover flag: imaging data can assign a neighbour's transcripts to a cell. A gene
      is flagged if this cell type expresses it at under --spill-frac of the level of the
      cell type that expresses it most (so the gene is another type's marker), and it goes
@@ -58,6 +64,7 @@ p.add_argument("--min-cells", type=int, default=20)
 p.add_argument("--min-patients", type=int, default=5)
 p.add_argument("--min-delta", type=float, default=0.25)
 p.add_argument("--spill-frac", type=float, default=0.10)
+p.add_argument("--rule", choices=["across-patients", "every-sample"], default="across-patients")
 args = p.parse_args()
 out = Path(args.out)
 out.mkdir(parents=True, exist_ok=True)
@@ -87,6 +94,18 @@ def group_sums(labels):
         pd.Series(np.asarray(G.sum(1)).ravel(), index=uniq)
 
 
+X2 = X.multiply(X).tocsr()
+
+
+def group_sq_sums(labels):
+    codes, uniq = pd.factorize(pd.MultiIndex.from_arrays(labels))
+    G = sp.csr_matrix((np.ones(len(codes), np.float32), (codes, np.arange(len(codes)))),
+                      shape=(len(uniq), len(codes)))
+    return pd.DataFrame((G @ X2).toarray(), index=uniq, columns=genes)
+
+
+q_in = group_sq_sums([ct, pt, ni]) if args.rule == "every-sample" else None
+q_all = group_sq_sums([ct, pt]) if args.rule == "every-sample" else None
 s_in, n_in = group_sums([ct, pt, ni])       # inside each niche
 s_all, n_all = group_sums([ct, pt])         # the cell type in all labelled niches
 s_ct, n_ct = group_sums([ct])               # for the spillover flag
@@ -98,7 +117,7 @@ rel_to_top = mean_ct / mean_ct.max(0).replace(0, np.nan)
 pairs, rows = [], []
 for c in sorted(set(ct)):
     for n in sorted(set(ni)):
-        deltas, n_cells_in, n_cells_out = [], 0, 0
+        deltas, sample_sig, n_cells_in, n_cells_out = [], [], 0, 0
         for pat in sorted(set(pt)):
             if (c, pat, n) not in n_in.index:
                 continue
@@ -109,6 +128,17 @@ for c in sorted(set(ct)):
             m_in = s_in.loc[(c, pat, n)] / k_in
             m_out = (s_all.loc[(c, pat)] - s_in.loc[(c, pat, n)]) / k_out
             deltas.append((m_in - m_out).values)
+            if args.rule == "every-sample":
+                v_in = (q_in.loc[(c, pat, n)] / k_in - m_in ** 2).clip(lower=0) * k_in / (k_in - 1)
+                v_out = ((q_all.loc[(c, pat)] - q_in.loc[(c, pat, n)]) / k_out - m_out ** 2).clip(lower=0) \
+                    * k_out / (k_out - 1)
+                se2 = (v_in / k_in + v_out / k_out).values
+                with np.errstate(divide="ignore", invalid="ignore"):
+                    tt = (m_in - m_out).values / np.sqrt(se2)
+                    df = se2 ** 2 / ((v_in.values / k_in) ** 2 / (k_in - 1) + (v_out.values / k_out) ** 2 / (k_out - 1))
+                    pp = 2 * stats.t.sf(np.abs(tt), df)
+                pp = np.where(np.isnan(pp), 1.0, pp)
+                sample_sig.append(stats.false_discovery_control(pp, method="bh") < 0.05)
             n_cells_in += int(k_in)
             n_cells_out += int(k_out)
         total_in = int(n_in[[i for i in n_in.index if i[0] == c and i[2] == n]].sum())
@@ -118,12 +148,16 @@ for c in sorted(set(ct)):
         if row["tested"]:
             D = np.vstack(deltas)
             mean = D.mean(0)
-            t, pv = stats.ttest_1samp(D, 0, axis=0)
-            pv = np.where(np.isnan(pv), 1.0, pv)
-            fdr = stats.false_discovery_control(pv, method="bh")
-            hit = (fdr < 0.05) & (np.abs(mean) >= args.min_delta)
-            spill = (rel_to_top.loc[c].values < args.spill_frac) & (mean > 0)
             frac_same_sign = (np.sign(D) == np.sign(mean)).mean(0)
+            if args.rule == "every-sample":
+                fdr = np.full(len(genes), np.nan)   # no pooled FDR under this rule
+                hit = np.vstack(sample_sig).all(0) & (frac_same_sign == 1) & (np.abs(mean) >= args.min_delta)
+            else:
+                t, pv = stats.ttest_1samp(D, 0, axis=0)
+                pv = np.where(np.isnan(pv), 1.0, pv)
+                fdr = stats.false_discovery_control(pv, method="bh")
+                hit = (fdr < 0.05) & (np.abs(mean) >= args.min_delta)
+            spill = (rel_to_top.loc[c].values < args.spill_frac) & (mean > 0)
             for g in np.where(hit)[0]:
                 rows.append(dict(cell_type=c, niche=n, gene=genes[g], delta=round(float(mean[g]), 3),
                                  fdr=float(fdr[g]), patients=len(deltas),
@@ -139,6 +173,9 @@ for c in sorted(set(ct)):
         pairs.append(row)
 
 pairs = pd.DataFrame(pairs)
+for col in ("genes_changed", "genes_changed_not_flagged", "up_not_flagged", "down_not_flagged", "top_genes_not_flagged"):
+    if col not in pairs:          # no pair had enough patients
+        pairs[col] = np.nan
 pairs = pairs[pairs.cells_in_niche_all_patients > 0]
 pairs = pairs.sort_values(["tested", "genes_changed_not_flagged"], ascending=False)
 pairs.to_csv(out / "pairs.csv", index=False)
