@@ -1,0 +1,5 @@
+cell_type,niche,cells_in_niche_all_patients,patients_tested,cells_in,cells_out,tested,genes_changed,genes_changed_not_flagged,up_not_flagged,down_not_flagged,top_genes_not_flagged
+all cell types,0-30,11843,20,11243,473387,True,83,83,33,50,"Thbs4(+0.21), Sox11(+0.15), Aqp4(-0.12), Spock2(-0.11), Dlx6os1(+0.11), C4b(+0.10), Atp1a2(-0.10), Dcx(+0.09)"
+all cell types,>100,1418278,20,809497,29436,True,61,61,34,27,"Gfap(-0.15), Sparc(-0.14), Lamp5(+0.14), Clu(-0.13), C4b(-0.12), Thbs4(-0.11), Sox9(-0.08), Slc17a7(+0.07)"
+all cell types,60-100,13366,20,12884,792418,True,53,53,26,27,"Sparc(+0.10), C4b(+0.08), Lamp5(-0.08), Thbs4(+0.08), Clu(+0.07), Sox9(+0.05), B2m(+0.05), Gfap(+0.05)"
+all cell types,30-60,9657,20,9271,612440,True,44,44,25,19,"Sparc(+0.11), Thbs4(+0.10), C4b(+0.09), Gfap(+0.08), Atp1a2(-0.06), Sox9(+0.05), Slc17a7(-0.05), Aqp4(-0.05)"

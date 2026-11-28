@@ -1,0 +1,5 @@
+cell_type,niche,cells_in_niche_all_patients,patients_tested,cells_in,cells_out,tested,genes_changed,genes_changed_not_flagged,up_not_flagged,down_not_flagged,top_genes_not_flagged
+all cell types,0-30,6436,20,5775,1041325,True,52,52,20,32,"Slc1a2(-0.15), Aldoc(-0.09), Gpm6b(-0.08), H2-K1(+0.07), Apod(+0.07), Slc17a7(-0.06), B2m(+0.06), C4b(+0.05)"
+all cell types,30-60,16097,20,15479,1257656,True,21,21,8,13,"Slc1a2(-0.09), Gfap(+0.08), C4b(+0.04), Aldoc(-0.04), Slc17a7(-0.04), B2m(+0.04), H2-K1(+0.03), Spock2(-0.03)"
+all cell types,60-100,35173,20,34665,1322100,True,21,21,8,13,"Gfap(+0.06), Slc1a2(-0.05), C4b(+0.04), Stmn2(-0.03), Aldoc(-0.03), Slc17a7(-0.03), Neat1(+0.03), Tubb3(-0.03)"
+all cell types,>100,1395438,20,1320675,57159,True,17,17,10,7,"Gfap(-0.09), C4b(-0.04), Stmn2(+0.03), Tubb3(+0.03), Slc17a7(+0.03), Apod(-0.03), Spock2(+0.02), Neat1(-0.02)"

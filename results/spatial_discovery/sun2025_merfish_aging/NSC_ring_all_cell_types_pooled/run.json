@@ -1,0 +1,46 @@
+{
+  "params": {
+    "h5ad": "datasets/processed/sun2025_merfish_aging/sun2025_aging_coronal.h5ad",
+    "cell_type": "__all__",
+    "niche": "NSC_ring",
+    "niche_csv": null,
+    "patient": "mouse_id",
+    "out": "results/spatial_discovery/sun2025_merfish_aging/NSC_ring_all_cell_types_pooled",
+    "exclude_niche": [
+      ""
+    ],
+    "min_cells": 3,
+    "min_patients": 10,
+    "min_delta": 0.01,
+    "spill_frac": 0.3,
+    "stratify": [
+      "subregion",
+      "celltype"
+    ],
+    "rule": "across-patients"
+  },
+  "n_cells_used": 1453144,
+  "n_genes": 300,
+  "pairs_with_cells": 4,
+  "pairs_tested": 4,
+  "pairs_with_a_change": 4,
+  "environment": {
+    "python": "3.11.18",
+    "anndata": "0.12.19",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1"
+  },
+  "run_history": [
+    {
+      "script": "discovery/niche_ground_truth.py",
+      "command": "python discovery/niche_ground_truth.py --h5ad datasets/processed/sun2025_merfish_aging/sun2025_aging_coronal.h5ad --cell-type __all__ --niche NSC_ring --patient mouse_id --stratify subregion celltype --exclude-niche '' --rule across-patients --min-patients 10 --min-cells 3 --min-delta 0.01 --out results/spatial_discovery/sun2025_merfish_aging/NSC_ring_all_cell_types_pooled",
+      "git_commit": "9415d87bfc69f765a8730bb5d10ebd28aae4eee3",
+      "git_dirty": false,
+      "git_dirty_files": [],
+      "script_committed": true,
+      "started_at": "2026-11-28T18:51:26-05:00",
+      "finished_at": "2026-11-28T18:51:36-05:00"
+    }
+  ]
+}
