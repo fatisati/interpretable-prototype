@@ -3,6 +3,7 @@
     "h5ad": "datasets/processed/vannan2025_xenium/vannan2025_xenium.h5ad",
     "cell_type": "final_CT",
     "niche": "path_region",
+    "niche_csv": null,
     "patient": "patient",
     "sample_col": "sample",
     "hits": "results/spatial_discovery/vannan2025_xenium/pathologist_region/genes.csv",
@@ -13,6 +14,7 @@
     "k": 10,
     "bins": 4,
     "min_bin": 5,
+    "min_cells": 20,
     "retain": 0.5
   },
   "hits": 146,
@@ -31,12 +33,14 @@
     {
       "script": "discovery/spillover_check.py",
       "command": "python discovery/spillover_check.py --h5ad datasets/processed/vannan2025_xenium/vannan2025_xenium.h5ad --cell-type final_CT --niche path_region --patient patient --sample-col sample --hits results/spatial_discovery/vannan2025_xenium/pathologist_region/genes.csv",
-      "git_commit": "70be82f43c0ca8086709402e34c829e519f26e61",
-      "git_dirty": false,
-      "git_dirty_files": [],
+      "git_commit": "34b49d1946d3bb161e4ed2dfedd5431daae1628a",
+      "git_dirty": true,
+      "git_dirty_files": [
+        "discovery/spillover_check.py"
+      ],
       "script_committed": true,
-      "started_at": "2026-11-28T16:11:50-05:00",
-      "finished_at": "2026-11-28T16:12:26-05:00"
+      "started_at": "2026-11-28T18:52:08-05:00",
+      "finished_at": "2026-11-28T18:52:19-05:00"
     }
   ]
 }

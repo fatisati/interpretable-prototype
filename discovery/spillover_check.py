@@ -104,14 +104,19 @@ NB = np.asarray((sp.diags(1.0 / deg) @ W @ X).todense())      # cells x hit gene
 Xd = np.asarray(X.todense())
 labelled = ~np.isin(ni, args.exclude_niche)
 
+# labelled cells of each (cell type, patient), found once
+cells_of = {k: np.asarray(v) for k, v in
+            pd.DataFrame({"c": ct[labelled], "p": pt[labelled], "i": np.where(labelled)[0]})
+            .groupby(["c", "p"])["i"].apply(list).items()}
+gene_pos = {g: i for i, g in enumerate(use_genes)}
 out_rows = []
 for (c, nn_), grp in hits.groupby(["cell_type", "niche"]):
-    base = (ct == c) & labelled
+    pats = [q for (cc, q), idx in cells_of.items() if cc == c and (ni[idx] == nn_).any()]
     for h in grp.itertuples():
-        j = use_genes.index(h.gene)
+        j = gene_pos[h.gene]
         adj, raw = [], []
-        for pat in np.unique(pt[base & (ni == nn_)]):
-            m = base & (pt == pat)
+        for pat in pats:
+            m = cells_of[(c, pat)]
             inn = ni[m] == nn_
             if inn.sum() < args.min_cells or (~inn).sum() < args.min_cells:
                 continue
