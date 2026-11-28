@@ -1,0 +1,49 @@
+{
+  "params": {
+    "h5ad": "datasets/processed/zeng2023_starmap_ad/zeng2023_starmap_ad.h5ad",
+    "cell_type": "top_level_cell_type",
+    "niche": "plaque_ring",
+    "sample_col": "label",
+    "sample": "13months-disease-replicate_2",
+    "out": "results/spatial_discovery/zeng2023_starmap_ad/niche_mixing_13months-disease-replicate_2",
+    "exclude_niche": [
+      ""
+    ],
+    "truth_pairs": "results/spatial_discovery/zeng2023_starmap_ad/plaque_ring_combined/pairs.csv",
+    "lambdas": [
+      0.2,
+      0.8
+    ],
+    "cells_per_group": 75,
+    "min_cells": 30,
+    "seed": 0,
+    "shuffle_null": true,
+    "extra_groups": []
+  },
+  "n_cells": 9634,
+  "target_groups": 128,
+  "environment": {
+    "python": "3.11.18",
+    "anndata": "0.12.19",
+    "scanpy": "1.11.5",
+    "pybanksy": "1.3.5",
+    "leidenalg": "0.12.0",
+    "igraph": "1.0.0",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1"
+  },
+  "run_history": [
+    {
+      "script": "discovery/niche_mixing_check.py",
+      "command": "python discovery/niche_mixing_check.py --h5ad datasets/processed/zeng2023_starmap_ad/zeng2023_starmap_ad.h5ad --cell-type top_level_cell_type --niche plaque_ring --sample-col label --sample 13months-disease-replicate_2 --exclude-niche '' --min-cells 30 --truth-pairs results/spatial_discovery/zeng2023_starmap_ad/plaque_ring_combined/pairs.csv --shuffle-null --out results/spatial_discovery/zeng2023_starmap_ad/niche_mixing_13months-disease-replicate_2",
+      "git_commit": "8d53be97d120e9463727a977debcf839af3707ee",
+      "git_dirty": false,
+      "git_dirty_files": [],
+      "script_committed": true,
+      "started_at": "2026-11-28T16:22:18-05:00",
+      "finished_at": "2026-11-28T16:22:35-05:00"
+    }
+  ]
+}

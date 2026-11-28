@@ -111,6 +111,23 @@ Reading:
   model that assigns cells from expression alone can keep part of this gain; the shuffled rows
   are the floor and the unshuffled BANKSY rows the ceiling.
 
+On the sparse Alzheimer's-model data the picture is sharper. For microglia within 10 um of a
+plaque (the paper's main disease state), in the two 13-month diseased mice:
+
+| Grouping | Lift, mouse 1 (310 cells) | Lift, mouse 2 (188 cells) | Cell-type purity |
+|---|---|---|---|
+| expression PCA | 1.46 | 1.17 | 0.87 / 0.83 |
+| BANKSY lambda 0.2 | 1.63 | 1.73 | 0.93 / 0.92 |
+| BANKSY lambda 0.8 | 1.51 | 1.61 | 0.61 / 0.61 |
+| BANKSY 0.2, coordinates shuffled | 1.40 | 1.55 | 0.95 / 0.94 |
+| BANKSY 0.8, coordinates shuffled | 0.95 | 1.03 | 0.61 / 0.60 |
+
+Expression-only groups barely separate near-plaque microglia from the rest (1.2 to 1.5), even
+though this is a published state with known marker genes. With 175 counts per cell the state is
+hard to see cell by cell. The shuffled lambda-0.2 row being as high as the unshuffled one in
+mouse 2 says these numbers are noisy at this sample size; treat differences under about 0.3 as
+nothing. Folders: `zeng2023_starmap_ad/niche_mixing_13months-disease-replicate_{1,2}/`.
+
 Limits of this check: one sample each; Leiden groups of 75 cells are a stand-in, not SEACells
 or MetaQ; few pairs per sample have at least 50 cells; the "pairs that change" come from the
 conservative screen in section 1.
