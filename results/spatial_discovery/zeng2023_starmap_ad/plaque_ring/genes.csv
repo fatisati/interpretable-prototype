@@ -1,0 +1,2 @@
+cell_type,niche,gene,delta,fdr,patients,frac_patients_same_direction,spillover_flag,top_expressing_type
+Micro,>50,Cst7,-0.334,,4,1.0,False,Micro

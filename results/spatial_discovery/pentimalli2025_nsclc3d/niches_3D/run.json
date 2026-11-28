@@ -1,0 +1,41 @@
+{
+  "params": {
+    "h5ad": "datasets/raw/pentimalli2025_nsclc3d/preprocessed_objects/preprocessed_objects/cosmx.h5ad",
+    "cell_type": "celltypes",
+    "niche": "niches_3D",
+    "patient": "section",
+    "out": "results/spatial_discovery/pentimalli2025_nsclc3d/niches_3D",
+    "exclude_niche": [
+      "Excluded"
+    ],
+    "min_cells": 20,
+    "min_patients": 4,
+    "min_delta": 0.25,
+    "spill_frac": 0.1,
+    "rule": "every-sample"
+  },
+  "n_cells_used": 218378,
+  "n_genes": 960,
+  "pairs_with_cells": 179,
+  "pairs_tested": 119,
+  "pairs_with_a_change": 49,
+  "environment": {
+    "python": "3.11.18",
+    "anndata": "0.12.19",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1"
+  },
+  "run_history": [
+    {
+      "script": "discovery/niche_ground_truth.py",
+      "command": "python discovery/niche_ground_truth.py --h5ad datasets/raw/pentimalli2025_nsclc3d/preprocessed_objects/preprocessed_objects/cosmx.h5ad --cell-type celltypes --niche niches_3D --patient section --exclude-niche Excluded --rule every-sample --min-patients 4 --out results/spatial_discovery/pentimalli2025_nsclc3d/niches_3D",
+      "git_commit": "75d23974a87ecc44c538fcc929fff2d003358556",
+      "git_dirty": false,
+      "git_dirty_files": [],
+      "script_committed": true,
+      "started_at": "2026-11-28T15:46:06-05:00",
+      "finished_at": "2026-11-28T15:46:10-05:00"
+    }
+  ]
+}
