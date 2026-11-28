@@ -13,8 +13,8 @@ Run from the repo root:
     python discovery/make_groups.py --h5ad <file> --sample-col <col> --method pca --out <folder>
 
 Preprocessing: normalize each cell to 100 counts, log1p, all genes; PCA 30 components on the
-pooled cells (no batch correction: say so when reading results across samples); exact kNN 15,
-unweighted and symmetrized; Leiden (igraph flavour), resolution searched to within 5% of the
+pooled cells (no batch correction: say so when reading results across samples); kNN 15 (exact up to
+--exact-knn-max cells, pynndescent above), unweighted and symmetrized; Leiden (igraph flavour), resolution searched to within 5% of the
 target number of groups (cells // --cells-per-group).
 Output: <folder>/assignments.csv (cell_id, group) and run.json.
 """
@@ -44,6 +44,8 @@ p.add_argument("--samples", nargs="*", default=None, help="restrict to these sam
 p.add_argument("--cells-per-group", type=int, default=75)
 p.add_argument("--n-pcs", type=int, default=30)
 p.add_argument("--seed", type=int, default=0)
+p.add_argument("--exact-knn-max", type=int, default=300000,
+               help="above this many cells use approximate neighbours (pynndescent)")
 args = p.parse_args()
 out = Path(args.out)
 out.mkdir(parents=True, exist_ok=True)
@@ -84,8 +86,12 @@ else:
 
 b = ad.AnnData(X=M if sp.issparse(M) else np.asarray(M, dtype=np.float32))
 sc.pp.pca(b, n_comps=args.n_pcs, random_state=args.seed)
-nn = NearestNeighbors(n_neighbors=16).fit(b.obsm["X_pca"])
-idx = nn.kneighbors(b.obsm["X_pca"], return_distance=False)[:, 1:]
+if b.n_obs <= args.exact_knn_max:
+    nn = NearestNeighbors(n_neighbors=16).fit(b.obsm["X_pca"])
+    idx = nn.kneighbors(b.obsm["X_pca"], return_distance=False)[:, 1:]
+else:                                   # approximate neighbours for large data
+    from pynndescent import NNDescent
+    idx = NNDescent(b.obsm["X_pca"], n_neighbors=16, random_state=args.seed, n_jobs=-1).neighbor_graph[0][:, 1:]
 n = b.n_obs
 A = sp.csr_matrix((np.ones(idx.size, np.float32), (np.repeat(np.arange(n), idx.shape[1]), idx.ravel())), shape=(n, n))
 A = sp.csr_matrix(A.maximum(A.T))
@@ -106,7 +112,7 @@ sizes = pd.Series(groups).value_counts()
 side = dict(params=vars(args), n_cells=int(n), target_groups=int(K), groups=int(k), leiden_resolution=r,
             median_group_size=float(sizes.median()), largest_group_share=float(sizes.max() / n),
             environment={"python": sys.version.split()[0],
-                         **{m: version(m) for m in ("anndata", "scanpy", "pybanksy", "leidenalg", "igraph",
+                         **{m: version(m) for m in ("anndata", "scanpy", "pybanksy", "pynndescent", "leidenalg", "igraph",
                                                     "numpy", "pandas", "scipy", "scikit-learn")}})
 (out / "run.json").write_text(json.dumps(side, indent=2))
 record_run(out / "run.json")
