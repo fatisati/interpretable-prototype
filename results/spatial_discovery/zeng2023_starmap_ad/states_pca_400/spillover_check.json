@@ -1,0 +1,43 @@
+{
+  "params": {
+    "h5ad": "datasets/processed/zeng2023_starmap_ad/zeng2023_starmap_ad.h5ad",
+    "cell_type": "top_level_cell_type",
+    "niche": "group",
+    "niche_csv": "runs/spatial_discovery/zeng2023_starmap_ad/groups_pca_400/assignments.csv",
+    "patient": "label",
+    "sample_col": "label",
+    "hits": "results/spatial_discovery/zeng2023_starmap_ad/states_pca_400/genes.csv",
+    "exclude_niche": [
+      "__none__"
+    ],
+    "k": 10,
+    "bins": 4,
+    "min_bin": 3,
+    "min_cells": 10,
+    "retain": 0.5
+  },
+  "hits": 1395,
+  "checked": 1395,
+  "survive": 1389,
+  "do_not_survive": 6,
+  "environment": {
+    "python": "3.11.18",
+    "anndata": "0.12.19",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1"
+  },
+  "run_history": [
+    {
+      "script": "discovery/spillover_check.py",
+      "command": "python discovery/spillover_check.py --h5ad datasets/processed/zeng2023_starmap_ad/zeng2023_starmap_ad.h5ad --cell-type top_level_cell_type --niche group --niche-csv runs/spatial_discovery/zeng2023_starmap_ad/groups_pca_400/assignments.csv --patient label --sample-col label --exclude-niche __none__ --min-cells 10 --min-bin 3 --hits results/spatial_discovery/zeng2023_starmap_ad/states_pca_400/genes.csv",
+      "git_commit": "9f1e059cd6cb283c55a8baa854969eec38c8913a",
+      "git_dirty": false,
+      "git_dirty_files": [],
+      "script_committed": true,
+      "started_at": "2026-11-28T18:22:16-05:00",
+      "finished_at": "2026-11-28T18:22:26-05:00"
+    }
+  ]
+}
