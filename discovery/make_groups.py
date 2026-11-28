@@ -12,7 +12,8 @@ Methods (--method):
 Run from the repo root:
     python discovery/make_groups.py --h5ad <file> --sample-col <col> --method pca --out <folder>
 
-Preprocessing: normalize each cell to 100 counts, log1p, all genes; PCA 30 components on the
+Preprocessing: normalize each cell to 100 counts, log1p, all genes (or --n-hvg highly variable
+genes for whole-transcriptome data); PCA 30 components on the
 pooled cells (no batch correction: say so when reading results across samples); kNN 15 (exact up to
 --exact-knn-max cells, pynndescent above), unweighted and symmetrized; Leiden (igraph flavour), resolution searched to within 5% of the
 target number of groups (cells // --cells-per-group).
@@ -44,6 +45,9 @@ p.add_argument("--samples", nargs="*", default=None, help="restrict to these sam
 p.add_argument("--cells-per-group", type=int, default=75)
 p.add_argument("--n-pcs", type=int, default=30)
 p.add_argument("--seed", type=int, default=0)
+p.add_argument("--n-hvg", type=int, default=None,
+               help="whole-transcriptome data: keep this many highly variable genes (scanpy, seurat flavour, "
+                    "on the log-normalized data) before PCA or BANKSY. Default: all genes (panel data).")
 p.add_argument("--exact-knn-max", type=int, default=300000,
                help="above this many cells use approximate neighbours (pynndescent)")
 args = p.parse_args()
@@ -55,6 +59,9 @@ if args.samples:
     a = a[a.obs[args.sample_col].astype(str).isin(args.samples).values].copy()
 sc.pp.normalize_total(a, target_sum=100)
 sc.pp.log1p(a)
+if args.n_hvg:
+    sc.pp.highly_variable_genes(a, n_top_genes=args.n_hvg, flavor="seurat")
+    a = a[:, a.var["highly_variable"].values].copy()
 sm = a.obs[args.sample_col].astype(str).values
 K = a.n_obs // args.cells_per_group
 
