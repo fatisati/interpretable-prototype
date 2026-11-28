@@ -83,6 +83,9 @@ p.add_argument("--min-cells", type=int, default=20)
 p.add_argument("--min-patients", type=int, default=5)
 p.add_argument("--min-delta", type=float, default=0.25)
 p.add_argument("--spill-frac", type=float, default=0.30)
+p.add_argument("--stratify", nargs="*", default=None,
+               help="obs column(s) (e.g. brain subregion): compare inside vs outside only within the same "
+                    "patient AND the same value of this column, then pool the strata per patient")
 p.add_argument("--rule", choices=["across-patients", "every-sample", "combined-samples"], default="across-patients")
 args = p.parse_args()
 out = Path(args.out)
@@ -104,9 +107,15 @@ X = sp.diags(100.0 / tot) @ X
 X.data = np.log1p(X.data)
 X = sp.csr_matrix(X)
 
-ct = a.obs[args.cell_type].astype(str).values
+# --cell-type __all__ pools every cell into one "cell type" (combine with --stratify <cell type column>
+# so that cells are still only compared with cells of their own type)
+ct = (np.full(a.n_obs, "all cell types") if args.cell_type == "__all__"
+      else a.obs[args.cell_type].astype(str).values)
 ni = a.obs[args.niche].astype(str).values
 pt = a.obs[args.patient].astype(str).values
+if args.stratify:          # the comparison unit becomes patient x stratum; pooled back per patient below
+    for col in args.stratify:
+        pt = np.char.add(np.char.add(pt.astype(str), "||"), a.obs[col].astype(str).values.astype(str))
 
 
 def group_sums(labels):
@@ -154,7 +163,7 @@ for (c_, p_, n_) in n_in.index:
     pats_cn.setdefault((c_, n_), []).append(p_)
 for c in sorted(set(ct)):
     for n in sorted(x[1] for x in tot_cn.index if x[0] == c):
-        deltas, sample_sig, sample_z, sample_w, n_cells_in, n_cells_out = [], [], [], [], 0, 0
+        deltas, units, unit_k, sample_sig, sample_z, sample_w, n_cells_in, n_cells_out = [], [], [], [], [], [], 0, 0
         for pat in sorted(pats_cn[(c, n)]):
             k_in = n_in[(c, pat, n)]
             k_out = n_all[(c, pat)] - k_in
@@ -163,6 +172,8 @@ for c in sorted(set(ct)):
             m_in = s_in.loc[(c, pat, n)] / k_in
             m_out = (s_all.loc[(c, pat)] - s_in.loc[(c, pat, n)]) / k_out
             deltas.append((m_in - m_out).values)
+            units.append(pat.split("||")[0])
+            unit_k.append(float(k_in))
             if args.rule != "across-patients":
                 v_in = (q_in.loc[(c, pat, n)] / k_in - m_in ** 2).clip(lower=0) * k_in / (k_in - 1)
                 v_out = ((q_all.loc[(c, pat)] - q_in.loc[(c, pat, n)]) / k_out - m_out ** 2).clip(lower=0) \
@@ -179,6 +190,12 @@ for c in sorted(set(ct)):
             n_cells_in += int(k_in)
             n_cells_out += int(k_out)
         total_in = int(tot_cn[(c, n)])
+        # pool comparison units (patient x stratum) back to one difference per patient
+        pat_names = sorted(set(units))
+        if deltas:
+            U, W = np.vstack(deltas), np.array(unit_k)
+            deltas = [np.average(U[[i for i, u in enumerate(units) if u == q]], axis=0,
+                                 weights=W[[i for i, u in enumerate(units) if u == q]]) for q in pat_names]
         row = dict(cell_type=c, niche=n, cells_in_niche_all_patients=total_in,
                    patients_tested=len(deltas), cells_in=n_cells_in, cells_out=n_cells_out,
                    tested=len(deltas) >= args.min_patients)
