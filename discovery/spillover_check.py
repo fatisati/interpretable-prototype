@@ -59,6 +59,8 @@ p.add_argument("--retain", type=float, default=0.5)
 args = p.parse_args()
 
 hits = pd.read_csv(args.hits)
+hits["niche"] = hits["niche"].astype(str)
+hits["cell_type"] = hits["cell_type"].astype(str)
 a = ad.read_h5ad(args.h5ad)
 if args.niche_csv:      # e.g. groups from a metacell method: test each group against the rest of its cell type
     _g = pd.read_csv(args.niche_csv, index_col="cell_id")["group"].astype(str)

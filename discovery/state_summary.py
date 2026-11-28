@@ -17,6 +17,11 @@ genes alone prove nothing. This script adds evidence that does not come from the
   enrichment            for each --enrich column (e.g. a niche label, disease vs control): the
                         value most over-represented in the state relative to the rest of its
                         cell type, the ratio, and in how many patients the ratio exceeds 1.
+  condition             for a --condition column that is constant within a patient (e.g. disease
+                        vs control): per patient, the state's share of its cell type; then the
+                        mean share per condition, the ratio between the two most different
+                        conditions, and a Mann-Whitney p-value over patients (with 4 against 4
+                        patients the smallest possible p is 0.029).
   share_of_group        the state's cells as a share of its whole group (low = the group is
                         mostly another cell type; the "state" may be mislabelled cells).
 
@@ -36,6 +41,7 @@ from pathlib import Path
 import anndata as ad
 import numpy as np
 import pandas as pd
+from scipy.stats import mannwhitneyu
 from sklearn.neighbors import NearestNeighbors
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -49,6 +55,7 @@ p.add_argument("--sample-col", required=True)
 p.add_argument("--patient", required=True)
 p.add_argument("--out", required=True)
 p.add_argument("--enrich", nargs="*", default=[])
+p.add_argument("--condition", default=None, help="obs column constant within a patient")
 p.add_argument("--enrich-ignore", nargs="*", default=["", "multiple", "nan"])
 p.add_argument("--pairs", default=None)
 p.add_argument("--spill", default=None)
@@ -84,6 +91,9 @@ for (s, c), idx in obs.groupby(["s", "c"], observed=True).indices.items():
 obs["same"], obs["base"] = same, base
 
 group_size = obs.groupby("g").size()
+if args.condition:
+    pat_cond = obs.groupby("p", observed=True)[args.condition].agg(lambda s: s.astype(str).iloc[0])
+    type_per_pat = obs.groupby(["c", "p"], observed=True).size()
 rows = []
 type_tot = {c: d for c, d in obs.groupby("c", observed=True)}
 for (c, grp), d in obs.groupby(["c", "g"], observed=True):
@@ -97,6 +107,21 @@ for (c, grp), d in obs.groupby(["c", "g"], observed=True):
                spatial_lift=round(float(d.loc[ok, "same"].mean() / max(d.loc[ok, "base"].mean(), 1e-9)), 2)
                if ok.any() else np.nan)
     rest = type_tot[c]
+    if args.condition:
+        tp = type_per_pat[c]
+        tp = tp[tp >= 20]                                   # patients with enough cells of this type
+        share = (per_pat.reindex(tp.index).fillna(0) / tp)
+        by = share.groupby(pat_cond.reindex(tp.index).values)
+        means = by.mean().sort_values()
+        if len(means) >= 2:
+            lo_c, hi_c = means.index[0], means.index[-1]
+            x, y = share[pat_cond.reindex(tp.index).values == hi_c], share[pat_cond.reindex(tp.index).values == lo_c]
+            row.update(condition_high=hi_c, condition_low=lo_c,
+                       share_high=round(float(means.iloc[-1]), 4), share_low=round(float(means.iloc[0]), 4),
+                       condition_ratio=round(float(means.iloc[-1] / max(means.iloc[0], 1e-6)), 2),
+                       condition_p=round(float(mannwhitneyu(x, y, alternative="two-sided").pvalue), 4)
+                       if len(x) >= 2 and len(y) >= 2 else np.nan,
+                       condition_patients=f"{len(x)} vs {len(y)}")
     for col in args.enrich:
         v_all = rest[col].astype(str)
         v_in = d[col].astype(str)
