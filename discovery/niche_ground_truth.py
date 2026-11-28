@@ -32,10 +32,13 @@ Method, per pair:
      sample and |mean delta| >= --min-delta. This is a replication rule, not a population
      test: it says the difference is repeatable across the samples at hand. If the samples
      are sections of one tumor or one animal, it says nothing about other individuals.
-  5. Spillover flag: imaging data can assign a neighbour's transcripts to a cell. A gene
-     is flagged if this cell type expresses it at under --spill-frac of the level of the
-     cell type that expresses it most (so the gene is another type's marker), and it goes
-     UP in the niche. Flagged genes are kept but should not be read as a state change.
+  5. Spillover flag: imaging data can assign a neighbour's transcripts to a cell. A gene is
+     flagged when both hold: (a) it is mainly another cell type's gene (this cell type
+     expresses it at under --spill-frac of the level of the type that expresses it most),
+     and (b) the change follows that other type's abundance (the gene goes up where that
+     type is enriched in the niche, or down where it is depleted). Flagged genes are kept
+     in genes.csv but should not be read as a state change. The flag is conservative on
+     purpose: a real induced gene that is also a neighbour's marker gets flagged too.
 """
 import argparse
 import json
@@ -63,7 +66,7 @@ p.add_argument("--exclude-niche", nargs="*", default=["", "multiple"],
 p.add_argument("--min-cells", type=int, default=20)
 p.add_argument("--min-patients", type=int, default=5)
 p.add_argument("--min-delta", type=float, default=0.25)
-p.add_argument("--spill-frac", type=float, default=0.10)
+p.add_argument("--spill-frac", type=float, default=0.30)
 p.add_argument("--rule", choices=["across-patients", "every-sample"], default="across-patients")
 args = p.parse_args()
 out = Path(args.out)
@@ -113,6 +116,9 @@ mean_ct = s_ct.div(n_ct, axis=0)
 mean_ct.index = [i[0] for i in mean_ct.index]
 top_type = mean_ct.idxmax(0)
 rel_to_top = mean_ct / mean_ct.max(0).replace(0, np.nan)
+# Is each cell type enriched (+1) or depleted (-1) in each niche, relative to all labelled cells?
+comp = pd.crosstab(ni, ct)
+enrich_sign = np.sign(comp.div(comp.sum(1), axis=0) / (comp.sum(0) / comp.values.sum()) - 1)
 
 pairs, rows = [], []
 for c in sorted(set(ct)):
@@ -157,7 +163,8 @@ for c in sorted(set(ct)):
                 pv = np.where(np.isnan(pv), 1.0, pv)
                 fdr = stats.false_discovery_control(pv, method="bh")
                 hit = (fdr < 0.05) & (np.abs(mean) >= args.min_delta)
-            spill = (rel_to_top.loc[c].values < args.spill_frac) & (mean > 0)
+            top_sign = enrich_sign.loc[n].reindex(top_type.values).values   # per gene
+            spill = (rel_to_top.loc[c].values < args.spill_frac) & (np.sign(mean) == top_sign)
             for g in np.where(hit)[0]:
                 rows.append(dict(cell_type=c, niche=n, gene=genes[g], delta=round(float(mean[g]), 3),
                                  fdr=float(fdr[g]), patients=len(deltas),
