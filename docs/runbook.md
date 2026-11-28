@@ -331,6 +331,30 @@ python discovery/niche_mixing_check.py --h5ad datasets/processed/vannan2025_xeni
 
 - **Writes:** `summary.csv` (one row per method), `per_pair.csv`, `run.json`.
 
+SEACells on the same sample (expression only), scored with the same measure:
+
+```
+python discovery/seacells_one_sample.py --h5ad datasets/raw/pentimalli2025_nsclc3d/preprocessed_objects/preprocessed_objects/cosmx.h5ad \
+  --sample-col section --sample section_28 --out runs/spatial_discovery/pentimalli2025_nsclc3d/seacells_section_28
+# then add to the niche_mixing_check.py command above:
+#   --extra-groups "SEACells (expression PCA)=runs/spatial_discovery/pentimalli2025_nsclc3d/seacells_section_28/assignments.csv"
+```
+
+## 8. Spatial discovery: per-cell spillover check on the gene hits (~1-3 min per dataset)
+
+Re-tests every hit in a `genes.csv` from section 6 with cells matched on the gene's level in
+neighbouring cells of other types. Details: docstring of `discovery/spillover_check.py`.
+
+```
+python discovery/spillover_check.py --h5ad datasets/processed/vannan2025_xenium/vannan2025_xenium.h5ad \
+  --cell-type final_CT --niche path_region --patient patient --sample-col sample \
+  --hits results/spatial_discovery/vannan2025_xenium/pathologist_region/genes.csv
+# other datasets: same flags as their section-6 command, plus
+#   NSCLC   --sample-col section     Zeng   --sample-col label     colitis   --sample-col Slice_ID
+```
+
+- **Writes:** `genes_spillover_checked.csv` and `spillover_check.json` next to the hits file.
+
 ## Published-findings control lists
 
 `discovery/controls/<dataset>.csv` and `.md`: what each paper reported about niche-dependent

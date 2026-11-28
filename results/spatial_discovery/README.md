@@ -115,10 +115,57 @@ Limits of this check: one sample each; Leiden groups of 75 cells are a stand-in,
 or MetaQ; few pairs per sample have at least 50 cells; the "pairs that change" come from the
 conservative screen in section 1.
 
-## 4. What is not done
+## 4. Per-cell spillover check
+
+Script: `discovery/spillover_check.py`. Each gene hit is re-tested comparing in-niche and
+out-of-niche cells that have the same level of that gene in their neighbouring cells of other
+types. A hit survives if it keeps its sign and at least half its size. Output:
+`genes_spillover_checked.csv` next to each `genes.csv`.
+
+| Dataset, niche label | Hits checked | Survive | Do not survive |
+|---|---|---|---|
+| Vannan, pathologist regions | 146 | 128 | 18 |
+| NSCLC, 3D niches | 129 | 114 | 15 |
+| NSCLC, EMT niche | 36 | 36 | 0 |
+| Zeng, plaque rings (combined rule) | 51 | 49 | 2 |
+| Colitis, fine cell types | 215 | 190 | 25 |
+
+It behaves as it should on known cases: Gfap "up" in endothelial cells 10-20 um from plaques
+does not survive (the Zeng paper calls Gfap in non-astrocytes spillover), while the microglia
+genes near plaques keep 95-100% of their size. On Vannan it separates the parts of a candidate:
+
+- CD8 T cells in small airways: ITGAE up, GZMK and KLRG1 down keep 95-100% (a real state);
+  the epithelial genes that rise with them (WFDC2, SCGB1A1) keep 14-52%.
+- NK/NKT in mixed inflammation: the cytotoxic genes going down keep about 100%; IL7R and
+  HLA-DRA going up do not survive.
+- CD4 T cells in mixed inflammation: CXCL13 keeps 17%. Not a candidate.
+- Venous endothelium: POSTN and ACKR1 in fibrosis, COL15A1 and PLVAP in small airways keep 88-99%.
+- Fibroblasts in fibroblastic foci: CTHRC1 keeps 70-89%; POSTN and the collagens about half.
+
+Per ranked Vannan candidate: `vannan2025_xenium/candidates_spillover_checked.csv`.
+Limit: a hit that does not survive may still be real, since a cell can respond to the very
+neighbours it borrows transcripts from. And surviving does not rule out the label-granularity
+explanation (a different mix of subtypes under one label).
+
+## 5. What is not done
 
 - No scProto run, no SEACells, no scVIVA: those belong to the baseline pipeline.
 - No per-cell spillover test; no second-cohort replication of any candidate.
 - Supplementary tables and figures of the four papers were not read, so the control lists are
   lower bounds.
 - Colitis: 50 of the 990 features may be blank controls (not checked); day 35 not merged.
+
+## Environment
+
+Conda env `scproto-spatial` on the Mac Studio (Apple M3 Ultra, macOS), Python 3.11.18. Full list:
+`pip_freeze_scproto-spatial.txt` in this folder. Main packages: scanpy 1.11.5, anndata 0.12.19,
+squidpy 1.8.2, pybanksy 1.3.5, SEACells 0.3.3, scvi-tools 1.4.2, torch 2.15.0, leidenalg 0.12.0,
+igraph 1.0.0, numpy 2.4.6, pandas 2.3.3, scipy 1.17.1, scikit-learn 1.9.1.
+
+Two pins that matter: `pynndescent==0.5.13` and `umap-learn==0.5.7`. With pynndescent 0.7.0,
+scanpy 1.11.5's neighbour search fails on more than 8,192 cells
+(`'csr_array' object has no attribute 'getnnz'`), which also breaks SEACells. scanpy 1.12,
+which fixes it, needs Python 3.12. `ipywidgets` is needed by SEACells' progress bar.
+The pins were made at 16:15 on 2026-11-28; runs before that used pynndescent 0.7.0 and did not
+call scanpy's neighbour search.
+
