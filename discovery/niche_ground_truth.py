@@ -86,6 +86,8 @@ p.add_argument("--spill-frac", type=float, default=0.30)
 p.add_argument("--stratify", nargs="*", default=None,
                help="obs column(s) (e.g. brain subregion): compare inside vs outside only within the same "
                     "patient AND the same value of this column, then pool the strata per patient")
+p.add_argument("--min-gene-frac", type=float, default=0.0,
+               help="whole-transcriptome data: test only genes detected in at least this fraction of cells")
 p.add_argument("--rule", choices=["across-patients", "every-sample", "combined-samples"], default="across-patients")
 args = p.parse_args()
 out = Path(args.out)
@@ -106,6 +108,10 @@ tot[tot == 0] = 1
 X = sp.diags(100.0 / tot) @ X
 X.data = np.log1p(X.data)
 X = sp.csr_matrix(X)
+if args.min_gene_frac > 0:        # after normalization, so library size still uses every gene
+    keep_g = np.asarray((X > 0).mean(0)).ravel() >= args.min_gene_frac
+    X = sp.csr_matrix(X[:, keep_g])
+    genes = genes[keep_g]
 
 # --cell-type __all__ pools every cell into one "cell type" (combine with --stratify <cell type column>
 # so that cells are still only compared with cells of their own type)
