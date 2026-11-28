@@ -44,6 +44,9 @@ p = argparse.ArgumentParser()
 p.add_argument("--h5ad", required=True)
 p.add_argument("--cell-type", required=True)
 p.add_argument("--niche", required=True)
+p.add_argument("--niche-csv", default=None,
+               help="take the niche label from this csv (columns cell_id, group) instead of an obs column; "
+                    "--niche is then only a name. Cells missing from the csv are dropped.")
 p.add_argument("--patient", required=True)
 p.add_argument("--sample-col", required=True, help="one tissue section; neighbours are searched inside it")
 p.add_argument("--hits", required=True)
@@ -56,6 +59,11 @@ args = p.parse_args()
 
 hits = pd.read_csv(args.hits)
 a = ad.read_h5ad(args.h5ad)
+if args.niche_csv:      # e.g. groups from a metacell method: test each group against the rest of its cell type
+    _g = pd.read_csv(args.niche_csv, index_col="cell_id")["group"].astype(str)
+    _g.index = _g.index.astype(str)
+    a = a[a.obs_names.isin(_g.index)].copy()
+    a.obs[args.niche] = _g.reindex(a.obs_names).values
 genes = list(a.var_names)
 use_genes = sorted(set(hits["gene"]))
 gi = [genes.index(g) for g in use_genes]

@@ -5,7 +5,12 @@ cells of the same type in every OTHER niche, within each patient, then test the
 per-patient differences across patients. The patient is the unit of replication, not
 the cell (1.6M cells would make every gene "significant").
 
-No metacell method is involved. This table is (a) the ground truth that metacell
+With --niche-csv the "niche" is instead a group from any grouping or metacell method
+(assignments.csv): each group is then tested against the rest of its cell type. Note that
+groups made from expression differ in expression by construction, so the gene count alone is
+not evidence there; see discovery/state_summary.py for the independent checks.
+
+No metacell method is involved otherwise. This table is (a) the ground truth that metacell
 methods are later scored against, and (b) a first ranked list of niche-dependent
 states, to be compared with what the paper reported.
 
@@ -67,6 +72,9 @@ p = argparse.ArgumentParser()
 p.add_argument("--h5ad", required=True)
 p.add_argument("--cell-type", required=True)
 p.add_argument("--niche", required=True)
+p.add_argument("--niche-csv", default=None,
+               help="take the niche label from this csv (columns cell_id, group) instead of an obs column; "
+                    "--niche is then only a name. Cells missing from the csv are dropped.")
 p.add_argument("--patient", required=True)
 p.add_argument("--out", required=True)
 p.add_argument("--exclude-niche", nargs="*", default=["", "multiple"],
@@ -81,6 +89,11 @@ out = Path(args.out)
 out.mkdir(parents=True, exist_ok=True)
 
 a = ad.read_h5ad(args.h5ad)
+if args.niche_csv:      # e.g. groups from a metacell method: test each group against the rest of its cell type
+    _g = pd.read_csv(args.niche_csv, index_col="cell_id")["group"].astype(str)
+    _g.index = _g.index.astype(str)
+    a = a[a.obs_names.isin(_g.index)].copy()
+    a.obs[args.niche] = _g.reindex(a.obs_names).values
 keep = ~a.obs[args.niche].astype(str).isin(args.exclude_niche)
 a = a[keep.values].copy()
 genes = np.array(a.var_names)
@@ -135,12 +148,14 @@ def ambient_shift(c, n):
     return (w_n - w_all).values @ mean_ct.loc[others].values
 
 pairs, rows = [], []
+tot_cn = n_in.groupby(level=[0, 2]).sum()          # cells per (cell type, niche), all patients
+pats_cn = {}
+for (c_, p_, n_) in n_in.index:
+    pats_cn.setdefault((c_, n_), []).append(p_)
 for c in sorted(set(ct)):
-    for n in sorted(set(ni)):
+    for n in sorted(x[1] for x in tot_cn.index if x[0] == c):
         deltas, sample_sig, sample_z, sample_w, n_cells_in, n_cells_out = [], [], [], [], 0, 0
-        for pat in sorted(set(pt)):
-            if (c, pat, n) not in n_in.index:
-                continue
+        for pat in sorted(pats_cn[(c, n)]):
             k_in = n_in[(c, pat, n)]
             k_out = n_all[(c, pat)] - k_in
             if k_in < args.min_cells or k_out < args.min_cells:
@@ -163,7 +178,7 @@ for c in sorted(set(ct)):
                 sample_w.append(np.sqrt(k_in))
             n_cells_in += int(k_in)
             n_cells_out += int(k_out)
-        total_in = int(n_in[[i for i in n_in.index if i[0] == c and i[2] == n]].sum())
+        total_in = int(tot_cn[(c, n)])
         row = dict(cell_type=c, niche=n, cells_in_niche_all_patients=total_in,
                    patients_tested=len(deltas), cells_in=n_cells_in, cells_out=n_cells_out,
                    tested=len(deltas) >= args.min_patients)
