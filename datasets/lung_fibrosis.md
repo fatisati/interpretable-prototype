@@ -12,7 +12,7 @@ has no basaloid labels of its own; they must be transferred from the other two.
   114,396 cells, 30 lungs.
 - Vannan et al. 2025, *Nature Genetics*, GEO GSE250346. Xenium, 343 genes, ~1.6M cells, 35 lungs.
 
-Status: **downloaded only** (2026-11-28). No prepare script yet.
+Status: Adams and Habermann **downloaded only** (2026-11-28), no prepare script yet. Vannan **converted to `.h5ad`** on the Mac Studio (2026-11-28), see "Vannan: convert to .h5ad" below.
 
 ## Get it
 
@@ -92,3 +92,34 @@ If yours differ, you do not have the same bytes: download again.
 | `vannan2025_xenium/GSE250346_HE_annotations.tar.gz` | 28,290,702 | `902bf4ce42a336b054d0616847c8155c7708bcfb6d9df30f339d6e7d45abe87b` |
 
 Check: `cd datasets/raw && sha256sum adams2020_ipf/* habermann2020_ipf/* vannan2025_xenium/*`
+
+## Vannan: convert to .h5ad
+
+Commands: `docs/runbook.md`, section 1. Output:
+`datasets/processed/vannan2025_xenium/vannan2025_xenium.h5ad` (474 MB) and its `.json` sidecar.
+No normalization or gene filtering; `X` is the raw nucleus-only counts.
+
+What is in the file (counted by us, 2026-11-28):
+- 1,630,319 cells x 343 genes, 35 patients, 45 samples (10 control samples, 225,137 cells).
+- `final_CT`: 47 cell types. `final_lineage`: 4. The paper's niches are in the object:
+  `CNiche` (C1-C12, from cell-type composition) and `TNiche` (T1-T12, from transcripts).
+- `path_region`: pathologist H&E region, 25 types, for 770,092 cells (47%). 5,967 cells lie in
+  more than one region type and are marked `multiple`. Largest: Fibrosis 197k, Minimally
+  Remodeled Alveoli 128k, Normal Alveoli 83k. Fibroblastic Focus has 2,102 cells.
+- `obsm['spatial']` (per-sample coordinates), `obsm['niche_composition']` (the object's
+  47-column `niche` assay), the authors' PCA and UMAP.
+
+Two things that will bite if you redo this by hand:
+- The RNA counts are stored **dense** in the Seurat object; convert to sparse before writing.
+- The pathologist table (`cells_partitioned_by_annotation.csv`) uses the **old sample names**
+  (e.g. `VUILD106`, `TILD028MF`), the object uses the corrected ones (`VUILD106MA`, `TILD028LA`).
+  Joining on `full_cell_id` matches only the 10 control samples (108,404 cells). Joining on
+  cell barcode + centroid matches every row, one old name to one new name, with identical
+  `final_CT` and `CNiche` on both sides. Step 2 does this.
+
+### Environment (conversion, Mac Studio, 2026-11-28)
+
+R 4.5.3, SeuratObject 5.4.0, Matrix 1.7.6 (the object was built with Seurat 3.1.5.9900).
+Python 3.11.18, anndata 0.12.19, pandas 2.3.3, numpy 2.4.6, scipy 1.17.1
+(conda env `scproto-spatial`; also holds scanpy 1.11.5, squidpy 1.8.2, pybanksy 1.3.5,
+SEACells 0.3.3, scvi-tools 1.4.2, torch 2.15.0).

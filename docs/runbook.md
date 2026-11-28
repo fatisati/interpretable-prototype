@@ -103,6 +103,22 @@ curl -L -o datasets/raw/haber2017_intestine/GSE92332_SalmHelm_UMIcounts.txt.gz \
 Lung fibrosis trio (Adams 2020 + Habermann 2020 + Vannan 2025, GEO, ~4.3 GB, downloaded
 2026-11-28): download commands are in [`datasets/lung_fibrosis.md`](../datasets/lung_fibrosis.md).
 
+Spatial tier-1 datasets for the discovery track (Vannan 2025 Xenium, Zeng 2023 STARmap PLUS,
+Pentimalli 2025 CosMx NSCLC 3D, Cadinu 2024 MERFISH colitis; about 27 GB, see
+[`roadmap.md`](roadmap.md) for why these four):
+
+```
+bash datasets/scripts/download_spatial_tier1.sh     # resumes broken downloads; writes datasets/raw/spatial_tier1.sha256
+```
+
+Vannan Seurat object -> `.h5ad` (R step needs only `SeuratObject`; details and environment in
+[`datasets/lung_fibrosis.md`](../datasets/lung_fibrosis.md)):
+
+```
+Rscript datasets/scripts/convert_vannan_step1.R     # ~1 min, writes datasets/processed/vannan2025_xenium/from_rds/
+python datasets/scripts/convert_vannan_step2.py     # ~1 min, writes vannan2025_xenium.h5ad + .json
+```
+
 Moffitt 2018 MERFISH hypothalamus (Dryad doi:10.5061/dryad.8t8s248, 1.03 GB): the download is
 **manual**, because Dryad blocks scripted downloads (it returns 401 or 403). Open
 https://datadryad.org/dataset/doi:10.5061/dryad.8t8s248 in a browser, download
@@ -243,3 +259,21 @@ python evaluation/build_results.py --task rare_cell_preservation --metrics-subdi
   was made from uncommitted code or has no run record. It lists each one; commit, re-run those
   stages, build again. `--allow-dirty` builds anyway, for throwaway checks only.
 - **Sanity test** (synthetic data, no real runs needed): `python tests/check_build_results.py`
+
+## 6. Spatial discovery: niche ground truth per dataset (~1 min)
+
+Which cell types change expression by niche, tested across patients, with no metacell method
+involved. Method and flags: the docstring of `discovery/niche_ground_truth.py`. Plan:
+[`roadmap.md`](roadmap.md).
+
+```
+H=datasets/processed/vannan2025_xenium/vannan2025_xenium.h5ad
+R=results/spatial_discovery/vannan2025_xenium
+# niche = pathologist H&E regions (independent of expression; the label to trust)
+python discovery/niche_ground_truth.py --h5ad $H --cell-type final_CT --niche path_region --patient patient --out $R/pathologist_region
+# niche = the paper's transcript-based niches (for comparison; shows neighbour-transcript spillover)
+python discovery/niche_ground_truth.py --h5ad $H --cell-type final_CT --niche TNiche --patient patient --out $R/TNiche
+```
+
+- **Writes:** `pairs.csv` (one row per cell type x niche), `genes.csv`, `run.json`.
+- **Re-run when:** the `.h5ad` or the script changes.

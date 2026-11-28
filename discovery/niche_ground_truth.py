@@ -1,0 +1,155 @@
+"""Single-cell ground truth: which cell types change expression by niche?
+
+For every (cell type, niche) pair, compare cells of that type INSIDE the niche with
+cells of the same type in every OTHER niche, within each patient, then test the
+per-patient differences across patients. The patient is the unit of replication, not
+the cell (1.6M cells would make every gene "significant").
+
+No metacell method is involved. This table is (a) the ground truth that metacell
+methods are later scored against, and (b) a first ranked list of niche-dependent
+states, to be compared with what the paper reported.
+
+Run from the repo root:
+    python discovery/niche_ground_truth.py --h5ad <file> --cell-type final_CT \
+        --niche path_region --patient patient --out results/spatial_discovery/<dataset>/<niche>
+
+Outputs in --out:
+    pairs.csv   one row per (cell type, niche): cells, patients, number of genes changed
+    genes.csv   one row per (cell type, niche, gene) that passed, with effect and flags
+    run.json    parameters, package versions, run record
+
+Method, per pair:
+  1. Normalize each cell to 100 counts, log1p. (Small gene panels make library-size
+     normalization depend on cell type; within one cell type it is acceptable.)
+  2. Per patient with at least --min-cells cells both inside and outside: mean inside
+     minus mean outside, per gene ("delta", in log units).
+  3. Across patients (at least --min-patients): one-sample t-test of delta against 0,
+     Benjamini-Hochberg over genes within the pair.
+  4. A gene "changes" if FDR < 0.05 and |mean delta| >= --min-delta.
+  5. Spillover flag: imaging data can assign a neighbour's transcripts to a cell. A gene
+     is flagged if this cell type expresses it at under --spill-frac of the level of the
+     cell type that expresses it most (so the gene is another type's marker), and it goes
+     UP in the niche. Flagged genes are kept but should not be read as a state change.
+"""
+import argparse
+import json
+import sys
+from importlib.metadata import version
+from pathlib import Path
+
+import anndata as ad
+import numpy as np
+import pandas as pd
+import scipy.sparse as sp
+from scipy import stats
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from evaluation.run_record import record_run  # noqa: E402
+
+p = argparse.ArgumentParser()
+p.add_argument("--h5ad", required=True)
+p.add_argument("--cell-type", required=True)
+p.add_argument("--niche", required=True)
+p.add_argument("--patient", required=True)
+p.add_argument("--out", required=True)
+p.add_argument("--exclude-niche", nargs="*", default=["", "multiple"],
+               help="niche values to drop (unlabelled cells)")
+p.add_argument("--min-cells", type=int, default=20)
+p.add_argument("--min-patients", type=int, default=5)
+p.add_argument("--min-delta", type=float, default=0.25)
+p.add_argument("--spill-frac", type=float, default=0.10)
+args = p.parse_args()
+out = Path(args.out)
+out.mkdir(parents=True, exist_ok=True)
+
+a = ad.read_h5ad(args.h5ad)
+keep = ~a.obs[args.niche].astype(str).isin(args.exclude_niche)
+a = a[keep.values].copy()
+genes = np.array(a.var_names)
+X = sp.csr_matrix(a.X, dtype=np.float32)
+tot = np.asarray(X.sum(1)).ravel()
+tot[tot == 0] = 1
+X = sp.diags(100.0 / tot) @ X
+X.data = np.log1p(X.data)
+X = sp.csr_matrix(X)
+
+ct = a.obs[args.cell_type].astype(str).values
+ni = a.obs[args.niche].astype(str).values
+pt = a.obs[args.patient].astype(str).values
+
+
+def group_sums(labels):
+    """Sum of X per group. Returns (DataFrame of sums indexed by group, counts)."""
+    codes, uniq = pd.factorize(pd.MultiIndex.from_arrays(labels))
+    G = sp.csr_matrix((np.ones(len(codes), np.float32), (codes, np.arange(len(codes)))),
+                      shape=(len(uniq), len(codes)))
+    return pd.DataFrame((G @ X).toarray(), index=uniq, columns=genes), \
+        pd.Series(np.asarray(G.sum(1)).ravel(), index=uniq)
+
+
+s_in, n_in = group_sums([ct, pt, ni])       # inside each niche
+s_all, n_all = group_sums([ct, pt])         # the cell type in all labelled niches
+s_ct, n_ct = group_sums([ct])               # for the spillover flag
+mean_ct = s_ct.div(n_ct, axis=0)
+mean_ct.index = [i[0] for i in mean_ct.index]
+top_type = mean_ct.idxmax(0)
+rel_to_top = mean_ct / mean_ct.max(0).replace(0, np.nan)
+
+pairs, rows = [], []
+for c in sorted(set(ct)):
+    for n in sorted(set(ni)):
+        deltas, n_cells_in, n_cells_out = [], 0, 0
+        for pat in sorted(set(pt)):
+            if (c, pat, n) not in n_in.index:
+                continue
+            k_in = n_in[(c, pat, n)]
+            k_out = n_all[(c, pat)] - k_in
+            if k_in < args.min_cells or k_out < args.min_cells:
+                continue
+            m_in = s_in.loc[(c, pat, n)] / k_in
+            m_out = (s_all.loc[(c, pat)] - s_in.loc[(c, pat, n)]) / k_out
+            deltas.append((m_in - m_out).values)
+            n_cells_in += int(k_in)
+            n_cells_out += int(k_out)
+        total_in = int(n_in[[i for i in n_in.index if i[0] == c and i[2] == n]].sum())
+        row = dict(cell_type=c, niche=n, cells_in_niche_all_patients=total_in,
+                   patients_tested=len(deltas), cells_in=n_cells_in, cells_out=n_cells_out,
+                   tested=len(deltas) >= args.min_patients)
+        if row["tested"]:
+            D = np.vstack(deltas)
+            mean = D.mean(0)
+            t, pv = stats.ttest_1samp(D, 0, axis=0)
+            pv = np.where(np.isnan(pv), 1.0, pv)
+            fdr = stats.false_discovery_control(pv, method="bh")
+            hit = (fdr < 0.05) & (np.abs(mean) >= args.min_delta)
+            spill = (rel_to_top.loc[c].values < args.spill_frac) & (mean > 0)
+            frac_same_sign = (np.sign(D) == np.sign(mean)).mean(0)
+            for g in np.where(hit)[0]:
+                rows.append(dict(cell_type=c, niche=n, gene=genes[g], delta=round(float(mean[g]), 3),
+                                 fdr=float(fdr[g]), patients=len(deltas),
+                                 frac_patients_same_direction=round(float(frac_same_sign[g]), 2),
+                                 spillover_flag=bool(spill[g]), top_expressing_type=top_type[genes[g]]))
+            clean = hit & ~spill
+            order = np.argsort(-np.abs(mean) * clean)
+            row.update(genes_changed=int(hit.sum()), genes_changed_not_flagged=int(clean.sum()),
+                       up_not_flagged=int((clean & (mean > 0)).sum()),
+                       down_not_flagged=int((clean & (mean < 0)).sum()),
+                       top_genes_not_flagged=", ".join(
+                           f"{genes[g]}({mean[g]:+.2f})" for g in order[:8] if clean[g]))
+        pairs.append(row)
+
+pairs = pd.DataFrame(pairs)
+pairs = pairs[pairs.cells_in_niche_all_patients > 0]
+pairs = pairs.sort_values(["tested", "genes_changed_not_flagged"], ascending=False)
+pairs.to_csv(out / "pairs.csv", index=False)
+pd.DataFrame(rows).to_csv(out / "genes.csv", index=False)
+side = dict(
+    params=vars(args), n_cells_used=int(a.n_obs), n_genes=int(a.n_vars),
+    pairs_with_cells=int(len(pairs)), pairs_tested=int(pairs.tested.sum()),
+    pairs_with_a_change=int((pairs.genes_changed_not_flagged.fillna(0) > 0).sum()),
+    environment={"python": sys.version.split()[0],
+                 **{m: version(m) for m in ("anndata", "numpy", "pandas", "scipy")}},
+)
+(out / "run.json").write_text(json.dumps(side, indent=2))
+record_run(out / "run.json")
+print(json.dumps({k: v for k, v in side.items() if k != "params"}, indent=2))
