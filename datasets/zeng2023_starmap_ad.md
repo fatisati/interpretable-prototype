@@ -19,9 +19,11 @@ Counted by us, 2026-11-28:
 - `plaque_ring` (disease samples, 36,394 cells): 0–10 um 1,054; 10–20 um 1,557; 20–30 um 1,812;
   30–40 um 2,082; 40–50 um 2,241; >50 um 27,648.
 
-**Unit caveat.** Distances are in microns under an inferred factor of 0.3167 um per scaled
-coordinate unit (95 nm voxel, coordinates scaled by 0.3). Not confirmed against the authors'
-code. Sanity check: microglia are 56% of cells within 10 um of a plaque, against 7% overall.
+**Units.** Distances are in microns with 0.3167 um per scaled coordinate unit (95 nm voxel,
+coordinates scaled by 0.3). The paper's Methods agree: plaques ">400 pixels (~40 um^2)" were
+kept, and 400 x 0.3167^2 = 40.1 um^2. Sanity check: microglia are 56% of cells within 10 um of
+a plaque, against 7% overall. One approximation remains: the paper dilates the plaque mask,
+we use centroid distance minus the plaque's mean radius, so rings differ for irregular plaques.
 
 Limits: 4 diseased animals, 2 per age. Rare glial states have few cells near plaques per
 sample (e.g. 18 microglia within 10 um in one 8-month sample).

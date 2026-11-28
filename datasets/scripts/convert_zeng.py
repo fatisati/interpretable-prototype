@@ -16,13 +16,12 @@ Output: datasets/processed/zeng2023_starmap_ad/zeng2023_starmap_ad.h5ad (+ .json
                         rings). '' in control samples.
   obsm['spatial']       X-scaled, Y-scaled (per-sample coordinates)
 
-INFERRED, NOT CONFIRMED: UM_PER_UNIT = 0.3167. The paper gives a voxel size of 95 nm in x/y,
-and the deposited scaled coordinates equal the raw ones times 0.3 (e.g. X 6225 -> 1867), so
-one scaled unit = 95 nm / 0.3 = 0.3167 um. Plaque files and scaled cell coordinates share one
-frame (checked below). With this factor, microglia are 56% of cells within 10 um of a plaque
-against 7% overall, in line with the paper's description; with 1 unit = 1 um they are 70%.
-Both fit the text, so the factor rests on the voxel-size argument. Confirm against the
-authors' code (github.com/wanglab-broad/mAD-analysis) before quoting ring distances.
+UM_PER_UNIT = 0.3167. The paper gives a voxel size of 95 nm in x/y, and the deposited
+scaled coordinates equal the raw ones times 0.3 (e.g. X 6225 -> 1867), so one scaled unit =
+95 nm / 0.3 = 0.3167 um. The paper's Methods support this: plaques ">400 pixels (~40 um^2)"
+were kept, and 400 x 0.3167^2 = 40.1 um^2 (at 0.095 um per pixel it would be 3.6 um^2).
+The paper measures distance from the plaque edge by dilating the plaque mask in 10 um steps;
+here the edge is approximated as centroid distance minus the plaque's mean radius.
 
 No normalization or gene filtering happens here.
 """
@@ -101,7 +100,7 @@ side = {
     "samples": obs["label"].value_counts().to_dict(),
     "plaque_files": checks,
     "cells_per_plaque_ring_disease_samples": obs.loc[obs["plaque_ring"] != "", "plaque_ring"].value_counts().to_dict(),
-    "um_per_scaled_unit": UM_PER_UNIT, "um_per_scaled_unit_status": "inferred from voxel size, not confirmed",
+    "um_per_scaled_unit": UM_PER_UNIT, "um_per_scaled_unit_status": "from voxel size and scaling; agrees with the Methods statement that 400 pixels is about 40 um^2",
     "environment": {"python": sys.version.split()[0],
                     **{m: version(m) for m in ("anndata", "numpy", "pandas", "scipy")}},
 }
