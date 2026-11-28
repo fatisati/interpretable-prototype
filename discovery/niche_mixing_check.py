@@ -21,6 +21,8 @@ Measure, per (cell type c, niche n) with at least --min-cells cells:
                     (BANKSY recomputed); should fall to about 1. It tells how much of a
                     BANKSY lift is carried by the cell's own expression (what survives)
                     versus by its position (what vanishes). Only run with --shuffle-null.
+Groups from another method on the same sample can be scored too (--extra-groups), e.g. SEACells
+from discovery/seacells_one_sample.py.
 Also per method: number of groups, median group size, cell-type purity (mean share of the
 majority cell type per group, weighted by group size).
 
@@ -63,6 +65,8 @@ p.add_argument("--cells-per-group", type=int, default=75)
 p.add_argument("--min-cells", type=int, default=50)
 p.add_argument("--seed", type=int, default=0)
 p.add_argument("--shuffle-null", action="store_true")
+p.add_argument("--extra-groups", nargs="*", default=[],
+               help="NAME=assignments.csv from another method (columns cell_id, group), same sample")
 args = p.parse_args()
 out = Path(args.out)
 out.mkdir(parents=True, exist_ok=True)
@@ -159,6 +163,18 @@ for name, make in methods.items():
     res.insert(0, "method", name)
     per_pair.append(res)
     summary.append(dict(method=name, leiden_resolution=round(r, 3), **info))
+    print(name, info, flush=True)
+
+a_names = pd.Index(a.obs_names)
+for spec in args.extra_groups:           # groups made elsewhere, e.g. discovery/seacells_one_sample.py
+    name, path = spec.split("=", 1)
+    g = pd.read_csv(path, index_col="cell_id")["group"].astype(str)
+    g.index = g.index.astype(str)
+    assert a_names.isin(g.index).all(), f"{path} does not cover every cell of this sample"
+    res, info = score(g.reindex(a_names).values)
+    res.insert(0, "method", name)
+    per_pair.append(res)
+    summary.append(dict(method=name, leiden_resolution=np.nan, **info))
     print(name, info, flush=True)
 
 per_pair = pd.concat(per_pair)
