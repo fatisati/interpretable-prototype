@@ -35,8 +35,10 @@ Method, per pair:
   5. Spillover flag: imaging data can assign a neighbour's transcripts to a cell. A gene is
      flagged when both hold: (a) it is mainly another cell type's gene (this cell type
      expresses it at under --spill-frac of the level of the type that expresses it most),
-     and (b) the change follows that other type's abundance (the gene goes up where that
-     type is enriched in the niche, or down where it is depleted). Flagged genes are kept
+     and (b) the change follows what the neighbours would leak: the gene's "ambient" level
+     (mean expression of each OTHER cell type, weighted by that type's share of the niche's
+     cells) is higher in the niche than overall and the gene goes up, or lower and it goes
+     down. Flagged genes are kept
      in genes.csv but should not be read as a state change. The flag is conservative on
      purpose: a real induced gene that is also a neighbour's marker gets flagged too.
 """
@@ -116,9 +118,15 @@ mean_ct = s_ct.div(n_ct, axis=0)
 mean_ct.index = [i[0] for i in mean_ct.index]
 top_type = mean_ct.idxmax(0)
 rel_to_top = mean_ct / mean_ct.max(0).replace(0, np.nan)
-# Is each cell type enriched (+1) or depleted (-1) in each niche, relative to all labelled cells?
-comp = pd.crosstab(ni, ct)
-enrich_sign = np.sign(comp.div(comp.sum(1), axis=0) / (comp.sum(0) / comp.values.sum()) - 1)
+comp = pd.crosstab(ni, ct)[mean_ct.index]        # cells per niche x cell type
+
+
+def ambient_shift(c, n):
+    """Per gene: ambient level from the OTHER cell types in niche n minus the same overall."""
+    others = [x for x in mean_ct.index if x != c]
+    w_n = comp.loc[n, others] / max(comp.loc[n, others].sum(), 1)
+    w_all = comp[others].sum(0) / max(comp[others].values.sum(), 1)
+    return (w_n - w_all).values @ mean_ct.loc[others].values
 
 pairs, rows = [], []
 for c in sorted(set(ct)):
@@ -163,8 +171,7 @@ for c in sorted(set(ct)):
                 pv = np.where(np.isnan(pv), 1.0, pv)
                 fdr = stats.false_discovery_control(pv, method="bh")
                 hit = (fdr < 0.05) & (np.abs(mean) >= args.min_delta)
-            top_sign = enrich_sign.loc[n].reindex(top_type.values).values   # per gene
-            spill = (rel_to_top.loc[c].values < args.spill_frac) & (np.sign(mean) == top_sign)
+            spill = (rel_to_top.loc[c].values < args.spill_frac) & (np.sign(mean) == np.sign(ambient_shift(c, n)))
             for g in np.where(hit)[0]:
                 rows.append(dict(cell_type=c, niche=n, gene=genes[g], delta=round(float(mean[g]), 3),
                                  fdr=float(fdr[g]), patients=len(deltas),
