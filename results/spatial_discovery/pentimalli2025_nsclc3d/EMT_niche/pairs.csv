@@ -1,0 +1,37 @@
+cell_type,niche,cells_in_niche_all_patients,patients_tested,cells_in,cells_out,tested,genes_changed,genes_changed_not_flagged,up_not_flagged,down_not_flagged,top_genes_not_flagged
+Fibroblasts,Inside EMT niche,7927,6,7927,81623,True,5.0,5.0,4.0,1.0,"FN1(+0.53), JUNB(+0.34), JUN(+0.32), PTGDS(-0.31), IGFBP5(+0.26)"
+Fibroblasts,Outside EMT niche,81623,6,81623,7927,True,5.0,5.0,1.0,4.0,"FN1(-0.53), JUNB(-0.34), JUN(-0.32), PTGDS(+0.31), IGFBP5(-0.26)"
+Macrophages,Inside EMT niche,4473,6,4473,48272,True,3.0,3.0,2.0,1.0,"SPP1(+0.97), VIM(+0.28), HLA.DQB1(-0.28)"
+Macrophages,Outside EMT niche,48272,6,48272,4473,True,3.0,3.0,1.0,2.0,"SPP1(-0.97), VIM(-0.28), HLA.DQB1(+0.28)"
+Tumor cells,Inside EMT niche,8105,6,8105,51894,True,3.0,3.0,2.0,1.0,"S100A6(-0.36), NDRG1(+0.30), JUNB(+0.26)"
+Tumor cells,Outside EMT niche,51894,6,51894,8105,True,3.0,3.0,1.0,2.0,"S100A6(+0.36), NDRG1(-0.30), JUNB(-0.26)"
+Vascular endothelium,Inside EMT niche,288,6,288,13082,True,2.0,2.0,1.0,1.0,"FLT1(+0.42), FOS(-0.30)"
+Vascular endothelium,Outside EMT niche,13082,6,13082,288,True,2.0,2.0,1.0,1.0,"FLT1(-0.42), FOS(+0.30)"
+Monocytes,Inside EMT niche,577,6,577,10399,True,2.0,1.0,1.0,0.0,FN1(+0.29)
+Monocytes,Outside EMT niche,10399,6,10399,577,True,2.0,1.0,0.0,1.0,FN1(-0.29)
+Smooth muscle cells,Inside EMT niche,170,6,170,9131,True,2.0,1.0,0.0,1.0,IGFBP7(-0.59)
+Smooth muscle cells,Outside EMT niche,9131,6,9131,170,True,2.0,1.0,1.0,0.0,IGFBP7(+0.59)
+Cycling immune cells,Inside EMT niche,294,6,294,5844,True,0.0,0.0,0.0,0.0,
+Cycling immune cells,Outside EMT niche,5844,6,5844,294,True,0.0,0.0,0.0,0.0,
+Cytotoxic T cells,Inside EMT niche,1106,6,1106,33807,True,0.0,0.0,0.0,0.0,
+Cytotoxic T cells,Outside EMT niche,33807,6,33807,1106,True,0.0,0.0,0.0,0.0,
+Lymphatic endothelial cells,Inside EMT niche,211,5,195,3325,True,0.0,0.0,0.0,0.0,
+Lymphatic endothelial cells,Outside EMT niche,3979,5,3325,195,True,0.0,0.0,0.0,0.0,
+Pericytes,Inside EMT niche,334,6,334,9447,True,0.0,0.0,0.0,0.0,
+Pericytes,Outside EMT niche,9447,6,9447,334,True,0.0,0.0,0.0,0.0,
+Plasma cells,Inside EMT niche,472,6,472,9470,True,0.0,0.0,0.0,0.0,
+Plasma cells,Outside EMT niche,9470,6,9470,472,True,0.0,0.0,0.0,0.0,
+Regulatory T cells,Inside EMT niche,369,6,369,5851,True,1.0,0.0,0.0,0.0,
+Regulatory T cells,Outside EMT niche,5851,6,5851,369,True,1.0,0.0,0.0,0.0,
+Alveolar cells,Inside EMT niche,13,0,0,0,False,,,,,
+Alveolar cells,Outside EMT niche,4142,0,0,0,False,,,,,
+B cells,Inside EMT niche,10,0,0,0,False,,,,,
+B cells,Outside EMT niche,1153,0,0,0,False,,,,,
+Basal epithelial cells,Inside EMT niche,10,0,0,0,False,,,,,
+Basal epithelial cells,Outside EMT niche,5130,0,0,0,False,,,,,
+Dendritic cells,Inside EMT niche,92,2,61,1449,False,,,,,
+Dendritic cells,Outside EMT niche,4176,2,1449,61,False,,,,,
+Mast cells,Inside EMT niche,28,0,0,0,False,,,,,
+Mast cells,Outside EMT niche,2360,0,0,0,False,,,,,
+Respiratory epithelium,Inside EMT niche,17,0,0,0,False,,,,,
+Respiratory epithelium,Outside EMT niche,16388,0,0,0,False,,,,,

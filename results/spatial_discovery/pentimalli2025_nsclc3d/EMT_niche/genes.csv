@@ -1,0 +1,37 @@
+cell_type,niche,gene,delta,fdr,patients,frac_patients_same_direction,spillover_flag,top_expressing_type
+Fibroblasts,Inside EMT niche,FN1,0.529,,6,1.0,False,Fibroblasts
+Fibroblasts,Inside EMT niche,IGFBP5,0.26,,6,1.0,False,Smooth muscle cells
+Fibroblasts,Inside EMT niche,JUN,0.322,,6,1.0,False,Fibroblasts
+Fibroblasts,Inside EMT niche,JUNB,0.335,,6,1.0,False,Fibroblasts
+Fibroblasts,Inside EMT niche,PTGDS,-0.311,,6,1.0,False,B cells
+Fibroblasts,Outside EMT niche,FN1,-0.529,,6,1.0,False,Fibroblasts
+Fibroblasts,Outside EMT niche,IGFBP5,-0.26,,6,1.0,False,Smooth muscle cells
+Fibroblasts,Outside EMT niche,JUN,-0.322,,6,1.0,False,Fibroblasts
+Fibroblasts,Outside EMT niche,JUNB,-0.335,,6,1.0,False,Fibroblasts
+Fibroblasts,Outside EMT niche,PTGDS,0.311,,6,1.0,False,B cells
+Macrophages,Inside EMT niche,HLA.DQB1,-0.281,,6,1.0,False,Macrophages
+Macrophages,Inside EMT niche,SPP1,0.969,,6,1.0,False,Macrophages
+Macrophages,Inside EMT niche,VIM,0.282,,6,1.0,False,Vascular endothelium
+Macrophages,Outside EMT niche,HLA.DQB1,0.281,,6,1.0,False,Macrophages
+Macrophages,Outside EMT niche,SPP1,-0.969,,6,1.0,False,Macrophages
+Macrophages,Outside EMT niche,VIM,-0.282,,6,1.0,False,Vascular endothelium
+Monocytes,Inside EMT niche,FN1,0.289,,6,1.0,False,Fibroblasts
+Monocytes,Inside EMT niche,SPP1,0.289,,6,1.0,True,Macrophages
+Monocytes,Outside EMT niche,FN1,-0.289,,6,1.0,False,Fibroblasts
+Monocytes,Outside EMT niche,SPP1,-0.289,,6,1.0,True,Macrophages
+Regulatory T cells,Inside EMT niche,SPP1,0.278,,6,1.0,True,Macrophages
+Regulatory T cells,Outside EMT niche,SPP1,-0.278,,6,1.0,True,Macrophages
+Smooth muscle cells,Inside EMT niche,COL1A1,0.81,,6,1.0,True,Fibroblasts
+Smooth muscle cells,Inside EMT niche,IGFBP7,-0.59,,6,1.0,False,Pericytes
+Smooth muscle cells,Outside EMT niche,COL1A1,-0.81,,6,1.0,True,Fibroblasts
+Smooth muscle cells,Outside EMT niche,IGFBP7,0.59,,6,1.0,False,Pericytes
+Tumor cells,Inside EMT niche,JUNB,0.26,,6,1.0,False,Fibroblasts
+Tumor cells,Inside EMT niche,NDRG1,0.301,,6,1.0,False,Tumor cells
+Tumor cells,Inside EMT niche,S100A6,-0.361,,6,1.0,False,Tumor cells
+Tumor cells,Outside EMT niche,JUNB,-0.26,,6,1.0,False,Fibroblasts
+Tumor cells,Outside EMT niche,NDRG1,-0.301,,6,1.0,False,Tumor cells
+Tumor cells,Outside EMT niche,S100A6,0.361,,6,1.0,False,Tumor cells
+Vascular endothelium,Inside EMT niche,FLT1,0.425,,6,1.0,False,Vascular endothelium
+Vascular endothelium,Inside EMT niche,FOS,-0.302,,6,1.0,False,Fibroblasts
+Vascular endothelium,Outside EMT niche,FLT1,-0.425,,6,1.0,False,Vascular endothelium
+Vascular endothelium,Outside EMT niche,FOS,0.302,,6,1.0,False,Fibroblasts
