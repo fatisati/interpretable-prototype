@@ -147,7 +147,50 @@ Limit: a hit that does not survive may still be real, since a cell can respond t
 neighbours it borrows transcripts from. And surviving does not rule out the label-granularity
 explanation (a different mix of subtypes under one label).
 
-## 5. What is not done
+## 5. Vannan candidates: where they stand
+
+24 (cell type, region) pairs were ranked from the screen and committed
+(`candidates_ranked_before_literature.csv`), then checked for spillover
+(`candidates_spillover_checked.csv`) and against the literature (`candidates_literature.md`,
+by an agent with web search; citations carry DOI/PMID, unverified items are marked there).
+
+Literature verdict on the 24: 14 look like label granularity (the label merges subtypes whose
+mix differs by region, e.g. smooth muscle vs pericytes under `SMCs/Pericytes`), 6 are known
+niche-dependent states, 3 spillover or technical, 1 plausibly new.
+
+Known states recovered (these work as positive controls from other papers, since the Vannan
+main text does not report them as within-label differences):
+- CD8 T cells in small airways: ITGAE (CD103) up, GZMK and KLRG1 down: tissue-resident memory
+  cells at the airway epithelium. Survives the spillover check at 95-100%.
+- Fibroblasts in fibroblastic foci: CTHRC1, POSTN, collagens up.
+- Venous endothelium in small airways: COL15A1 and PLVAP up (bronchial-type vessels).
+
+Shortlist from the literature step (all still hypotheses):
+1. Capillary cells in fibrosis: SPARCL1 up, IL7R down.
+2. Venous endothelium in fibrosis: ACKR1 up.
+3. Alveolar fibroblasts in mixed inflammation: SOD2 up, CCN2 and FN1 down.
+4. Interstitial macrophages in small airways: MRC1, CCL18, FN1 down.
+5. Activated fibrotic fibroblasts in minimally remodeled alveoli: WNT5A up (lowest confidence).
+
+Two points where the checks disagree or add something:
+- POSTN up in venous endothelium in fibrosis: the literature step calls it likely spillover;
+  the per-cell check keeps 98% of it. Open.
+- Capillary cells (a quick look, not a stored result): going from normal alveoli to minimally
+  remodeled alveoli to fibrosis, capillary identity genes fall (IL7R, CA4, EPAS1) and
+  venous or bronchial-vessel genes rise (SPARCL1, PLVAP, ACKR1, POSTN, COL15A1), in 13-16 of 16
+  patients for the strongest genes. So candidate 1 is probably the known COL15A1+/PLVAP+
+  "ectopic" endothelium of fibrotic lung showing up as a gradient inside the capillary label,
+  or venous-like cells labelled as capillary. Interesting as a graded state, not new biology.
+
+Nothing on the shortlist is a drug target in clinical development (per the literature step:
+AXL and ACKR1 are preclinical; the CCN2 antibody pamrevlumab failed phase 3).
+
+Honest summary: on this 343-gene panel the screen finds real, replicated, niche-dependent
+states, but so far they are known biology or label granularity, not new subtypes. The larger
+panels (Zeng 2,766 genes; whole-transcriptome datasets in tier 2) are the better place to look
+for new markers.
+
+## 6. What is not done
 
 - No scProto run, no SEACells, no scVIVA: those belong to the baseline pipeline.
 - No per-cell spillover test; no second-cohort replication of any candidate.
