@@ -284,6 +284,10 @@ python datasets/scripts/convert_zeng.py             # ~1 min, CSVs -> datasets/p
 python discovery/niche_ground_truth.py --h5ad datasets/processed/zeng2023_starmap_ad/zeng2023_starmap_ad.h5ad \
   --cell-type top_level_cell_type --niche plaque_ring --patient label --exclude-niche "" \
   --rule every-sample --min-patients 4 --min-cells 10 --out results/spatial_discovery/zeng2023_starmap_ad/plaque_ring
+# same, combined over the 4 mice (sparse data: no single mouse passes alone), smaller effect floor
+python discovery/niche_ground_truth.py --h5ad datasets/processed/zeng2023_starmap_ad/zeng2023_starmap_ad.h5ad \
+  --cell-type top_level_cell_type --niche plaque_ring --patient label --exclude-niche "" \
+  --rule combined-samples --min-patients 4 --min-cells 10 --min-delta 0.1 --out results/spatial_discovery/zeng2023_starmap_ad/plaque_ring_combined
 # Pentimalli 2025 NSCLC: 4 labelled serial sections of ONE tumor (sections are not independent)
 python discovery/niche_ground_truth.py --h5ad datasets/raw/pentimalli2025_nsclc3d/preprocessed_objects/preprocessed_objects/cosmx.h5ad \
   --cell-type celltypes --niche niches_3D --patient section --exclude-niche Excluded \

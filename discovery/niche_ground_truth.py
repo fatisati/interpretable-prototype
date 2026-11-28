@@ -32,6 +32,12 @@ Method, per pair:
      sample and |mean delta| >= --min-delta. This is a replication rule, not a population
      test: it says the difference is repeatable across the samples at hand. If the samples
      are sections of one tumor or one animal, it says nothing about other individuals.
+     A third rule, --rule combined-samples, is for sparse data with few samples, where no
+     single sample has the power to pass on its own: the per-sample Welch statistics are
+     combined (Stouffer, weighted by the square root of the in-niche cell count), BH over
+     genes, and a gene "changes" if the combined FDR < 0.05, the sign is the same in every
+     tested sample, and |mean delta| >= --min-delta. Weaker than every-sample: one sample
+     with many cells can carry the significance, the others only have to agree in sign.
   5. Spillover flag: imaging data can assign a neighbour's transcripts to a cell. A gene is
      flagged when both hold: (a) it is mainly another cell type's gene (this cell type
      expresses it at under --spill-frac of the level of the type that expresses it most),
@@ -69,7 +75,7 @@ p.add_argument("--min-cells", type=int, default=20)
 p.add_argument("--min-patients", type=int, default=5)
 p.add_argument("--min-delta", type=float, default=0.25)
 p.add_argument("--spill-frac", type=float, default=0.30)
-p.add_argument("--rule", choices=["across-patients", "every-sample"], default="across-patients")
+p.add_argument("--rule", choices=["across-patients", "every-sample", "combined-samples"], default="across-patients")
 args = p.parse_args()
 out = Path(args.out)
 out.mkdir(parents=True, exist_ok=True)
@@ -109,8 +115,8 @@ def group_sq_sums(labels):
     return pd.DataFrame((G @ X2).toarray(), index=uniq, columns=genes)
 
 
-q_in = group_sq_sums([ct, pt, ni]) if args.rule == "every-sample" else None
-q_all = group_sq_sums([ct, pt]) if args.rule == "every-sample" else None
+q_in = group_sq_sums([ct, pt, ni]) if args.rule != "across-patients" else None
+q_all = group_sq_sums([ct, pt]) if args.rule != "across-patients" else None
 s_in, n_in = group_sums([ct, pt, ni])       # inside each niche
 s_all, n_all = group_sums([ct, pt])         # the cell type in all labelled niches
 s_ct, n_ct = group_sums([ct])               # for the spillover flag
@@ -131,7 +137,7 @@ def ambient_shift(c, n):
 pairs, rows = [], []
 for c in sorted(set(ct)):
     for n in sorted(set(ni)):
-        deltas, sample_sig, n_cells_in, n_cells_out = [], [], 0, 0
+        deltas, sample_sig, sample_z, sample_w, n_cells_in, n_cells_out = [], [], [], [], 0, 0
         for pat in sorted(set(pt)):
             if (c, pat, n) not in n_in.index:
                 continue
@@ -142,7 +148,7 @@ for c in sorted(set(ct)):
             m_in = s_in.loc[(c, pat, n)] / k_in
             m_out = (s_all.loc[(c, pat)] - s_in.loc[(c, pat, n)]) / k_out
             deltas.append((m_in - m_out).values)
-            if args.rule == "every-sample":
+            if args.rule != "across-patients":
                 v_in = (q_in.loc[(c, pat, n)] / k_in - m_in ** 2).clip(lower=0) * k_in / (k_in - 1)
                 v_out = ((q_all.loc[(c, pat)] - q_in.loc[(c, pat, n)]) / k_out - m_out ** 2).clip(lower=0) \
                     * k_out / (k_out - 1)
@@ -153,6 +159,8 @@ for c in sorted(set(ct)):
                     pp = 2 * stats.t.sf(np.abs(tt), df)
                 pp = np.where(np.isnan(pp), 1.0, pp)
                 sample_sig.append(stats.false_discovery_control(pp, method="bh") < 0.05)
+                sample_z.append(np.nan_to_num(np.sign(tt) * stats.norm.isf(np.clip(pp, 1e-300, 1) / 2)))
+                sample_w.append(np.sqrt(k_in))
             n_cells_in += int(k_in)
             n_cells_out += int(k_out)
         total_in = int(n_in[[i for i in n_in.index if i[0] == c and i[2] == n]].sum())
@@ -166,6 +174,11 @@ for c in sorted(set(ct)):
             if args.rule == "every-sample":
                 fdr = np.full(len(genes), np.nan)   # no pooled FDR under this rule
                 hit = np.vstack(sample_sig).all(0) & (frac_same_sign == 1) & (np.abs(mean) >= args.min_delta)
+            elif args.rule == "combined-samples":
+                w = np.array(sample_w)[:, None]
+                z = (np.vstack(sample_z) * w).sum(0) / np.sqrt((w ** 2).sum())
+                fdr = stats.false_discovery_control(2 * stats.norm.sf(np.abs(z)), method="bh")
+                hit = (fdr < 0.05) & (frac_same_sign == 1) & (np.abs(mean) >= args.min_delta)
             else:
                 t, pv = stats.ttest_1samp(D, 0, axis=0)
                 pv = np.where(np.isnan(pv), 1.0, pv)

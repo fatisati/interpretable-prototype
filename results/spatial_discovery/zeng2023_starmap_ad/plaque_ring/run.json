@@ -30,23 +30,12 @@
     {
       "script": "discovery/niche_ground_truth.py",
       "command": "python discovery/niche_ground_truth.py --h5ad datasets/processed/zeng2023_starmap_ad/zeng2023_starmap_ad.h5ad --cell-type top_level_cell_type --niche plaque_ring --patient label --exclude-niche '' --rule every-sample --min-patients 4 --min-cells 10 --out results/spatial_discovery/zeng2023_starmap_ad/plaque_ring",
-      "git_commit": "4c0e5c4ad52de9e65703f3c9ee8b36c289c5ebe9",
-      "git_dirty": true,
-      "git_dirty_files": [
-        "results/spatial_discovery/pentimalli2025_nsclc3d/niches_3D/genes.csv",
-        "results/spatial_discovery/pentimalli2025_nsclc3d/niches_3D/pairs.csv",
-        "results/spatial_discovery/pentimalli2025_nsclc3d/niches_3D/run.json",
-        "results/spatial_discovery/vannan2025_xenium/TNiche/genes.csv",
-        "results/spatial_discovery/vannan2025_xenium/TNiche/pairs.csv",
-        "results/spatial_discovery/vannan2025_xenium/TNiche/run.json",
-        "results/spatial_discovery/vannan2025_xenium/pathologist_region/genes.csv",
-        "results/spatial_discovery/vannan2025_xenium/pathologist_region/pairs.csv",
-        "results/spatial_discovery/vannan2025_xenium/pathologist_region/run.json",
-        "results/spatial_discovery/zeng2023_starmap_ad/plaque_ring/run.json"
-      ],
+      "git_commit": "fd751c731c0971e0fc368d1110199629a1bfe0d3",
+      "git_dirty": false,
+      "git_dirty_files": [],
       "script_committed": true,
-      "started_at": "2026-11-28T15:54:27-05:00",
-      "finished_at": "2026-11-28T15:54:28-05:00"
+      "started_at": "2026-11-28T16:08:23-05:00",
+      "finished_at": "2026-11-28T16:08:23-05:00"
     }
   ]
 }
