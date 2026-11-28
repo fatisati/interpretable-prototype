@@ -11,14 +11,18 @@ Output: datasets/processed/zeng2023_starmap_ad/zeng2023_starmap_ad.h5ad (+ .json
                         (centroid distance minus the plaque's mean radius, floor 0), in the
                         units of the deposited "scaled" coordinates. NaN in control samples
                         (no plaque files exist for them).
-  obs['plaque_ring']    that distance in bins: 0-10, 10-20, 20-30, 30-40, 40-50, >50.
-                        '' in control samples.
+  obs['plaque_dist_um'] the same in microns, using UM_PER_UNIT below.
+  obs['plaque_ring']    microns in bins: 0-10, 10-20, 20-30, 30-40, 40-50, >50 (the paper's
+                        rings). '' in control samples.
   obsm['spatial']       X-scaled, Y-scaled (per-sample coordinates)
 
-UNVERIFIED: the physical size of one scaled-coordinate unit. Plaque files and the scaled
-cell coordinates share one frame (checked below: plaques fall inside the cells' bounding
-box), but the micron-per-unit factor has not been confirmed against the paper's methods, so
-the ring names are in coordinate units, not yet microns.
+INFERRED, NOT CONFIRMED: UM_PER_UNIT = 0.3167. The paper gives a voxel size of 95 nm in x/y,
+and the deposited scaled coordinates equal the raw ones times 0.3 (e.g. X 6225 -> 1867), so
+one scaled unit = 95 nm / 0.3 = 0.3167 um. Plaque files and scaled cell coordinates share one
+frame (checked below). With this factor, microglia are 56% of cells within 10 um of a plaque
+against 7% overall, in line with the paper's description; with 1 unit = 1 um they are 70%.
+Both fit the text, so the factor rests on the voxel-size argument. Confirm against the
+authors' code (github.com/wanglab-broad/mAD-analysis) before quoting ring distances.
 
 No normalization or gene filtering happens here.
 """
@@ -63,6 +67,7 @@ assert not xy.index.duplicated().any()
 xy = xy.reindex(obs.index)
 assert not xy.isna().any().any(), "cells without coordinates"
 
+UM_PER_UNIT = 0.095 / 0.3
 obs["plaque_dist"] = np.nan
 checks = {}
 for f in sorted(RAW.glob("plaque_*.csv")):
@@ -79,7 +84,8 @@ for f in sorted(RAW.glob("plaque_*.csv")):
 
 bins = [-0.001, 10, 20, 30, 40, 50, np.inf]
 names = ["0-10", "10-20", "20-30", "30-40", "40-50", ">50"]
-ring = pd.cut(obs["plaque_dist"], bins=bins, labels=names).astype(object)
+obs["plaque_dist_um"] = obs["plaque_dist"] * UM_PER_UNIT
+ring = pd.cut(obs["plaque_dist_um"], bins=bins, labels=names).astype(object)
 obs["plaque_ring"] = ring.where(obs["plaque_dist"].notna(), "").astype(str)
 for c in obs.columns:
     if obs[c].dtype == object:
@@ -95,7 +101,7 @@ side = {
     "samples": obs["label"].value_counts().to_dict(),
     "plaque_files": checks,
     "cells_per_plaque_ring_disease_samples": obs.loc[obs["plaque_ring"] != "", "plaque_ring"].value_counts().to_dict(),
-    "unverified": "micron size of one scaled-coordinate unit",
+    "um_per_scaled_unit": UM_PER_UNIT, "um_per_scaled_unit_status": "inferred from voxel size, not confirmed",
     "environment": {"python": sys.version.split()[0],
                     **{m: version(m) for m in ("anndata", "numpy", "pandas", "scipy")}},
 }
