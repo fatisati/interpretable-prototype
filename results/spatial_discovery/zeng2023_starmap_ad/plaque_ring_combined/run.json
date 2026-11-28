@@ -1,0 +1,41 @@
+{
+  "params": {
+    "h5ad": "datasets/processed/zeng2023_starmap_ad/zeng2023_starmap_ad.h5ad",
+    "cell_type": "top_level_cell_type",
+    "niche": "plaque_ring",
+    "patient": "label",
+    "out": "results/spatial_discovery/zeng2023_starmap_ad/plaque_ring_combined",
+    "exclude_niche": [
+      ""
+    ],
+    "min_cells": 10,
+    "min_patients": 4,
+    "min_delta": 0.1,
+    "spill_frac": 0.3,
+    "rule": "combined-samples"
+  },
+  "n_cells_used": 36394,
+  "n_genes": 2766,
+  "pairs_with_cells": 75,
+  "pairs_tested": 33,
+  "pairs_with_a_change": 13,
+  "environment": {
+    "python": "3.11.18",
+    "anndata": "0.12.19",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1"
+  },
+  "run_history": [
+    {
+      "script": "discovery/niche_ground_truth.py",
+      "command": "python discovery/niche_ground_truth.py --h5ad datasets/processed/zeng2023_starmap_ad/zeng2023_starmap_ad.h5ad --cell-type top_level_cell_type --niche plaque_ring --patient label --exclude-niche '' --rule combined-samples --min-patients 4 --min-cells 10 --min-delta 0.1 --out results/spatial_discovery/zeng2023_starmap_ad/plaque_ring_combined",
+      "git_commit": "47847b2219b288308f04a7dc2d9a779b9ad78127",
+      "git_dirty": false,
+      "git_dirty_files": [],
+      "script_committed": true,
+      "started_at": "2026-11-28T16:08:51-05:00",
+      "finished_at": "2026-11-28T16:08:52-05:00"
+    }
+  ]
+}
