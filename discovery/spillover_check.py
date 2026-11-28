@@ -54,6 +54,7 @@ p.add_argument("--exclude-niche", nargs="*", default=["", "multiple"])
 p.add_argument("--k", type=int, default=10)
 p.add_argument("--bins", type=int, default=4, help="quantile bins of the non-zero neighbour level")
 p.add_argument("--min-bin", type=int, default=5)
+p.add_argument("--min-cells", type=int, default=20, help="cells needed inside and outside, per patient")
 p.add_argument("--retain", type=float, default=0.5)
 args = p.parse_args()
 
@@ -110,7 +111,7 @@ for (c, nn_), grp in hits.groupby(["cell_type", "niche"]):
         for pat in np.unique(pt[base & (ni == nn_)]):
             m = base & (pt == pat)
             inn = ni[m] == nn_
-            if inn.sum() < 20 or (~inn).sum() < 20:
+            if inn.sum() < args.min_cells or (~inn).sum() < args.min_cells:
                 continue
             e, v = Xd[m, j], NB[m, j]
             b = np.zeros(len(v), int)
@@ -142,9 +143,11 @@ for (c, nn_), grp in hits.groupby(["cell_type", "niche"]):
             composition_flag=bool(getattr(h, "spillover_flag", False))))
 
 res = pd.DataFrame(out_rows)
+if "survives" not in res:
+    res["survives"] = np.nan
 dst = Path(args.hits).with_name("genes_spillover_checked.csv")
 res.to_csv(dst, index=False)
-chk = res[res.patients_checked > 0]
+chk = res[(res.patients_checked > 0) & res.survives.notna()]
 side = dict(params=vars(args), hits=int(len(res)), checked=int(len(chk)),
             survive=int(chk.survives.sum()), do_not_survive=int((~chk.survives.astype(bool)).sum()),
             environment={"python": sys.version.split()[0],
