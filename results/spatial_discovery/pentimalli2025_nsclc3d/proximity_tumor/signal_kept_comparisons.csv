@@ -1,0 +1,4 @@
+name,label_col,label,near,far,genes_group
+Alveolar cells | near,celltypes,Alveolar cells,near,far,Alveolar cells | near
+Fibroblasts | near,celltypes,Fibroblasts,near,far,Fibroblasts | near
+Macrophages | near,celltypes,Macrophages,near,far,Macrophages | near

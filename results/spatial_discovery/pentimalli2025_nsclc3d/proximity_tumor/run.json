@@ -1,0 +1,45 @@
+{
+  "params": {
+    "h5ad": "datasets/raw/pentimalli2025_nsclc3d/preprocessed_objects/preprocessed_objects/cosmx.h5ad",
+    "cell_type": "celltypes",
+    "niche": "tumor_proximity",
+    "niche_csv": "runs/spatial_discovery/pentimalli2025_nsclc3d/proximity_tumor.csv",
+    "patient": "section",
+    "out": "results/spatial_discovery/pentimalli2025_nsclc3d/proximity_tumor",
+    "exclude_niche": [
+      "",
+      "mid"
+    ],
+    "min_cells": 20,
+    "min_patients": 4,
+    "min_delta": 0.15,
+    "spill_frac": 0.3,
+    "stratify": null,
+    "min_gene_frac": 0.0,
+    "rule": "every-sample"
+  },
+  "n_cells_used": 143934,
+  "n_genes": 960,
+  "pairs_with_cells": 35,
+  "pairs_tested": 32,
+  "pairs_with_a_change": 18,
+  "environment": {
+    "python": "3.11.18",
+    "anndata": "0.12.19",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1"
+  },
+  "run_history": [
+    {
+      "script": "discovery/niche_ground_truth.py",
+      "command": "python discovery/niche_ground_truth.py --h5ad datasets/raw/pentimalli2025_nsclc3d/preprocessed_objects/preprocessed_objects/cosmx.h5ad --cell-type celltypes --niche tumor_proximity --niche-csv runs/spatial_discovery/pentimalli2025_nsclc3d/proximity_tumor.csv --patient section --rule every-sample --min-patients 4 --min-delta 0.15 --exclude-niche '' mid --out results/spatial_discovery/pentimalli2025_nsclc3d/proximity_tumor",
+      "git_commit": "5411f9f3b1865360412d1ad38ce814595ab86684",
+      "git_dirty": false,
+      "git_dirty_files": [],
+      "script_committed": true,
+      "started_at": "2026-11-29T16:32:12-05:00",
+      "finished_at": "2026-11-29T16:32:17-05:00"
+    }
+  ]
+}

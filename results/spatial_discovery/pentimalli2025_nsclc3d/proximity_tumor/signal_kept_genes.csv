@@ -1,0 +1,31 @@
+group,gene,delta
+Alveolar cells | near,FGG,-0.438
+Alveolar cells | near,HLA.A,0.369
+Alveolar cells | near,HLA.B,0.337
+Alveolar cells | near,HLA.C,0.343
+Alveolar cells | near,KRT19,0.203
+Alveolar cells | near,KRT7,0.287
+Alveolar cells | near,PIGR,-0.3
+Alveolar cells | near,S100A10,0.188
+Alveolar cells | near,S100A6,0.432
+Alveolar cells | near,SCGB3A1,-0.626
+Fibroblasts | near,BGN,0.255
+Fibroblasts | near,COL1A1,0.56
+Fibroblasts | near,COL1A2,0.357
+Fibroblasts | near,COL3A1,0.497
+Fibroblasts | near,COL6A3,0.238
+Fibroblasts | near,FN1,0.523
+Fibroblasts | near,IGFBP5,0.169
+Fibroblasts | near,MGP,-0.311
+Fibroblasts | near,PTGDS,-0.429
+Fibroblasts | near,RARRES2,0.187
+Fibroblasts | near,THBS2,0.151
+Macrophages | near,B2M,0.161
+Macrophages | near,C1QA,-0.167
+Macrophages | near,CD14,-0.163
+Macrophages | near,FN1,0.245
+Macrophages | near,HSPB1,0.19
+Macrophages | near,OLR1,0.166
+Macrophages | near,PTGDS,-0.151
+Macrophages | near,SERPINA1,0.255
+Macrophages | near,VIM,0.187

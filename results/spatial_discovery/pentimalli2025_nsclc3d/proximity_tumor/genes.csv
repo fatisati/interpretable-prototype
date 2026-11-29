@@ -1,0 +1,101 @@
+cell_type,niche,gene,delta,fdr,patients,frac_patients_same_direction,spillover_flag,top_expressing_type
+Alveolar cells,far,FGG,0.438,,6,1.0,False,Alveolar cells
+Alveolar cells,far,HLA.A,-0.369,,6,1.0,False,Tumor cells
+Alveolar cells,far,HLA.B,-0.337,,6,1.0,False,Tumor cells
+Alveolar cells,far,HLA.C,-0.343,,6,1.0,False,Tumor cells
+Alveolar cells,far,KRT19,-0.203,,6,1.0,False,Tumor cells
+Alveolar cells,far,KRT7,-0.287,,6,1.0,False,Alveolar cells
+Alveolar cells,far,PIGR,0.3,,6,1.0,False,Respiratory epithelium
+Alveolar cells,far,S100A10,-0.188,,6,1.0,False,Tumor cells
+Alveolar cells,far,S100A6,-0.432,,6,1.0,False,Tumor cells
+Alveolar cells,far,SCGB3A1,0.626,,6,1.0,False,Respiratory epithelium
+Alveolar cells,near,FGG,-0.438,,6,1.0,False,Alveolar cells
+Alveolar cells,near,HLA.A,0.369,,6,1.0,False,Tumor cells
+Alveolar cells,near,HLA.B,0.337,,6,1.0,False,Tumor cells
+Alveolar cells,near,HLA.C,0.343,,6,1.0,False,Tumor cells
+Alveolar cells,near,KRT19,0.203,,6,1.0,False,Tumor cells
+Alveolar cells,near,KRT7,0.287,,6,1.0,False,Alveolar cells
+Alveolar cells,near,PIGR,-0.3,,6,1.0,False,Respiratory epithelium
+Alveolar cells,near,S100A10,0.188,,6,1.0,False,Tumor cells
+Alveolar cells,near,S100A6,0.432,,6,1.0,False,Tumor cells
+Alveolar cells,near,SCGB3A1,-0.626,,6,1.0,False,Respiratory epithelium
+Cycling immune cells,far,FN1,-0.269,,6,1.0,False,Fibroblasts
+Cycling immune cells,far,S100A10,-0.162,,6,1.0,False,Tumor cells
+Cycling immune cells,far,S100A6,-0.403,,6,1.0,False,Tumor cells
+Cycling immune cells,near,FN1,0.269,,6,1.0,False,Fibroblasts
+Cycling immune cells,near,S100A10,0.162,,6,1.0,False,Tumor cells
+Cycling immune cells,near,S100A6,0.403,,6,1.0,False,Tumor cells
+Cytotoxic T cells,far,COL1A1,-0.245,,6,1.0,True,Fibroblasts
+Cytotoxic T cells,far,HLA.DRB1,-0.17,,6,1.0,False,Macrophages
+Cytotoxic T cells,far,HSPB1,-0.164,,6,1.0,True,Tumor cells
+Cytotoxic T cells,far,S100A6,-0.346,,6,1.0,False,Tumor cells
+Cytotoxic T cells,near,COL1A1,0.245,,6,1.0,True,Fibroblasts
+Cytotoxic T cells,near,HLA.DRB1,0.17,,6,1.0,False,Macrophages
+Cytotoxic T cells,near,HSPB1,0.164,,6,1.0,False,Tumor cells
+Cytotoxic T cells,near,S100A6,0.346,,6,1.0,False,Tumor cells
+Fibroblasts,far,BGN,-0.255,,6,1.0,False,Fibroblasts
+Fibroblasts,far,COL1A1,-0.56,,6,1.0,False,Fibroblasts
+Fibroblasts,far,COL1A2,-0.357,,6,1.0,False,Fibroblasts
+Fibroblasts,far,COL3A1,-0.497,,6,1.0,False,Fibroblasts
+Fibroblasts,far,COL6A3,-0.238,,6,1.0,False,Fibroblasts
+Fibroblasts,far,FN1,-0.523,,6,1.0,False,Fibroblasts
+Fibroblasts,far,IGFBP5,-0.169,,6,1.0,False,Smooth muscle cells
+Fibroblasts,far,IGFBP7,0.273,,6,1.0,False,Pericytes
+Fibroblasts,far,MGP,0.311,,6,1.0,False,Smooth muscle cells
+Fibroblasts,far,PTGDS,0.429,,6,1.0,False,B cells
+Fibroblasts,far,RARRES2,-0.187,,6,1.0,False,Fibroblasts
+Fibroblasts,far,THBS2,-0.151,,6,1.0,False,Fibroblasts
+Fibroblasts,near,BGN,0.255,,6,1.0,False,Fibroblasts
+Fibroblasts,near,COL1A1,0.56,,6,1.0,False,Fibroblasts
+Fibroblasts,near,COL1A2,0.357,,6,1.0,False,Fibroblasts
+Fibroblasts,near,COL3A1,0.497,,6,1.0,False,Fibroblasts
+Fibroblasts,near,COL6A3,0.238,,6,1.0,False,Fibroblasts
+Fibroblasts,near,FN1,0.523,,6,1.0,False,Fibroblasts
+Fibroblasts,near,IGFBP5,0.169,,6,1.0,False,Smooth muscle cells
+Fibroblasts,near,IGFBP7,-0.273,,6,1.0,False,Pericytes
+Fibroblasts,near,MGP,-0.311,,6,1.0,False,Smooth muscle cells
+Fibroblasts,near,PTGDS,-0.429,,6,1.0,False,B cells
+Fibroblasts,near,RARRES2,0.187,,6,1.0,False,Fibroblasts
+Fibroblasts,near,THBS2,0.151,,6,1.0,False,Fibroblasts
+Macrophages,far,B2M,-0.161,,6,1.0,False,Regulatory T cells
+Macrophages,far,C1QA,0.167,,6,1.0,False,Macrophages
+Macrophages,far,CD14,0.163,,6,1.0,False,Monocytes
+Macrophages,far,FN1,-0.245,,6,1.0,False,Fibroblasts
+Macrophages,far,HLA.A,-0.236,,6,1.0,False,Tumor cells
+Macrophages,far,HLA.B,-0.199,,6,1.0,False,Tumor cells
+Macrophages,far,HLA.C,-0.193,,6,1.0,False,Tumor cells
+Macrophages,far,HSPB1,-0.19,,6,1.0,False,Tumor cells
+Macrophages,far,OLR1,-0.166,,6,1.0,False,Macrophages
+Macrophages,far,PTGDS,0.151,,6,1.0,True,B cells
+Macrophages,far,S100A10,-0.18,,6,1.0,False,Tumor cells
+Macrophages,far,S100A6,-0.425,,6,1.0,False,Tumor cells
+Macrophages,far,SERPINA1,-0.255,,6,1.0,False,Alveolar cells
+Macrophages,far,SPP1,-0.321,,6,1.0,False,Macrophages
+Macrophages,far,VIM,-0.187,,6,1.0,False,Vascular endothelium
+Macrophages,near,B2M,0.161,,6,1.0,False,Regulatory T cells
+Macrophages,near,C1QA,-0.167,,6,1.0,False,Macrophages
+Macrophages,near,CD14,-0.163,,6,1.0,False,Monocytes
+Macrophages,near,FN1,0.245,,6,1.0,False,Fibroblasts
+Macrophages,near,HLA.A,0.236,,6,1.0,False,Tumor cells
+Macrophages,near,HLA.B,0.199,,6,1.0,False,Tumor cells
+Macrophages,near,HLA.C,0.193,,6,1.0,False,Tumor cells
+Macrophages,near,HSPB1,0.19,,6,1.0,False,Tumor cells
+Macrophages,near,OLR1,0.166,,6,1.0,False,Macrophages
+Macrophages,near,PTGDS,-0.151,,6,1.0,False,B cells
+Macrophages,near,S100A10,0.18,,6,1.0,False,Tumor cells
+Macrophages,near,S100A6,0.425,,6,1.0,False,Tumor cells
+Macrophages,near,SERPINA1,0.255,,6,1.0,False,Alveolar cells
+Macrophages,near,SPP1,0.321,,6,1.0,False,Macrophages
+Macrophages,near,VIM,0.187,,6,1.0,False,Vascular endothelium
+Monocytes,far,FN1,-0.361,,6,1.0,False,Fibroblasts
+Monocytes,far,S100A9,0.337,,6,1.0,False,Monocytes
+Monocytes,near,FN1,0.361,,6,1.0,False,Fibroblasts
+Monocytes,near,S100A9,-0.337,,6,1.0,False,Monocytes
+Regulatory T cells,far,S100A6,-0.471,,6,1.0,False,Tumor cells
+Regulatory T cells,far,SERPINA1,-0.179,,6,1.0,True,Alveolar cells
+Regulatory T cells,near,S100A6,0.471,,6,1.0,False,Tumor cells
+Regulatory T cells,near,SERPINA1,0.179,,6,1.0,False,Alveolar cells
+Respiratory epithelium,far,SLPI,0.343,,6,1.0,False,Respiratory epithelium
+Respiratory epithelium,near,SLPI,-0.343,,6,1.0,False,Respiratory epithelium
+Smooth muscle cells,far,MYH11,0.3,,6,1.0,False,Smooth muscle cells
+Smooth muscle cells,near,MYH11,-0.3,,6,1.0,False,Smooth muscle cells

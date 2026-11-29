@@ -1,0 +1,101 @@
+cell_type,niche,gene,delta,patients_checked,delta_same_patients,delta_adjusted,retained,frac_patients_adjusted_same_direction,survives,composition_flag
+Alveolar cells,far,FGG,0.438,6,0.438,0.408,0.93,1.0,True,False
+Alveolar cells,far,HLA.A,-0.369,6,-0.369,-0.301,0.82,1.0,True,False
+Alveolar cells,far,HLA.B,-0.337,6,-0.337,-0.244,0.72,1.0,True,False
+Alveolar cells,far,HLA.C,-0.343,6,-0.343,-0.258,0.75,1.0,True,False
+Alveolar cells,far,KRT19,-0.203,6,-0.203,-0.112,0.55,1.0,True,False
+Alveolar cells,far,KRT7,-0.287,6,-0.287,-0.181,0.63,1.0,True,False
+Alveolar cells,far,PIGR,0.3,6,0.3,0.261,0.87,1.0,True,False
+Alveolar cells,far,S100A10,-0.188,6,-0.188,-0.141,0.75,1.0,True,False
+Alveolar cells,far,S100A6,-0.432,6,-0.432,-0.22,0.51,1.0,True,False
+Alveolar cells,far,SCGB3A1,0.626,6,0.626,0.518,0.83,1.0,True,False
+Alveolar cells,near,FGG,-0.438,6,-0.438,-0.408,0.93,1.0,True,False
+Alveolar cells,near,HLA.A,0.369,6,0.369,0.301,0.82,1.0,True,False
+Alveolar cells,near,HLA.B,0.337,6,0.337,0.244,0.72,1.0,True,False
+Alveolar cells,near,HLA.C,0.343,6,0.343,0.258,0.75,1.0,True,False
+Alveolar cells,near,KRT19,0.203,6,0.203,0.112,0.55,1.0,True,False
+Alveolar cells,near,KRT7,0.287,6,0.287,0.181,0.63,1.0,True,False
+Alveolar cells,near,PIGR,-0.3,6,-0.3,-0.261,0.87,1.0,True,False
+Alveolar cells,near,S100A10,0.188,6,0.188,0.141,0.75,1.0,True,False
+Alveolar cells,near,S100A6,0.432,6,0.432,0.22,0.51,1.0,True,False
+Alveolar cells,near,SCGB3A1,-0.626,6,-0.626,-0.518,0.83,1.0,True,False
+Cycling immune cells,far,FN1,-0.269,6,-0.269,-0.199,0.74,1.0,True,False
+Cycling immune cells,far,S100A10,-0.162,6,-0.162,-0.072,0.45,1.0,False,False
+Cycling immune cells,far,S100A6,-0.403,6,-0.403,-0.18,0.45,1.0,False,False
+Cycling immune cells,near,FN1,0.269,6,0.269,0.199,0.74,1.0,True,False
+Cycling immune cells,near,S100A10,0.162,6,0.162,0.072,0.45,1.0,False,False
+Cycling immune cells,near,S100A6,0.403,6,0.403,0.18,0.45,1.0,False,False
+Cytotoxic T cells,far,COL1A1,-0.245,6,-0.245,-0.103,0.42,1.0,False,True
+Cytotoxic T cells,far,HLA.DRB1,-0.17,6,-0.17,-0.118,0.69,1.0,True,False
+Cytotoxic T cells,far,HSPB1,-0.164,6,-0.164,-0.098,0.6,1.0,True,True
+Cytotoxic T cells,far,S100A6,-0.346,6,-0.346,-0.133,0.39,1.0,False,False
+Cytotoxic T cells,near,COL1A1,0.245,6,0.245,0.103,0.42,1.0,False,True
+Cytotoxic T cells,near,HLA.DRB1,0.17,6,0.17,0.118,0.69,1.0,True,False
+Cytotoxic T cells,near,HSPB1,0.164,6,0.164,0.098,0.6,1.0,True,False
+Cytotoxic T cells,near,S100A6,0.346,6,0.346,0.133,0.39,1.0,False,False
+Fibroblasts,far,BGN,-0.255,6,-0.255,-0.25,0.98,1.0,True,False
+Fibroblasts,far,COL1A1,-0.56,6,-0.56,-0.377,0.67,1.0,True,False
+Fibroblasts,far,COL1A2,-0.357,6,-0.357,-0.342,0.96,1.0,True,False
+Fibroblasts,far,COL3A1,-0.497,6,-0.497,-0.44,0.89,1.0,True,False
+Fibroblasts,far,COL6A3,-0.238,6,-0.238,-0.219,0.92,1.0,True,False
+Fibroblasts,far,FN1,-0.523,6,-0.523,-0.45,0.86,1.0,True,False
+Fibroblasts,far,IGFBP5,-0.169,6,-0.169,-0.158,0.94,1.0,True,False
+Fibroblasts,far,IGFBP7,0.273,6,0.273,0.129,0.47,1.0,False,False
+Fibroblasts,far,MGP,0.311,6,0.311,0.232,0.75,1.0,True,False
+Fibroblasts,far,PTGDS,0.429,6,0.429,0.317,0.74,1.0,True,False
+Fibroblasts,far,RARRES2,-0.187,6,-0.187,-0.175,0.94,1.0,True,False
+Fibroblasts,far,THBS2,-0.151,6,-0.151,-0.147,0.98,1.0,True,False
+Fibroblasts,near,BGN,0.255,6,0.255,0.25,0.98,1.0,True,False
+Fibroblasts,near,COL1A1,0.56,6,0.56,0.377,0.67,1.0,True,False
+Fibroblasts,near,COL1A2,0.357,6,0.357,0.342,0.96,1.0,True,False
+Fibroblasts,near,COL3A1,0.497,6,0.497,0.44,0.89,1.0,True,False
+Fibroblasts,near,COL6A3,0.238,6,0.238,0.219,0.92,1.0,True,False
+Fibroblasts,near,FN1,0.523,6,0.523,0.45,0.86,1.0,True,False
+Fibroblasts,near,IGFBP5,0.169,6,0.169,0.158,0.94,1.0,True,False
+Fibroblasts,near,IGFBP7,-0.273,6,-0.273,-0.129,0.47,1.0,False,False
+Fibroblasts,near,MGP,-0.311,6,-0.311,-0.232,0.75,1.0,True,False
+Fibroblasts,near,PTGDS,-0.429,6,-0.429,-0.317,0.74,1.0,True,False
+Fibroblasts,near,RARRES2,0.187,6,0.187,0.175,0.94,1.0,True,False
+Fibroblasts,near,THBS2,0.151,6,0.151,0.147,0.98,1.0,True,False
+Macrophages,far,B2M,-0.161,6,-0.161,-0.139,0.87,1.0,True,False
+Macrophages,far,C1QA,0.167,6,0.167,0.155,0.93,1.0,True,False
+Macrophages,far,CD14,0.163,6,0.163,0.157,0.96,1.0,True,False
+Macrophages,far,FN1,-0.245,6,-0.245,-0.207,0.84,1.0,True,False
+Macrophages,far,HLA.A,-0.236,6,-0.236,-0.085,0.36,0.83,False,False
+Macrophages,far,HLA.B,-0.199,6,-0.199,-0.058,0.29,1.0,False,False
+Macrophages,far,HLA.C,-0.193,6,-0.193,-0.047,0.24,0.83,False,False
+Macrophages,far,HSPB1,-0.19,6,-0.19,-0.096,0.51,1.0,True,False
+Macrophages,far,OLR1,-0.166,6,-0.166,-0.15,0.91,1.0,True,False
+Macrophages,far,PTGDS,0.151,6,0.151,0.101,0.67,1.0,True,True
+Macrophages,far,S100A10,-0.18,6,-0.18,-0.073,0.4,1.0,False,False
+Macrophages,far,S100A6,-0.425,6,-0.425,-0.21,0.5,1.0,False,False
+Macrophages,far,SERPINA1,-0.255,6,-0.255,-0.141,0.55,1.0,True,False
+Macrophages,far,SPP1,-0.321,6,-0.321,-0.159,0.49,1.0,False,False
+Macrophages,far,VIM,-0.187,6,-0.187,-0.188,1.0,1.0,True,False
+Macrophages,near,B2M,0.161,6,0.161,0.139,0.87,1.0,True,False
+Macrophages,near,C1QA,-0.167,6,-0.167,-0.155,0.93,1.0,True,False
+Macrophages,near,CD14,-0.163,6,-0.163,-0.157,0.96,1.0,True,False
+Macrophages,near,FN1,0.245,6,0.245,0.207,0.84,1.0,True,False
+Macrophages,near,HLA.A,0.236,6,0.236,0.085,0.36,0.83,False,False
+Macrophages,near,HLA.B,0.199,6,0.199,0.058,0.29,1.0,False,False
+Macrophages,near,HLA.C,0.193,6,0.193,0.047,0.24,0.83,False,False
+Macrophages,near,HSPB1,0.19,6,0.19,0.096,0.51,1.0,True,False
+Macrophages,near,OLR1,0.166,6,0.166,0.15,0.91,1.0,True,False
+Macrophages,near,PTGDS,-0.151,6,-0.151,-0.101,0.67,1.0,True,False
+Macrophages,near,S100A10,0.18,6,0.18,0.073,0.4,1.0,False,False
+Macrophages,near,S100A6,0.425,6,0.425,0.21,0.5,1.0,False,False
+Macrophages,near,SERPINA1,0.255,6,0.255,0.141,0.55,1.0,True,False
+Macrophages,near,SPP1,0.321,6,0.321,0.159,0.49,1.0,False,False
+Macrophages,near,VIM,0.187,6,0.187,0.188,1.0,1.0,True,False
+Monocytes,far,FN1,-0.361,6,-0.361,-0.334,0.93,1.0,True,False
+Monocytes,far,S100A9,0.337,6,0.337,0.322,0.96,1.0,True,False
+Monocytes,near,FN1,0.361,6,0.361,0.334,0.93,1.0,True,False
+Monocytes,near,S100A9,-0.337,6,-0.337,-0.322,0.96,1.0,True,False
+Regulatory T cells,far,S100A6,-0.471,6,-0.471,-0.19,0.4,1.0,False,False
+Regulatory T cells,far,SERPINA1,-0.179,6,-0.179,-0.094,0.52,1.0,True,True
+Regulatory T cells,near,S100A6,0.471,6,0.471,0.19,0.4,1.0,False,False
+Regulatory T cells,near,SERPINA1,0.179,6,0.179,0.094,0.52,1.0,True,False
+Respiratory epithelium,far,SLPI,0.343,6,0.343,0.312,0.91,1.0,True,False
+Respiratory epithelium,near,SLPI,-0.343,6,-0.343,-0.312,0.91,1.0,True,False
+Smooth muscle cells,far,MYH11,0.3,6,0.3,0.273,0.91,1.0,True,False
+Smooth muscle cells,near,MYH11,-0.3,6,-0.3,-0.273,0.91,1.0,True,False
