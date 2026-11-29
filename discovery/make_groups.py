@@ -8,6 +8,15 @@ Methods (--method):
   pca          Leiden on a kNN graph of expression PCA (expression only).
   banksy       Leiden on a kNN graph of the PCA of the BANKSY matrix (pybanksy; neighbours are
                searched inside each sample, then all samples are pooled). --lam sets lambda.
+  spatial-genes  Uses coordinates only to CHOOSE GENES; cells are then grouped from their own
+               expression. Steps: (1) coarse expression clusters (Leiden, resolution 1, on the
+               expression PCA; no labels used); (2) per gene, a Moran-like score inside coarse
+               clusters: expression centred within (sample, cluster), correlated with the mean of
+               the same centred expression over the cell's --spatial-k nearest spatial neighbours
+               of the same cluster; (3) the --top-genes genes with the highest score get their own
+               PCA (--n-pcs-spatial components), which is scaled to --alpha times the total
+               variance of the expression PCA and appended to it; (4) Leiden on that.
+               A simple stand-in for "learn from space which genes matter, assign from expression".
 
 Run from the repo root:
     python discovery/make_groups.py --h5ad <file> --sample-col <col> --method pca --out <folder>
@@ -38,13 +47,17 @@ from evaluation.run_record import record_run  # noqa: E402
 p = argparse.ArgumentParser()
 p.add_argument("--h5ad", required=True)
 p.add_argument("--sample-col", required=True)
-p.add_argument("--method", choices=["pca", "banksy"], required=True)
+p.add_argument("--method", choices=["pca", "banksy", "spatial-genes"], required=True)
 p.add_argument("--lam", type=float, default=0.2)
 p.add_argument("--out", required=True)
 p.add_argument("--samples", nargs="*", default=None, help="restrict to these samples")
 p.add_argument("--cells-per-group", type=int, default=75)
 p.add_argument("--n-pcs", type=int, default=30)
 p.add_argument("--seed", type=int, default=0)
+p.add_argument("--top-genes", type=int, default=200)
+p.add_argument("--n-pcs-spatial", type=int, default=10)
+p.add_argument("--alpha", type=float, default=1.0)
+p.add_argument("--spatial-k", type=int, default=15)
 p.add_argument("--n-hvg", type=int, default=None,
                help="whole-transcriptome data: keep this many highly variable genes (scanpy, seurat flavour, "
                     "on the log-normalized data) before PCA or BANKSY. Default: all genes (panel data).")
@@ -70,8 +83,46 @@ def dense(X):
     return np.asarray(X.todense()) if hasattr(X, "todense") else np.asarray(X)
 
 
+gene_scores = None
 if args.method == "pca":
     M = a.X
+elif args.method == "spatial-genes":
+    b0 = ad.AnnData(X=a.X.copy())
+    sc.pp.pca(b0, n_comps=args.n_pcs, random_state=args.seed)
+    P0 = b0.obsm["X_pca"]
+    i0 = NearestNeighbors(n_neighbors=16).fit(P0).kneighbors(P0, return_distance=False)[:, 1:]
+    A0 = sp.csr_matrix((np.ones(i0.size, np.float32), (np.repeat(np.arange(a.n_obs), 15), i0.ravel())), shape=(a.n_obs, a.n_obs))
+    sc.tl.leiden(b0, resolution=1.0, flavor="igraph", n_iterations=2, directed=False, random_state=args.seed,
+                 adjacency=sp.csr_matrix(A0.maximum(A0.T)))
+    coarse = b0.obs["leiden"].astype(str).values
+    Xd = dense(a.X).astype(np.float32)
+    key = pd.Series(sm + "|" + coarse)
+    Xc = Xd - pd.DataFrame(Xd).groupby(key.values).transform("mean").to_numpy(np.float32)
+    xy = np.asarray(a.obsm["spatial"], dtype=float)[:, :2]
+    rows, cols = [], []
+    for s in pd.unique(sm):
+        idx = np.where(sm == s)[0]
+        nb = NearestNeighbors(n_neighbors=args.spatial_k + 1).fit(xy[idx]).kneighbors(return_distance=False)[:, 1:]
+        r_, c_ = np.repeat(idx, args.spatial_k), idx[nb.ravel()]
+        keep = coarse[r_] == coarse[c_]
+        rows.append(r_[keep]); cols.append(c_[keep])
+    W = sp.csr_matrix((np.ones(sum(map(len, rows)), np.float32), (np.concatenate(rows), np.concatenate(cols))),
+                      shape=(a.n_obs, a.n_obs))
+    deg = np.asarray(W.sum(1)).ravel()
+    has = deg > 0
+    NBm = (sp.diags(1.0 / np.maximum(deg, 1)) @ W) @ Xc
+    num = (Xc[has] * NBm[has]).sum(0)
+    den = (Xc[has] ** 2).sum(0)
+    gene_scores = np.where(den > 0, num / np.maximum(den, 1e-12), 0.0)
+    top = np.argsort(-gene_scores)[:args.top_genes]
+    bs = ad.AnnData(X=Xc[:, top].copy())
+    sc.pp.pca(bs, n_comps=min(args.n_pcs_spatial, len(top) - 1), random_state=args.seed)
+    Ps = bs.obsm["X_pca"]
+    Ps = Ps * np.sqrt(args.alpha * P0.var(0).sum() / Ps.var(0).sum())
+    M = np.hstack([P0, Ps]).astype(np.float32)
+    pd.DataFrame({"gene": a.var_names, "spatial_score": gene_scores,
+                  "used": np.isin(np.arange(a.n_vars), top)}).sort_values("spatial_score", ascending=False) \
+        .to_csv(out / "gene_scores.csv", index=False)
 else:
     from banksy.embed_banksy import generate_banksy_matrix
     from banksy.initialize_banksy import initialize_banksy
@@ -92,7 +143,10 @@ else:
         M[idx] = part
 
 b = ad.AnnData(X=M if sp.issparse(M) else np.asarray(M, dtype=np.float32))
-sc.pp.pca(b, n_comps=args.n_pcs, random_state=args.seed)
+if args.method == "spatial-genes":      # M already holds principal components
+    b.obsm["X_pca"] = np.asarray(M, dtype=np.float32)
+else:
+    sc.pp.pca(b, n_comps=args.n_pcs, random_state=args.seed)
 if b.n_obs <= args.exact_knn_max:
     nn = NearestNeighbors(n_neighbors=16).fit(b.obsm["X_pca"])
     idx = nn.kneighbors(b.obsm["X_pca"], return_distance=False)[:, 1:]
