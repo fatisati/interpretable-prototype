@@ -36,6 +36,9 @@ Added overnight 2026-11-28 to 29 (same README, sections 6 to 9):
   clear state rather than missing it. Seed-to-seed agreement of scProto groupings is also low (ARI 0.20 against 0.47 for
   Leiden). Both need attention before Gate 2.
 
+- SEACells on the BANKSY 0.8 embedding: lift 8.45 but cell-type purity 0.54 (tissue patches,
+  like BANKSY 0.8 + Leiden). Gate 2 needs lift at matched purity, not raw lift.
+
 Not started: MetaQ, the pipeline versions of SEACells and scVIVA
 (only one-sample stand-alone runs exist).
 

@@ -378,6 +378,19 @@ and that needs looking into before any single grouping is interpreted cell by ce
 | scVIVA, coordinates shuffled | | 1.66 | 1.10 | 0.97 |
 | BANKSY lambda 0.2 + Leiden | yes | 3.65 | 1.79 | 0.88 |
 | BANKSY lambda 0.8 + Leiden | yes | 7.96 | 3.41 | 0.58 |
+| SEACells on the BANKSY 0.8 embedding (1 run, 778 metacells, 3.4 h, converged) | yes | 8.45 | 3.68 | 0.54 |
+
+Added 2026-11-29, SEACells on the BANKSY 0.8 embedding (the graph scProto bk08 is trained with):
+it behaves like BANKSY 0.8 + Leiden, not like scProto. Its groups are tissue patches: half of
+each group is other cell types (purity 0.54), and pairs whose expression does not change by
+niche are lifted almost as much (3.68). So on raw lift it is far ahead of scProto, but it is
+no longer a set of cell-type-pure metacells, and a cell can only be assigned with its
+coordinates. The fair Gate 2 comparison therefore needs lift at matched purity (or within
+cell-type-pure groups), not raw lift; on that reading scProto's 2.2 to 2.3 at purity 0.80 is
+the only spatially informed row that keeps purity near expression grouping. The ratio of the
+two lift columns (change / no change), a rough guard against position-only lift: PCA Leiden
+1.38, SEACells expression 1.69, scProto bk08 1.56 to 1.73, BANKSY 0.2 2.04, SEACells BANKSY
+2.30, scVIVA 2.35, so scProto does not lead on that either.
 
 Reading:
 - **Training with the spatial graph helps, and consistently.** From the same starting point as
@@ -466,7 +479,7 @@ Reading:
 ## 11. What is not done
 
 - scProto, SEACells and scVIVA were run on one NSCLC section only (sections 7 to 10); not yet
-  in the pipeline on the other datasets. SEACells on the BANKSY embedding is still running.
+  in the pipeline on the other datasets.
 - No second-cohort replication of any candidate.
 - Supplementary tables and figures of the four papers were not read, so the control lists are
   lower bounds.

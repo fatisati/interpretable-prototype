@@ -370,6 +370,7 @@ python discovery/seacells_one_sample.py --h5ad datasets/raw/pentimalli2025_nsclc
   --sample-col section --sample section_28 --out runs/spatial_discovery/pentimalli2025_nsclc3d/seacells_section_28
 # then add to the niche_mixing_check.py command above:
 #   --extra-groups "SEACells (expression PCA)=runs/spatial_discovery/pentimalli2025_nsclc3d/seacells_section_28/assignments.csv"
+# SEACells on the BANKSY 0.8 embedding (3.4 h): add --banksy-lam 0.8 --max-iter 100 and --out .../seacells_banksy08_section_28
 ```
 
 scVIVA on the same sample (about 30 min on CPU per run), real and shuffled coordinates:
