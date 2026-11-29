@@ -310,6 +310,22 @@ Reading:
 - Seed spread is large (the lift at lfc 1.5 varies by 1 to 5 across the three patches), so a
   comparison of methods needs more seeds than 3.
 
+The same test on two more samples gives the same picture:
+
+| Sample, cell type, genes | Grouping | lfc 0 | 0.5 | 1.0 | 1.5 | 2.0 |
+|---|---|---|---|---|---|---|
+| Vannan VUILD106MA, alveolar fibroblasts, 20 genes, 5 seeds | expression PCA, lift | 1.23 | 1.45 | 2.52 | 4.92 | 7.73 |
+| | expression PCA, in own groups | 2% | 1% | 17% | 52% | 83% |
+| | BANKSY 0.2, lift | 1.82 | 1.87 | 2.01 | 2.33 | 2.94 |
+| Zeng 13-month diseased mouse 1, cortical excitatory neurons, 20 genes, 10 seeds | expression PCA, lift | 1.43 | 1.45 | 1.54 | 1.75 | 2.74 |
+| | expression PCA, in own groups | 1% | 1% | 2% | 4% | 21% |
+| | BANKSY 0.2, lift | 4.07 | 4.07 | 4.19 | 4.51 | 6.00 |
+| Zeng, same, 5 genes | expression PCA, lift | 1.43 | 1.42 | 1.44 | 1.46 | 1.50 |
+
+On the sparse Zeng data (175 counts per cell) a 5-gene program is not detected at any strength
+up to four-fold, and a 20-gene program only at four-fold. Folders:
+`vannan2025_xenium/planted_effect_VUILD106MA/`, `zeng2023_starmap_ad/planted_effect_13months-disease-replicate_1/`.
+
 For a method that must be trained on the planted data (scProto): `--write-planted <folder>`
 saves each planted AnnData with `obs['planted']`; score its assignments with
 `niche_mixing_check.py --niche planted --extra-groups`.
