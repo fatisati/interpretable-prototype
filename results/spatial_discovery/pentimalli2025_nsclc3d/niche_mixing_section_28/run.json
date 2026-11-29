@@ -19,7 +19,10 @@
     "seed": 0,
     "shuffle_null": true,
     "extra_groups": [
-      "scProto v0 seed 31=runs/spatial_discovery/pentimalli2025_nsclc3d/scproto_v0_seed31/assignments.csv"
+      "scProto v0 seed 31=runs/spatial_discovery/pentimalli2025_nsclc3d/scproto_v0_seed31/assignments.csv",
+      "scProto v0 seed 32=runs/spatial_discovery/pentimalli2025_nsclc3d/scproto_v0_seed32/assignments.csv",
+      "scVIVA=runs/spatial_discovery/pentimalli2025_nsclc3d/scviva_section_28/assignments.csv",
+      "scVIVA, coordinates shuffled within cell type=runs/spatial_discovery/pentimalli2025_nsclc3d/scviva_section_28_shuffled/assignments.csv"
     ]
   },
   "n_cells": 58423,
@@ -39,13 +42,13 @@
   "run_history": [
     {
       "script": "discovery/niche_mixing_check.py",
-      "command": "python discovery/niche_mixing_check.py --h5ad datasets/raw/pentimalli2025_nsclc3d/preprocessed_objects/preprocessed_objects/cosmx.h5ad --cell-type celltypes --niche niches_3D --sample-col section --sample section_28 --exclude-niche Excluded --truth-pairs results/spatial_discovery/pentimalli2025_nsclc3d/niches_3D/pairs.csv --shuffle-null --extra-groups 'scProto v0 seed 31=runs/spatial_discovery/pentimalli2025_nsclc3d/scproto_v0_seed31/assignments.csv' --out results/spatial_discovery/pentimalli2025_nsclc3d/niche_mixing_section_28",
-      "git_commit": "dad0e712d101b008baa0149386a16468cd1d0152",
+      "command": "python discovery/niche_mixing_check.py --h5ad datasets/raw/pentimalli2025_nsclc3d/preprocessed_objects/preprocessed_objects/cosmx.h5ad --cell-type celltypes --niche niches_3D --sample-col section --sample section_28 --exclude-niche Excluded --truth-pairs results/spatial_discovery/pentimalli2025_nsclc3d/niches_3D/pairs.csv --shuffle-null --extra-groups 'scProto v0 seed 31=runs/spatial_discovery/pentimalli2025_nsclc3d/scproto_v0_seed31/assignments.csv' 'scProto v0 seed 32=runs/spatial_discovery/pentimalli2025_nsclc3d/scproto_v0_seed32/assignments.csv' scVIVA=runs/spatial_discovery/pentimalli2025_nsclc3d/scviva_section_28/assignments.csv 'scVIVA, coordinates shuffled within cell type=runs/spatial_discovery/pentimalli2025_nsclc3d/scviva_section_28_shuffled/assignments.csv' --out results/spatial_discovery/pentimalli2025_nsclc3d/niche_mixing_section_28",
+      "git_commit": "22d175ad8e25473df01c57da3bc945c3181e4ebf",
       "git_dirty": false,
       "git_dirty_files": [],
       "script_committed": true,
-      "started_at": "2026-11-28T20:36:31-05:00",
-      "finished_at": "2026-11-28T20:37:37-05:00"
+      "started_at": "2026-11-28T21:34:23-05:00",
+      "finished_at": "2026-11-28T21:35:24-05:00"
     }
   ]
 }

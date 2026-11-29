@@ -539,3 +539,273 @@ scProto v0 seed 31,Vascular endothelium,Desmoplastic stroma,134,0.06932199028153
 scProto v0 seed 31,Vascular endothelium,Smooth muscle structures,75,0.0996803797388317,0.03609756097560975,2.761415925197365,True,False,0.0
 scProto v0 seed 31,Vascular endothelium,T cell aggregates,232,0.20113396437216072,0.1126829268292683,1.7849550950776167,True,False,0.0
 scProto v0 seed 31,Vascular endothelium,Vascular stroma,1007,0.6273541708407033,0.49073170731707316,1.278405616524296,True,True,3.0
+scProto v0 seed 32,Alveolar cells,Alveolar spaces,438,0.8190766462476438,0.7211221122112211,1.135836264590554,True,False,0.0
+scProto v0 seed 32,Alveolar cells,T cell aggregates,57,0.49947357208145193,0.0924092409240924,5.405017583595712,True,False,0.0
+scProto v0 seed 32,B cells,T cell aggregates,70,0.4444713478611783,0.3988439306358382,1.1143991765215049,True,False,0.0
+scProto v0 seed 32,Basal epithelial cells,Airways,691,0.9908536585365854,0.9426229508196722,1.0511664899257687,True,True,7.0
+scProto v0 seed 32,Cycling immune cells,Airways,93,0.24473217545506704,0.08622305529522024,2.838361208810397,True,False,0.0
+scProto v0 seed 32,Cycling immune cells,Desmoplastic stroma,212,0.2481580175930021,0.19775070290534208,1.2549033401503946,True,False,0.0
+scProto v0 seed 32,Cycling immune cells,T cell aggregates,262,0.3284869860730693,0.24461105904404873,1.342895073333199,True,False,0.0
+scProto v0 seed 32,Cycling immune cells,Tumor surface,149,0.25171278199401853,0.1387066541705717,1.8147130972136334,True,True,1.0
+scProto v0 seed 32,Cycling immune cells,Vascular stroma,153,0.23353585175835814,0.14245548266166824,1.6393602225405797,True,False,0.0
+scProto v0 seed 32,Cytotoxic T cells,Airways,421,0.16422970063373674,0.06988352745424292,2.3500488114494233,True,True,1.0
+scProto v0 seed 32,Cytotoxic T cells,Alveolar spaces,228,0.07451332882301963,0.03777038269550749,1.9727978247856737,True,True,1.0
+scProto v0 seed 32,Cytotoxic T cells,DC islands,101,0.05421028977767719,0.016638935108153077,3.2580384156383992,True,True,1.0
+scProto v0 seed 32,Cytotoxic T cells,Desmoplastic stroma,1153,0.2750851276602712,0.19168053244592345,1.435122931630408,True,True,1.0
+scProto v0 seed 32,Cytotoxic T cells,Macrophage islands,66,0.08293463900060595,0.010815307820299502,7.668264313748335,True,True,1.0
+scProto v0 seed 32,Cytotoxic T cells,Smooth muscle structures,210,0.06204867660175402,0.03477537437603993,1.7842705568255581,True,True,1.0
+scProto v0 seed 32,Cytotoxic T cells,T cell aggregates,2449,0.5094102706583008,0.40732113144758736,1.2506355092550603,True,False,0.0
+scProto v0 seed 32,Cytotoxic T cells,Tumor core,75,0.05102580643942951,0.012312811980033278,4.144122928391504,True,True,1.0
+scProto v0 seed 32,Cytotoxic T cells,Tumor surface,372,0.13051267637779534,0.06173044925124792,2.114235000082345,True,True,1.0
+scProto v0 seed 32,Cytotoxic T cells,Vascular stroma,633,0.13703092588643948,0.10515806988352745,1.3030947224327551,True,False,0.0
+scProto v0 seed 32,Dendritic cells,Alveolar spaces,55,0.11876874736990418,0.06257242178447277,1.898100536670876,True,False,0.0
+scProto v0 seed 32,Dendritic cells,DC islands,161,0.23485107615664075,0.1853997682502897,1.266727992019881,True,False,0.0
+scProto v0 seed 32,Dendritic cells,T cell aggregates,383,0.514264700876123,0.4426419466975666,1.1618074263248537,True,False,0.0
+scProto v0 seed 32,Dendritic cells,Tumor surface,61,0.18872238358371657,0.06952491309385864,2.71445695054579,True,False,0.0
+scProto v0 seed 32,Fibroblasts,Airways,762,0.19342001069544892,0.0497125685915861,3.8907667854480055,True,True,8.0
+scProto v0 seed 32,Fibroblasts,Alveolar spaces,435,0.08639739974738633,0.028351188920825714,3.0473995284170274,True,True,5.0
+scProto v0 seed 32,Fibroblasts,DC islands,99,0.030026091568498094,0.006401881369218709,4.690198058475192,True,True,3.0
+scProto v0 seed 32,Fibroblasts,Desmoplastic stroma,6150,0.5074100905310495,0.40168539325842695,1.2632027428605148,True,True,2.0
+scProto v0 seed 32,Fibroblasts,Macrophage islands,105,0.014594237273831311,0.00679383328978312,2.148159463344324,True,True,1.0
+scProto v0 seed 32,Fibroblasts,Smooth muscle structures,279,0.08225377309526624,0.018160438986151033,4.5292833041091205,True,True,5.0
+scProto v0 seed 32,Fibroblasts,T cell aggregates,1981,0.25658444177257544,0.12934413378625556,1.983734663966962,True,False,0.0
+scProto v0 seed 32,Fibroblasts,Tumor core,1015,0.21684088122262632,0.06623987457538542,3.2735702265837903,True,True,4.0
+scProto v0 seed 32,Fibroblasts,Tumor surface,1699,0.20636958264773791,0.11092239351972824,1.8604862021033994,True,True,2.0
+scProto v0 seed 32,Fibroblasts,Vascular stroma,2259,0.21324634509090157,0.14750457277240658,1.445693113663207,True,False,0.0
+scProto v0 seed 32,Lymphatic endothelial cells,Desmoplastic stroma,267,0.44767455925938027,0.3976083707025411,1.1259183464079903,True,False,0.0
+scProto v0 seed 32,Lymphatic endothelial cells,T cell aggregates,138,0.2865146869750776,0.20478325859491778,1.3991118655936272,True,False,0.0
+scProto v0 seed 32,Lymphatic endothelial cells,Vascular stroma,88,0.17724311175625512,0.13004484304932734,1.3629384110912033,True,False,0.0
+scProto v0 seed 32,Macrophages,Airways,488,0.17658682059344125,0.05186920864841836,3.404463364582792,True,True,1.0
+scProto v0 seed 32,Macrophages,Alveolar spaces,482,0.08922014679378451,0.0512301629566514,1.7415550067501928,True,False,0.0
+scProto v0 seed 32,Macrophages,DC islands,107,0.029876364967682218,0.011289807221216317,2.6463131196374374,True,False,0.0
+scProto v0 seed 32,Macrophages,Desmoplastic stroma,1990,0.2827152021881476,0.2118436468207477,1.3345465225462634,True,False,0.0
+scProto v0 seed 32,Macrophages,Macrophage islands,812,0.21134109393840209,0.08637767600383428,2.446709655965052,True,True,2.0
+scProto v0 seed 32,Macrophages,Smooth muscle structures,176,0.058199122170811045,0.018638832676536373,3.1224660460671134,True,False,0.0
+scProto v0 seed 32,Macrophages,T cell aggregates,1579,0.3045365262321132,0.16806901693471082,1.81197303218841,True,False,0.0
+scProto v0 seed 32,Macrophages,Tumor core,542,0.16034833228847328,0.057620619874321016,2.782829005279992,True,True,2.0
+scProto v0 seed 32,Macrophages,Tumor surface,1950,0.31985870820050605,0.20758334220896793,1.5408688616185486,True,False,0.0
+scProto v0 seed 32,Macrophages,Vascular stroma,814,0.1298156222913681,0.08659069123442326,1.49918681143131,True,False,0.0
+scProto v0 seed 32,Mast cells,Airways,60,0.18824762609446294,0.15567282321899736,1.2092516998271432,True,False,0.0
+scProto v0 seed 32,Mast cells,Desmoplastic stroma,112,0.3779432448084719,0.2928759894459103,1.2904548629046022,True,False,0.0
+scProto v0 seed 32,Mast cells,T cell aggregates,63,0.1541658523874666,0.16358839050131926,0.9424009363685458,True,False,0.0
+scProto v0 seed 32,Mast cells,Vascular stroma,71,0.25294290555728466,0.18469656992084432,1.369505160088727,True,False,0.0
+scProto v0 seed 32,Monocytes,Airways,91,0.1128391060232892,0.04689942678478374,2.4059804939854663,True,False,0.0
+scProto v0 seed 32,Monocytes,Alveolar spaces,82,0.10374880915853742,0.042209484106305366,2.4579501824102876,True,False,0.0
+scProto v0 seed 32,Monocytes,Desmoplastic stroma,544,0.3255006321788015,0.2829598749348619,1.1503420131696502,True,False,0.0
+scProto v0 seed 32,Monocytes,Smooth muscle structures,85,0.06695164153047165,0.04377279833246483,1.5295261916306557,True,False,0.0
+scProto v0 seed 32,Monocytes,T cell aggregates,261,0.17785132260402667,0.1354872329338197,1.3126795695274123,True,False,0.0
+scProto v0 seed 32,Monocytes,Tumor surface,183,0.2722955482567852,0.09484106305367379,2.871072291784455,True,True,2.0
+scProto v0 seed 32,Monocytes,Vascular stroma,455,0.2715317154666118,0.2365815528921313,1.147729872203586,True,False,0.0
+scProto v0 seed 32,Pericytes,Alveolar spaces,84,0.10289004345179258,0.05600539811066127,1.8371451131994772,True,True,1.0
+scProto v0 seed 32,Pericytes,Desmoplastic stroma,105,0.10545203627925691,0.07017543859649122,1.502691516979411,True,False,0.0
+scProto v0 seed 32,Pericytes,T cell aggregates,126,0.13762269372962047,0.08434547908232119,1.63165465685838,True,False,0.0
+scProto v0 seed 32,Pericytes,Vascular stroma,1015,0.7161313990174927,0.6842105263157895,1.0466535831794124,True,False,0.0
+scProto v0 seed 32,Plasma cells,Airways,117,0.15718201770302317,0.07090464547677261,2.2168084565702237,True,True,2.0
+scProto v0 seed 32,Plasma cells,Desmoplastic stroma,818,0.551830934670668,0.4993887530562347,1.1050127406624393,True,False,0.0
+scProto v0 seed 32,Plasma cells,T cell aggregates,371,0.2608196872530593,0.22616136919315402,1.1532459685027163,True,False,0.0
+scProto v0 seed 32,Plasma cells,Vascular stroma,213,0.14500795995972898,0.1295843520782396,1.1190236910099842,True,False,0.0
+scProto v0 seed 32,Regulatory T cells,Airways,67,0.09988612919647402,0.06005459508644222,1.6632553937412873,True,False,0.0
+scProto v0 seed 32,Regulatory T cells,Desmoplastic stroma,252,0.2987868853716291,0.2283894449499545,1.3082342112486869,True,True,1.0
+scProto v0 seed 32,Regulatory T cells,T cell aggregates,276,0.325134330879174,0.2502274795268426,1.2993550168589534,True,False,0.0
+scProto v0 seed 32,Regulatory T cells,Tumor surface,182,0.24897238748784886,0.16469517743403095,1.5117163196085408,True,True,1.0
+scProto v0 seed 32,Regulatory T cells,Vascular stroma,122,0.1314822168946663,0.11010009099181074,1.194206250968911,True,False,0.0
+scProto v0 seed 32,Respiratory epithelium,Airways,2195,0.9910427193385393,0.9733806566104702,1.0181450726477064,True,True,11.0
+scProto v0 seed 32,Smooth muscle cells,Airways,220,0.4014295673813366,0.15778097982708933,2.5442202718050013,True,True,4.0
+scProto v0 seed 32,Smooth muscle cells,Alveolar spaces,55,0.061171565849894666,0.03890489913544669,1.5723358036972923,True,True,2.0
+scProto v0 seed 32,Smooth muscle cells,Desmoplastic stroma,104,0.24133113677155654,0.07420749279538905,3.2521127945526263,True,False,0.0
+scProto v0 seed 32,Smooth muscle cells,Smooth muscle structures,549,0.513713978536215,0.39481268011527376,1.3011587631537709,True,True,1.0
+scProto v0 seed 32,Smooth muscle cells,Vascular stroma,201,0.23230409006642236,0.1440922190201729,1.6121903850609711,True,True,2.0
+scProto v0 seed 32,Tumor cells,Alveolar spaces,183,0.060560677775460835,0.015991564888849837,3.787038866827032,True,True,1.0
+scProto v0 seed 32,Tumor cells,DC islands,129,0.06915327435996071,0.011246814866883403,6.148698558521194,True,True,1.0
+scProto v0 seed 32,Tumor cells,Desmoplastic stroma,1264,0.28383715494311945,0.11097443106932607,2.55768064957058,True,True,2.0
+scProto v0 seed 32,Tumor cells,Macrophage islands,149,0.026221078175636587,0.013004129689833934,2.016365477817027,True,True,1.0
+scProto v0 seed 32,Tumor cells,T cell aggregates,289,0.11275901215906027,0.025305333450487653,4.455938602021754,True,True,3.0
+scProto v0 seed 32,Tumor cells,Tumor core,4824,0.5627610206656237,0.4237764695545207,1.3279666548197104,True,False,0.0
+scProto v0 seed 32,Tumor cells,Tumor surface,3771,0.36678254222830703,0.3312538441261752,1.1072552024138893,True,False,0.0
+scProto v0 seed 32,Tumor cells,Vascular stroma,330,0.0753576097198924,0.028907828837536245,2.606823575143147,True,True,1.0
+scProto v0 seed 32,Vascular endothelium,Airways,151,0.13843109175072388,0.07317073170731707,1.8918915872598931,True,False,0.0
+scProto v0 seed 32,Vascular endothelium,Alveolar spaces,315,0.2683077937092985,0.15317073170731707,1.7516910098855478,True,True,3.0
+scProto v0 seed 32,Vascular endothelium,Desmoplastic stroma,134,0.08502687713484472,0.06487804878048781,1.3105646475671555,True,False,0.0
+scProto v0 seed 32,Vascular endothelium,Smooth muscle structures,75,0.08451058107814587,0.03609756097560975,2.3411715028405276,True,False,0.0
+scProto v0 seed 32,Vascular endothelium,T cell aggregates,232,0.1975406681745658,0.1126829268292683,1.7530665357483113,True,False,0.0
+scProto v0 seed 32,Vascular endothelium,Vascular stroma,1007,0.6264742742011932,0.49073170731707316,1.2766125865928888,True,True,3.0
+scVIVA,Alveolar cells,Alveolar spaces,438,0.7586310205835395,0.7211221122112211,1.0520146418160754,True,False,0.0
+scVIVA,Alveolar cells,T cell aggregates,57,0.14823718868324956,0.0924092409240924,1.604138148965165,True,False,0.0
+scVIVA,B cells,T cell aggregates,70,0.41473574387243456,0.3988439306358382,1.039844691158423,True,False,0.0
+scVIVA,Basal epithelial cells,Airways,691,0.9853220345714313,0.9426229508196722,1.0452981584149097,True,True,7.0
+scVIVA,Cycling immune cells,Airways,93,0.24288677855679644,0.08622305529522024,2.8169586165228457,True,False,0.0
+scVIVA,Cycling immune cells,Desmoplastic stroma,212,0.2450719745368918,0.19775070290534208,1.2392976153121495,True,False,0.0
+scVIVA,Cycling immune cells,T cell aggregates,262,0.3643416166256406,0.24461105904404873,1.48947319900214,True,False,0.0
+scVIVA,Cycling immune cells,Tumor surface,149,0.28076581524587074,0.1387066541705717,2.0241697626171895,True,True,1.0
+scVIVA,Cycling immune cells,Vascular stroma,153,0.1980000226601856,0.14245548266166824,1.3899080538053816,True,False,0.0
+scVIVA,Cytotoxic T cells,Airways,421,0.24045886714495276,0.06988352745424292,3.4408518846218246,True,True,1.0
+scVIVA,Cytotoxic T cells,Alveolar spaces,228,0.18906438147518576,0.03777038269550749,5.005625254034653,True,True,1.0
+scVIVA,Cytotoxic T cells,DC islands,101,0.06616566086553047,0.016638935108153077,3.9765562180183815,True,True,1.0
+scVIVA,Cytotoxic T cells,Desmoplastic stroma,1153,0.35020272450368406,0.19168053244592345,1.827012477662449,True,True,1.0
+scVIVA,Cytotoxic T cells,Macrophage islands,66,0.04927896531890666,0.010815307820299502,4.556408947178908,True,True,1.0
+scVIVA,Cytotoxic T cells,Smooth muscle structures,210,0.1479309210317219,0.03477537437603993,4.253898733974395,True,True,1.0
+scVIVA,Cytotoxic T cells,T cell aggregates,2449,0.5576849799469318,0.40732113144758736,1.369153075768407,True,False,0.0
+scVIVA,Cytotoxic T cells,Tumor core,75,0.10873074052695936,0.012312811980033278,8.830699331986834,True,True,1.0
+scVIVA,Cytotoxic T cells,Tumor surface,372,0.19420270297972778,0.06173044925124792,3.145979096787504,True,True,1.0
+scVIVA,Cytotoxic T cells,Vascular stroma,633,0.14139916226733096,0.10515806988352745,1.344634438649777,True,False,0.0
+scVIVA,Dendritic cells,Alveolar spaces,55,0.08921155431077411,0.06257242178447277,1.425732803151816,True,False,0.0
+scVIVA,Dendritic cells,DC islands,161,0.20964930076211266,0.1853997682502897,1.130795915985645,True,False,0.0
+scVIVA,Dendritic cells,T cell aggregates,383,0.5283639248290879,0.4426419466975666,1.1936598615903216,True,False,0.0
+scVIVA,Dendritic cells,Tumor surface,61,0.1005993469793618,0.06952491309385864,1.4469539407198206,True,False,0.0
+scVIVA,Fibroblasts,Airways,762,0.305377698664326,0.0497125685915861,6.142867031739162,True,True,8.0
+scVIVA,Fibroblasts,Alveolar spaces,435,0.1588569192793135,0.028351188920825714,5.603183687391085,True,True,5.0
+scVIVA,Fibroblasts,DC islands,99,0.040777372682929004,0.006401881369218709,6.369592051329359,True,True,3.0
+scVIVA,Fibroblasts,Desmoplastic stroma,6150,0.5688070426178582,0.40168539325842695,1.416051099104598,True,True,2.0
+scVIVA,Fibroblasts,Macrophage islands,105,0.03071917626416016,0.00679383328978312,4.521626444728497,True,True,1.0
+scVIVA,Fibroblasts,Smooth muscle structures,279,0.19591871119456972,0.018160438986151033,10.7882144998794,True,True,5.0
+scVIVA,Fibroblasts,T cell aggregates,1981,0.3397715710437658,0.12934413378625556,2.626880408857559,True,False,0.0
+scVIVA,Fibroblasts,Tumor core,1015,0.35434729238986246,0.06623987457538542,5.349455968347154,True,True,4.0
+scVIVA,Fibroblasts,Tumor surface,1699,0.26258695689199246,0.11092239351972824,2.367303378152309,True,True,2.0
+scVIVA,Fibroblasts,Vascular stroma,2259,0.26968645930363844,0.14750457277240658,1.8283260934544274,True,False,0.0
+scVIVA,Lymphatic endothelial cells,Desmoplastic stroma,267,0.5034869557505282,0.3976083707025411,1.2662886217936216,True,False,0.0
+scVIVA,Lymphatic endothelial cells,T cell aggregates,138,0.2208437463798005,0.20478325859491778,1.0784267615188798,True,False,0.0
+scVIVA,Lymphatic endothelial cells,Vascular stroma,88,0.18329675816836893,0.13004484304932734,1.4094888645360786,True,False,0.0
+scVIVA,Macrophages,Airways,488,0.3269796235464513,0.05186920864841836,6.303925432192262,True,True,1.0
+scVIVA,Macrophages,Alveolar spaces,482,0.19518454846648997,0.0512301629566514,3.8099536913760383,True,False,0.0
+scVIVA,Macrophages,DC islands,107,0.05091253341649814,0.011289807221216317,4.5096016627122735,True,False,0.0
+scVIVA,Macrophages,Desmoplastic stroma,1990,0.3763268953327946,0.2118436468207477,1.776437013715238,True,False,0.0
+scVIVA,Macrophages,Macrophage islands,812,0.21841070632393236,0.08637767600383428,2.52855502056153,True,True,2.0
+scVIVA,Macrophages,Smooth muscle structures,176,0.09002073746572634,0.018638832676536373,4.8297411660897405,True,False,0.0
+scVIVA,Macrophages,T cell aggregates,1579,0.37273906855832706,0.16806901693471082,2.2177738369417828,True,False,0.0
+scVIVA,Macrophages,Tumor core,542,0.2440708321231007,0.057620619874321016,4.235824478380393,True,True,2.0
+scVIVA,Macrophages,Tumor surface,1950,0.3757262198973849,0.20758334220896793,1.8100017848212147,True,False,0.0
+scVIVA,Macrophages,Vascular stroma,814,0.1583103038570013,0.08659069123442326,1.8282600773842377,True,False,0.0
+scVIVA,Mast cells,Airways,60,0.16119321291735084,0.15567282321899736,1.0354614863673892,True,False,0.0
+scVIVA,Mast cells,Desmoplastic stroma,112,0.3413375820340655,0.2928759894459103,1.1654679602784759,True,False,0.0
+scVIVA,Mast cells,T cell aggregates,63,0.21432384900445953,0.16358839050131926,1.3101409479466155,True,False,0.0
+scVIVA,Mast cells,Vascular stroma,71,0.19759564662113388,0.18469656992084432,1.0698392867058535,True,False,0.0
+scVIVA,Monocytes,Airways,91,0.1073861647511362,0.04689942678478374,2.289711668415893,True,False,0.0
+scVIVA,Monocytes,Alveolar spaces,82,0.0890103828574261,0.042209484106305366,2.108776848190132,True,False,0.0
+scVIVA,Monocytes,Desmoplastic stroma,544,0.3888691860092806,0.2829598749348619,1.374290917038323,True,False,0.0
+scVIVA,Monocytes,Smooth muscle structures,85,0.19444735814521102,0.04377279833246483,4.44219619381738,True,False,0.0
+scVIVA,Monocytes,T cell aggregates,261,0.24198471509527286,0.1354872329338197,1.7860333394916486,True,False,0.0
+scVIVA,Monocytes,Tumor surface,183,0.26944458806409544,0.09484106305367379,2.8410118928296657,True,True,2.0
+scVIVA,Monocytes,Vascular stroma,455,0.3073290488413998,0.2365815528921313,1.299040627151203,True,False,0.0
+scVIVA,Pericytes,Alveolar spaces,84,0.16308841782127623,0.05600539811066127,2.9120124724232697,True,True,1.0
+scVIVA,Pericytes,Desmoplastic stroma,105,0.08868366456305324,0.07017543859649122,1.2637422200235087,True,False,0.0
+scVIVA,Pericytes,T cell aggregates,126,0.13013004623607002,0.08434547908232119,1.542821828174846,True,False,0.0
+scVIVA,Pericytes,Vascular stroma,1015,0.7348130822341414,0.6842105263157895,1.073957581726822,True,False,0.0
+scVIVA,Plasma cells,Airways,117,0.2239508132167868,0.07090464547677261,3.1584787105402006,True,True,2.0
+scVIVA,Plasma cells,Desmoplastic stroma,818,0.558768338647172,0.4993887530562347,1.1189045312445207,True,False,0.0
+scVIVA,Plasma cells,T cell aggregates,371,0.26679264181339385,0.22616136919315402,1.179656113531655,True,False,0.0
+scVIVA,Plasma cells,Vascular stroma,213,0.15335301225558198,0.1295843520782396,1.1834223021232648,True,False,0.0
+scVIVA,Regulatory T cells,Airways,67,0.13339713512926524,0.06005459508644222,2.2212644167736744,True,False,0.0
+scVIVA,Regulatory T cells,Desmoplastic stroma,252,0.36316477251253354,0.2283894449499545,1.5901118923955153,True,True,1.0
+scVIVA,Regulatory T cells,T cell aggregates,276,0.3899232342928985,0.2502274795268426,1.5582750345014378,True,False,0.0
+scVIVA,Regulatory T cells,Tumor surface,182,0.35186648582638114,0.16469517743403095,2.136471093498303,True,True,1.0
+scVIVA,Regulatory T cells,Vascular stroma,122,0.1334187702288138,0.11010009099181074,1.2117952767063336,True,False,0.0
+scVIVA,Respiratory epithelium,Airways,2195,0.9910168231529825,0.9733806566104702,1.0181184682711133,True,True,11.0
+scVIVA,Smooth muscle cells,Airways,220,0.457106357248901,0.15778097982708933,2.8970941728834454,True,True,4.0
+scVIVA,Smooth muscle cells,Alveolar spaces,55,0.18192634123145307,0.03890489913544669,4.676180770912164,True,True,2.0
+scVIVA,Smooth muscle cells,Desmoplastic stroma,104,0.32539171449339716,0.07420749279538905,4.384890288512964,True,False,0.0
+scVIVA,Smooth muscle cells,Smooth muscle structures,549,0.567424747383849,0.39481268011527376,1.437199907607267,True,True,1.0
+scVIVA,Smooth muscle cells,Vascular stroma,201,0.3250246149918162,0.1440922190201729,2.255670828043204,True,True,2.0
+scVIVA,Tumor cells,Alveolar spaces,183,0.1067981994112059,0.015991564888849837,6.678408282961178,True,True,1.0
+scVIVA,Tumor cells,DC islands,129,0.08979077003774301,0.011246814866883403,7.983662139059009,True,True,1.0
+scVIVA,Tumor cells,Desmoplastic stroma,1264,0.3722212119066182,0.11097443106932607,3.354116874670801,True,True,2.0
+scVIVA,Tumor cells,Macrophage islands,149,0.06621137139832001,0.013004129689833934,5.091564985704594,True,True,1.0
+scVIVA,Tumor cells,T cell aggregates,289,0.15915072264826363,0.025305333450487653,6.289216577985724,True,True,3.0
+scVIVA,Tumor cells,Tumor core,4824,0.5977421573433052,0.4237764695545207,1.4105128535608866,True,False,0.0
+scVIVA,Tumor cells,Tumor surface,3771,0.3868227594198142,0.3312538441261752,1.1677532692193384,True,False,0.0
+scVIVA,Tumor cells,Vascular stroma,330,0.08812612595670472,0.028907828837536245,3.04852109274546,True,True,1.0
+scVIVA,Vascular endothelium,Airways,151,0.1776320690247844,0.07317073170731707,2.4276382766720537,True,False,0.0
+scVIVA,Vascular endothelium,Alveolar spaces,315,0.3763769935423965,0.15317073170731707,2.457238333636665,True,True,3.0
+scVIVA,Vascular endothelium,Desmoplastic stroma,134,0.12093463391249311,0.06487804878048781,1.8640300715835403,True,False,0.0
+scVIVA,Vascular endothelium,Smooth muscle structures,75,0.23480392184577478,0.03609756097560975,6.50470324032214,True,False,0.0
+scVIVA,Vascular endothelium,T cell aggregates,232,0.191821311044726,0.1126829268292683,1.7023103361112046,True,False,0.0
+scVIVA,Vascular endothelium,Vascular stroma,1007,0.6623671299818465,0.49073170731707316,1.3497540919113176,True,True,3.0
+"scVIVA, coordinates shuffled within cell type",Alveolar cells,Alveolar spaces,438,0.7378549257562036,0.7211221122112211,1.0232038558541405,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Alveolar cells,T cell aggregates,57,0.09174027723891931,0.0924092409240924,0.9927608572640197,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",B cells,T cell aggregates,70,0.39360197949805587,0.3988439306358382,0.9868571370023719,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Basal epithelial cells,Airways,691,0.9578262617058632,0.9426229508196722,1.0161287298096982,True,True,7.0
+"scVIVA, coordinates shuffled within cell type",Cycling immune cells,Airways,93,0.10844169882229164,0.08622305529522024,1.2576879635150564,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Cycling immune cells,Desmoplastic stroma,212,0.1929375564700538,0.19775070290534208,0.975660534377002,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Cycling immune cells,T cell aggregates,262,0.275061639665078,0.24461105904404873,1.1244857069832883,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Cycling immune cells,Tumor surface,149,0.20006421025877086,0.1387066541705717,1.4423548131493817,True,True,1.0
+"scVIVA, coordinates shuffled within cell type",Cycling immune cells,Vascular stroma,153,0.17250996249297826,0.14245548266166824,1.2109745393421565,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Cytotoxic T cells,Airways,421,0.08715106544214565,0.06988352745424292,1.247090245969751,True,True,1.0
+"scVIVA, coordinates shuffled within cell type",Cytotoxic T cells,Alveolar spaces,228,0.05715508891658721,0.03777038269550749,1.5132250413598638,True,True,1.0
+"scVIVA, coordinates shuffled within cell type",Cytotoxic T cells,DC islands,101,0.022127942856334522,0.016638935108153077,1.329889365665705,True,True,1.0
+"scVIVA, coordinates shuffled within cell type",Cytotoxic T cells,Desmoplastic stroma,1153,0.23222512900443168,0.19168053244592345,1.211521723365134,True,True,1.0
+"scVIVA, coordinates shuffled within cell type",Cytotoxic T cells,Macrophage islands,66,0.02959713670839666,0.010815307820299502,2.7365967941148295,True,True,1.0
+"scVIVA, coordinates shuffled within cell type",Cytotoxic T cells,Smooth muscle structures,210,0.04922958306440303,0.03477537437603993,1.4156449484069964,True,True,1.0
+"scVIVA, coordinates shuffled within cell type",Cytotoxic T cells,T cell aggregates,2449,0.4457045622435518,0.40732113144758736,1.0942338313250597,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Cytotoxic T cells,Tumor core,75,0.0265000950218212,0.012312811980033278,2.152237447042505,True,True,1.0
+"scVIVA, coordinates shuffled within cell type",Cytotoxic T cells,Tumor surface,372,0.10731576321227947,0.06173044925124792,1.7384575118754706,True,True,1.0
+"scVIVA, coordinates shuffled within cell type",Cytotoxic T cells,Vascular stroma,633,0.11239752793979299,0.10515806988352745,1.0688435805667023,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Dendritic cells,Alveolar spaces,55,0.06185476632342905,0.06257242178447277,0.9885308025392459,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Dendritic cells,DC islands,161,0.18425438110540338,0.1853997682502897,0.9938220680872694,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Dendritic cells,T cell aggregates,383,0.44867226067943095,0.4426419466975666,1.0136234580270913,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Dendritic cells,Tumor surface,61,0.1118947400384895,0.06952491309385864,1.6094193442202738,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Fibroblasts,Airways,762,0.13866128815099918,0.0497125685915861,2.7892601826747643,True,True,8.0
+"scVIVA, coordinates shuffled within cell type",Fibroblasts,Alveolar spaces,435,0.06282936843732559,0.028351188920825714,2.216110534651106,True,True,5.0
+"scVIVA, coordinates shuffled within cell type",Fibroblasts,DC islands,99,0.02170115821614903,0.006401881369218709,3.3898094895184627,True,True,3.0
+"scVIVA, coordinates shuffled within cell type",Fibroblasts,Desmoplastic stroma,6150,0.48140043463593246,0.40168539325842695,1.1984514316810626,True,True,2.0
+"scVIVA, coordinates shuffled within cell type",Fibroblasts,Macrophage islands,105,0.016434721141742353,0.00679383328978312,2.419064531132615,True,True,1.0
+"scVIVA, coordinates shuffled within cell type",Fibroblasts,Smooth muscle structures,279,0.06820422363459151,0.018160438986151033,3.755648400713406,True,True,5.0
+"scVIVA, coordinates shuffled within cell type",Fibroblasts,T cell aggregates,1981,0.22865872164560203,0.12934413378625556,1.7678321772479169,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Fibroblasts,Tumor core,1015,0.192254748108227,0.06623987457538542,2.902402055267001,True,True,4.0
+"scVIVA, coordinates shuffled within cell type",Fibroblasts,Tumor surface,1699,0.1927104857140654,0.11092239351972824,1.7373451798061916,True,True,2.0
+"scVIVA, coordinates shuffled within cell type",Fibroblasts,Vascular stroma,2259,0.20304834099024757,0.14750457277240658,1.376556246181891,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Lymphatic endothelial cells,Desmoplastic stroma,267,0.42507262932050505,0.3976083707025411,1.0690736429151046,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Lymphatic endothelial cells,T cell aggregates,138,0.21881250830685453,0.20478325859491778,1.0685077960385816,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Lymphatic endothelial cells,Vascular stroma,88,0.1318718364981515,0.13004484304932734,1.0140489496237168,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Macrophages,Airways,488,0.11359610371021915,0.05186920864841836,2.1900489070538964,True,True,1.0
+"scVIVA, coordinates shuffled within cell type",Macrophages,Alveolar spaces,482,0.07032521142849271,0.0512301629566514,1.372730582332886,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Macrophages,DC islands,107,0.02474456896162543,0.011289807221216317,2.1917618677424637,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Macrophages,Desmoplastic stroma,1990,0.2549420942108165,0.2118436468207477,1.2034446066090276,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Macrophages,Macrophage islands,812,0.14307730281049413,0.08637767600383428,1.656415284941713,True,True,2.0
+"scVIVA, coordinates shuffled within cell type",Macrophages,Smooth muscle structures,176,0.04222745241107044,0.018638832676536373,2.265563146785945,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Macrophages,T cell aggregates,1579,0.2346898162816724,0.16806901693471082,1.3963895342640191,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Macrophages,Tumor core,542,0.13080671352548853,0.057620619874321016,2.2701372149552896,True,True,2.0
+"scVIVA, coordinates shuffled within cell type",Macrophages,Tumor surface,1950,0.2840040571028903,0.20758334220896793,1.3681447368594342,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Macrophages,Vascular stroma,814,0.11861324457870458,0.08659069123442326,1.3698151947717803,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Mast cells,Airways,60,0.1465055539821895,0.15567282321899736,0.9411119484618614,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Mast cells,Desmoplastic stroma,112,0.2944219126550285,0.2928759894459103,1.005278422488791,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Mast cells,T cell aggregates,63,0.19755824254477827,0.16358839050131926,1.2076544181366284,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Mast cells,Vascular stroma,71,0.19267008674178432,0.18469656992084432,1.0431708982162322,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Monocytes,Airways,91,0.05145711170253005,0.04689942678478374,1.0971799706350573,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Monocytes,Alveolar spaces,82,0.06113510290231039,0.042209484106305366,1.4483736107349832,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Monocytes,Desmoplastic stroma,544,0.32726936878989726,0.2829598749348619,1.156592852132252,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Monocytes,Smooth muscle structures,85,0.07315697842181568,0.04377279833246483,1.6712885903745747,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Monocytes,T cell aggregates,261,0.15473576929268004,0.1354872329338197,1.1420690048948192,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Monocytes,Tumor surface,183,0.17746616071937776,0.09484106305367379,1.8711953979147578,True,True,2.0
+"scVIVA, coordinates shuffled within cell type",Monocytes,Vascular stroma,455,0.26335446875148266,0.2365815528921313,1.1131656950090203,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Pericytes,Alveolar spaces,84,0.06262100080276388,0.05600539811066127,1.1181243757794708,True,True,1.0
+"scVIVA, coordinates shuffled within cell type",Pericytes,Desmoplastic stroma,105,0.0758670012165263,0.07017543859649122,1.0811047673354999,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Pericytes,T cell aggregates,126,0.10675346472511295,0.08434547908232119,1.265669077780939,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Pericytes,Vascular stroma,1015,0.6995645523496712,0.6842105263157895,1.022440499587981,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Plasma cells,Airways,117,0.08925928673812387,0.07090464547677261,1.2588637336514714,True,True,2.0
+"scVIVA, coordinates shuffled within cell type",Plasma cells,Desmoplastic stroma,818,0.5238262444746749,0.4993887530562347,1.0489348053372927,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Plasma cells,T cell aggregates,371,0.24422816855030471,0.22616136919315402,1.079884550671077,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Plasma cells,Vascular stroma,213,0.1344255003461285,0.1295843520782396,1.0373590498408785,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Regulatory T cells,Airways,67,0.06151521193045078,0.06005459508644222,1.0243214835085668,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Regulatory T cells,Desmoplastic stroma,252,0.24574163942932206,0.2283894449499545,1.0759763415650396,True,True,1.0
+"scVIVA, coordinates shuffled within cell type",Regulatory T cells,T cell aggregates,276,0.275255490720678,0.2502274795268426,1.1000210338255458,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Regulatory T cells,Tumor surface,182,0.2354102893822801,0.16469517743403095,1.4293696576305293,True,True,1.0
+"scVIVA, coordinates shuffled within cell type",Regulatory T cells,Vascular stroma,122,0.11246146392878327,0.11010009099181074,1.0214475112209322,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Respiratory epithelium,Airways,2195,0.9746478864306132,0.9733806566104702,1.00130188514795,True,True,11.0
+"scVIVA, coordinates shuffled within cell type",Smooth muscle cells,Airways,220,0.20167946483118768,0.15778097982708933,1.2782241880625047,True,True,4.0
+"scVIVA, coordinates shuffled within cell type",Smooth muscle cells,Alveolar spaces,55,0.04222545607649229,0.03890489913544669,1.085350611743913,True,True,2.0
+"scVIVA, coordinates shuffled within cell type",Smooth muscle cells,Desmoplastic stroma,104,0.0988687392133325,0.07420749279538905,1.3323282527000535,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Smooth muscle cells,Smooth muscle structures,549,0.4236524484645664,0.39481268011527376,1.0730467125343397,True,True,1.0
+"scVIVA, coordinates shuffled within cell type",Smooth muscle cells,Vascular stroma,201,0.16132752498982048,0.1440922190201729,1.119613023429354,True,True,2.0
+"scVIVA, coordinates shuffled within cell type",Tumor cells,Alveolar spaces,183,0.03278250886103304,0.015991564888849837,2.0499875458649286,True,True,1.0
+"scVIVA, coordinates shuffled within cell type",Tumor cells,DC islands,129,0.030805009151813327,0.011246814866883403,2.738998509037402,True,True,1.0
+"scVIVA, coordinates shuffled within cell type",Tumor cells,Desmoplastic stroma,1264,0.2419290654398355,0.11097443106932607,2.1800433046482723,True,True,2.0
+"scVIVA, coordinates shuffled within cell type",Tumor cells,Macrophage islands,149,0.025578317714903008,0.013004129689833934,1.966938066981832,True,True,1.0
+"scVIVA, coordinates shuffled within cell type",Tumor cells,T cell aggregates,289,0.06544997691773101,0.025305333450487653,2.5864103725718635,True,True,3.0
+"scVIVA, coordinates shuffled within cell type",Tumor cells,Tumor core,4824,0.5152920102910182,0.4237764695545207,1.2159523883728134,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Tumor cells,Tumor surface,3771,0.34859582946025097,0.3312538441261752,1.0523525557260256,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Tumor cells,Vascular stroma,330,0.07398459433036521,0.028907828837536245,2.559327258583241,True,True,1.0
+"scVIVA, coordinates shuffled within cell type",Vascular endothelium,Airways,151,0.10447105914812113,0.07317073170731707,1.4277711416909888,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Vascular endothelium,Alveolar spaces,315,0.20975443608134262,0.15317073170731707,1.3694159043527145,True,True,3.0
+"scVIVA, coordinates shuffled within cell type",Vascular endothelium,Desmoplastic stroma,134,0.06948265821089838,0.06487804878048781,1.0709733032506894,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Vascular endothelium,Smooth muscle structures,75,0.04659072286385637,0.03609756097560975,1.2906889442014264,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Vascular endothelium,T cell aggregates,232,0.1703103941445098,0.1126829268292683,1.5114125887283336,True,False,0.0
+"scVIVA, coordinates shuffled within cell type",Vascular endothelium,Vascular stroma,1007,0.5929684108680552,0.49073170731707316,1.2083352308941482,True,True,3.0
