@@ -241,9 +241,29 @@ score itself works.
 
 ## 5. Next
 
-**Step 4:** can PCA (genes only) separate near from far cells of the same type? Test on
-near vs far Micro1/Micro2 and on astrocytes at 10–30 µm vs far, **within each mouse**,
-because of the batch effect. After that: SEACells and Leiden-on-scVI.
+**Step 4: can PCA (genes only, no positions) separate the niche groups from 4.2?**
+
+Groups to test (near vs far = >50 µm): Micro 0–10; Micro1 0–10; Micro2 0–10; Astro 10–30.
+
+1. **PCA as the baselines see it:** on all cells and all genes. This is the same input SEACells uses.
+2. **Within one mouse and one cell type** (because of the batch effect), for each near cell,
+   find its 15 most similar cells in PCA.
+3. **Main number, enrichment:** the share of those similar cells that are also near, divided
+   by the share expected by chance (the near cells' share of that type in that mouse).
+   - About 1 means PCA mixes near and far cells. Baselines will likely mix them too, so
+     **there is a gap for scProto**.
+   - Much above 1 (say over 3) means PCA already separates them, so baselines likely will too.
+4. **Noise level:** the same with near/far labels shuffled (should be about 1). Groups are
+   small, so report each mouse and check they agree.
+5. **Ceiling:** the same using only the niche genes from 4.2 instead of all genes. If even
+   these can't separate single cells, the signal is too weak per cell, and only averaging
+   cells (metacells) can show it.
+6. **Where do near Micro1/2 cells sit?** The share of their similar cells that are Micro3. A
+   high share means they already look like attack-mode microglia (mislabeled); a low share
+   means they really sit among normal microglia.
+
+Decision: a group with niche genes (4.2) but enrichment near 1 in step 3 is a real test case.
+Then run SEACells and Leiden-on-scVI to confirm they mix it.
 
 ## 6. Reference
 
