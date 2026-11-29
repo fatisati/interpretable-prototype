@@ -1,8 +1,8 @@
 # Zeng 2023: Alzheimer's mouse brains, spatial (STARmap PLUS)
 
 Spatial pick 1 for `tasks/spatial_metacells.md`. Commands: `docs/runbook.md` (search "Zeng").
-Status (2026-11-29): downloaded, converted; cell counts, niche genes, batch effect and the
-PCA check (step 4) done. Not done yet: SEACells, Leiden-on-scVI, scProto.
+Status (2026-11-29): cell counts, niche genes, batch effect, PCA check and SEACells done.
+Not done yet: Leiden-on-scVI, scProto.
 
 **In one sentence:** some brain cells switch genes on when they sit close to an Alzheimer's
 plaque, and we know where every plaque is from a stain, not from the genes.
@@ -15,8 +15,9 @@ plaque, and we know where every plaque is from a stain, not from the genes.
    case our task is about.
 3. **There is a strong batch effect between mice.** Good for scProto's story, but every
    comparison must be made within one mouse first.
-4. **PCA mostly mixes near and far cells** (4.6), although the niche genes do differ per cell.
-   So standard metacells likely mix them too: a gap for scProto, still to confirm with SEACells.
+4. **SEACells mixes near and far cells** (4.7), and so does PCA (4.6), although the niche
+   genes do differ per cell. Example: 97% of near-plaque astrocytes end up in metacells
+   dominated by far astrocytes. **This is the gap scProto should close.**
 5. **Few cells near plaques:** 50–600 per cell type over 4 mice; the smallest mouse can have under 20.
 
 ---
@@ -70,7 +71,7 @@ niche column: we build the niche from the plaque stain.
 | Niche label that is **not made from genes** | ✓ Main reason: plaques come from a stain |
 | A cell type that changes genes by niche | ✓ Microglia, astrocytes (section 4.2) |
 | Several mice | ~ 8 mice, but only 4 have plaques |
-| Baselines mix near and far cells | Likely: PCA mixes them (4.6); SEACells not run yet |
+| Baselines mix near and far cells | ✓ SEACells does (4.7); Leiden-on-scVI not run yet |
 
 Risks:
 - **The microglia signal may be too strong:** clustering already found Micro3, so baselines
@@ -280,12 +281,55 @@ What this says:
 Files: `pca_check/enrichment_by_mouse.csv` (each mouse), `enrichment_summary.csv`,
 `micro12_neighbours_micro3.csv`.
 
+### 4.7 SEACells: do its metacells keep near and far cells apart?
+
+**Short answer: no.** SEACells puts near-plaque cells into the same metacells as far-away
+cells of the same type. So a metacell's average blends both, and the niche genes get diluted.
+
+**How** (`spatial/zeng_seacells.py`, 12 min): SEACells run separately in each diseased mouse,
+with the repo's baseline settings. About 75 cells per metacell, so 109–138 metacells per
+mouse. Then, for each group, we count only near and far cells of that type:
+- **Enrichment:** for a near cell, what share of the other cells of its type *in its
+  metacell* are also near, divided by chance. Same scale as the PCA check (4.6).
+  1 = fully mixed. **Best possible** = the value if every metacell were all-near or all-far.
+- **Near cells in a near-majority metacell:** share of near cells whose metacell is mostly
+  near cells of their type. High = they are kept together.
+
+| Group (near vs far) | Near cells | Enrichment | Best possible | Near cells in a near-majority metacell |
+|---|---|---|---|---|
+| Astro 10–30 µm | 322 | **1.25** | 9.6 | **3%** |
+| Micro1 0–10 µm ("normal") | 81 | **1.44** | 11.6 | 17% |
+| Micro2 0–10 µm ("normal") | 76 | **1.20** | 4.2 | 26% |
+| Micro 0–10 µm (all microglia) | 593 | 1.24 | 3.3 | 55%* |
+| Micro3 0–10 µm (DAM) | 434 | 1.00 | 1.6 | 85%* |
+
+\* Not a sign of good grouping: in the 13-month mice, near cells make up about half of all
+microglia, and most of Micro3. Then almost any metacell is "near-majority" by chance (the
+best possible is only 1.6–3.3).
+
+Reading it, cell by cell:
+- **Astrocytes:** 97% of near-plaque astrocytes sit in metacells dominated by far astrocytes.
+  Their reactive program (Gfap, Vim, Stat3) is averaged with normal astrocytes.
+- **"Normal" microglia at plaques (Micro1/2):** mostly placed with far Micro1/2. Their
+  attack genes (Cst7, Trem2, Apoe) are diluted.
+- **Cell type is kept fairly well:** on average, 77–84% of a metacell's cells are one cell type.
+- Same picture as PCA (4.6): enrichment 1.0–1.4 for SEACells vs 1.0–1.6 for PCA neighbours.
+  That's expected: SEACells is built on those PCA neighbours.
+
+**This is the gap the task needs:** the niche genes exist (4.2), and standard metacells mix
+the cells that carry them. It's the case for astrocytes and for "normal" microglia at plaques.
+
+Files: `seacells/niche_mixing_by_mouse.csv`, `seacells/niche_mixing_summary.csv`; metacell of
+every cell in `runs/spatial_metacells/zeng2023_starmap_ad/seacells/assignments.csv` (not in git).
+
 ## 5. Next
 
-1. **Confirm with real metacells:** run SEACells and Leiden-on-scVI and measure, per group in
-   4.6, whether their metacells mix near and far cells. Prediction from 4.6: they will.
-2. **Then scProto** with the spatial (BANKSY) graph vs its expression-only graph.
-3. Open: a better spillover check (4.5); DESeq2 as a standard cross-check of 4.2.
+1. **Niche-gene recovery from metacells:** average each SEACells metacell, then check how
+   much of each niche gene's near-vs-far difference survives (vs single-cell pseudobulk, 4.2).
+   This turns "mixed" into "how much signal is lost".
+2. **Leiden on scVI**, the second baseline, scored the same way.
+3. **scProto** with the spatial (BANKSY) graph vs its expression-only graph, scored the same way.
+4. Open: a better spillover check (4.5); DESeq2 as a standard cross-check of 4.2.
 
 ## 6. Reference
 
@@ -305,9 +349,11 @@ Files: `pca_check/enrichment_by_mouse.csv` (each mouse), `enrichment_summary.csv
 | `zeng_paper_code_sdeg.py` (+ `--shuffle`) | 4.3 authors' method | `paper_code_sdeg/`, `paper_code_sdeg_shuffled/` |
 | `zeng_batch_check.py` | 4.4 batch effect | `batch_check/` |
 | `zeng_pca_check.py` | 4.6 PCA check | `pca_check/` |
+| `zeng_seacells.py` | 4.7 SEACells per mouse + scores | `seacells/` |
 | `zeng_paper_sdeg.py`, `zeng_compare_tests.py` | earlier attempt from the Methods text only; superseded | `paper_sdeg/`, `paper_sdeg_shuffled/` |
 
 Each output folder has a `summary.json` with the exact command, commit and package versions.
 
 - **Environment** (Windows laptop, 2026-11-29): Python 3.13.11, anndata 0.13.2, pandas 3.0.5,
-  numpy 2.4.6, scipy 1.18.0, scikit-learn 1.9.0, scanpy 1.12.4 (batch check).
+  numpy 2.4.6, scipy 1.18.0, scikit-learn 1.9.0, scanpy 1.12.4 (batch check, PCA, SEACells).
+SEACells version: see `seacells/summary.json`.

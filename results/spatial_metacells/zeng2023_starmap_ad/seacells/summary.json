@@ -1,0 +1,83 @@
+{
+  "settings": {
+    "n_pcs": 50,
+    "k": 15,
+    "cells_per_metacell": 75,
+    "per": "mouse"
+  },
+  "metacells_per_mouse": {
+    "13months-disease-replicate_1": 138,
+    "13months-disease-replicate_2": 128,
+    "8months-disease-replicate_1": 109,
+    "8months-disease-replicate_2": 109
+  },
+  "cell_type_purity_per_mouse": {
+    "13months-disease-replicate_1": 0.841,
+    "13months-disease-replicate_2": 0.823,
+    "8months-disease-replicate_1": 0.823,
+    "8months-disease-replicate_2": 0.768
+  },
+  "groups": [
+    {
+      "group": "Astro 10-30",
+      "mice": 4.0,
+      "near_cells": 322.0,
+      "enrichment": 1.25,
+      "max_possible": 9.6,
+      "near_in_near_majority": 0.03
+    },
+    {
+      "group": "Micro 0-10",
+      "mice": 4.0,
+      "near_cells": 593.0,
+      "enrichment": 1.24,
+      "max_possible": 3.3,
+      "near_in_near_majority": 0.55
+    },
+    {
+      "group": "Micro1 0-10",
+      "mice": 4.0,
+      "near_cells": 81.0,
+      "enrichment": 1.44,
+      "max_possible": 11.6,
+      "near_in_near_majority": 0.17
+    },
+    {
+      "group": "Micro2 0-10",
+      "mice": 3.0,
+      "near_cells": 76.0,
+      "enrichment": 1.2,
+      "max_possible": 4.2,
+      "near_in_near_majority": 0.26
+    },
+    {
+      "group": "Micro3 0-10",
+      "mice": 4.0,
+      "near_cells": 434.0,
+      "enrichment": 1.0,
+      "max_possible": 1.6,
+      "near_in_near_majority": 0.85
+    }
+  ],
+  "environment": {
+    "python": "3.13.11",
+    "SEACells": "0.3.3",
+    "anndata": "0.13.2",
+    "scanpy": "1.12.4",
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "scikit-learn": "1.9.0"
+  },
+  "run_history": [
+    {
+      "script": "spatial/zeng_seacells.py",
+      "command": "python spatial/zeng_seacells.py",
+      "git_commit": "ec8265adeffa1d56c78fb832cf4dc5469c4d5bb6",
+      "git_dirty": false,
+      "git_dirty_files": [],
+      "script_committed": true,
+      "started_at": "2026-11-29T13:04:26+03:30",
+      "finished_at": "2026-11-29T13:16:25+03:30"
+    }
+  ]
+}
