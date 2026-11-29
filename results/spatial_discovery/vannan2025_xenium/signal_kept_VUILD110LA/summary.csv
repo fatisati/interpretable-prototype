@@ -1,0 +1,85 @@
+method,comparison,strata,near_cells,enrichment,max_possible,near_in_near_majority,signal_kept,signal_kept_same_type,signal_kept_list_norm,mean_abs_log2fc_cells,signal_kept_min_stratum,signal_kept_max_stratum
+reference: random groups (cell types mixed; floor),Activated Fibrotic FBs | Fibrosis,1.0,332.0,0.875,4.32,0.557,0.027,0.657,0.021,0.413,0.03,0.03
+reference: random groups (cell types mixed; floor),Activated Fibrotic FBs | Minimally Remodeled Alveoli,1.0,641.0,1.05,2.234,0.732,0.099,0.635,0.086,0.999,0.1,0.1
+reference: random groups (cell types mixed; floor),Alveolar FBs | Artery,1.0,217.0,0.988,31.713,0.041,0.021,0.095,0.016,1.159,0.02,0.02
+reference: random groups (cell types mixed; floor),Alveolar FBs | Mixed Inflammation,1.0,162.0,0.972,42.547,0.012,0.018,0.247,0.013,0.945,0.02,0.02
+reference: random groups (cell types mixed; floor),Alveolar FBs | Venule,1.0,99.0,1.202,69.898,0.03,0.037,0.17,0.037,1.147,0.04,0.04
+reference: random groups (cell types mixed; floor),Basal | Small Airway,1.0,780.0,1.003,3.608,0.468,0.057,0.227,0.053,2.012,0.06,0.06
+reference: random groups (cell types mixed; floor),CD8+ T-cells | Small Airway,1.0,66.0,0.975,31.0,0.227,0.03,0.492,0.03,2.733,0.03,0.03
+reference: random groups (cell types mixed; floor),Interstitial Macrophages | Small Airway,1.0,112.0,1.054,54.685,0.027,-0.001,0.261,-0.001,2.21,-0.0,-0.0
+reference: random groups (cell types mixed; floor),NK/NKT | Mixed Inflammation,1.0,84.0,0.37,39.41,0.155,0.115,0.234,0.157,1.459,0.11,0.11
+reference: random groups (cell types mixed; floor),SMCs/Pericytes | Artery,1.0,345.0,0.924,16.142,0.078,0.014,0.087,0.011,1.614,0.01,0.01
+reference: random groups (cell types mixed; floor),SMCs/Pericytes | Minimally Remodeled Alveoli,1.0,2296.0,0.97,2.42,0.497,0.047,0.2,0.043,0.599,0.05,0.05
+reference: random groups (cell types mixed; floor),Venous | Minimally Remodeled Alveoli,1.0,341.0,1.056,4.415,0.575,0.115,0.324,0.123,1.534,0.12,0.12
+reference: random groups within cell type (floor),Activated Fibrotic FBs | Fibrosis,1.0,332.0,0.991,4.32,0.0,-0.004,-0.004,-0.06,0.413,-0.0,-0.0
+reference: random groups within cell type (floor),Activated Fibrotic FBs | Minimally Remodeled Alveoli,1.0,641.0,1.01,2.234,0.285,0.016,0.016,0.017,0.999,0.02,0.02
+reference: random groups within cell type (floor),Alveolar FBs | Artery,1.0,217.0,0.969,31.713,0.0,0.003,0.003,0.006,1.159,0.0,0.0
+reference: random groups within cell type (floor),Alveolar FBs | Mixed Inflammation,1.0,162.0,1.059,42.547,0.0,0.024,0.024,0.026,0.945,0.02,0.02
+reference: random groups within cell type (floor),Alveolar FBs | Venule,1.0,99.0,0.915,69.898,0.0,0.021,0.021,0.021,1.147,0.02,0.02
+reference: random groups within cell type (floor),Basal | Small Airway,1.0,780.0,0.988,3.608,0.0,0.008,0.008,0.008,2.012,0.01,0.01
+reference: random groups within cell type (floor),CD8+ T-cells | Small Airway,1.0,66.0,1.244,31.0,0.0,0.067,0.067,0.066,2.733,0.07,0.07
+reference: random groups within cell type (floor),Interstitial Macrophages | Small Airway,1.0,112.0,1.215,54.685,0.0,0.04,0.04,0.038,2.21,0.04,0.04
+reference: random groups within cell type (floor),NK/NKT | Mixed Inflammation,1.0,84.0,1.164,39.41,0.0,0.008,0.008,-0.006,1.459,0.01,0.01
+reference: random groups within cell type (floor),SMCs/Pericytes | Artery,1.0,345.0,0.996,16.142,0.0,0.005,0.005,0.005,1.614,0.01,0.01
+reference: random groups within cell type (floor),SMCs/Pericytes | Minimally Remodeled Alveoli,1.0,2296.0,0.996,2.42,0.098,0.016,0.016,0.016,0.599,0.02,0.02
+reference: random groups within cell type (floor),Venous | Minimally Remodeled Alveoli,1.0,341.0,1.005,4.415,0.0,0.008,0.008,0.004,1.534,0.01,0.01
+reference: groups by the niche label (ceiling),Activated Fibrotic FBs | Fibrosis,1.0,332.0,4.32,4.32,1.0,1.0,1.0,1.0,0.413,1.0,1.0
+reference: groups by the niche label (ceiling),Activated Fibrotic FBs | Minimally Remodeled Alveoli,1.0,641.0,2.234,2.234,1.0,1.0,1.0,1.0,0.999,1.0,1.0
+reference: groups by the niche label (ceiling),Alveolar FBs | Artery,1.0,217.0,31.713,31.713,1.0,1.0,1.0,1.0,1.159,1.0,1.0
+reference: groups by the niche label (ceiling),Alveolar FBs | Mixed Inflammation,1.0,162.0,42.547,42.547,1.0,1.0,1.0,1.0,0.945,1.0,1.0
+reference: groups by the niche label (ceiling),Alveolar FBs | Venule,1.0,99.0,69.898,69.898,1.0,1.0,1.0,1.0,1.147,1.0,1.0
+reference: groups by the niche label (ceiling),Basal | Small Airway,1.0,780.0,3.608,3.608,1.0,1.0,1.0,1.0,2.012,1.0,1.0
+reference: groups by the niche label (ceiling),CD8+ T-cells | Small Airway,1.0,66.0,31.0,31.0,1.0,1.0,1.0,1.0,2.733,1.0,1.0
+reference: groups by the niche label (ceiling),Interstitial Macrophages | Small Airway,1.0,112.0,54.685,54.685,1.0,1.0,1.0,1.0,2.21,1.0,1.0
+reference: groups by the niche label (ceiling),NK/NKT | Mixed Inflammation,1.0,84.0,39.41,39.41,1.0,1.0,1.0,1.0,1.459,1.0,1.0
+reference: groups by the niche label (ceiling),SMCs/Pericytes | Artery,1.0,345.0,16.142,16.142,1.0,1.0,1.0,1.0,1.614,1.0,1.0
+reference: groups by the niche label (ceiling),SMCs/Pericytes | Minimally Remodeled Alveoli,1.0,2296.0,2.42,2.42,1.0,1.0,1.0,1.0,0.599,1.0,1.0
+reference: groups by the niche label (ceiling),Venous | Minimally Remodeled Alveoli,1.0,341.0,4.415,4.415,1.0,1.0,1.0,1.0,1.534,1.0,1.0
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Activated Fibrotic FBs | Fibrosis,1.0,332.0,1.145,4.32,0.066,0.944,0.944,0.467,0.413,0.94,0.94
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Activated Fibrotic FBs | Minimally Remodeled Alveoli,1.0,641.0,1.19,2.234,0.484,0.754,0.754,0.615,0.999,0.75,0.75
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Alveolar FBs | Artery,1.0,217.0,5.986,31.713,0.0,0.826,0.826,0.739,1.159,0.83,0.83
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Alveolar FBs | Mixed Inflammation,1.0,162.0,2.842,42.547,0.0,0.852,0.852,0.831,0.945,0.85,0.85
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Alveolar FBs | Venule,1.0,99.0,2.603,69.898,0.0,0.944,0.944,0.944,1.147,0.94,0.94
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Basal | Small Airway,1.0,780.0,1.899,3.608,0.669,0.67,0.67,0.64,2.012,0.67,0.67
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),CD8+ T-cells | Small Airway,1.0,66.0,12.572,31.0,0.591,0.974,0.974,0.983,2.733,0.97,0.97
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Interstitial Macrophages | Small Airway,1.0,112.0,8.735,54.685,0.25,0.692,0.692,0.69,2.21,0.69,0.69
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),NK/NKT | Mixed Inflammation,1.0,84.0,1.889,39.41,0.0,0.764,0.764,0.334,1.459,0.76,0.76
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),SMCs/Pericytes | Artery,1.0,345.0,5.038,16.142,0.255,0.834,0.834,0.828,1.614,0.83,0.83
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),SMCs/Pericytes | Minimally Remodeled Alveoli,1.0,2296.0,1.139,2.42,0.41,0.869,0.869,0.919,0.599,0.87,0.87
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Venous | Minimally Remodeled Alveoli,1.0,341.0,2.182,4.415,0.507,0.84,0.84,0.812,1.534,0.84,0.84
+Leiden on expression PCA,Activated Fibrotic FBs | Fibrosis,1.0,332.0,1.49,4.32,0.325,0.653,0.751,0.227,0.413,0.65,0.65
+Leiden on expression PCA,Activated Fibrotic FBs | Minimally Remodeled Alveoli,1.0,641.0,1.442,2.234,0.624,0.746,0.88,0.702,0.999,0.75,0.75
+Leiden on expression PCA,Alveolar FBs | Artery,1.0,217.0,6.621,31.713,0.005,0.788,0.751,0.794,1.159,0.79,0.79
+Leiden on expression PCA,Alveolar FBs | Mixed Inflammation,1.0,162.0,4.374,42.547,0.062,0.753,0.721,0.731,0.945,0.75,0.75
+Leiden on expression PCA,Alveolar FBs | Venule,1.0,99.0,2.96,69.898,0.01,0.868,0.888,0.868,1.147,0.87,0.87
+Leiden on expression PCA,Basal | Small Airway,1.0,780.0,2.744,3.608,0.885,0.533,0.53,0.548,2.012,0.53,0.53
+Leiden on expression PCA,CD8+ T-cells | Small Airway,1.0,66.0,10.88,31.0,0.136,0.785,0.816,0.799,2.733,0.79,0.79
+Leiden on expression PCA,Interstitial Macrophages | Small Airway,1.0,112.0,8.91,54.685,0.223,0.545,0.523,0.536,2.21,0.55,0.55
+Leiden on expression PCA,NK/NKT | Mixed Inflammation,1.0,84.0,1.421,39.41,0.226,0.807,0.688,0.659,1.459,0.81,0.81
+Leiden on expression PCA,SMCs/Pericytes | Artery,1.0,345.0,4.63,16.142,0.012,0.615,0.619,0.625,1.614,0.62,0.62
+Leiden on expression PCA,SMCs/Pericytes | Minimally Remodeled Alveoli,1.0,2296.0,1.391,2.42,0.656,0.737,0.744,0.733,0.599,0.74,0.74
+Leiden on expression PCA,Venous | Minimally Remodeled Alveoli,1.0,341.0,2.075,4.415,0.625,0.954,0.641,0.946,1.534,0.95,0.95
+BANKSY 0.2 + Leiden,Activated Fibrotic FBs | Fibrosis,1.0,332.0,1.585,4.32,0.262,0.986,0.984,0.683,0.413,0.99,0.99
+BANKSY 0.2 + Leiden,Activated Fibrotic FBs | Minimally Remodeled Alveoli,1.0,641.0,1.719,2.234,0.824,0.978,0.977,0.977,0.999,0.98,0.98
+BANKSY 0.2 + Leiden,Alveolar FBs | Artery,1.0,217.0,12.586,31.713,0.507,0.89,0.888,0.944,1.159,0.89,0.89
+BANKSY 0.2 + Leiden,Alveolar FBs | Mixed Inflammation,1.0,162.0,6.603,42.547,0.031,0.611,0.575,0.596,0.945,0.61,0.61
+BANKSY 0.2 + Leiden,Alveolar FBs | Venule,1.0,99.0,8.601,69.898,0.03,0.814,0.802,0.814,1.147,0.81,0.81
+BANKSY 0.2 + Leiden,Basal | Small Airway,1.0,780.0,3.523,3.608,0.987,0.996,0.985,0.995,2.012,1.0,1.0
+BANKSY 0.2 + Leiden,CD8+ T-cells | Small Airway,1.0,66.0,27.863,31.0,0.909,0.95,0.958,0.947,2.733,0.95,0.95
+BANKSY 0.2 + Leiden,Interstitial Macrophages | Small Airway,1.0,112.0,32.718,54.685,0.598,0.763,0.807,0.761,2.21,0.76,0.76
+BANKSY 0.2 + Leiden,NK/NKT | Mixed Inflammation,1.0,84.0,5.281,39.41,0.202,0.772,0.777,0.644,1.459,0.77,0.77
+BANKSY 0.2 + Leiden,SMCs/Pericytes | Artery,1.0,345.0,6.972,16.142,0.493,0.742,0.749,0.757,1.614,0.74,0.74
+BANKSY 0.2 + Leiden,SMCs/Pericytes | Minimally Remodeled Alveoli,1.0,2296.0,1.728,2.42,0.746,0.858,0.877,0.859,0.599,0.86,0.86
+BANKSY 0.2 + Leiden,Venous | Minimally Remodeled Alveoli,1.0,341.0,3.011,4.415,0.716,1.047,0.922,1.03,1.534,1.05,1.05
+BANKSY 0.8 + Leiden,Activated Fibrotic FBs | Fibrosis,1.0,332.0,2.514,4.32,0.663,0.733,0.831,2.414,0.413,0.73,0.73
+BANKSY 0.8 + Leiden,Activated Fibrotic FBs | Minimally Remodeled Alveoli,1.0,641.0,1.973,2.234,0.945,0.488,0.898,0.224,0.999,0.49,0.49
+BANKSY 0.8 + Leiden,Alveolar FBs | Artery,1.0,217.0,21.942,31.713,0.641,0.69,0.901,0.909,1.159,0.69,0.69
+BANKSY 0.8 + Leiden,Alveolar FBs | Mixed Inflammation,1.0,162.0,22.329,42.547,0.556,0.904,0.819,0.891,0.945,0.9,0.9
+BANKSY 0.8 + Leiden,Alveolar FBs | Venule,1.0,99.0,25.041,69.898,0.273,0.561,0.632,0.561,1.147,0.56,0.56
+BANKSY 0.8 + Leiden,Basal | Small Airway,1.0,780.0,3.608,3.608,1.0,0.978,1.014,0.943,2.012,0.98,0.98
+BANKSY 0.8 + Leiden,CD8+ T-cells | Small Airway,1.0,66.0,29.949,31.0,0.985,0.911,1.001,0.893,2.733,0.91,0.91
+BANKSY 0.8 + Leiden,Interstitial Macrophages | Small Airway,1.0,112.0,50.395,54.685,0.929,0.933,0.955,0.917,2.21,0.93,0.93
+BANKSY 0.8 + Leiden,NK/NKT | Mixed Inflammation,1.0,84.0,17.075,39.41,0.583,1.062,0.838,0.802,1.459,1.06,1.06
+BANKSY 0.8 + Leiden,SMCs/Pericytes | Artery,1.0,345.0,12.634,16.142,0.884,0.632,0.864,0.736,1.614,0.63,0.63
+BANKSY 0.8 + Leiden,SMCs/Pericytes | Minimally Remodeled Alveoli,1.0,2296.0,2.038,2.42,0.872,0.886,0.928,0.907,0.599,0.89,0.89
+BANKSY 0.8 + Leiden,Venous | Minimally Remodeled Alveoli,1.0,341.0,3.358,4.415,0.859,1.09,0.793,1.289,1.534,1.09,1.09
