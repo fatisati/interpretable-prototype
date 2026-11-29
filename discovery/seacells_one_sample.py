@@ -1,5 +1,8 @@
 """SEACells metacells for ONE sample, on expression only, for the niche mixing check.
 
+With --banksy-lam the kernel is built on BANKSY instead (the task file's 'SEACells on the
+same BANKSY graph' comparison).
+
 A quick stand-alone run, not the pipeline baseline (`baselines/seacells_baseline.py` is the
 one that reads the shared split, affinity graph and cluster count). Same library calls as that
 baseline; the kernel here is SEACells' own, built on expression PCA.
@@ -19,6 +22,7 @@ from importlib.metadata import version
 from pathlib import Path
 
 import anndata as ad
+import numpy as np
 import pandas as pd
 import scanpy as sc
 import SEACells
@@ -36,6 +40,8 @@ p.add_argument("--n-waypoint-eigs", type=int, default=10)
 p.add_argument("--min-iter", type=int, default=10)
 p.add_argument("--max-iter", type=int, default=50)
 p.add_argument("--seed", type=int, default=0)
+p.add_argument("--banksy-lam", type=float, default=None,
+               help="build SEACells' kernel on the PCA of the BANKSY matrix at this lambda instead of expression PCA")
 args = p.parse_args()
 out = Path(args.out)
 out.mkdir(parents=True, exist_ok=True)
@@ -45,7 +51,22 @@ a = a[(a.obs[args.sample_col].astype(str) == args.sample).values].copy()
 a.obs_names_make_unique()
 sc.pp.normalize_total(a, target_sum=100)
 sc.pp.log1p(a)
-sc.pp.pca(a, n_comps=50, random_state=args.seed)
+if args.banksy_lam is None:
+    sc.pp.pca(a, n_comps=50, random_state=args.seed)
+else:                          # same BANKSY settings as discovery/niche_mixing_check.py
+    from banksy.embed_banksy import generate_banksy_matrix
+    from banksy.initialize_banksy import initialize_banksy
+    b = a.copy()
+    b.X = np.asarray(b.X.todense()) if hasattr(b.X, "todense") else np.asarray(b.X)
+    b.obsm["xy"] = np.asarray(b.obsm["spatial"], dtype=float)[:, :2]
+    d = initialize_banksy(b, ("x", "y", "xy"), num_neighbours=15, nbr_weight_decay="scaled_gaussian", max_m=1,
+                          plt_edge_hist=False, plt_nbr_weights=False, plt_agf_angles=False, plt_theta=False)
+    d, m = generate_banksy_matrix(b, d, [args.banksy_lam], max_m=1, verbose=False)
+    M = m.X
+    M = np.asarray(M.todense()) if hasattr(M, "todense") else np.asarray(M)
+    bb = ad.AnnData(X=M.astype(np.float32))
+    sc.pp.pca(bb, n_comps=50, random_state=args.seed)
+    a.obsm["X_pca"] = bb.obsm["X_pca"]
 K = a.n_obs // args.cells_per_group
 t0 = time.time()
 model = SEACells.core.SEACells(a, build_kernel_on="X_pca", n_SEACells=int(K),
