@@ -1,367 +1,245 @@
-# Zeng 2023: STARmap PLUS, Alzheimer's mouse model
+# Zeng 2023: Alzheimer's mouse brains, spatial (STARmap PLUS)
 
-Spatial pick 1 in `docs/dataset-options.md`, for the task in `tasks/spatial_metacells.md`.
-Download command: `docs/runbook.md` (search "Zeng"). Status on `clean-v2`: **downloaded, converted, steps 2–3 done**
-(2026-11-29). Results: section "Our results" below.
+Spatial pick 1 for `tasks/spatial_metacells.md`. Commands: `docs/runbook.md` (search "Zeng").
+Status (2026-11-29): downloaded, converted; cell counts, niche genes and batch effect checked.
+Not done yet: can PCA separate near from far cells (step 4); SEACells; scProto.
 
-**Paper:** Zeng H. et al. 2023, "Integrative in situ mapping of single-cell transcriptional
-states and tissue histopathology in a mouse model of Alzheimer's disease", *Nature
-Neuroscience* 26:430–446. doi:10.1038/s41593-022-01251-x (free copy: PMC11332722).
-**Data:** Zenodo 10.5281/zenodo.7332091.
+**In one sentence:** some brain cells switch genes on when they sit close to an Alzheimer's
+plaque, and we know where every plaque is from a stain, not from the genes.
 
-**In one sentence:** some brain cells change which genes they use depending on how close
-they sit to an Alzheimer's plaque, and this dataset tells us where every plaque is from a
-stain, not from the genes.
+**What we know so far:**
+1. **Niche genes exist.** Microglia touching a plaque switch on about 80 genes. Astrocytes
+   10–30 µm away switch on a smaller set. This matches the paper.
+2. **Some of it hides inside the authors' clusters.** Microglia the clustering called "normal"
+   (Micro1, Micro2) still switch on attack genes when they sit at a plaque. That is the kind of
+   case our task is about.
+3. **There is a strong batch effect between mice.** Good for scProto's story, but every
+   comparison must be made within one mouse first.
+4. **Few cells near plaques:** 50–600 per cell type over 4 mice; the smallest mouse can have under 20.
 
-## The biology, in 5 minutes
+---
 
-- **Alzheimer's disease** is a brain disease where two kinds of protein junk build up:
-  - **Amyloid plaques:** sticky clumps of a protein (amyloid-beta) that pile up *between*
-    cells. Each plaque is a small spot, about 10–15 µm across (a cell is about 10 µm).
-  - **Tau tangles (p-tau):** a twisted protein *inside* neurons. Less important for us.
-- **The mice:** "TauPS2APP" mice carry human disease genes, so they grow plaques and tau as
-  they age. Control mice are normal mice of the same age. 8 mice in total: diseased and
-  control, at 8 months and 13 months old, 2 of each.
-- **The method (STARmap PLUS):** a thin brain slice is imaged so that, for every cell, we
-  get (a) counts of 2,766 genes and (b) its x/y position. In the *same slice*, the plaques
-  are stained with a dye and imaged. So we know each cell's distance to the nearest plaque.
-- **The cell types that matter:**
+## 1. The biology, in short
 
-| Cell type | Plain-language job | What it does near plaques |
+- **Alzheimer's disease:** protein clumps called **amyloid plaques** build up between brain
+  cells. A plaque is about 10–15 µm across, about the size of one cell.
+- **The mice:** "TauPS2APP" mice carry human disease genes and grow plaques. Control mice are
+  normal. 8 mice: diseased and control, 8 and 13 months old, 2 of each.
+- **The data:** a thin brain slice per mouse. For each cell: counts of 2,766 genes and its
+  x/y position. The same slice is stained to show the plaques.
+
+| Cell type | Job | Near plaques (paper) |
 |---|---|---|
-| **Microglia** | The brain's immune cells: cleaners that sense and eat debris | Touch the plaque and switch to an "attack" mode |
-| **Astrocytes** | Support cells: feed neurons, keep the area tidy | Become "reactive" in a ring a bit further out |
-| **Oligodendrocytes, OPC** | Make myelin, the insulation around nerve fibers; OPC are their young form | Gather in the outer ring; weaker gene changes |
-| **Neurons** | Send signals | Fewer of them right next to plaques (they die or move away) |
+| **Microglia** | Immune cleaners | Wrap the plaque (0–10 µm) and switch to "attack" mode: Trem2, Apoe, Cst7 up |
+| **Astrocytes** | Support cells | Become "reactive" in the next ring (10–30 µm): Gfap, Vim up |
+| Oligodendrocytes, OPC | Make myelin (nerve insulation); OPC = young form | Gather 10–40 µm out; gene changes weak |
+| Neurons | Send signals | Fewer of them right at the plaque |
 
-**The picture the paper draws ("core–shell"):** a plaque sits in the middle; microglia wrap
-it tightly (0–10 µm, the "core"); reactive astrocytes, OPC and oligodendrocytes form a looser
-ring around that (10–40 µm, the "shell"). Same cell type, different place, different genes.
+The paper calls this a **"core–shell"**: microglia form the core, astrocytes and
+oligodendrocytes the shell. Other labs found the same microglia state (Keren-Shaul 2017,
+*Cell*; Chen 2020, *Cell*) and astrocyte state (Habib 2020, *Nat Neurosci*). These three
+citations are from memory and not re-checked.
 
-## The labels in the data, explained
+## 2. The labels
 
-Each row of the data is **one cell**. All labels below belong to the cell.
-
-**Which mouse and slice the cell comes from:**
+Each row of the data is **one cell**; every label below belongs to the cell.
 
 | Column | Values | Meaning |
 |---|---|---|
-| `label` | e.g. `13months-disease-replicate_1` (8 values) | The sample's full name = age + group + replicate. **1 sample = 1 mouse = 1 brain slice.** Use this as "the mouse" |
-| `donor_id` | e.g. `ADmouse_9494` | The mouse's ID. Same as `label`, just a code |
-| `group` | `disease` / `control` | Disease = Alzheimer's mouse (has plaques). Control = normal mouse |
-| `time` | `8months` / `13months` | Age of the mouse. At 13 months the disease is further along |
-| `replicate` | `replicate_1` / `replicate_2` | There are 2 mice per (age, group). This says which one |
-| `batch` | `batch_1` … `batch_4` | Which lab run (day) the slice was processed in. Each diseased mouse shares a batch with a control mouse, except one. Useful later for the batch-effect question |
+| `label` | e.g. `13months-disease-replicate_1` | **The mouse** (1 mouse = 1 slice = 1 sample). `donor_id` is the same thing as a code |
+| `group` | disease / control | Control mice have no plaques |
+| `time` | 8months / 13months | Age |
+| `replicate` | replicate_1 / _2 | Which of the 2 mice of that age and group |
+| `batch` | batch_1 … _4 | Lab run. The 2 replicate mice of the same age and group were **always in different batches** |
+| `region` | Cortex, Hippocampus, Corpus Callosum, Alveus | Brain area. The last two are nerve-fiber bundles |
+| `top_level_cell_type` | 13 types (Micro, Astro, Oligo, OPC, CTX-Ex, CA1–3, DG, Inh, Endo, SMC, LHb) | **Cell type.** Use this one |
+| `sub_level_cell_type` | 33 sub-types (Micro1–3, Astro1–3, Oligo1–3, …) | Finer clusters inside a type. Micro3 = attack-mode microglia (DAM); Astro3 = reactive astrocytes |
+| `plaque_dist_um` | µm | Distance to the nearest plaque edge. Added by our converter. Empty in control mice |
+| `plaque_ring` | 0-10, 10-20, … 40-50, >50 | That distance in 10 µm rings. **This is our niche label** |
 
-Batches: batch_1 = 8-month control + disease (rep 1); batch_2 = 13-month control + disease
-(rep 1); batch_3 = 8-month disease (rep 2) alone; batch_4 = the other three.
+Both cell-type levels come from the authors clustering the gene data. So **never give
+scProto the sub-level labels**; they are only for checking results. There is no ready-made
+niche column: we build the niche from the plaque stain.
 
-**Where in the brain:**
+## 3. Why it fits our task, and the risks
 
-| Column | Values | Meaning |
-|---|---|---|
-| `region` | Cortex, Hippocampus, Corpus Callosum, Alveus | Brain area. Cortex = outer layer (thinking). Hippocampus = memory area, hit early by Alzheimer's. Corpus callosum and alveus = bundles of nerve fibers (mostly oligodendrocytes, no neuron bodies) |
-| `region_merged` | same, with Alveus merged into Hippocampus | Coarser version |
-
-**What kind of cell** (two levels; the authors made both by clustering the gene data):
-
-| `top_level_cell_type` | What it is | `sub_level_cell_type` inside it |
-|---|---|---|
-| `CTX-Ex` | Excitatory neurons of the cortex ("on" signal) | CTX-Ex1–4 (cortical layers) |
-| `CA1`, `CA2`, `CA3`, `DG` | Excitatory neurons of the hippocampus, by sub-area | CA1-Ex, CA2-Ex, CA3-Ex, DG |
-| `Inh` | Inhibitory neurons ("off" signal) | Pvalb, Pvalb_Nog, Sst, Vip, Lamp5, Cnr1 (named after a marker gene) |
-| `LHb` | Neurons of the lateral habenula (a small deep area) | LHb |
-| `Micro` | **Microglia** (immune cleaners) | Micro1, Micro2 = normal; **Micro3 = DAM**, the attack state near plaques |
-| `Astro` | **Astrocytes** (support cells) | Astro1, Astro2 = normal (differ by location); **Astro3 = reactive (DAA-like)** |
-| `Oligo` | Oligodendrocytes (make myelin) | Oligo1 (most), Oligo2 (more in disease), Oligo3 |
-| `OPC` | Young oligodendrocytes | OPC |
-| `Endo` | Blood-vessel lining cells | Endo1–3 |
-| `SMC` | Smooth muscle cells around blood vessels | S1–S5 |
-
-**Watch out:** Micro3 and Astro3 are disease states the authors found *by clustering
-expression*. So they are not independent of expression. For our test, use only the top
-level as "cell type". The sub level is useful as a check: is a niche gene just "more Micro3
-near plaques", or does it change even inside Micro3?
-
-**The niche** (added by our converter; not in the authors' tables):
-
-| Column | Values | Meaning |
-|---|---|---|
-| `plaque_dist_um` | number, in µm | Distance from the cell's center to the edge of the nearest plaque. Empty in control mice (no plaques) |
-| `plaque_ring` | `0-10`, `10-20`, `20-30`, `30-40`, `40-50`, `>50` | The same distance in 10 µm rings, as in the paper. **This is our niche label.** `0-10` = touching the plaque; `>50` = far away, a normal neighbourhood |
-
-So **yes, there are niche labels, but we build them**: from the plaque stain, not from genes.
-There is no ready-made "niche" column from the authors.
-
-## What the paper claims
-
-Rings = distance from the plaque edge. Genes are the paper's examples; all are in the
-2,766-gene panel.
-
-| Cell type | Where | Genes that go up | How strong the claim is |
-|---|---|---|---|
-| Microglia | 0–10 µm (also 10–20) | Trem2, Apoe, Cst7, Ctsb, Cd9, C1qa, Ctsd, Ccl3, Cd63, Grn | Main finding. >70% of cells in the 0–10 µm ring are this microglia state ("Micro3", also called **DAM**, disease-associated microglia) |
-| Astrocytes | 10–20 µm (paper also says 10–40) | Gfap, Vim, Clu | Main finding. A reactive state ("Astro3", "DAA-like") appears later, at 13 months |
-| Oligodendrocytes | near plaques, distance not stated | C4b, Klk6 (maybe also myelin genes) | Weaker; vague wording in the paper |
-| OPC, oligodendrocytes, endothelium | 10–30 µm | none named | Only "more cells here", no gene change claimed |
-| Neurons | 0–10 µm | none named | Only "fewer cells here" |
-
-A full list of claims, with quotes and caveats, is on Mahmoud's branch:
-`discovery/controls/zeng2023_starmap_ad.md` (branch `spatial-discovery`, not merged).
-
-**Gene to distrust:** Gfap seen in microglia or oligodendrocytes. The paper says this is
-probably RNA from astrocyte arms lying over those cells, not real expression ("spillover").
-
-## What other papers say (from memory, not re-checked)
-
-- **Keren-Shaul et al. 2017, *Cell*:** first described DAM in a different Alzheimer's mouse
-  (5xFAD), using single-cell RNA without positions. DAM turn on Trem2, Apoe, Cst7, Lpl and
-  sit at plaques. So the microglia state is well established, not a one-paper claim.
-- **Chen et al. 2020, *Cell*:** spatial data in another Alzheimer's mouse; found
-  "plaque-induced genes" that rise near plaques, mostly the same microglia and complement
-  genes.
-- **Habib et al. 2020, *Nature Neuroscience*:** described disease-associated astrocytes
-  (DAA), with Gfap and Vim up, in Alzheimer's mice and aging.
-
-## Why this fits our spatial task
-
-Checked against "What a dataset needs" in `tasks/spatial_metacells.md`:
-
-| Need | Met? | Why |
-|---|---|---|
-| 1. Spatial data with cell type and niche | ✓ | Cell types given; niche = distance ring to nearest plaque |
-| — niche made independently of expression | ✓ **(main reason)** | Plaques come from a dye stain, not from RNA. In most datasets the niche label is built from the same genes, which makes the test circular |
-| 2. A cell type that changes genes by niche, backed by literature | ✓ | Microglia at 0–10 µm; astrocytes at 10–20 µm. Three independent labs agree |
-| 3. Baselines mix these cells | **? not tested** | See risks below. This is the first thing to check |
-| 4. Several donors or slides | ~ | 8 mice, but only 4 have plaques (2 per age) |
-
-Bonus: control mice have no plaques, so a "near-plaque" state should show up only in
-diseased mice. That is a free sanity check.
-
-## Risks: what could make it a bad fit
-
-- **The microglia state may be too strong.** The paper's "Micro3" label was itself found by
-  clustering expression, so plain clustering can already find it. If SEACells and
-  Leiden-on-scVI already separate near-plaque microglia, there is no gap for scProto to fill.
-  The subtler astrocyte shell (10–20 µm) may be the better test.
-- **Never give scProto the sub-level labels** (Micro1–3, Astro1–3, Oligo1–3). They come from
-  expression clustering. Use only top-level types (Micro, Astro, Oligo) plus plaque distance.
-- **Very sparse cells:** median 175 RNA counts per cell. A small niche program (a few genes)
-  may be invisible cell by cell. Averaging cells (metacells) should help most here, but it
-  also means the signal is hard to measure.
-- **Few cells near plaques:** about 1,050 cells of all types within 10 µm, across 4 mice.
-  One 8-month mouse has only 18 microglia there.
-- **Batch effect across mice: not checked.** scProto's batch removal only helps if mice
-  actually differ technically. Check this early (the NSCLC set lacked it).
-
-## What Mahmoud's branch already found (not merged, one-sample checks)
-
-- When cells are grouped from expression only, in small groups (~75 cells), near-plaque
-  microglia are **barely separated** from other microglia. Good news for us: baselines may
-  indeed mix them.
-- But with larger groups (~400 cells), expression-only grouping **does** find a DAM-like
-  microglia group (68% of it is Micro3). So the gap depends on group size and must be
-  checked with real SEACells and Leiden-on-scVI.
-- A per-cell gene test pooled over the 4 diseased mice recovers the paper's genes: 6 of 10
-  microglia genes and 2 of 3 astrocyte genes. Oligodendrocyte genes: 0 of 7. No single mouse
-  passes alone (too few cells).
-- A planted test (genes made artificially stronger in some cells): a 5-gene program is not
-  found at any strength; a 20-gene program only when four times stronger. The data is sparse.
-
-Source: `results/spatial_discovery/README.md` on branch `spatial-discovery`.
-
-## Our results (2026-11-29): steps 2–3 of the plan
-
-Plan (`tasks/spatial_metacells.txt`): 1 paper check (above), **2 count cells, 3 find niche
-genes**, 4 can PCA separate them (not done yet: we decide how together), then SEACells.
-Code: `spatial/zeng_niche_genes.py`; command in `docs/runbook.md`. Output files:
-`results/spatial_metacells/zeng2023_starmap_ad/niche_genes/`. Ran at commit `dda2a21` (our test) and `bdd72bf` + `17f89a9` (paper-test comparison). The exact commit of each run is in its `summary.json`.
-
-### Step 2: how many cells per cell type and ring
-
-Diseased mice only (controls have no plaques). Each cell: **total over the 4 mice (smallest
-single mouse)**. The small number matters: a mouse with 4 cells can't tell us anything.
-
-| Cell type | 0–10 µm | 10–20 | 20–30 | 30–40 | 40–50 | >50 (far) | in control mice |
-|---|---|---|---|---|---|---|---|
-| Micro | **593 (18)** | 262 (48) | 138 (16) | 139 (9) | 130 (17) | 1,320 (281) | 1,150 |
-| Astro | 48 (4) | **143 (23)** | 179 (27) | 224 (35) | 214 (43) | 2,727 (622) | 3,254 |
-| Oligo | 87 (10) | 242 (36) | 344 (49) | 367 (53) | 442 (71) | 4,441 (989) | 5,342 |
-| OPC | 20 (1) | 43 (4) | 43 (6) | 26 (5) | 30 (3) | 505 (107) | 602 |
-| CTX-Ex | 180 (7) | 530 (88) | 659 (129) | 721 (140) | 786 (183) | 5,891 (1,105) | 9,716 |
-| Inh | 30 (4) | 76 (13) | 112 (24) | 129 (22) | 116 (26) | 1,474 (307) | 2,226 |
-| Endo | 36 (3) | 110 (16) | 135 (19) | 163 (22) | 135 (18) | 1,484 (358) | 2,105 |
-| SMC | 27 (4) | 51 (7) | 57 (9) | 82 (7) | 54 (4) | 931 (192) | 1,195 |
-| CA1, CA2, CA3, DG, LHb | ≤ 29, smallest mouse 0 | | | | | | |
-
-What this says:
-- **Microglia pile up at the plaque:** 593 in the 0–10 µm ring, more than in 10–50 µm
-  together. Matches the paper. But one 8-month mouse has only 18 there.
-- **Astrocytes avoid the plaque itself** (48 cells at 0–10 µm) and sit in the next rings.
-  Their niche is 10–30 µm, as the paper says.
-- **Hippocampal neurons (CA1–3, DG) are never near plaques** in some mice. They can't be tested.
-- **Every near ring is small:** 100–600 cells over 4 mice. A metacell method with about 75
-  cells per metacell would have only a few metacells per near ring.
-
-Full tables: `counts_top_level.csv`, `counts_sub_level.csv`, `counts_by_mouse.csv`.
-
-### Step 3: which genes change near plaques, inside one cell type
-
-**How:** for each cell type, compare cells in one near ring (0–10, 10–20 or 20–30 µm) with
-cells of the same type far away (>50 µm), in the 4 diseased mice.
-- **Pseudobulk:** add up all counts per mouse and group first, so we compare 4 mice, not
-  thousands of cells. Cells from the same mouse are not independent samples.
-- A gene is a **"niche gene" (hit)** if all 4 of these hold:
-  - it changes at least 1.4-fold (|log2 fold change| ≥ 0.5);
-  - it goes the same direction in every mouse;
-  - a per-cell test agrees (FDR < 0.05; FDR = expected share of false alarms);
-  - it has at least 20 counts.
-- Done for both label levels. *Top level* (e.g. all microglia) asks "does the niche change
-  this cell type?". *Sub level* (e.g. only Micro1) asks "does the niche change cells *inside*
-  a cluster the authors already found?". The second kind is what clustering missed, which is
-  closest to your idea.
-
-**Check 1: we recover the paper's genes.** This shows our rings and test are sound.
-
-| Paper claim | Genes we recover (same direction) |
+| Task need | Met? |
 |---|---|
-| Microglia, 0–10 µm | **10 of 11**: Cst7, Apoe, Ccl3, Trem2, Cd9, Cd63, Ctsd, Cd83, Ctsb, Grn. C1qa goes up too, but below our size cutoff |
-| Astrocytes, 10–20 µm | **2 of 3**: Gfap, Vim. Clu goes up in 4/4 mice but just misses the cutoffs |
-| Oligodendrocytes, 10–20 µm | **0 of 7**. Klk6 doubles but is too noisy (45 counts) |
+| Niche label that is **not made from genes** | ✓ Main reason: plaques come from a stain |
+| A cell type that changes genes by niche | ✓ Microglia, astrocytes (section 4.2) |
+| Several mice | ~ 8 mice, but only 4 have plaques |
+| Baselines mix near and far cells | **? Not tested yet** (step 4) |
 
-Same as Mahmoud's earlier check. The microglia and astrocyte signals are real here; the
-oligodendrocyte one is not visible.
+Risks:
+- **The microglia signal may be too strong:** clustering already found Micro3, so baselines
+  may separate near-plaque microglia too. The weaker cases (Micro1/2 near plaques,
+  astrocytes) are then the real test.
+- **Sparse cells:** median 175 RNA counts per cell. A small gene program is hard to see in one cell.
+- **Few cells near plaques** (section 4.1).
 
-**Niche genes found** (40 cell type × ring pairs had enough cells; 264 hits):
+## 4. Our results
 
-| Cell type, ring | Hits | Main genes (↑ up near plaque, ↓ down) | Reading |
+### 4.1 Cells per cell type and ring
+
+Diseased mice only. Each entry: **total over the 4 mice (smallest single mouse)**.
+
+| Cell type | 0–10 µm | 10–20 | 20–30 | 30–40 | 40–50 | >50 (far) |
+|---|---|---|---|---|---|---|
+| Micro | **593 (18)** | 262 (48) | 138 (16) | 139 (9) | 130 (17) | 1,320 (281) |
+| Astro | 48 (4) | **143 (23)** | 179 (27) | 224 (35) | 214 (43) | 2,727 (622) |
+| Oligo | 87 (10) | 242 (36) | 344 (49) | 367 (53) | 442 (71) | 4,441 (989) |
+| CTX-Ex (cortex neurons) | 180 (7) | 530 (88) | 659 (129) | 721 (140) | 786 (183) | 5,891 (1,105) |
+| OPC, Inh, Endo, SMC | 20–36 | 43–110 | 43–135 | | | 505–1,484 |
+| CA1–3, DG (hippocampus neurons) | ≤ 29, some mice 0 | | | | | |
+
+- Microglia pile up at the plaque; astrocytes avoid the plaque itself and sit one ring out.
+- Hippocampus neurons are never near plaques in some mice, so they can't be tested.
+
+### 4.2 Niche genes: which genes change near plaques, inside one cell type
+
+**How it works, with microglia at 0–10 µm as the example:**
+1. **Within each mouse**, add up the counts of all its microglia in the 0–10 µm ring → one
+   "near" profile. Add up its microglia far away (>50 µm) → one "far" profile. This adding-up
+   is called **pseudobulk**.
+2. Compare near vs far **in that mouse**: the fold change per gene.
+3. Do this in each of the 4 diseased mice, so at most 4 comparisons. A mouse with fewer than
+   10 cells in a group is skipped, and a test needs at least 3 mice.
+4. A gene is a **niche gene** if:
+   - it changes at least 1.4-fold on average;
+   - it goes the same direction in every mouse;
+   - it has at least 20 counts;
+   - a second, per-cell test agrees. That test asks whether near cells generally have higher
+     values than far cells, treating each cell as one sample. Because about 2,700 genes are
+     tested, we keep genes at FDR < 0.05: of the genes called changed, at most about 5% are
+     expected to be false alarms. On its own this test overstates confidence, because cells
+     of one mouse are not independent, so it is only an extra filter.
+
+**Why within each mouse:** the batch effect (section 4.4) shifts all cells of a mouse,
+near and far alike. Comparing near vs far *inside* a mouse cancels it. Then "all 4 mice
+agree" shows the result is not one mouse's quirk. That's better than testing in one mouse
+only, where a near ring has as few as 18 cells.
+
+**Where the method comes from:** adding up counts per sample (pseudobulk) is the standard
+advice for single-cell data with several samples, because testing single cells gives many
+false hits (Squair et al. 2021, *Nat Commun*; from memory, not re-checked). The exact
+thresholds are our own simple choice. A standard alternative is DESeq2 on the same pseudobulk
+profiles, with mouse as a paired factor; with 4 mice it should give similar genes.
+
+**Two levels of cell type:**
+- **Top level** (all microglia): "does the plaque change microglia?" Partly this just means
+  "more Micro3 near plaques", and the authors' clustering already found Micro3.
+- **Sub level** (only Micro1 cells, near vs far): Micro1 is one cluster, so the clustering
+  treated all Micro1 cells as the same. A gene that differs between near and far *inside*
+  Micro1 is a niche program that clustering **did not separate**. That is your idea, so these
+  are the most important hits.
+
+**Results:**
+
+| Cell type, ring | Niche genes | Main genes (↑ up near plaque, ↓ down) |
+|---|---|---|
+| **Micro, 0–10** | 78 | ↑ Gpnmb, Spp1, Cst7, Tyrobp, Ccl3, Trem2, Apoe; ↓ P2ry12 (the "calm microglia" gene) |
+| Micro, 10–20 | 29 | weaker version of the same |
+| **Astro, 10–30** | 15 | ↑ Vim, Gfap, Gsn, Stat3, Mt1, Cd9 (reactive astrocytes) |
+| Oligo, 10–30 | 28 | mixed; part looks like other cells' RNA (see 4.5) |
+| **Inside Micro1** ("normal"), 0–10 | 7 | ↑ Cst7, Apoe, Ctsb, Cd9 (76 cells) |
+| **Inside Micro2** ("normal"), 0–10 | 11 | ↑ Cst7, Ccl3, Trem2, Apoe, Clec7a, Cd63 (76 cells) |
+| Inside Micro3 (DAM), 0–10 | 2 | ↑ Gpnmb, Apoe |
+| Inside Astro1, Astro2, 20–30 | 2 each | ↑ Gfap |
+
+- **Matches the paper:** we recover 10 of its 11 microglia genes and 2 of its 3 astrocyte
+  genes. We find none of its 7 oligodendrocyte genes.
+- **Key point:** "normal" microglia at a plaque already run part of the attack program, yet
+  clustering grouped them with normal microglia. Step 4 will show whether expression alone
+  can tell them apart.
+
+### 4.3 Cross-check with the paper's own method
+
+We re-ran the paper's gene test from the authors' code (github.com/wanglab-broad/mAD-analysis,
+commit 4948a99). The Methods text alone was not enough: the code does several steps
+differently. To count false alarms, we ran it again with distances shuffled among cells of
+the same mouse; every gene found then is a false alarm.
+
+| Their list | Paper | We get | False alarms |
 |---|---|---|---|
-| **Micro, 0–10** | 78 | ↑ Gpnmb, Spp1, Cst7, Tyrobp, Ccl3, Trem2, Apoe; ↓ P2ry12 | The DAM attack program. P2ry12 is the "calm microglia" gene, so ↓ fits |
-| Micro, 10–20 | 29 | ↑ Ccl3, Cst7, Clec7a, Hif1a, Trem2; ↓ P2ry12, Siglech | Weaker version of the same |
-| **Astro, 10–20 / 20–30** | 5 / 10 | ↑ Vim, Gfap, Gsn, Stat3, Slc39a14, Mt1, Cd9 | Reactive astrocytes (Stat3 is a known switch for this) |
-| Oligo, 10–20 / 20–30 | 12 / 16 | ↑ Scrg1, Nrcam, Tubb5, C4b; also Cd68, Cst7, Snap25 | Mixed: part may be real, part looks like other cells' RNA (see warning) |
-| CTX-Ex neurons, 10–30 | 6–8 | ↑ Cxcl14, Tox, Opalin; also Gfap, C1qa, Cst7 | Mostly other cells' RNA |
+| All cells, 13 months | 76 | 68 | 5 |
+| All cells, 8 months | 49 | 24 | 0 |
+| Microglia, genes in their figures | — | 38 | 7 |
+| Each cell type, full list | — | 430–530 | 390–560 |
 
-**Inside the authors' clusters (sub level), the most relevant finding for our task:**
+- Their main list **reproduces**. It mostly says "more microglia near plaques", which is a
+  change in cell mix, not inside a cell type.
+- Their full per-cell-type lists are **mostly noise**: shuffled distances give as many genes.
+- Both methods agree on the core genes. **We use our test (4.2) as ground truth.**
 
-| Sub-type | What the authors call it | Near-plaque genes we find inside it |
-|---|---|---|
-| **Micro1** (0–10 µm, 76 cells) | normal microglia | ↑ Cst7, Apoe, Ctsb, Cd9; ↓ Sparc |
-| **Micro2** (0–10 µm, 76 cells) | normal microglia | ↑ Cst7, Ccl3, Ctsl, Trem2, Apoe, Clec7a, Cd63; ↓ Selplg |
-| Micro3 (0–10 µm, 434 cells) | DAM, already the attack state | ↑ Gpnmb, Apoe: even DAM go further at the plaque |
-| Astro1, Astro2 (20–30 µm) | normal astrocytes | ↑ Gfap |
-| CTX-Ex2 neurons (20–30 µm) | one cortical layer | 21 genes, mostly neuron genes up; unexplained, may be technical |
+### 4.4 Batch effect between mice
 
-**What this means for your idea:** microglia that clustering labeled "normal" (Micro1, Micro2)
-but that sit at a plaque **already run part of the attack program**. Clustering put them with
-normal microglia anyway. This is exactly the kind of cell your idea is about: a niche program
-inside a cluster, missed by expression clustering. Caveats: only about 76 cells each, and the
-paper reads them as cells "on the way" to becoming DAM. Step 4 (PCA) will tell us whether they
-are truly mixed with far-away Micro1/2 or just sit at the edge of their cluster.
+**Question:** do cells of one type group by mouse instead of mixing?
 
-### The paper's own test vs ours
+**How:** take the 2 replicate mice of one age and group, e.g. the two 13-month diseased mice.
+They are biologically alike but were processed in different lab batches. For each cell, find
+its 30 most similar cells of the same type in the two mice, by genes only (PCA). Count what
+share come from its own mouse, and compare with perfect mixing.
+**Batch score:** 0 = perfectly mixed; 1 = every similar cell is from its own mouse.
 
-**First try, from the paper's Methods text:** this did not reproduce their gene lists. It found
-too many genes (256 vs their 76 for all cells at 13 months). The reason: the Methods text
-leaves out or misdescribes steps that their code does. So we read the authors' code.
-
-**Their code:** github.com/wanglab-broad/mAD-analysis (commit 4948a99), file
-`R/AD_DataProcess_rerun.Rmd`. Re-implemented step by step in `spatial/zeng_paper_code_sdeg.py`;
-its docstring lists each step. The earlier text-based version (`spatial/zeng_paper_sdeg.py`)
-is kept only as a record. SDEG = "spatially differentially expressed gene", their word for a
-gene that is higher near plaques.
-
-What the code does differently from the Methods text:
-
-| Step | Methods text says | Code does |
-|---|---|---|
-| Genes tested (all cells) | all | only genes detected in > 5% of cells of a mouse |
-| Grouping genes by distance profile | per age | both ages together; a group's peak is looked for only within 0–40 µm |
-| Correction for testing many genes | "adjusted P" | Holm, a stricter kind than the one we used first |
-| Cell types | same as all cells | **no grouping**: each gene's own peak bin; all 4 diseased mice pooled; raw counts; P < 0.05 with **no correction** |
-| Genes shown in their figures | not stated | stricter: P < 0.01, and genes common in other cell types removed (an ambient-RNA filter) |
-
-**Result: their main gene list now reproduces, and it is real.**
-As before, we ran everything twice: on real distances, and on distances shuffled among cells
-of the same mouse. On shuffled distances, every gene found is a false alarm.
-
-| List | Paper reports | We get, real distances | False alarms (shuffled) | What the list means |
+| Cell type | 13-month disease | 13-month control | 8-month disease | 8-month control |
 |---|---|---|---|---|
-| All cells, 13 months | 76 | **68** | 5 | Reproduced. Mostly microglia genes (C1qa, Cst7, Hexb, Trem2, Apoe) |
-| All cells, 8 months | 49 | 24 | 0 | Real, but half as many. Likely because our rings are drawn slightly differently, and 8-month mice have few plaques |
-| Shared by both ages | 36 | 20 | 0 | |
-| Cell types, full list (their Supplementary Table 4) | not given in text | 430–530 per type | 390–560 | **Noise**: as many false alarms as real genes |
-| Microglia, figure genes | — | 38 | 7 | Mostly real. Contains 9 of the paper's 11 named genes (Cst7, Apoe, Trem2, Ctsb, Cd9…) |
-| Astrocytes, figure genes | — | 20 | 10 | About half noise. Contains Vim, Clu |
-| Oligodendrocytes, figure genes | — | 42 | 11 | Mixed. Has the paper's C4b, Klk6, Cd9, but also Gfap, Vim, Snap25: other cells' RNA |
+| Micro | 0.72 | 0.43 | 0.30 | 0.68 |
+| Astro | 0.83 | 0.58 | 0.35 | 0.73 |
+| Oligo | 0.88 | 0.58 | 0.36 | 0.75 |
+| CTX-Ex | 0.92 | 0.67 | 0.73 | 0.89 |
+| CA1 | 0.98 | 0.87 | 0.86 | 0.98 |
 
-What this tells us:
-- **The paper's main claims hold.** Their key genes come out with their own method and with ours.
-- **Their all-cells list mostly says "there are more microglia near plaques".** That is a
-  change in which cells are there, not a change inside one cell type. Our task needs the second.
-- **Their per-cell-type lists are too loose to use as ground truth.** Why: each gene's highest
-  bin is picked first and then tested for being high, with no correction for testing about
-  2,700 genes. With small bins, some bin is always high by chance. Only their figure subsets
-  are mostly real, and only for microglia.
-- **Both methods agree on the core genes.** 20 of our 85 microglia hits are in their microglia
-  figure list, including all the main ones. Ours finds more because it pools both ages and
-  needs only all mice to agree.
+Median over all cell types and pairs: **0.72**. With mouse labels shuffled: 0.00, so the
+score itself works.
 
-**Decision: keep our test (pseudobulk, all mice agree) as the ground truth**, and use the
-authors' code-faithful lists as a cross-check.
+- **Yes, there is a strong batch effect.** Cells of the same type mostly sit next to cells of
+  their own mouse. A standard metacell or clustering method would partly split cells by mouse.
+- Good for scProto: this is a dataset where batch removal matters, unlike NSCLC.
+- **Limit:** twins differ by batch *and* by individual mouse *and* by where the slice was cut.
+  These can't be separated here. Neurons score highest, perhaps partly because slices cut the
+  hippocampus at slightly different places.
+- Our niche-gene test (4.2) is not affected: it compares near vs far within each mouse.
 
-Files: `paper_code_sdeg/` (`sdeg_all_cells.csv`, `sdeg_cell_types.csv` with a
-`figure_subset` column, `summary.json`) and `paper_code_sdeg_shuffled/`. The earlier
-text-based attempt is in `paper_sdeg/` and `paper_sdeg_shuffled/`.
+### 4.5 Warnings
 
-### Warnings about these results
+- **Other cells' RNA ("spillover"):** some RNA from a neighbouring cell's thin arms lands on
+  a cell. Our check for this is too weak (it kept 263 of 264 genes). Until it's fixed, distrust
+  a hit that is another type's marker:
+  - Gfap or Vim in non-astrocytes;
+  - C1qa, Cst7, Cd68 in non-microglia;
+  - Snap25, Atp1a3 in glia.
+  Genes in their own cell type, like microglia genes in microglia, are fine.
+- **"Far" isn't "healthy":** far-away microglia in diseased mice are already more activated
+  than in control mice. Possible reasons: plaques above or below the slice are invisible, and
+  the whole diseased brain is inflamed. So near vs far *underestimates* the effect.
+- **4 diseased mice** is little. "Same direction in all mice" is the strongest evidence possible.
 
-- **Other cells' RNA ("spillover") is not removed well.** Our check asks: "does the gene's
-  level in neighbouring cells of other types explain the effect?". It passed 263 of 264 hits,
-  including Gfap in neurons and blood-vessel cells, which the paper itself calls spillover. So
-  **the check is too weak; don't trust it**. Probable reason: the RNA comes from thin cell arms
-  lying on top of the cell, not from neighbouring cell bodies. Until we have a better check,
-  treat as suspect any hit that is a known marker of another cell type:
-  - astrocyte genes (Gfap, Vim) in non-astrocytes;
-  - microglia genes (C1qa, Cst7, Cd63, Cd68, Ctsb) in non-microglia;
-  - neuron genes (Snap25, Atp1a3, Vsnl1) in glia.
-  The microglia and astrocyte programs in their *own* cell type are not affected by this.
-- **"Far" is not the same as "healthy".** Far-away microglia in diseased mice already have
-  more Cst7 than microglia in control mice (log2 fold change 4.0). Reasons: plaques just
-  above or below the thin slice are invisible to us, and the whole diseased brain is
-  inflamed. So near-vs-far *underestimates* the plaque effect. Columns `lfc_near_vs_control`
-  and `lfc_far_vs_control` in `genes.csv` show this per gene.
-- **Few mice:** 4 diseased mice, and 3 for some pairs. "Same direction in every mouse" is the
-  strongest evidence we can get here.
+## 5. Next
 
-Files: `genes.csv` (every hit and every paper gene, with all numbers), `tested_pairs.csv`
-(hits per pair), `subtype_share_by_ring.csv` (sub-type mix per ring), `summary.json` (rules,
-versions, run record).
+**Step 4:** can PCA (genes only) separate near from far cells of the same type? Test on
+near vs far Micro1/Micro2 and on astrocytes at 10–30 µm vs far, **within each mouse**,
+because of the batch effect. After that: SEACells and Leiden-on-scVI.
 
-## Next: step 4 (to decide together)
+## 6. Reference
 
-Can PCA, which uses genes only and no positions, separate near from far cells of the same
-type? Best candidates, from step 3:
-- near-plaque Micro1/Micro2 vs far Micro1/Micro2;
-- astrocytes at 10–30 µm vs far.
+- **Paper:** Zeng H. et al. 2023, *Nature Neuroscience* 26:430–446, doi:10.1038/s41593-022-01251-x
+  (free: PMC11332722). **Data:** Zenodo 10.5281/zenodo.7332091. **Authors' code:**
+  github.com/wanglab-broad/mAD-analysis.
+- **Data facts:** 72,165 cells × 2,766 genes, raw integer counts; 8,034–10,372 cells per mouse.
+  Plaques: 88, 99, 136 and 192 in the 4 diseased mice. 0.3167 µm per coordinate unit.
+  Distance = cell center to plaque center minus plaque radius; the paper instead grows the
+  plaque outline, so rings differ slightly. Raw CSVs have a second header row (`TYPE`).
+- **Code → results** (all under `results/spatial_metacells/zeng2023_starmap_ad/`):
 
-After that: batch effect between mice, then SEACells and Leiden-on-scVI.
+| Script (`spatial/`) | What | Output folder |
+|---|---|---|
+| `../datasets/scripts/convert_zeng.py` | CSV → `.h5ad`, plaque distance and ring | `datasets/processed/zeng2023_starmap_ad/` |
+| `zeng_niche_genes.py` | 4.1 counts, 4.2 niche genes | `niche_genes/` |
+| `zeng_paper_code_sdeg.py` (+ `--shuffle`) | 4.3 authors' method | `paper_code_sdeg/`, `paper_code_sdeg_shuffled/` |
+| `zeng_batch_check.py` | 4.4 batch effect | `batch_check/` |
+| `zeng_paper_sdeg.py`, `zeng_compare_tests.py` | earlier attempt from the Methods text only; superseded | `paper_sdeg/`, `paper_sdeg_shuffled/` |
 
-## Data facts (counted by Mahmoud, 2026-11-28, on his branch)
+Each output folder has a `summary.json` with the exact command, commit and package versions.
 
-- 72,165 cells × 2,766 genes, raw integer counts.
-- 8 samples = 8 mice, 8,034–10,372 cells each.
-- `top_level_cell_type`: 13 types. `sub_level_cell_type`: 33.
-- `region`: cortex 33,006; hippocampus 32,640; corpus callosum 4,677; alveus 1,842.
-- Plaques: only in the 4 diseased mice (88, 99, 136, 192 plaques).
-- Cells per ring (diseased mice, 36,394 cells): 0–10 µm 1,054; 10–20 µm 1,557;
-  20–30 µm 1,812; 30–40 µm 2,082; 40–50 µm 2,241; >50 µm 27,648.
-- Units: 0.3167 µm per coordinate unit. Distance = centroid distance minus the plaque's mean
-  radius (the paper grows the plaque outline instead, so irregular plaques differ slightly).
-- Every CSV has a second header row (`TYPE`); skip it when reading.
-
-## Environment
-
-Conversion and steps 2–3 (Windows laptop, 2026-11-29): Python 3.13.11, anndata 0.13.2,
-pandas 3.0.5, numpy 2.4.6, scipy 1.18.0. (Mahmoud's earlier conversion on Mac: Python 3.11.18,
-anndata 0.12.19, pandas 2.3.3, numpy 2.4.6, scipy 1.17.1; same cell and ring counts.)
+- **Environment** (Windows laptop, 2026-11-29): Python 3.13.11, anndata 0.13.2, pandas 3.0.5,
+  numpy 2.4.6, scipy 1.18.0, scikit-learn 1.9.0, scanpy 1.12.4 (batch check).
