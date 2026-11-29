@@ -128,6 +128,14 @@ aria2c -i datasets/scripts/zeng2023_aria2.txt -d datasets/raw/zeng2023_starmap_a
 `-c` resumes, `-j 3` = 3 files at once, `-x 4` = 4 connections per file. Skipped on purpose:
 `expression_matrix_normalized.csv` (870 MB, not needed; we normalize ourselves) and the image zips (14.8 GB).
 
+Then convert and run the first spatial checks (results explained in `datasets/zeng2023_starmap_ad.md`):
+
+```
+python datasets/scripts/convert_zeng.py      # ~8 min (reading the 800 MB CSV), -> datasets/processed/zeng2023_starmap_ad/
+python spatial/zeng_niche_genes.py           # ~1 min, cells per type x plaque ring + niche genes
+                                             #   -> results/spatial_metacells/zeng2023_starmap_ad/niche_genes/
+```
+
 Moffitt 2018 MERFISH hypothalamus (Dryad doi:10.5061/dryad.8t8s248, 1.03 GB): the download is
 **manual**, because Dryad blocks scripted downloads (it returns 401 or 403). Open
 https://datadryad.org/dataset/doi:10.5061/dryad.8t8s248 in a browser, download
