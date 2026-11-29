@@ -1,0 +1,17 @@
+cell_type,niche,gene,delta,patients_checked,delta_same_patients,delta_adjusted,retained,frac_patients_adjusted_same_direction,survives,composition_flag
+Endothelial,far,SOX2-OT,0.344,4,0.344,0.14,0.41,1.0,False,False
+Endothelial,near,SOX2-OT,-0.344,4,-0.344,-0.14,0.41,1.0,False,False
+Epithelial,far,A2ML1,0.147,4,0.147,0.152,1.04,1.0,True,False
+Epithelial,far,CDKN1A,-0.13,4,-0.13,-0.126,0.97,1.0,True,False
+Epithelial,far,DST,-0.105,4,-0.105,-0.064,0.61,0.75,True,True
+Epithelial,far,LDHA,-0.157,4,-0.157,-0.08,0.51,1.0,True,False
+Epithelial,far,PKM,-0.133,4,-0.133,-0.056,0.42,0.75,False,False
+Epithelial,near,A2ML1,-0.147,4,-0.147,-0.152,1.04,1.0,True,False
+Epithelial,near,CDKN1A,0.13,4,0.13,0.126,0.97,1.0,True,True
+Epithelial,near,DST,0.105,4,0.105,0.064,0.61,0.75,True,False
+Epithelial,near,LDHA,0.157,4,0.157,0.08,0.51,1.0,True,False
+Epithelial,near,PKM,0.133,4,0.133,0.056,0.42,0.75,False,False
+TAM2,far,SNHG15,0.235,5,0.235,0.227,0.97,1.0,True,False
+TAM2,far,SOX2-OT,0.251,5,0.251,0.199,0.79,1.0,True,False
+TAM2,near,SNHG15,-0.235,5,-0.235,-0.227,0.97,1.0,True,False
+TAM2,near,SOX2-OT,-0.251,5,-0.251,-0.199,0.79,1.0,True,False

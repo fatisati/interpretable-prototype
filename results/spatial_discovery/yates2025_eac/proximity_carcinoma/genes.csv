@@ -1,0 +1,17 @@
+cell_type,niche,gene,delta,fdr,patients,frac_patients_same_direction,spillover_flag,top_expressing_type
+Endothelial,far,SOX2-OT,0.344,6.420136907231667e-54,4,1.0,False,DC
+Endothelial,near,SOX2-OT,-0.344,2.5913080318720654e-20,4,1.0,False,DC
+Epithelial,far,A2ML1,0.147,4.059988161424972e-129,4,1.0,False,Epithelial
+Epithelial,far,CDKN1A,-0.13,2.881920368167973e-44,4,1.0,False,Adipocyte
+Epithelial,far,DST,-0.105,1.407046387152958e-117,4,1.0,True,Epithelial (Pre-cancerous)
+Epithelial,far,LDHA,-0.157,2.684128685866347e-75,4,1.0,False,Epithelial (Pre-cancerous)
+Epithelial,far,PKM,-0.133,1.7470175836511526e-59,4,1.0,False,Epithelial (Pre-cancerous)
+Epithelial,near,A2ML1,-0.147,1.0595661481028198e-186,4,1.0,False,Epithelial
+Epithelial,near,CDKN1A,0.13,2.3809014257317643e-43,4,1.0,True,Adipocyte
+Epithelial,near,DST,0.105,2.5159738144837366e-157,4,1.0,False,Epithelial (Pre-cancerous)
+Epithelial,near,LDHA,0.157,3.3542918319344785e-89,4,1.0,False,Epithelial (Pre-cancerous)
+Epithelial,near,PKM,0.133,1.3455112776871634e-84,4,1.0,False,Epithelial (Pre-cancerous)
+TAM2,far,SNHG15,0.235,2.2635287938624608e-64,5,1.0,False,T
+TAM2,far,SOX2-OT,0.251,1.4662250585154178e-61,5,1.0,False,DC
+TAM2,near,SNHG15,-0.235,3.748648326363004e-90,5,1.0,False,T
+TAM2,near,SOX2-OT,-0.251,9.27035924811837e-81,5,1.0,False,DC
