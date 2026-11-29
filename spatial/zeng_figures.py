@@ -177,7 +177,7 @@ fig.tight_layout(rect=(0, 0, 1, 0.97)); fig.savefig(OUT / "fig4_umap_mixing.png"
 se = pd.read_csv(R / "seacells/niche_mixing_summary.csv").set_index("group")
 sv = pd.read_csv(R / "scvi/niche_mixing_summary.csv").set_index("group")
 order = [("Astro 10-30", "Astrocytes 10–30 µm"), ("Micro1 0-10", "Micro1 ('normal') 0–10 µm"),
-         ("Micro2 0-10", "Micro2 ('normal') 0–10 µm"), ("Micro 0-10", "All microglia 0–10 µm"), ("Micro3 0-10", "Micro3 (attack mode) 0–10 µm")]
+         ("Micro2 0-10", "Micro2 ('normal') 0–10 µm"), ("Micro 0-10", "All microglia 0–10 µm *"), ("Micro3 0-10", "Micro3 (attack mode) 0–10 µm *")]
 fig, axes = plt.subplots(1, 2, figsize=(12, 4.4), sharey=True)
 y = np.arange(len(order))[::-1]
 for ax, col, xlabel, title in [(axes[0], "signal_kept", "share of the niche signal kept after averaging",
