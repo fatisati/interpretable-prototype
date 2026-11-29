@@ -111,6 +111,10 @@ conda create -y -n r-convert -c conda-forge r-base r-seuratobject r-matrix
 mkdir -p datasets/raw/vannan2025_xenium/HE_annotations
 tar -xzf datasets/raw/vannan2025_xenium/GSE250346_HE_annotations.tar.gz -C datasets/raw/vannan2025_xenium/HE_annotations
 conda run -n r-convert Rscript datasets/scripts/convert_vannan_step1.R   # ~10 min, ~6–8 GB RAM -> datasets/processed/vannan2025_xenium/from_rds/
+# Windows: if this fails with "Rcpp.dll ... procedure could not be found", another program's DLLs on
+# PATH clash. Run with a clean PATH instead (Git Bash):
+#   E=~/miniconda3/envs/r-convert; PATH="$E/Library/bin:$E/Library/mingw-w64/bin:$E/lib/R/bin/x64:$E:/c/WINDOWS/system32:/c/WINDOWS" \
+#     "$E/lib/R/bin/x64/Rscript.exe" datasets/scripts/convert_vannan_step1.R
 python datasets/scripts/convert_vannan_step2.py                         # ~3 min -> vannan2025_xenium.h5ad + .json
 ```
 
