@@ -73,11 +73,16 @@ model = SEACells.core.SEACells(a, build_kernel_on="X_pca", n_SEACells=int(K),
                                n_waypoint_eigs=args.n_waypoint_eigs, convergence_epsilon=1e-5)
 model.construct_kernel_matrix()
 model.initialize_archetypes()
-model.fit(min_iter=args.min_iter, max_iter=args.max_iter)
+converged = True
+try:
+    model.fit(min_iter=args.min_iter, max_iter=args.max_iter)
+except RuntimeWarning:            # SEACells raises when not converged, after labelling the cells
+    converged = False
+    print(f"SEACells did not converge in {args.max_iter} iterations; assignments are kept and marked", flush=True)
 groups = a.obs["SEACell"].astype(str)
 pd.DataFrame({"group": groups}, index=a.obs_names).to_csv(out / "assignments.csv", index_label="cell_id")
 side = dict(params=vars(args), n_cells=int(a.n_obs), n_seacells_requested=int(K),
-            n_seacells_used=int(groups.nunique()), minutes=round((time.time() - t0) / 60, 1),
+            n_seacells_used=int(groups.nunique()), converged=converged, minutes=round((time.time() - t0) / 60, 1),
             environment={"python": sys.version.split()[0],
                          **{m: version(m) for m in ("anndata", "scanpy", "SEACells", "numpy", "pandas", "scipy")}})
 (out / "run.json").write_text(json.dumps(side, indent=2))
