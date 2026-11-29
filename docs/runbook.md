@@ -125,6 +125,20 @@ python datasets/scripts/convert_sun.py       # ~3 min, adds distance to the near
 python datasets/scripts/convert_schott.py    # ~5 min, raw counts from layers['raw']
 ```
 
+Yates 2025 esophageal adenocarcinoma, Xenium 5K (details: [`datasets/yates2025_eac.md`](../datasets/yates2025_eac.md)).
+The matching snRNA-seq (Single Cell Portal SCP3028) needs a portal sign-in and is downloaded by hand.
+
+```
+mkdir -p datasets/raw/yates2025_eac && cd datasets/raw/yates2025_eac
+curl -L --fail --retry 5 -C - -o Zenodo_upload.zip https://zenodo.org/api/records/15341263/files/Zenodo_upload.zip/content
+unzip -q Zenodo_upload.zip && cd ../../..
+python datasets/scripts/convert_yates.py     # ~2 min, raw counts from layers['counts']
+R=results/spatial_discovery/yates2025_eac; H=datasets/processed/yates2025_eac/yates2025_eac_xenium.h5ad
+python discovery/niche_ground_truth.py --h5ad $H --cell-type Cell_type --niche niche --patient patient --out $R/cellcharter_niche
+python discovery/niche_ground_truth.py --h5ad $H --cell-type Cell_type --niche niche --patient patient \
+  --rule combined-samples --min-patients 3 --min-delta 0.1 --out $R/cellcharter_niche_combined
+```
+
 Vannan Seurat object -> `.h5ad` (R step needs only `SeuratObject`; details and environment in
 [`datasets/lung_fibrosis.md`](../datasets/lung_fibrosis.md)):
 
