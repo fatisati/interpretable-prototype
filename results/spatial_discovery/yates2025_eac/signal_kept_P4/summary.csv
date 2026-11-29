@@ -1,0 +1,91 @@
+method,comparison,strata,near_cells,enrichment,max_possible,near_in_near_majority,signal_kept,signal_kept_same_type,signal_kept_list_norm,mean_abs_log2fc_cells,signal_kept_min_stratum,signal_kept_max_stratum
+reference: random groups (cell types mixed; floor),B | CC2,1.0,100.0,1.177,9.798,0.11,-0.066,0.265,-0.058,0.902,-0.07,-0.07
+reference: random groups (cell types mixed; floor),B | CC3,1.0,185.0,1.18,5.272,0.222,-0.013,0.13,0.059,2.051,-0.01,-0.01
+reference: random groups (cell types mixed; floor),B | CC5,1.0,209.0,0.898,4.663,0.211,-0.071,-0.107,-0.033,0.877,-0.07,-0.07
+reference: random groups (cell types mixed; floor),Carcinoma | CC1,1.0,1923.0,0.999,3.707,0.015,-0.022,-0.012,-0.012,0.537,-0.02,-0.02
+reference: random groups (cell types mixed; floor),DC | CC3,1.0,346.0,0.921,6.794,0.006,0.036,0.13,0.081,0.664,0.04,0.04
+reference: random groups (cell types mixed; floor),DC | CC4,1.0,62.0,0.666,38.426,0.0,0.05,0.058,0.069,1.786,0.05,0.05
+reference: random groups (cell types mixed; floor),DC | CC5,1.0,1932.0,0.999,1.214,0.988,0.047,0.128,0.076,0.622,0.05,0.05
+reference: random groups (cell types mixed; floor),Epithelial | CC3,1.0,69.0,0.68,4.706,0.464,-0.053,0.817,-0.072,1.078,-0.05,-0.05
+reference: random groups (cell types mixed; floor),Inflammatory CAF | CC3,1.0,148.0,1.096,20.347,0.0,0.042,0.105,0.058,1.219,0.04,0.04
+reference: random groups (cell types mixed; floor),Inflammatory CAF | CC4,1.0,2826.0,1.0,1.059,1.0,0.049,0.117,0.033,0.997,0.05,0.05
+reference: random groups (cell types mixed; floor),Nerve/adrenal | CC2,1.0,48.0,1.032,22.511,0.0,0.103,0.649,0.078,1.471,0.1,0.1
+reference: random groups (cell types mixed; floor),T | CC1,1.0,137.0,0.9,13.316,0.007,-0.031,0.189,-0.124,2.727,-0.03,-0.03
+reference: random groups (cell types mixed; floor),T | CC5,1.0,120.0,0.709,15.218,0.0,0.049,0.088,0.917,0.897,0.05,0.05
+reference: random groups (cell types mixed; floor),TAM1 | CC4,1.0,571.0,1.013,1.291,0.9,0.118,0.186,0.117,0.769,0.12,0.12
+reference: random groups (cell types mixed; floor),TAM2 | CC5,1.0,936.0,0.998,1.421,0.856,0.065,0.36,0.095,0.589,0.06,0.06
+reference: random groups within cell type (floor),B | CC2,1.0,100.0,0.982,9.798,0.0,-0.055,-0.055,-0.042,0.902,-0.06,-0.06
+reference: random groups within cell type (floor),B | CC3,1.0,185.0,0.967,5.272,0.0,-0.031,-0.031,-0.021,2.051,-0.03,-0.03
+reference: random groups within cell type (floor),B | CC5,1.0,209.0,1.011,4.663,0.0,-0.1,-0.1,-0.071,0.877,-0.1,-0.1
+reference: random groups within cell type (floor),Carcinoma | CC1,1.0,1923.0,1.0,3.707,0.0,-0.009,-0.009,-0.005,0.537,-0.01,-0.01
+reference: random groups within cell type (floor),DC | CC3,1.0,346.0,0.987,6.794,0.0,0.016,0.016,0.015,0.664,0.02,0.02
+reference: random groups within cell type (floor),DC | CC4,1.0,62.0,1.043,38.426,0.0,-0.009,-0.009,0.033,1.786,-0.01,-0.01
+reference: random groups within cell type (floor),DC | CC5,1.0,1932.0,1.0,1.214,1.0,0.01,0.01,0.011,0.622,0.01,0.01
+reference: random groups within cell type (floor),Epithelial | CC3,1.0,69.0,0.971,4.706,0.0,-0.031,-0.031,-0.075,1.078,-0.03,-0.03
+reference: random groups within cell type (floor),Inflammatory CAF | CC3,1.0,148.0,1.039,20.347,0.0,0.021,0.021,0.016,1.219,0.02,0.02
+reference: random groups within cell type (floor),Inflammatory CAF | CC4,1.0,2826.0,1.0,1.059,1.0,0.04,0.04,0.025,0.997,0.04,0.04
+reference: random groups within cell type (floor),Nerve/adrenal | CC2,1.0,48.0,0.954,22.511,0.0,0.524,0.524,0.365,1.471,0.52,0.52
+reference: random groups within cell type (floor),T | CC1,1.0,137.0,0.972,13.316,0.0,0.041,0.041,0.065,2.727,0.04,0.04
+reference: random groups within cell type (floor),T | CC5,1.0,120.0,0.967,15.218,0.0,0.02,0.02,0.067,0.897,0.02,0.02
+reference: random groups within cell type (floor),TAM1 | CC4,1.0,571.0,1.001,1.291,1.0,0.015,0.015,-0.057,0.769,0.01,0.01
+reference: random groups within cell type (floor),TAM2 | CC5,1.0,936.0,0.998,1.421,1.0,0.028,0.028,0.038,0.589,0.03,0.03
+reference: groups by the niche label (ceiling),B | CC2,1.0,100.0,9.798,9.798,1.0,1.0,1.0,1.0,0.902,1.0,1.0
+reference: groups by the niche label (ceiling),B | CC3,1.0,185.0,5.272,5.272,1.0,1.0,1.0,1.0,2.051,1.0,1.0
+reference: groups by the niche label (ceiling),B | CC5,1.0,209.0,4.663,4.663,1.0,1.0,1.0,1.0,0.877,1.0,1.0
+reference: groups by the niche label (ceiling),Carcinoma | CC1,1.0,1923.0,3.707,3.707,1.0,1.0,1.0,1.0,0.537,1.0,1.0
+reference: groups by the niche label (ceiling),DC | CC3,1.0,346.0,6.794,6.794,1.0,1.0,1.0,1.0,0.664,1.0,1.0
+reference: groups by the niche label (ceiling),DC | CC4,1.0,62.0,38.426,38.426,1.0,1.0,1.0,1.0,1.786,1.0,1.0
+reference: groups by the niche label (ceiling),DC | CC5,1.0,1932.0,1.214,1.214,1.0,1.0,1.0,1.0,0.622,1.0,1.0
+reference: groups by the niche label (ceiling),Epithelial | CC3,1.0,69.0,4.706,4.706,1.0,1.0,1.0,1.0,1.078,1.0,1.0
+reference: groups by the niche label (ceiling),Inflammatory CAF | CC3,1.0,148.0,20.347,20.347,1.0,1.0,1.0,1.0,1.219,1.0,1.0
+reference: groups by the niche label (ceiling),Inflammatory CAF | CC4,1.0,2826.0,1.059,1.059,1.0,1.0,1.0,1.0,0.997,1.0,1.0
+reference: groups by the niche label (ceiling),Nerve/adrenal | CC2,1.0,48.0,22.511,22.511,1.0,1.0,1.0,1.0,1.471,1.0,1.0
+reference: groups by the niche label (ceiling),T | CC1,1.0,137.0,13.316,13.316,1.0,1.0,1.0,1.0,2.727,1.0,1.0
+reference: groups by the niche label (ceiling),T | CC5,1.0,120.0,15.218,15.218,1.0,1.0,1.0,1.0,0.897,1.0,1.0
+reference: groups by the niche label (ceiling),TAM1 | CC4,1.0,571.0,1.291,1.291,1.0,1.0,1.0,1.0,0.769,1.0,1.0
+reference: groups by the niche label (ceiling),TAM2 | CC5,1.0,936.0,1.421,1.421,1.0,1.0,1.0,1.0,0.589,1.0,1.0
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),B | CC2,1.0,100.0,1.031,9.798,0.0,0.595,0.595,0.359,0.902,0.59,0.59
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),B | CC3,1.0,185.0,1.03,5.272,0.0,0.518,0.518,0.076,2.051,0.52,0.52
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),B | CC5,1.0,209.0,1.14,4.663,0.0,0.649,0.649,0.702,0.877,0.65,0.65
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Carcinoma | CC1,1.0,1923.0,1.059,3.707,0.061,0.697,0.697,0.698,0.537,0.7,0.7
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),DC | CC3,1.0,346.0,1.524,6.794,0.0,0.915,0.915,-0.049,0.664,0.91,0.91
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),DC | CC4,1.0,62.0,4.154,38.426,0.0,0.895,0.895,0.256,1.786,0.9,0.9
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),DC | CC5,1.0,1932.0,1.023,1.214,0.984,0.787,0.787,0.281,0.622,0.79,0.79
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Epithelial | CC3,1.0,69.0,1.123,4.706,0.0,0.496,0.496,0.265,1.078,0.5,0.5
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Inflammatory CAF | CC3,1.0,148.0,1.24,20.347,0.0,0.687,0.687,0.742,1.219,0.69,0.69
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Inflammatory CAF | CC4,1.0,2826.0,1.001,1.059,1.0,0.856,0.856,0.584,0.997,0.86,0.86
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Nerve/adrenal | CC2,1.0,48.0,1.243,22.511,0.0,0.78,0.78,0.791,1.471,0.78,0.78
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),T | CC1,1.0,137.0,1.73,13.316,0.0,0.773,0.773,0.303,2.727,0.77,0.77
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),T | CC5,1.0,120.0,1.507,15.218,0.0,0.987,0.987,2.616,0.897,0.99,0.99
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),TAM1 | CC4,1.0,571.0,1.012,1.291,1.0,0.81,0.81,0.525,0.769,0.81,0.81
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),TAM2 | CC5,1.0,936.0,1.021,1.421,0.969,0.815,0.815,0.724,0.589,0.81,0.81
+Leiden on expression PCA,B | CC2,1.0,100.0,1.66,9.798,0.0,0.02,0.017,0.073,0.902,0.02,0.02
+Leiden on expression PCA,B | CC3,1.0,185.0,1.315,5.272,0.178,0.209,0.088,-0.0,2.051,0.21,0.21
+Leiden on expression PCA,B | CC5,1.0,209.0,1.666,4.663,0.239,0.03,0.265,0.249,0.877,0.03,0.03
+Leiden on expression PCA,Carcinoma | CC1,1.0,1923.0,1.699,3.707,0.496,0.808,0.787,0.637,0.537,0.81,0.81
+Leiden on expression PCA,DC | CC3,1.0,346.0,1.856,6.794,0.194,1.039,0.803,0.407,0.664,1.04,1.04
+Leiden on expression PCA,DC | CC4,1.0,62.0,8.554,38.426,0.274,1.214,0.855,0.652,1.786,1.21,1.21
+Leiden on expression PCA,DC | CC5,1.0,1932.0,1.052,1.214,0.962,1.32,0.892,1.114,0.622,1.32,1.32
+Leiden on expression PCA,Epithelial | CC3,1.0,69.0,1.058,4.706,0.246,0.245,0.351,0.165,1.078,0.25,0.25
+Leiden on expression PCA,Inflammatory CAF | CC3,1.0,148.0,1.581,20.347,0.014,0.676,0.648,0.664,1.219,0.68,0.68
+Leiden on expression PCA,Inflammatory CAF | CC4,1.0,2826.0,1.003,1.059,0.998,0.78,0.778,0.563,0.997,0.78,0.78
+Leiden on expression PCA,Nerve/adrenal | CC2,1.0,48.0,1.686,22.511,0.021,0.722,0.883,0.724,1.471,0.72,0.72
+Leiden on expression PCA,T | CC1,1.0,137.0,2.157,13.316,0.131,0.461,0.595,-0.383,2.727,0.46,0.46
+Leiden on expression PCA,T | CC5,1.0,120.0,2.65,15.218,0.092,0.614,0.44,5.162,0.897,0.61,0.61
+Leiden on expression PCA,TAM1 | CC4,1.0,571.0,1.032,1.291,0.951,0.935,0.665,2.061,0.769,0.93,0.93
+Leiden on expression PCA,TAM2 | CC5,1.0,936.0,1.072,1.421,0.94,0.74,0.753,0.723,0.589,0.74,0.74
+BANKSY 0.2 + Leiden,B | CC2,1.0,100.0,4.195,9.798,0.52,-0.129,0.258,-0.106,0.902,-0.13,-0.13
+BANKSY 0.2 + Leiden,B | CC3,1.0,185.0,3.278,5.272,0.665,0.684,0.452,0.016,2.051,0.68,0.68
+BANKSY 0.2 + Leiden,B | CC5,1.0,209.0,3.391,4.663,0.718,0.371,0.847,0.422,0.877,0.37,0.37
+BANKSY 0.2 + Leiden,Carcinoma | CC1,1.0,1923.0,2.243,3.707,0.684,1.045,1.007,1.015,0.537,1.04,1.04
+BANKSY 0.2 + Leiden,DC | CC3,1.0,346.0,4.479,6.794,0.705,1.453,1.117,0.751,0.664,1.45,1.45
+BANKSY 0.2 + Leiden,DC | CC4,1.0,62.0,23.531,38.426,0.806,1.431,0.936,0.756,1.786,1.43,1.43
+BANKSY 0.2 + Leiden,DC | CC5,1.0,1932.0,1.148,1.214,0.98,1.549,1.129,1.469,0.622,1.55,1.55
+BANKSY 0.2 + Leiden,Epithelial | CC3,1.0,69.0,2.351,4.706,0.522,0.325,0.677,0.199,1.078,0.32,0.32
+BANKSY 0.2 + Leiden,Inflammatory CAF | CC3,1.0,148.0,2.99,20.347,0.041,0.903,0.78,0.903,1.219,0.9,0.9
+BANKSY 0.2 + Leiden,Inflammatory CAF | CC4,1.0,2826.0,1.007,1.059,0.995,0.922,0.843,0.687,0.997,0.92,0.92
+BANKSY 0.2 + Leiden,Nerve/adrenal | CC2,1.0,48.0,7.285,22.511,0.188,0.649,0.982,0.768,1.471,0.65,0.65
+BANKSY 0.2 + Leiden,T | CC1,1.0,137.0,5.087,13.316,0.343,0.681,0.849,0.572,2.727,0.68,0.68
+BANKSY 0.2 + Leiden,T | CC5,1.0,120.0,9.426,15.218,0.65,0.842,0.961,5.894,0.897,0.84,0.84
+BANKSY 0.2 + Leiden,TAM1 | CC4,1.0,571.0,1.102,1.291,0.928,1.355,0.745,2.183,0.769,1.35,1.35
+BANKSY 0.2 + Leiden,TAM2 | CC5,1.0,936.0,1.202,1.421,0.897,1.096,0.928,1.094,0.589,1.1,1.1

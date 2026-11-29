@@ -1,0 +1,162 @@
+{
+  "params": {
+    "h5ad": "datasets/processed/yates2025_eac/yates2025_eac_xenium.h5ad",
+    "comparisons": "results/spatial_discovery/yates2025_eac/cellcharter_niche_combined/signal_kept_comparisons.csv",
+    "genes": "results/spatial_discovery/yates2025_eac/cellcharter_niche_combined/signal_kept_genes.csv",
+    "niche": "niche",
+    "strata": [
+      "patient"
+    ],
+    "sample_col": "patient",
+    "purity_col": "Cell_type",
+    "groups": [
+      "Leiden on expression PCA=runs/spatial_discovery/yates2025_eac/ref75_pca0_P4/assignments.csv",
+      "BANKSY 0.2 + Leiden=runs/spatial_discovery/yates2025_eac/ref75_banksy0.2_P4/assignments.csv"
+    ],
+    "keep": "patient=P4",
+    "cells_per_group": 75,
+    "min_near": 30,
+    "min_far": 30,
+    "seed": 0,
+    "no_references": false,
+    "out": "results/spatial_discovery/yates2025_eac/signal_kept_P4"
+  },
+  "n_cells": 22398,
+  "comparisons": [
+    {
+      "name": "B | CC2",
+      "genes": 10
+    },
+    {
+      "name": "B | CC3",
+      "genes": 3
+    },
+    {
+      "name": "B | CC5",
+      "genes": 15
+    },
+    {
+      "name": "Carcinoma | CC1",
+      "genes": 3
+    },
+    {
+      "name": "Carcinoma | CC2",
+      "genes": 3
+    },
+    {
+      "name": "Carcinoma | CC5",
+      "genes": 21
+    },
+    {
+      "name": "Carcinoma | CC8",
+      "genes": 8
+    },
+    {
+      "name": "DC | CC2",
+      "genes": 16
+    },
+    {
+      "name": "DC | CC3",
+      "genes": 6
+    },
+    {
+      "name": "DC | CC4",
+      "genes": 7
+    },
+    {
+      "name": "DC | CC5",
+      "genes": 11
+    },
+    {
+      "name": "Endothelial | CC4",
+      "genes": 7
+    },
+    {
+      "name": "Epithelial | CC3",
+      "genes": 11
+    },
+    {
+      "name": "Epithelial | CC8",
+      "genes": 47
+    },
+    {
+      "name": "Inflammatory CAF | CC1",
+      "genes": 6
+    },
+    {
+      "name": "Inflammatory CAF | CC2",
+      "genes": 12
+    },
+    {
+      "name": "Inflammatory CAF | CC3",
+      "genes": 3
+    },
+    {
+      "name": "Inflammatory CAF | CC4",
+      "genes": 3
+    },
+    {
+      "name": "Inflammatory CAF | CC5",
+      "genes": 16
+    },
+    {
+      "name": "Inflammatory CAF | CC7",
+      "genes": 3
+    },
+    {
+      "name": "Nerve/adrenal | CC2",
+      "genes": 4
+    },
+    {
+      "name": "T | CC1",
+      "genes": 3
+    },
+    {
+      "name": "T | CC5",
+      "genes": 3
+    },
+    {
+      "name": "TAM1 | CC2",
+      "genes": 11
+    },
+    {
+      "name": "TAM1 | CC4",
+      "genes": 3
+    },
+    {
+      "name": "TAM1 | CC5",
+      "genes": 13
+    },
+    {
+      "name": "TAM2 | CC1",
+      "genes": 3
+    },
+    {
+      "name": "TAM2 | CC5",
+      "genes": 3
+    },
+    {
+      "name": "TAM2 | CC7",
+      "genes": 3
+    }
+  ],
+  "environment": {
+    "python": "3.11.18",
+    "anndata": "0.12.19",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1"
+  },
+  "run_history": [
+    {
+      "script": "discovery/signal_kept.py",
+      "command": "python discovery/signal_kept.py --h5ad datasets/processed/yates2025_eac/yates2025_eac_xenium.h5ad --keep patient=P4 --comparisons results/spatial_discovery/yates2025_eac/cellcharter_niche_combined/signal_kept_comparisons.csv --genes results/spatial_discovery/yates2025_eac/cellcharter_niche_combined/signal_kept_genes.csv --niche niche --strata patient --sample-col patient --purity-col Cell_type --min-near 30 --min-far 30 --groups 'Leiden on expression PCA=runs/spatial_discovery/yates2025_eac/ref75_pca0_P4/assignments.csv' 'BANKSY 0.2 + Leiden=runs/spatial_discovery/yates2025_eac/ref75_banksy0.2_P4/assignments.csv' --out results/spatial_discovery/yates2025_eac/signal_kept_P4",
+      "git_commit": "0e12e4640185aee7c4ecef4f1e182a8a9ecf6326",
+      "git_dirty": false,
+      "git_dirty_files": [],
+      "script_committed": true,
+      "started_at": "2026-11-29T16:24:19-05:00",
+      "finished_at": "2026-11-29T16:24:25-05:00"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+method,groups,median_group_size,largest_group_share,purity,purity_cell_weighted,note
+reference: random groups (cell types mixed; floor),931,75.0,0.0011,0.5653,0.5653,
+reference: random groups within cell type (floor),931,75.0,0.0011,1.0,1.0,
+reference: groups by the niche label (ceiling),932,75.0,0.0011,1.0,1.0,one grouping per comparison; these numbers are for the last one
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),931,75.0,0.0011,1.0,1.0,one grouping per comparison; these numbers are for the last one
+Leiden on expression PCA,894,62.0,0.0053,0.9406,0.9473,
+BANKSY 0.2 + Leiden,951,68.0,0.0028,0.9404,0.9403,

@@ -507,3 +507,47 @@ python discovery/planted_effect.py --h5ad datasets/raw/pentimalli2025_nsclc3d/pr
 
 - **Writes:** `curve.csv` (one row per lfc x number of genes x seed x grouping), `summary.csv`, `run.json`.
 
+
+## 11. Niche signal kept: one score for every method's groups (~1-3 min per sample)
+
+How much of the ground-truth niche gene signal survives when cells are replaced by their group's
+mean, with floor and ceiling reference rows. Method and columns: the docstring of
+`discovery/signal_kept.py` (it generalizes `spatial/zeng_metacell_score.py`).
+
+Zeng (ground truth = `spatial/zeng_deseq2.py`; comparisons listed in `discovery/controls/`):
+
+```
+Z=datasets/processed/zeng2023_starmap_ad/zeng2023_starmap_ad.h5ad; R=runs/spatial_discovery/zeng2023_starmap_ad
+# reference groupings per diseased mouse (m = the four `label` values), about 75 cells per group
+python discovery/make_groups.py --h5ad $Z --sample-col label --samples $m --method pca --out $R/ref75_pca_$m
+python discovery/make_groups.py --h5ad $Z --sample-col label --samples $m --method banksy --lam 0.2 --out $R/ref75_banksy0.2_$m   # also 0.8
+python spatial/zeng_seacells.py        # ~4 min on the Mac Studio; assignments in runs/spatial_metacells/.../seacells/
+                                       # (it rewrites results/spatial_metacells/.../seacells/: restore those with git checkout if the rerun is on another machine)
+python discovery/scviva_one_sample.py --h5ad $Z --cell-type top_level_cell_type --sample-col label --sample $m --out $R/scviva_$m
+python discovery/signal_kept.py --h5ad $Z --keep group=disease \
+  --comparisons discovery/controls/zeng2023_signal_kept_comparisons.csv \
+  --genes results/spatial_metacells/zeng2023_starmap_ad/deseq2/genes.csv \
+  --niche plaque_ring --strata label region_merged --sample-col label --purity-col top_level_cell_type \
+  --groups "Leiden on expression PCA=$R/ref75_pca_<mouse1>/assignments.csv+$R/ref75_pca_<mouse2>/assignments.csv+..." \
+           "SEACells on expression=runs/spatial_metacells/zeng2023_starmap_ad/seacells/assignments.csv" \
+  --out results/spatial_discovery/zeng2023_starmap_ad/signal_kept
+```
+
+Datasets whose ground truth comes from `niche_ground_truth.py` (section 6): first write the two
+input tables, then score one sample at a time.
+
+```
+python discovery/signal_kept_inputs.py --truth results/spatial_discovery/pentimalli2025_nsclc3d/niches_3D \
+  --h5ad $H --cell-type celltypes --niche niches_3D --exclude-niche Excluded
+python discovery/signal_kept.py --h5ad $H --keep section=section_28 \
+  --comparisons results/spatial_discovery/pentimalli2025_nsclc3d/niches_3D/signal_kept_comparisons.csv \
+  --genes results/spatial_discovery/pentimalli2025_nsclc3d/niches_3D/signal_kept_genes.csv \
+  --niche niches_3D --strata section --sample-col section --purity-col celltypes --min-near 30 --min-far 30 \
+  --groups "NAME=<assignments.csv>" ... --out results/spatial_discovery/pentimalli2025_nsclc3d/signal_kept_section_28
+```
+
+Same on Vannan (`--truth .../pathologist_region --cell-type final_CT --niche path_region`, `--keep sample=VUILD106MA`,
+`--strata sample --sample-col sample --purity-col final_CT`) and Yates
+(`--truth .../cellcharter_niche_combined --cell-type Cell_type --niche niche`, `--keep patient=P13`).
+
+- **Writes:** `summary.csv` (method x comparison), `by_stratum.csv`, `methods.csv` (groups, size, purity), `run.json`.
