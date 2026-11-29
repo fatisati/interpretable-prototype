@@ -135,7 +135,7 @@ python datasets/scripts/convert_zeng.py      # ~8 min (reading the 800 MB CSV), 
 python spatial/zeng_niche_genes.py           # ~1 min, cells per type x plaque ring + niche genes
 python spatial/zeng_niche_genes.py --shuffle # ~1 min, same with rings shuffled within each mouse (false-alarm count) -> .../niche_genes_shuffled/
 python spatial/zeng_niche_genes.py --region Cortex  # ~30 s, cortex cells only (near and far from the same region) -> .../niche_genes_cortex/
-python spatial/zeng_niche_examples.py        # ~30 s, numbers + plots behind the test, per-mouse single-cell alternative -> .../niche_examples/
+python spatial/zeng_niche_examples.py        # ~30 s, numbers behind the first test, per-mouse single-cell alternative -> .../niche_examples/
 python spatial/zeng_deseq2.py                # ~1 min, standard test: pseudobulk + DESeq2 (~ mouse + region + niche) -> .../deseq2/  (needs pip install pydeseq2==0.7.0)
 python spatial/zeng_deseq2.py --shuffle      # ~1 min, same on shuffled rings (false alarms) -> .../deseq2_shuffled/
                                              #   -> results/spatial_metacells/zeng2023_starmap_ad/niche_genes/
@@ -149,6 +149,7 @@ python spatial/zeng_batch_check.py           # ~1 min, batch effect between repl
 python spatial/zeng_pca_check.py             # ~1 min, step 4: does PCA separate near from far cells -> .../pca_check/
 python spatial/zeng_seacells.py              # ~12 min, SEACells per diseased mouse + near/far mixing scores -> .../seacells/
 python spatial/zeng_seacells.py --score-only # seconds, re-score saved metacells (within mouse x region, DESeq2 genes) -> .../seacells/
+python spatial/zeng_figures.py               # ~2 min, the 5 figures of datasets/zeng2023_starmap_ad.md -> .../figures/
 python spatial/zeng_scvi.py                  # ~65 min CPU (100 epochs), one scVI on all mice (batch = mouse) + Leiden per diseased mouse at SEACells' cluster count; same scores + batch/disease-pull checks -> .../scvi/
 python spatial/zeng_scvi.py --skip-train     # ~2 min, reuse saved scVI latent, redo Leiden + scoring -> .../scvi/
 ```

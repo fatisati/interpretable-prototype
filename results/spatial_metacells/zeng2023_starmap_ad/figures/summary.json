@@ -1,0 +1,28 @@
+{
+  "mouse_for_maps": "13months-disease-replicate_1",
+  "plaque_centre_um": [
+    224.2,
+    1100.6
+  ],
+  "environment": {
+    "python": "3.13.11",
+    "anndata": "0.13.2",
+    "scanpy": "1.12.4",
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "matplotlib": "3.11.1",
+    "umap-learn": "0.5.12"
+  },
+  "run_history": [
+    {
+      "script": "spatial/zeng_figures.py",
+      "command": "python spatial/zeng_figures.py",
+      "git_commit": "1f4aac31bced63656615cb9d57084530f8dc89b2",
+      "git_dirty": false,
+      "git_dirty_files": [],
+      "script_committed": true,
+      "started_at": "2026-11-29T17:50:19+03:30",
+      "finished_at": "2026-11-29T17:51:42+03:30"
+    }
+  ]
+}
