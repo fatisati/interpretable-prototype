@@ -59,6 +59,30 @@ Leiden on expression PCA,NK/NKT | Mixed Inflammation,1.0,84.0,1.421,39.41,0.226,
 Leiden on expression PCA,SMCs/Pericytes | Artery,1.0,345.0,4.63,16.142,0.012,0.615,0.619,0.625,1.614,0.62,0.62
 Leiden on expression PCA,SMCs/Pericytes | Minimally Remodeled Alveoli,1.0,2296.0,1.391,2.42,0.656,0.737,0.744,0.733,0.599,0.74,0.74
 Leiden on expression PCA,Venous | Minimally Remodeled Alveoli,1.0,341.0,2.075,4.415,0.625,0.954,0.641,0.946,1.534,0.95,0.95
+Leiden on scVI (one sample),Activated Fibrotic FBs | Fibrosis,1.0,332.0,1.513,4.32,0.271,0.861,0.784,0.752,0.413,0.86,0.86
+Leiden on scVI (one sample),Activated Fibrotic FBs | Minimally Remodeled Alveoli,1.0,641.0,1.562,2.234,0.757,0.828,0.855,0.796,0.999,0.83,0.83
+Leiden on scVI (one sample),Alveolar FBs | Artery,1.0,217.0,6.676,31.713,0.129,0.767,0.778,0.799,1.159,0.77,0.77
+Leiden on scVI (one sample),Alveolar FBs | Mixed Inflammation,1.0,162.0,4.2,42.547,0.006,0.703,0.675,0.686,0.945,0.7,0.7
+Leiden on scVI (one sample),Alveolar FBs | Venule,1.0,99.0,3.68,69.898,0.01,0.653,0.723,0.653,1.147,0.65,0.65
+Leiden on scVI (one sample),Basal | Small Airway,1.0,780.0,3.257,3.608,0.947,0.815,0.797,0.825,2.012,0.82,0.82
+Leiden on scVI (one sample),CD8+ T-cells | Small Airway,1.0,66.0,17.396,31.0,0.864,0.887,0.947,0.898,2.733,0.89,0.89
+Leiden on scVI (one sample),Interstitial Macrophages | Small Airway,1.0,112.0,15.309,54.685,0.33,0.594,0.592,0.586,2.21,0.59,0.59
+Leiden on scVI (one sample),NK/NKT | Mixed Inflammation,1.0,84.0,2.848,39.41,0.19,0.822,0.823,0.719,1.459,0.82,0.82
+Leiden on scVI (one sample),SMCs/Pericytes | Artery,1.0,345.0,4.379,16.142,0.006,0.59,0.598,0.612,1.614,0.59,0.59
+Leiden on scVI (one sample),SMCs/Pericytes | Minimally Remodeled Alveoli,1.0,2296.0,1.407,2.42,0.612,0.822,0.752,0.816,0.599,0.82,0.82
+Leiden on scVI (one sample),Venous | Minimally Remodeled Alveoli,1.0,341.0,2.387,4.415,0.642,1.041,0.794,1.043,1.534,1.04,1.04
+scVIVA + Leiden,Activated Fibrotic FBs | Fibrosis,1.0,332.0,1.606,4.32,0.211,0.764,0.851,0.944,0.413,0.76,0.76
+scVIVA + Leiden,Activated Fibrotic FBs | Minimally Remodeled Alveoli,1.0,641.0,1.67,2.234,0.805,0.845,0.925,0.817,0.999,0.85,0.85
+scVIVA + Leiden,Alveolar FBs | Artery,1.0,217.0,8.341,31.713,0.051,0.828,0.858,0.883,1.159,0.83,0.83
+scVIVA + Leiden,Alveolar FBs | Mixed Inflammation,1.0,162.0,6.025,42.547,0.043,0.704,0.678,0.698,0.945,0.7,0.7
+scVIVA + Leiden,Alveolar FBs | Venule,1.0,99.0,4.407,69.898,0.0,0.77,0.773,0.77,1.147,0.77,0.77
+scVIVA + Leiden,Basal | Small Airway,1.0,780.0,3.383,3.608,0.962,0.883,0.875,0.899,2.012,0.88,0.88
+scVIVA + Leiden,CD8+ T-cells | Small Airway,1.0,66.0,24.033,31.0,0.848,0.922,0.954,0.916,2.733,0.92,0.92
+scVIVA + Leiden,Interstitial Macrophages | Small Airway,1.0,112.0,26.303,54.685,0.473,0.891,0.868,0.883,2.21,0.89,0.89
+scVIVA + Leiden,NK/NKT | Mixed Inflammation,1.0,84.0,4.546,39.41,0.167,0.787,0.773,0.576,1.459,0.79,0.79
+scVIVA + Leiden,SMCs/Pericytes | Artery,1.0,345.0,4.943,16.142,0.157,0.722,0.703,0.743,1.614,0.72,0.72
+scVIVA + Leiden,SMCs/Pericytes | Minimally Remodeled Alveoli,1.0,2296.0,1.584,2.42,0.713,0.841,0.852,0.844,0.599,0.84,0.84
+scVIVA + Leiden,Venous | Minimally Remodeled Alveoli,1.0,341.0,2.661,4.415,0.686,1.094,0.911,1.064,1.534,1.09,1.09
 BANKSY 0.2 + Leiden,Activated Fibrotic FBs | Fibrosis,1.0,332.0,1.585,4.32,0.262,0.986,0.984,0.683,0.413,0.99,0.99
 BANKSY 0.2 + Leiden,Activated Fibrotic FBs | Minimally Remodeled Alveoli,1.0,641.0,1.719,2.234,0.824,0.978,0.977,0.977,0.999,0.98,0.98
 BANKSY 0.2 + Leiden,Alveolar FBs | Artery,1.0,217.0,12.586,31.713,0.507,0.89,0.888,0.944,1.159,0.89,0.89

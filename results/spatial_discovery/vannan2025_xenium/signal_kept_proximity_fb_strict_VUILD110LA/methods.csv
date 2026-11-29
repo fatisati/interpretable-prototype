@@ -4,5 +4,7 @@ reference: random groups within cell type (floor),1645,75.0,0.0006,1.0,1.0,
 reference: groups by the niche label (ceiling),1645,75.0,0.0006,1.0,1.0,one grouping per comparison; these numbers are for the last one
 reference: cells sorted by niche-gene score (expression only; optimistic ceiling),1645,75.0,0.0006,1.0,1.0,one grouping per comparison; these numbers are for the last one
 Leiden on expression PCA,1654,60.0,0.0034,0.6435,0.6738,
+Leiden on scVI (one sample),1645,68.0,0.0021,0.6883,0.7108,
+scVIVA + Leiden,1572,72.0,0.0025,0.7464,0.7651,
 BANKSY 0.2 + Leiden,1652,65.0,0.0019,0.7205,0.7375,
 BANKSY 0.8 + Leiden,1565,70.0,0.0024,0.3678,0.3902,
