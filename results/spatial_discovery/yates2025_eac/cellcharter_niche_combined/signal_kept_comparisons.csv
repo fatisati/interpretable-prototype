@@ -1,0 +1,30 @@
+name,label_col,label,near,far,genes_group
+B | CC2,Cell_type,B,CC2,CC3|CC1|CC8|CC4|CC5|CC7|CC6,B | CC2
+B | CC3,Cell_type,B,CC3,CC1|CC8|CC4|CC5|CC2|CC7|CC6,B | CC3
+B | CC5,Cell_type,B,CC5,CC3|CC1|CC8|CC4|CC2|CC7|CC6,B | CC5
+Carcinoma | CC1,Cell_type,Carcinoma,CC1,CC3|CC8|CC4|CC5|CC2|CC7|CC6,Carcinoma | CC1
+Carcinoma | CC2,Cell_type,Carcinoma,CC2,CC3|CC1|CC8|CC4|CC5|CC7|CC6,Carcinoma | CC2
+Carcinoma | CC5,Cell_type,Carcinoma,CC5,CC3|CC1|CC8|CC4|CC2|CC7|CC6,Carcinoma | CC5
+Carcinoma | CC8,Cell_type,Carcinoma,CC8,CC3|CC1|CC4|CC5|CC2|CC7|CC6,Carcinoma | CC8
+DC | CC2,Cell_type,DC,CC2,CC3|CC1|CC8|CC4|CC5|CC7|CC6,DC | CC2
+DC | CC3,Cell_type,DC,CC3,CC1|CC8|CC4|CC5|CC2|CC7|CC6,DC | CC3
+DC | CC4,Cell_type,DC,CC4,CC3|CC1|CC8|CC5|CC2|CC7|CC6,DC | CC4
+DC | CC5,Cell_type,DC,CC5,CC3|CC1|CC8|CC4|CC2|CC7|CC6,DC | CC5
+Endothelial | CC4,Cell_type,Endothelial,CC4,CC3|CC1|CC8|CC5|CC2|CC7|CC6,Endothelial | CC4
+Epithelial | CC3,Cell_type,Epithelial,CC3,CC1|CC8|CC4|CC5|CC2|CC7|CC6,Epithelial | CC3
+Epithelial | CC8,Cell_type,Epithelial,CC8,CC3|CC1|CC4|CC5|CC2|CC7|CC6,Epithelial | CC8
+Inflammatory CAF | CC1,Cell_type,Inflammatory CAF,CC1,CC3|CC8|CC4|CC5|CC2|CC7|CC6,Inflammatory CAF | CC1
+Inflammatory CAF | CC2,Cell_type,Inflammatory CAF,CC2,CC3|CC1|CC8|CC4|CC5|CC7|CC6,Inflammatory CAF | CC2
+Inflammatory CAF | CC3,Cell_type,Inflammatory CAF,CC3,CC1|CC8|CC4|CC5|CC2|CC7|CC6,Inflammatory CAF | CC3
+Inflammatory CAF | CC4,Cell_type,Inflammatory CAF,CC4,CC3|CC1|CC8|CC5|CC2|CC7|CC6,Inflammatory CAF | CC4
+Inflammatory CAF | CC5,Cell_type,Inflammatory CAF,CC5,CC3|CC1|CC8|CC4|CC2|CC7|CC6,Inflammatory CAF | CC5
+Inflammatory CAF | CC7,Cell_type,Inflammatory CAF,CC7,CC3|CC1|CC8|CC4|CC5|CC2|CC6,Inflammatory CAF | CC7
+Nerve/adrenal | CC2,Cell_type,Nerve/adrenal,CC2,CC3|CC1|CC8|CC4|CC5|CC7|CC6,Nerve/adrenal | CC2
+T | CC1,Cell_type,T,CC1,CC3|CC8|CC4|CC5|CC2|CC7|CC6,T | CC1
+T | CC5,Cell_type,T,CC5,CC3|CC1|CC8|CC4|CC2|CC7|CC6,T | CC5
+TAM1 | CC2,Cell_type,TAM1,CC2,CC3|CC1|CC8|CC4|CC5|CC7|CC6,TAM1 | CC2
+TAM1 | CC4,Cell_type,TAM1,CC4,CC3|CC1|CC8|CC5|CC2|CC7|CC6,TAM1 | CC4
+TAM1 | CC5,Cell_type,TAM1,CC5,CC3|CC1|CC8|CC4|CC2|CC7|CC6,TAM1 | CC5
+TAM2 | CC1,Cell_type,TAM2,CC1,CC3|CC8|CC4|CC5|CC2|CC7|CC6,TAM2 | CC1
+TAM2 | CC5,Cell_type,TAM2,CC5,CC3|CC1|CC8|CC4|CC2|CC7|CC6,TAM2 | CC5
+TAM2 | CC7,Cell_type,TAM2,CC7,CC3|CC1|CC8|CC4|CC5|CC2|CC6,TAM2 | CC7

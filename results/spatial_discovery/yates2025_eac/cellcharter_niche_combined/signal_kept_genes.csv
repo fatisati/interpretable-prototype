@@ -1,0 +1,258 @@
+group,gene,delta
+B | CC2,ATF4,-0.125
+B | CC2,CD79A,-0.135
+B | CC2,DERL3,-0.196
+B | CC2,MAP4,0.107
+B | CC2,PDK1,-0.102
+B | CC2,PECAM1,-0.112
+B | CC2,POU2AF1,-0.152
+B | CC2,SLAMF7,-0.14
+B | CC2,TENT5C,-0.237
+B | CC2,XBP1,-0.581
+B | CC3,MZB1,-0.149
+B | CC3,TENT5C,-0.104
+B | CC3,XBP1,-0.357
+B | CC5,CD79A,-0.141
+B | CC5,CLPTM1L,-0.139
+B | CC5,DERL3,-0.208
+B | CC5,EEF1G,-0.322
+B | CC5,GAS6,-0.116
+B | CC5,HOXB7,-0.102
+B | CC5,MZB1,-0.288
+B | CC5,PDIA4,-0.103
+B | CC5,PDK1,-0.107
+B | CC5,PIM2,-0.3
+B | CC5,POU2AF1,-0.17
+B | CC5,SEL1L,-0.122
+B | CC5,SLAMF7,-0.118
+B | CC5,SOST,0.17
+B | CC5,XBP1,-0.547
+Carcinoma | CC1,CLDN18,0.118
+Carcinoma | CC1,MUC5AC,0.11
+Carcinoma | CC1,SOX2-OT,-0.203
+Carcinoma | CC2,ANXA2,-0.197
+Carcinoma | CC2,EEF1G,0.254
+Carcinoma | CC2,SOST,0.138
+Carcinoma | CC5,ANXA2,-0.34
+Carcinoma | CC5,APP,-0.143
+Carcinoma | CC5,CTTN,-0.103
+Carcinoma | CC5,EIF3C,-0.106
+Carcinoma | CC5,EIF4A1,-0.114
+Carcinoma | CC5,EIF4G1,-0.107
+Carcinoma | CC5,FDFT1,-0.11
+Carcinoma | CC5,H3F3B,-0.12
+Carcinoma | CC5,HSPA8,-0.208
+Carcinoma | CC5,ITGB4,-0.121
+Carcinoma | CC5,LDHA,-0.115
+Carcinoma | CC5,NONO,-0.103
+Carcinoma | CC5,PKM,-0.23
+Carcinoma | CC5,PLEC,-0.171
+Carcinoma | CC5,RAC1,-0.16
+Carcinoma | CC5,SLC40A1,-0.157
+Carcinoma | CC5,SPTBN1,-0.141
+Carcinoma | CC5,TSPAN3,-0.151
+Carcinoma | CC5,TSPAN8,-0.128
+Carcinoma | CC5,TUBB,-0.122
+Carcinoma | CC5,YWHAZ,-0.129
+Carcinoma | CC8,ANXA2,0.137
+Carcinoma | CC8,ATP1A1,-0.102
+Carcinoma | CC8,EEF1G,-0.112
+Carcinoma | CC8,ERBB2,-0.11
+Carcinoma | CC8,HOXB7,0.109
+Carcinoma | CC8,MUC5AC,-0.113
+Carcinoma | CC8,PDXDC1,-0.105
+Carcinoma | CC8,SLC40A1,-0.113
+DC | CC2,ADAM8,-0.122
+DC | CC2,ADM,-0.129
+DC | CC2,ALG11,-0.118
+DC | CC2,BCL2A1,-0.14
+DC | CC2,DUX4,-0.104
+DC | CC2,FCGR2A,-0.107
+DC | CC2,HCAR2,-0.114
+DC | CC2,IL1B,-0.192
+DC | CC2,MXD1,-0.146
+DC | CC2,OSM,-0.13
+DC | CC2,PDE4B,-0.146
+DC | CC2,PFKFB3,-0.264
+DC | CC2,PTGS2,-0.112
+DC | CC2,SLC2A3,-0.125
+DC | CC2,SOCS3,-0.106
+DC | CC2,SOX2-OT,-0.412
+DC | CC3,BCL2A1,-0.125
+DC | CC3,HCAR3,-0.118
+DC | CC3,IL1B,-0.251
+DC | CC3,PFKFB3,-0.198
+DC | CC3,SOCS3,-0.13
+DC | CC3,SOX2-OT,-0.1
+DC | CC4,BCL2A1,-0.151
+DC | CC4,HCAR2,-0.23
+DC | CC4,HCAR3,-0.184
+DC | CC4,OSM,-0.216
+DC | CC4,PFKFB3,-0.169
+DC | CC4,PTGS2,-0.153
+DC | CC4,SOX2-OT,-0.291
+DC | CC5,ADM,0.113
+DC | CC5,BCL2A1,0.173
+DC | CC5,HCAR2,0.206
+DC | CC5,HCAR3,0.158
+DC | CC5,IL1RN,0.113
+DC | CC5,OSM,0.162
+DC | CC5,PDE4B,0.132
+DC | CC5,PFKFB3,0.23
+DC | CC5,PTGS2,0.114
+DC | CC5,SOCS3,0.136
+DC | CC5,SOX2-OT,0.37
+Endothelial | CC4,COL4A1,0.347
+Endothelial | CC4,COL4A2,0.177
+Endothelial | CC4,EPAS1,0.124
+Endothelial | CC4,HSPG2,0.158
+Endothelial | CC4,MSN,0.108
+Endothelial | CC4,PECAM1,0.104
+Endothelial | CC4,PLVAP,0.135
+Epithelial | CC3,DUOX2,-0.134
+Epithelial | CC3,EEF1G,0.21
+Epithelial | CC3,HSPA8,0.112
+Epithelial | CC3,HSPB8,-0.103
+Epithelial | CC3,LAMB3,0.128
+Epithelial | CC3,LDHA,0.234
+Epithelial | CC3,MYH9,0.124
+Epithelial | CC3,PKM,0.219
+Epithelial | CC3,SAMD9,-0.12
+Epithelial | CC3,SLC2A1,0.119
+Epithelial | CC3,TUBB,0.154
+Epithelial | CC8,A2ML1,0.309
+Epithelial | CC8,ANXA2,0.19
+Epithelial | CC8,APP,-0.121
+Epithelial | CC8,ATP1A1,-0.119
+Epithelial | CC8,CD44,-0.127
+Epithelial | CC8,CDH3,-0.133
+Epithelial | CC8,CLIC3,0.14
+Epithelial | CC8,COL17A1,-0.147
+Epithelial | CC8,CRNN,0.785
+Epithelial | CC8,DEFB4A,0.128
+Epithelial | CC8,DMKN,0.107
+Epithelial | CC8,DST,-0.168
+Epithelial | CC8,DUOX2,0.175
+Epithelial | CC8,EEF1G,-0.248
+Epithelial | CC8,EIF4A1,-0.112
+Epithelial | CC8,EMP1,0.577
+Epithelial | CC8,EPHA2,0.126
+Epithelial | CC8,FCGBP,0.116
+Epithelial | CC8,FUT3,0.135
+Epithelial | CC8,HNRNPA1L2,-0.119
+Epithelial | CC8,HOPX,0.356
+Epithelial | CC8,HSPA8,-0.131
+Epithelial | CC8,HSPB8,0.126
+Epithelial | CC8,IL1RN,0.447
+Epithelial | CC8,ITGA6,-0.1
+Epithelial | CC8,ITGB4,-0.118
+Epithelial | CC8,KLK10,0.165
+Epithelial | CC8,KLK6,0.31
+Epithelial | CC8,LAMB3,-0.151
+Epithelial | CC8,LDHA,-0.242
+Epithelial | CC8,MAL,0.697
+Epithelial | CC8,MALL,0.275
+Epithelial | CC8,MXD1,0.187
+Epithelial | CC8,MYH9,-0.161
+Epithelial | CC8,NDRG2,0.169
+Epithelial | CC8,P4HB,0.104
+Epithelial | CC8,PKM,-0.248
+Epithelial | CC8,RAN,-0.107
+Epithelial | CC8,SAMD9,0.152
+Epithelial | CC8,SCNN1A,0.103
+Epithelial | CC8,SH3BGRL2,0.215
+Epithelial | CC8,SLC2A1,-0.135
+Epithelial | CC8,SPINK7,0.38
+Epithelial | CC8,TGM1,0.225
+Epithelial | CC8,TMPRSS11E,0.297
+Epithelial | CC8,TMPRSS2,0.111
+Epithelial | CC8,TUBB,-0.188
+Inflammatory CAF | CC1,COL4A2,-0.144
+Inflammatory CAF | CC1,COL5A1,-0.189
+Inflammatory CAF | CC1,COL5A2,-0.142
+Inflammatory CAF | CC1,FSTL1,-0.109
+Inflammatory CAF | CC1,POSTN,-0.113
+Inflammatory CAF | CC1,THY1,-0.123
+Inflammatory CAF | CC2,COL5A1,-0.303
+Inflammatory CAF | CC2,COL5A2,-0.225
+Inflammatory CAF | CC2,CTSK,-0.12
+Inflammatory CAF | CC2,EPAS1,-0.123
+Inflammatory CAF | CC2,MMP14,-0.194
+Inflammatory CAF | CC2,MYH9,-0.157
+Inflammatory CAF | CC2,POSTN,-0.28
+Inflammatory CAF | CC2,SERPINE1,-0.122
+Inflammatory CAF | CC2,SERPINH1,-0.125
+Inflammatory CAF | CC2,SNHG15,0.375
+Inflammatory CAF | CC2,SULF1,-0.116
+Inflammatory CAF | CC2,THY1,-0.167
+Inflammatory CAF | CC3,POSTN,-0.227
+Inflammatory CAF | CC3,THY1,-0.116
+Inflammatory CAF | CC3,WNT5A,0.125
+Inflammatory CAF | CC4,COL4A2,0.136
+Inflammatory CAF | CC4,POSTN,0.151
+Inflammatory CAF | CC4,SNHG15,-0.108
+Inflammatory CAF | CC5,APP,-0.13
+Inflammatory CAF | CC5,COL4A2,-0.149
+Inflammatory CAF | CC5,COL5A1,-0.391
+Inflammatory CAF | CC5,COL5A2,-0.219
+Inflammatory CAF | CC5,EPAS1,-0.112
+Inflammatory CAF | CC5,FSTL1,-0.119
+Inflammatory CAF | CC5,MMP14,-0.165
+Inflammatory CAF | CC5,MYH9,-0.151
+Inflammatory CAF | CC5,NBL1,-0.15
+Inflammatory CAF | CC5,POSTN,-0.328
+Inflammatory CAF | CC5,SERPINH1,-0.139
+Inflammatory CAF | CC5,SNHG15,0.166
+Inflammatory CAF | CC5,SOST,0.386
+Inflammatory CAF | CC5,THBS1,-0.169
+Inflammatory CAF | CC5,THY1,-0.25
+Inflammatory CAF | CC5,TIMP2,-0.119
+Inflammatory CAF | CC7,COL4A1,-0.149
+Inflammatory CAF | CC7,COL5A1,-0.197
+Inflammatory CAF | CC7,COL5A2,-0.141
+Nerve/adrenal | CC2,CTSK,-0.298
+Nerve/adrenal | CC2,IL1B,-0.12
+Nerve/adrenal | CC2,NES,0.116
+Nerve/adrenal | CC2,TIMP2,0.229
+T | CC1,CLDN18,0.132
+T | CC1,EPCAM,0.121
+T | CC1,LAMC2,0.103
+T | CC5,EEF1G,0.216
+T | CC5,SNHG15,0.166
+T | CC5,SOST,0.304
+TAM1 | CC2,ADM,-0.115
+TAM1 | CC2,BCL2A1,-0.123
+TAM1 | CC2,CXCL2,-0.111
+TAM1 | CC2,IL1B,-0.39
+TAM1 | CC2,MXD1,-0.119
+TAM1 | CC2,OSM,-0.102
+TAM1 | CC2,PFKFB3,-0.25
+TAM1 | CC2,PLAUR,-0.418
+TAM1 | CC2,PTGS2,-0.18
+TAM1 | CC2,SLC2A3,-0.118
+TAM1 | CC2,SOCS3,-0.148
+TAM1 | CC4,IL1B,-0.419
+TAM1 | CC4,PLAUR,-0.266
+TAM1 | CC4,PTGS2,-0.132
+TAM1 | CC5,ADM,0.113
+TAM1 | CC5,BCL2A1,0.125
+TAM1 | CC5,CXCL2,0.12
+TAM1 | CC5,HCAR2,0.141
+TAM1 | CC5,HCAR3,0.113
+TAM1 | CC5,IL1B,0.658
+TAM1 | CC5,OSM,0.122
+TAM1 | CC5,PDE4B,0.122
+TAM1 | CC5,PFKFB3,0.157
+TAM1 | CC5,PLAUR,0.346
+TAM1 | CC5,PTGS2,0.205
+TAM1 | CC5,SOCS3,0.139
+TAM1 | CC5,SOX2-OT,0.437
+TAM2 | CC1,SNHG15,-0.195
+TAM2 | CC1,SOST,-0.216
+TAM2 | CC1,SOX2-OT,-0.359
+TAM2 | CC5,CD44,0.114
+TAM2 | CC5,PLAUR,0.469
+TAM2 | CC5,SLC40A1,-0.101
+TAM2 | CC7,F13A1,0.106
+TAM2 | CC7,PLAUR,-0.208
+TAM2 | CC7,STAB1,0.119
