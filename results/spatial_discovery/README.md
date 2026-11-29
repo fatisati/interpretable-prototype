@@ -366,6 +366,7 @@ are nearly identical; the pretrained CVAE checkpoint is shared by the seeds.
 | SEACells on expression PCA (1 run, 778 metacells, 9 h on one core) | no | 2.10 | 1.24 | 0.83 |
 | scProto v0 at prototype initialization (3 seeds) | no | 1.66 to 1.72 | 1.21 to 1.24 | 0.80 |
 | **scProto v0 after training, BANKSY 0.8 graph (3 seeds)** | no | **2.22 to 2.33** | 1.35 to 1.45 | 0.80 |
+| scProto v0 after training, BANKSY 0.2 graph (bk02, 1 seed) | no | 2.06 | 1.28 | 0.86 |
 | scProto v0 after training, expression-only graph (arbf, 1 seed) | no | 1.86 | 1.20 | 0.84 |
 | scVIVA + Leiden (1 run) | no, but it is given the cell-type labels | 3.35 | 1.43 | 0.94 |
 | scVIVA, coordinates shuffled | | 1.66 | 1.10 | 0.97 |
@@ -380,6 +381,11 @@ Reading:
   with the expression-only graph (`arbf`, one seed) ends at 1.86, barely above its own start
   (1.69) and plain expression grouping (1.77), with slightly higher purity (0.84). This is the
   control the task file asks for (baseline 3), on one seed so far.
+- **The spatial weight sets a trade-off.** Graph from expression only, BANKSY 0.2, BANKSY 0.8:
+  niche lift 1.86, 2.06, 2.22 to 2.33; cell-type purity 0.84, 0.86, 0.80. So a heavier spatial
+  graph moves scProto's groups further towards niches, at a small cost in purity at 0.8, and
+  the expression-only assignment keeps it far from BANKSY's own collapse of purity (0.58 at
+  0.8). Whether that trade-off beats SEACells on the same graph is the next comparison.
 - **SEACells on expression alone is close behind** (2.10 against 2.22 to 2.33). The margin is
   about the size of the spread between scProto seeds, so on one section this is not yet a win
   over SEACells. SEACells has not been run on the BANKSY graph yet (the task file's
