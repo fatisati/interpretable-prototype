@@ -11,7 +11,10 @@ For each group (cell type or sub-type + near ring, vs far ring '>50' um) and eac
   shuffled  = same with near/far labels shuffled 200 times (mean and 95th percentile)
   ceiling   = same, but the space is only the niche genes from zeng_niche_genes.py for that
               group (log-normalized, z-scored). Optimistic: those genes were picked with these
-              same labels, so this is an upper bound of what any gene-based method could see.
+              same labels. Caveat: on sparse cells z-scoring lets rare genes dominate distances.
+  niche_auc = one number per cell, niche score = mean log expression of the up genes minus mean
+              of the down genes; AUC = chance a random near cell scores higher than a random far
+              cell (0.5 = no difference, 1 = perfect). Also optimistic, same reason.
 Within one mouse because of the batch effect (results/.../batch_check/).
 
 Extra, for near Micro1/Micro2 cells: share of their K neighbours (among all microglia of the
@@ -91,12 +94,23 @@ for name, col, val, near_rings, (glv, gct, grings) in GROUPS:
             G = G.toarray() if hasattr(G, "toarray") else np.asarray(G)
             sd = G.std(0); G = (G - G.mean(0)) / np.where(sd > 0, sd, 1)
             ceil, _ = enrichment(G, near)
-        rows.append(dict(group=name, mouse=m, near_cells=int(near.sum()), far_cells=int((~near).sum()),
+        auc = np.nan
+        if len(niche_genes) >= 1:
+            up = sorted(set(hits.gene[hits.mean_lfc > 0])); dn = sorted(set(hits.gene[hits.mean_lfc < 0]))
+            def mean_expr(gl):
+                if not gl:
+                    return np.zeros(len(sel))
+                X = L[sel, gl].X
+                return np.asarray((X.toarray() if hasattr(X, "toarray") else X).mean(1)).ravel()
+            score = mean_expr(up) - mean_expr(dn)
+            from scipy.stats import mannwhitneyu
+            auc = mannwhitneyu(score[near], score[~near]).statistic / (near.sum() * (~near).sum())
+        rows.append(dict(group=name, mouse=m, niche_score_auc=round(float(auc), 3), near_cells=int(near.sum()), far_cells=int((~near).sum()),
                          enrichment_pca=round(e, 2), shuffled_mean=round(float(np.mean(shuf)), 2),
                          shuffled_95pct=round(float(np.quantile(shuf, 0.95)), 2),
                          enrichment_niche_genes=round(float(ceil), 2), n_niche_genes=len(niche_genes)))
         print(f"{name:12s} {m:30s} near {near.sum():4d} far {(~near).sum():5d}  PCA {e:5.2f}  "
-              f"shuffled {np.mean(shuf):4.2f} (95% {np.quantile(shuf, .95):4.2f})  niche genes {ceil:5.2f}")
+              f"shuffled {np.mean(shuf):4.2f} (95% {np.quantile(shuf, .95):4.2f})  niche genes {ceil:5.2f}  niche AUC {auc:4.2f}")
 res = pd.DataFrame(rows)
 res.to_csv(OUT / "enrichment_by_mouse.csv", index=False)
 
@@ -123,7 +137,8 @@ def wmean(d, c):
     return round(float(np.average(d[c], weights=d.near_cells)), 2)
 summ = res.groupby("group").apply(lambda d: pd.Series(dict(
     mice=len(d), near_cells=int(d.near_cells.sum()), enrichment_pca=wmean(d, "enrichment_pca"),
-    shuffled_95pct=wmean(d, "shuffled_95pct"), enrichment_niche_genes=wmean(d, "enrichment_niche_genes")))).reset_index()
+    shuffled_95pct=wmean(d, "shuffled_95pct"), enrichment_niche_genes=wmean(d, "enrichment_niche_genes"),
+    niche_score_auc=wmean(d, "niche_score_auc")))).reset_index()
 summ.to_csv(OUT / "enrichment_summary.csv", index=False)
 print(summ.to_string(index=False))
 summary = {"k": K, "n_pcs": NPC, "pca": "evaluation/common.compute_pca (same as SEACells baseline)",
