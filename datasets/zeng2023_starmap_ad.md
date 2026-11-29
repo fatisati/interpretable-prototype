@@ -155,7 +155,40 @@ profiles, with mouse as a paired factor; with 4 mice it should give similar gene
   clustering grouped them with normal microglia. Step 4 will show whether expression alone
   can tell them apart.
 
-### 4.3 Cross-check with the paper's own method
+### 4.3 How niche genes are found: ours, the paper's, and standard methods
+
+Goal of all three: find genes that change in **one cell type** near plaques vs far away.
+
+**Side by side**, for microglia near plaques:
+
+| Step | Ours (4.2) | Paper (their code) |
+|---|---|---|
+| 1. Cells | Microglia at 0–10 µm vs microglia at >50 µm | Microglia, split into 5 rings: 0–10, 10–20, 20–30, 30–40, >40 µm |
+| 2. Where to look | We choose the ring | For each gene, the ring where its average is highest |
+| 3. Unit compared | **Mice**: per mouse, add up the counts of its near cells and of its far cells (pseudobulk) | **Cells**: all cells of the 4 mice pooled, each cell counts once |
+| 4. Test | Fold change per mouse; must go the same way in every mouse; a per-cell test must agree | Wilcoxon test: cells in the peak ring vs all other cells of that type |
+| 5. Cutoff | ≥ 1.4-fold, all mice agree, FDR < 0.05, ≥ 20 counts | P < 0.05, no correction for testing ~2,700 genes |
+| Result for microglia | 78 genes; shuffled distances give 0 | 526 genes; shuffled distances give 556 |
+
+Why the paper's version gives false alarms: step 2 picks each gene's highest ring first,
+then step 4 tests whether that ring is high. Some ring is always high by chance. With no
+correction (step 5), hundreds of genes pass. Their figures only show a stricter subset
+(P < 0.01, genes common in other cell types removed), and that subset is mostly real.
+Their main list (all cells pooled, not one cell type) uses a stricter version and is real.
+
+**Standard methods for this task** (from a web search, 2026-11-29):
+
+| Method | What it does | Fit for us |
+|---|---|---|
+| **Pseudobulk + DESeq2 / edgeR / limma** ([Squair 2021](https://www.nature.com/articles/s41467-021-25960-2); [Crowell 2020, muscat](https://doi.org/10.1038/s41467-020-19894-4)) | Add up counts per sample and group, then run a standard bulk RNA test with samples as replicates. The accepted best practice for comparing groups with several samples; per-cell tests like Wilcoxon give many false hits | **Closest to ours.** Our test is a simple version of it. Running DESeq2 on our pseudobulk profiles would make it standard |
+| **C-SIDE** ([Cable 2022, *Nat Methods*](https://pmc.ncbi.nlm.nih.gov/articles/PMC10463137/)) | Cell-type-specific change along a covariate, such as distance to a landmark. Also corrects for RNA from other cell types mixed in. Its paper includes an Alzheimer's hippocampus dataset | **Very good fit:** it handles our spillover problem (4.5). An R package (spacexr) |
+| **niche-DE** ([Genome Biology 2024](https://link.springer.com/article/10.1186/s13059-023-03159-6)) | Genes in a cell type that change with *which cell types surround it* (neighbour mix), not with a landmark | Less direct: our niche is distance to a plaque, not a neighbour mix |
+| Spatially variable genes (SpatialDE, SPARK) | Genes with any spatial pattern across the tissue | Not for us: not specific to one cell type |
+
+**Plan:** keep our test, add DESeq2 on the same pseudobulk profiles as the standard version,
+and consider C-SIDE as the spillover-aware check.
+
+### 4.3b Re-running the paper's own method
 
 We re-ran the paper's gene test from the authors' code (github.com/wanglab-broad/mAD-analysis,
 commit 4948a99). The Methods text alone was not enough: the code does several steps
@@ -168,17 +201,6 @@ the same mouse; every gene found then is a false alarm.
 | All cells, 8 months | 49 | 24 | 0 |
 | Microglia, genes in their figures | — | 38 | 7 |
 | Each cell type, full list | — | 430–530 | 390–560 |
-
-**Their method, in their code:**
-- **All-cells list:**
-  1. Keep genes found in more than 5% of cells.
-  2. Per age, pool the 2 mice and average each gene in the rings 0–10 … 30–40 and >40 µm.
-  3. Group genes by distance profile (K-means, 6 groups, both ages together). Each group's peak ring is looked for only within 0–40 µm.
-  4. Per gene: cells in its group's peak ring vs all other cells (one-sided Wilcoxon), with Holm correction.
-  5. Keep genes in groups peaking within 0–30 µm with corrected P < 0.05.
-- **Cell-type lists:** each gene's own peak ring (0–30 µm). Cells of that type in the ring vs
-  the rest of that type, 4 mice pooled, P < 0.05 with no correction. Genes in their figures
-  also need P < 0.01 and must not be common in other cell types.
 
 **Why 8 months only half-reproduces** (24 vs 49 genes). We tested the likely causes:
 
