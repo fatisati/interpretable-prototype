@@ -36,6 +36,8 @@ we use centroid distance minus plaque radius (datasets/scripts/convert_zeng.py).
 Run from the repo root:
     python spatial/zeng_paper_code_sdeg.py
     python spatial/zeng_paper_code_sdeg.py --shuffle   # distances shuffled within each mouse (false alarms)
+    python spatial/zeng_paper_code_sdeg.py --seed 1    # K-means seed sensitivity (any seed)
+    python spatial/zeng_paper_code_sdeg.py --max-peak-um 40   # also keep clusters peaking at 30-40 um
 Output: results/spatial_metacells/zeng2023_starmap_ad/paper_code_sdeg/ (or ..._shuffled/)
 """
 import argparse
@@ -59,12 +61,17 @@ import tracking  # noqa: E402  live progress page: python evaluation/dashboard.p
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--shuffle", action="store_true")
+ap.add_argument("--seed", type=int, default=2021, help="K-means seed (theirs: set.seed(2021) in R)")
+ap.add_argument("--max-peak-um", type=int, default=30, choices=[30, 40],
+                help="all-cell SDEGs: allow clusters peaking up to 30 um (paper text) or 40 um "
+                     "(their Venn code keeps 4 clusters, which may include one peaking at 30-40)")
 args = ap.parse_args()
 H5AD = Path("datasets/processed/zeng2023_starmap_ad/zeng2023_starmap_ad.h5ad")
-OUT = Path("results/spatial_metacells/zeng2023_starmap_ad/paper_code_sdeg" + ("_shuffled" if args.shuffle else ""))
+tag = ("_shuffled" if args.shuffle else "") + (f"_seed{args.seed}" if args.seed != 2021 else "")       + ("_peak40" if args.max_peak_um == 40 else "")
+OUT = Path("results/spatial_metacells/zeng2023_starmap_ad/paper_code_sdeg" + tag)
 OUT.mkdir(parents=True, exist_ok=True)
 IV = ["0-10", "10-20", "20-30", "30-40", ">40"]
-SEED = 2021
+SEED = args.seed
 
 t0 = time.time()
 def log(msg):
@@ -133,7 +140,7 @@ for n_age, ag in enumerate(ages):
             inside = ivm == IV[k]
             p[sel] = ranksum_greater(dense[inside][:, sel], dense[~inside][:, sel])
     padj = holm(p)
-    sdeg = (pk <= 2) & (padj < 0.05)
+    sdeg = (pk <= (2 if args.max_peak_um == 30 else 3)) & (padj < 0.05)
     log(f"all cells {ag}: {len(gi)} genes tested, {int(sdeg.sum())} SDEGs")
     for j in np.where(sdeg)[0]:
         rows_all.append(dict(age=ag, gene=genes[gi[j]], cluster=int(cl[j]), cluster_peak=IV[pk[j]],
