@@ -351,11 +351,17 @@ Rule: no group above 5% of cells, median at least 20, under 10% dead, seeds simi
 spatial runs (median size 2, one group with 18-31% of cells) were a different loss; the D63
 recipe does not collapse on this dataset.
 
+Two control graphs were trained the same way (`scproto_v0_arbf_seed{31,32}`, `scproto_v0_bk02_seed31`):
+also no collapse (0 dead, largest group 0.5-0.6%, median 66-69).
+
 Caveats from the run: the data file was cut from the public Zenodo object, not the copy used on
 Modal (whose normalization is unknown); Leiden initialization found about 250 communities and
 the library filled the other 550 prototypes with random cells; the groupings of two seeds agree
-only moderately cell by cell (adjusted Rand index 0.20 to 0.21), although their summary numbers
-are nearly identical; the pretrained CVAE checkpoint is shared by the seeds.
+only moderately cell by cell (adjusted Rand index 0.20 to 0.21 with the BANKSY 0.8 graph, 0.34
+with the expression graph), although their summary numbers are nearly identical. For scale,
+Leiden at the same granularity with only its seed changed gives 0.46 to 0.48 on expression PCA
+and 0.69 to 0.70 on the BANKSY 0.8 graph, so scProto's groupings are less stable than Leiden's,
+and that needs looking into before any single grouping is interpreted cell by cell; the pretrained CVAE checkpoint is shared by the seeds.
 
 **Niche separation, same measure as section 3** (median lift over cell type x niche pairs;
 `pentimalli2025_nsclc3d/niche_mixing_section_28/`):
@@ -367,7 +373,7 @@ are nearly identical; the pretrained CVAE checkpoint is shared by the seeds.
 | scProto v0 at prototype initialization (3 seeds) | no | 1.66 to 1.72 | 1.21 to 1.24 | 0.80 |
 | **scProto v0 after training, BANKSY 0.8 graph (3 seeds)** | no | **2.22 to 2.33** | 1.35 to 1.45 | 0.80 |
 | scProto v0 after training, BANKSY 0.2 graph (bk02, 1 seed) | no | 2.06 | 1.28 | 0.86 |
-| scProto v0 after training, expression-only graph (arbf, 1 seed) | no | 1.86 | 1.20 | 0.84 |
+| scProto v0 after training, expression-only graph (arbf, 2 seeds) | no | 1.86, 1.80 | 1.20, 1.26 | 0.84, 0.83 |
 | scVIVA + Leiden (1 run) | no, but it is given the cell-type labels | 3.35 | 1.43 | 0.94 |
 | scVIVA, coordinates shuffled | | 1.66 | 1.10 | 0.97 |
 | BANKSY lambda 0.2 + Leiden | yes | 3.65 | 1.79 | 0.88 |
@@ -380,7 +386,10 @@ Reading:
 - **The gain comes from the spatial graph, not from scProto itself.** The same recipe trained
   with the expression-only graph (`arbf`, one seed) ends at 1.86, barely above its own start
   (1.69) and plain expression grouping (1.77), with slightly higher purity (0.84). This is the
-  control the task file asks for (baseline 3), on one seed so far.
+  control the task file asks for (baseline 3); the second seed agrees (1.80).
+- The BANKSY 0.2 graph used for scProto was rebuilt locally (the Modal pickle has no build
+  script); it is the BANKSY 0.8 recipe with lambda 0.2 and differs a little from Modal's
+  (4.59M edges against 4.33M).
 - **The spatial weight sets a trade-off.** Graph from expression only, BANKSY 0.2, BANKSY 0.8:
   niche lift 1.86, 2.06, 2.22 to 2.33; cell-type purity 0.84, 0.86, 0.80. So a heavier spatial
   graph moves scProto's groups further towards niches, at a small cost in purity at 0.8, and
@@ -395,8 +404,9 @@ Reading:
   like-for-like comparison: scVIVA is given the cell-type labels, which also explains its
   purity of 0.94, and its groups here are Leiden on its latent space. But it is the closest
   published method and a reviewer will ask for exactly this row.
-- Still missing for a fair reading: a second seed of the expression-only control, the BANKSY
-  0.2 graph (running), SEACells on the BANKSY graph more than one section, and the planted-effect curve for scProto.
+- Still missing for a fair reading: SEACells on the BANKSY graph, more than one section, more
+  than one scVIVA and SEACells run, and the planted-effect curve for scProto (planted copies of
+  this section are saved in `runs/spatial_discovery/pentimalli2025_nsclc3d/planted_section_28/`).
 
 ## 10. What is not done
 
