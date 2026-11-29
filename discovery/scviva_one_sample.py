@@ -14,7 +14,8 @@ Run from the repo root:
     python discovery/scviva_one_sample.py --h5ad <file> --cell-type <col> --sample-col <col> --sample <value> --out <folder>
     add --shuffle-coords to train on coordinates shuffled among cells of the same type (the null)
 
-Output: <folder>/assignments.csv (cell_id, group), latent.npy, run.json.
+Output: <folder>/assignments.csv (cell_id, group), latent.npy, run.json; also assignments_scvi.csv
+(Leiden on the scVI latent of the first step, an expression-only baseline).
 """
 import argparse
 import json
@@ -84,22 +85,32 @@ np.save(out / "latent.npy", Z)
 minutes = (time.time() - t0) / 60
 
 K = a.n_obs // args.cells_per_group
-idx = NearestNeighbors(n_neighbors=16).fit(Z).kneighbors(Z, return_distance=False)[:, 1:]
 n = a.n_obs
-A = sp.csr_matrix((np.ones(idx.size, np.float32), (np.repeat(np.arange(n), idx.shape[1]), idx.ravel())), shape=(n, n))
-A = sp.csr_matrix(A.maximum(A.T))
-b = ad.AnnData(X=Z.astype(np.float32))
-lo, hi, best = 0.1, 5000.0, None
-for _ in range(20):
-    r = float(np.sqrt(lo * hi))
-    sc.tl.leiden(b, resolution=r, flavor="igraph", n_iterations=2, directed=False, random_state=args.seed, adjacency=A)
-    k = b.obs["leiden"].nunique()
-    if best is None or abs(k - K) < abs(best[1] - K):
-        best = (r, k, b.obs["leiden"].astype(str).values.copy())
-    if abs(k - K) <= 0.05 * K:
-        break
-    lo, hi = (r, hi) if k < K else (lo, r)
+
+
+def leiden_to_k(E):
+    idx = NearestNeighbors(n_neighbors=16).fit(E).kneighbors(E, return_distance=False)[:, 1:]
+    A = sp.csr_matrix((np.ones(idx.size, np.float32), (np.repeat(np.arange(n), idx.shape[1]), idx.ravel())), shape=(n, n))
+    A = sp.csr_matrix(A.maximum(A.T))
+    b = ad.AnnData(X=np.asarray(E, dtype=np.float32))
+    lo, hi, best = 0.1, 5000.0, None
+    for _ in range(20):
+        r = float(np.sqrt(lo * hi))
+        sc.tl.leiden(b, resolution=r, flavor="igraph", n_iterations=2, directed=False, random_state=args.seed, adjacency=A)
+        k = b.obs["leiden"].nunique()
+        if best is None or abs(k - K) < abs(best[1] - K):
+            best = (r, k, b.obs["leiden"].astype(str).values.copy())
+        if abs(k - K) <= 0.05 * K:
+            break
+        lo, hi = (r, hi) if k < K else (lo, r)
+    return best
+
+
+best = leiden_to_k(Z)
 pd.DataFrame({"group": best[2]}, index=a.obs_names).to_csv(out / "assignments.csv", index_label="cell_id")
+# by-product: Leiden on the scVI latent that scVIVA starts from (an expression-only baseline, one sample, no batch)
+best_scvi = leiden_to_k(np.asarray(a.obsm["X_scVI"]))
+pd.DataFrame({"group": best_scvi[2]}, index=a.obs_names).to_csv(out / "assignments_scvi.csv", index_label="cell_id")
 side = dict(params=vars(args), n_cells=int(n), target_groups=int(K), groups=int(best[1]),
             leiden_resolution=best[0], training_minutes=round(minutes, 1),
             environment={"python": sys.version.split()[0],
