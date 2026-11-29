@@ -108,7 +108,7 @@ for ax, (ct, near_r, title) in zip(axes, [("Micro", ["0-10"], "Microglia: near =
     ax.legend(loc="upper right", fontsize=8, frameon=True, framealpha=0.9)
 fig.suptitle(f"What a niche is: one patch of brain ({MOUSE}). Dashed rings = 10 and 30 µm from the plaque edge.",
              x=0.01, ha="left", color=INK)
-fig.tight_layout(); fig.savefig(OUT / "fig1_tissue_map.png", dpi=150); plt.close(fig)
+fig.tight_layout(rect=(0, 0, 1, 0.95)); fig.savefig(OUT / "fig1_tissue_map.png", dpi=150); plt.close(fig)
 
 # ---------- fig 2: volcano, real vs shuffled ----------
 fig, axes = plt.subplots(1, 2, figsize=(12, 5.2))
@@ -119,10 +119,11 @@ for ax, (title, (ct, near_r, gl)) in zip(axes, GROUPS.items()):
     ax.scatter(nh.log2fc, -np.log10(nh.padj), s=10, color="#9db8d8", lw=0, label="real distances, not significant")
     ax.scatter(up.log2fc, -np.log10(up.padj), s=28, color=NEAR, edgecolor="white", lw=0.6, label=f"higher near plaque ({len(up)})")
     ax.scatter(dn.log2fc, -np.log10(dn.padj), s=28, color=FAR, edgecolor="white", lw=0.6, label=f"lower near plaque ({len(dn)})")
-    for _, g in r_[r_.hit].nsmallest(9, "padj").iterrows():
-        ax.annotate(g.gene, (g.log2fc, -np.log10(g.padj)), xytext=(4, 2), textcoords="offset points", fontsize=8, color=INK)
+    for k, (_, g) in enumerate(r_[r_.hit].nsmallest(9, "padj").iterrows()):
+        ax.annotate(g.gene, (g.log2fc, -np.log10(g.padj)), xytext=(5, 6 if k % 2 == 0 else -10),
+                    textcoords="offset points", fontsize=8, color=INK)
     ax.axhline(-np.log10(0.05), color=MUTED, ls="--", lw=0.8); ax.axvline(0.5, color=MUTED, ls=":", lw=0.8); ax.axvline(-0.5, color=MUTED, ls=":", lw=0.8)
-    ax.text(ax.get_xlim()[0], -np.log10(0.05) + 0.2, " adjusted P = 0.05", fontsize=8, color=MUTED)
+    ax.text(ax.get_xlim()[1], -np.log10(0.05) + 0.25, "adjusted P = 0.05 ", fontsize=8, color=MUTED, ha="right")
     ax.set_xlabel("log2 fold change, near vs far  (1 = 2× higher near)"); ax.set_ylabel("evidence: −log10 adjusted P")
     ax.set_title(title, loc="left"); ax.legend(fontsize=8, frameon=False, loc="upper left"); clean(ax, None)
 fig.suptitle("Niche genes (DESeq2, one profile per mouse × region × near/far). Shuffled distances give no hits at all.",
@@ -149,7 +150,7 @@ fig.tight_layout(); fig.savefig(OUT / "fig3_niche_score.png", dpi=150); plt.clos
 P = compute_pca(a, None, 50)
 fig, axes = plt.subplots(2, 2, figsize=(11.5, 10))
 panels = [("Astrocytes", (top == "Astro"), ["10-20", "20-30"], "Astro 10-30"),
-          ("'Normal' microglia (Micro1 + Micro2)", np.isin(sub, ["Micro1", "Micro2"]), ["0-10"], "Micro 0-10")]
+          ("Normal microglia (Micro1+2)", np.isin(sub, ["Micro1", "Micro2"]), ["0-10"], "Micro 0-10")]
 for row, (title, mask, near_r, gl) in zip(axes, panels):
     cells = np.where(mm & (reg == "Cortex") & mask)[0]
     b = ad.AnnData(np.zeros((len(cells), 1)), obsm={"X_pca": P[cells]})
@@ -170,7 +171,7 @@ for row, (title, mask, near_r, gl) in zip(axes, panels):
     ax.set_xticks([]); ax.set_yticks([])
 fig.suptitle(f"Cells laid out by expression similarity (UMAP of the PCA that SEACells uses); {MOUSE}, cortex only",
              x=0.01, ha="left", color=INK)
-fig.tight_layout(); fig.savefig(OUT / "fig4_umap_mixing.png", dpi=150); plt.close(fig)
+fig.tight_layout(rect=(0, 0, 1, 0.97)); fig.savefig(OUT / "fig4_umap_mixing.png", dpi=150); plt.close(fig)
 
 # ---------- fig 5: signal kept, SEACells vs scVI ----------
 se = pd.read_csv(R / "seacells/niche_mixing_summary.csv").set_index("group")
@@ -194,7 +195,9 @@ for ax, col, xlabel, title in [(axes[0], "signal_kept", "share of the niche sign
 axes[0].set_yticks(y); axes[0].set_yticklabels([n for _, n in order]); axes[0].legend(frameon=False, fontsize=9, loc="lower right")
 fig.suptitle("Standard metacells average most of the niche signal away (scored within one mouse and one brain region)",
              x=0.01, ha="left", color=INK)
-fig.tight_layout(); fig.savefig(OUT / "fig5_signal_kept.png", dpi=150); plt.close(fig)
+fig.text(0.01, 0.01, "* 'Kept together' is high by chance here: near cells are about half of these cells in 13-month mice.",
+         fontsize=8, color=MUTED)
+fig.tight_layout(rect=(0, 0.04, 1, 1)); fig.savefig(OUT / "fig5_signal_kept.png", dpi=150); plt.close(fig)
 
 side = OUT / "summary.json"
 side.write_text(json.dumps({"mouse_for_maps": MOUSE, "plaque_centre_um": [round(float(cx), 1), round(float(cy), 1)],
