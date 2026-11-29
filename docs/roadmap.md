@@ -17,7 +17,19 @@ Done on the Mac Studio, branch `spatial-discovery` (details: `results/spatial_di
   states completely" does not hold; "they separate them only partly" does.
 - Vannan: 24 candidate niche states ranked, then assessed against the literature.
 
-Not started: v0 health test, scProto runs, SEACells / scVIVA / MetaQ baselines, planted-effect harness.
+Added overnight 2026-11-28 to 29 (same README, sections 6 to 9):
+- **v0 health test: passed.** D63 recipe on NSCLC section 28 with the BANKSY 0.8 graph, K = 800,
+  three seeds on the Mac Studio: no dead prototypes, largest group about 0.5% of cells, median
+  group size 65 to 66. Run from the old trainer on a local branch; no library changes.
+- First comparison on one section: niche separation 2.2 to 2.3 for scProto against 1.8 for
+  expression grouping, 3.35 for scVIVA and 3.65 for BANKSY 0.2; cell-type purity 0.80.
+- Planted-effect harness (`discovery/planted_effect.py`): groupings of about 75 cells detect a
+  planted program only from about a two-fold change upward.
+- Label-free state pipeline (`make_groups.py`, `state_summary.py`), run on four datasets.
+- Tier 2: Sun 2025 aging brain and Schott 2024 lymph node downloaded, converted, first screens.
+
+Not started: scProto on the planted data, MetaQ, the pipeline versions of SEACells and scVIVA
+(only one-sample stand-alone runs exist).
 
 ## Goal and dates
 

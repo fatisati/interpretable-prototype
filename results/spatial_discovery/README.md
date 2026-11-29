@@ -330,7 +330,59 @@ For a method that must be trained on the planted data (scProto): `--write-plante
 saves each planted AnnData with `obs['planted']`; score its assignments with
 `niche_mixing_check.py --niche planted --extra-groups`.
 
-## 9. What is not done
+## 9. scProto v0 on NSCLC section 28: health test and first comparison
+
+Run on the Mac Studio from the old trainer (branch `v0-spatial-health-test`, local worktree
+`interpretable-prototype-v0`, not pushed; log in its `notebooks/s28nsc_local/RUN_LOG.md`).
+Recipe: D63 (`d63_mse-rec`), unchanged from pbmc-immune except dataset, graph and re-measured
+gradient norms; BANKSY lambda 0.8 graph (`bk08`), K = 800, 10 epochs, 58,423 cells, MPS,
+about 77 minutes per seed. No library code was changed. Assignments and `health.json` per seed:
+`runs/spatial_discovery/pentimalli2025_nsclc3d/scproto_v0_seed{31,32,33}/` (git-ignored).
+
+**Health test (the roadmap's pass rule): passed on all three seeds.**
+
+| Seed | Dead prototypes of 800 | Largest group | Median group size | Groups under 10 cells | Cell-type purity |
+|---|---|---|---|---|---|
+| 31 | 0 | 0.59% | 66 | 0 | 0.80 |
+| 32 | 0 | 0.49% | 66 | 0 | 0.80 |
+| 33 | 0 | 0.54% | 65 | 0 | 0.80 |
+
+Rule: no group above 5% of cells, median at least 20, under 10% dead, seeds similar. The old
+spatial runs (median size 2, one group with 18-31% of cells) were a different loss; the D63
+recipe does not collapse on this dataset.
+
+Caveats from the run: the data file was cut from the public Zenodo object, not the copy used on
+Modal (whose normalization is unknown); Leiden initialization found about 250 communities and
+the library filled the other 550 prototypes with random cells; the groupings of two seeds agree
+only moderately cell by cell (adjusted Rand index 0.20 to 0.21), although their summary numbers
+are nearly identical; the pretrained CVAE checkpoint is shared by the seeds.
+
+**Niche separation, same measure as section 3** (median lift over cell type x niche pairs;
+`pentimalli2025_nsclc3d/niche_mixing_section_28/`):
+
+| Grouping | Uses position when assigning a cell | Lift, pairs that change | Lift, pairs that do not | Cell-type purity |
+|---|---|---|---|---|
+| expression PCA + Leiden | no | 1.77 | 1.28 | 0.82 |
+| scProto v0 at prototype initialization (3 seeds) | no | 1.66 to 1.72 | 1.21 to 1.24 | 0.80 |
+| **scProto v0 after training (3 seeds)** | no | **2.22 to 2.33** | 1.35 to 1.45 | 0.80 |
+| scVIVA + Leiden (1 run) | no, but it is given the cell-type labels | 3.35 | 1.43 | 0.94 |
+| scVIVA, coordinates shuffled | | 1.66 | 1.10 | 0.97 |
+| BANKSY lambda 0.2 + Leiden | yes | 3.65 | 1.79 | 0.88 |
+| BANKSY lambda 0.8 + Leiden | yes | 7.96 | 3.41 | 0.58 |
+
+Reading:
+- **Training with the spatial graph helps, and consistently.** From the same starting point as
+  plain expression grouping (about 1.7), scProto reaches 2.2 to 2.3 on all three seeds, with no
+  loss of cell-type purity, while assigning cells from expression alone.
+- **scVIVA is ahead on this measure** (3.35), also with an expression-only encoder. It is not a
+  like-for-like comparison: scVIVA is given the cell-type labels, which also explains its
+  purity of 0.94, and its groups here are Leiden on its latent space. But it is the closest
+  published method and a reviewer will ask for exactly this row.
+- Still missing for a fair reading: scProto trained with an expression-only graph (the control
+  that attributes the gain to the spatial graph; running), SEACells (running for many hours on
+  one core), more than one section, and the planted-effect curve for scProto.
+
+## 10. What is not done
 
 - No scProto run, no SEACells, no scVIVA: those belong to the baseline pipeline.
 - No per-cell spillover test; no second-cohort replication of any candidate.

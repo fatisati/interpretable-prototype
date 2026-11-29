@@ -372,6 +372,14 @@ python discovery/seacells_one_sample.py --h5ad datasets/raw/pentimalli2025_nsclc
 #   --extra-groups "SEACells (expression PCA)=runs/spatial_discovery/pentimalli2025_nsclc3d/seacells_section_28/assignments.csv"
 ```
 
+scVIVA on the same sample (about 30 min on CPU per run), real and shuffled coordinates:
+
+```
+python discovery/scviva_one_sample.py --h5ad datasets/raw/pentimalli2025_nsclc3d/preprocessed_objects/preprocessed_objects/cosmx.h5ad \
+  --cell-type celltypes --sample-col section --sample section_28 --out runs/spatial_discovery/pentimalli2025_nsclc3d/scviva_section_28
+# same with --shuffle-coords and --out .../scviva_section_28_shuffled; then pass both to --extra-groups
+```
+
 ## 8. Spatial discovery: per-cell spillover check on the gene hits (~1-3 min per dataset)
 
 Re-tests every hit in a `genes.csv` from section 6 with cells matched on the gene's level in
