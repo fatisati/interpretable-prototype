@@ -62,7 +62,7 @@ p.add_argument("--niche", required=True)
 p.add_argument("--strata", nargs="+", required=True)
 p.add_argument("--sample-col", required=True, help="reference groupings are built inside each sample")
 p.add_argument("--purity-col", required=True)
-p.add_argument("--groups", nargs="*", default=[], help='NAME=assignments.csv (columns cell_id and group or metacell)')
+p.add_argument("--groups", nargs="*", default=[], help='NAME=assignments.csv (columns cell_id and group or metacell); join one file per sample with +')
 p.add_argument("--keep", default=None, help='restrict cells, as COLUMN=VALUE (e.g. group=disease)')
 p.add_argument("--cells-per-group", type=int, default=75)
 p.add_argument("--min-near", type=int, default=5)
@@ -221,10 +221,14 @@ if not args.no_references:
             methods[C_SORT][c["name"]] = g2
 for spec in args.groups:
     name, path = spec.split("=", 1)
-    t = pd.read_csv(path, dtype=str)
-    idc = "cell_id" if "cell_id" in t else t.columns[0]
-    gc = "group" if "group" in t else "metacell"
-    g = t.set_index(idc)[gc].reindex(a.obs_names)
+    parts = []                      # several files (one per sample) can be joined with "+"
+    for k, one in enumerate(path.split("+")):
+        t = pd.read_csv(one, dtype=str)
+        idc = "cell_id" if "cell_id" in t else t.columns[0]
+        gc = "group" if "group" in t else "metacell"
+        s = t.set_index(idc)[gc]
+        parts.append(s if "+" not in path else str(k) + ":" + s)
+    g = pd.concat(parts).reindex(a.obs_names)
     missing = int(g.isna().sum())
     if missing:
         print(f"WARNING {name}: {missing} of {n} cells have no group; each becomes its own group", flush=True)
