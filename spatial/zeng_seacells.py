@@ -100,7 +100,7 @@ def fit_seacells():
     return A
 
 
-A = pd.read_csv(RUN / "assignments.csv", index_col=0) if args.score_only else fit_seacells()
+A = pd.read_csv(RUN / "assignments.csv", index_col=0, dtype={"cell_id": str}) if args.score_only else fit_seacells()
 
 # ---------- scoring ----------
 d = o.loc[A.index].copy()
