@@ -271,7 +271,42 @@ fold-change variant was tried and dropped (hundreds of noisy hits in small group
 dataset needs a count-based pseudobulk model and a much stricter spillover model before it
 can be used for discovery.
 
-## 8. What is not done
+## 8. Planted effect: the detection limit of a grouping (tier 0)
+
+Script: `discovery/planted_effect.py`. NSCLC section 28: a gene program is added to the 10% of
+fibroblasts (1,531 of 15,309) in one tissue patch, at a chosen log2 fold change, in 5 or 20
+genes; then all cells are grouped as before. Mean over 3 seeds
+(`pentimalli2025_nsclc3d/planted_effect_section_28/`):
+
+| Genes | Grouping | lfc 0 | 0.25 | 0.5 | 1.0 | 1.5 | 2.0 |
+|---|---|---|---|---|---|---|---|
+| 5 | expression PCA, lift | 1.64 | 1.76 | 1.81 | 2.24 | 3.01 | 4.01 |
+| 5 | BANKSY 0.2, lift | 2.22 | 2.27 | 2.25 | 2.38 | 2.54 | 2.78 |
+| 20 | expression PCA, lift | 1.64 | 1.72 | 1.74 | 2.39 | 4.75 | 6.61 |
+| 20 | BANKSY 0.2, lift | 2.22 | 2.23 | 2.25 | 2.37 | 2.81 | 5.20 |
+| 20 | expression PCA, planted cells in their own groups | 2% | 1% | 2% | 13% | 46% | 70% |
+| 20 | BANKSY 0.2, planted cells in their own groups | 5% | 4% | 8% | 5% | 18% | 58% |
+
+Reading:
+- **Below a two-fold change nothing is detected.** At lfc 0.25 and 0.5 no grouping moves from
+  its lfc-0 baseline. Detection starts at lfc 1 and is only substantial at 1.5 to 2, even with
+  20 genes. The baseline is not 1 because the patch is real tissue: its cells already differ
+  a little (expression PCA 1.64) and BANKSY sees position (2.22).
+- **Real niche effects are mostly below that limit.** In section 1 the changes found at
+  single-cell level are 0.25 to 1 log units in a handful of genes; the T-cell effect is 0.01 to
+  0.08. So groups of about 75 cells formed without guidance cannot be expected to isolate
+  them. This is the gap in a form that can be measured, and the curve to beat.
+- **BANKSY does not help with the planted program.** It starts higher (position) but responds
+  less to the program than plain expression does: neighbour averaging dilutes a signal that
+  only some cells carry.
+- Seed spread is large (the lift at lfc 1.5 varies by 1 to 5 across the three patches), so a
+  comparison of methods needs more seeds than 3.
+
+For a method that must be trained on the planted data (scProto): `--write-planted <folder>`
+saves each planted AnnData with `obs['planted']`; score its assignments with
+`niche_mixing_check.py --niche planted --extra-groups`.
+
+## 9. What is not done
 
 - No scProto run, no SEACells, no scVIVA: those belong to the baseline pipeline.
 - No per-cell spillover test; no second-cohort replication of any candidate.

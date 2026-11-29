@@ -41,3 +41,69 @@ seed,n_genes,lfc,method,lift,recall_majority,planted_cells,cells_of_type,groups
 1,5,0.25,expression PCA,1.366,0.002,1531,15309,740
 1,5,0.25,BANKSY lambda 0.2,2.065,0.003,1531,15309,803
 1,5,0.25,"BANKSY lambda 0.2, coordinates shuffled within cell type",1.219,0.0,1531,15309,789
+1,5,0.5,expression PCA,1.323,0.001,1531,15309,747
+1,5,0.5,BANKSY lambda 0.2,2.055,0.065,1531,15309,741
+1,5,0.5,"BANKSY lambda 0.2, coordinates shuffled within cell type",1.221,0.003,1531,15309,780
+1,5,1.0,expression PCA,1.353,0.003,1531,15309,814
+1,5,1.0,BANKSY lambda 0.2,2.026,0.042,1531,15309,745
+1,5,1.0,"BANKSY lambda 0.2, coordinates shuffled within cell type",1.204,0.0,1531,15309,790
+1,5,1.5,expression PCA,1.353,0.0,1531,15309,807
+1,5,1.5,BANKSY lambda 0.2,2.067,0.045,1531,15309,749
+1,5,1.5,"BANKSY lambda 0.2, coordinates shuffled within cell type",1.167,0.003,1531,15309,793
+1,5,2.0,expression PCA,1.306,0.002,1531,15309,740
+1,5,2.0,BANKSY lambda 0.2,2.192,0.084,1531,15309,755
+1,5,2.0,"BANKSY lambda 0.2, coordinates shuffled within cell type",1.198,0.003,1531,15309,769
+1,20,0.0,expression PCA,1.316,0.001,1531,15309,811
+1,20,0.0,BANKSY lambda 0.2,2.005,0.031,1531,15309,762
+1,20,0.0,"BANKSY lambda 0.2, coordinates shuffled within cell type",1.22,0.001,1531,15309,775
+1,20,0.25,expression PCA,1.404,0.0,1531,15309,741
+1,20,0.25,BANKSY lambda 0.2,2.09,0.033,1531,15309,752
+1,20,0.25,"BANKSY lambda 0.2, coordinates shuffled within cell type",1.223,0.0,1531,15309,793
+1,20,0.5,expression PCA,1.507,0.001,1531,15309,795
+1,20,0.5,BANKSY lambda 0.2,2.164,0.071,1531,15309,758
+1,20,0.5,"BANKSY lambda 0.2, coordinates shuffled within cell type",1.25,0.001,1531,15309,781
+1,20,1.0,expression PCA,2.716,0.163,1531,15309,740
+1,20,1.0,BANKSY lambda 0.2,2.478,0.093,1531,15309,740
+1,20,1.0,"BANKSY lambda 0.2, coordinates shuffled within cell type",1.392,0.001,1531,15309,784
+1,20,1.5,expression PCA,7.89,0.865,1531,15309,798
+1,20,1.5,BANKSY lambda 0.2,3.19,0.28,1531,15309,758
+1,20,1.5,"BANKSY lambda 0.2, coordinates shuffled within cell type",1.733,0.014,1531,15309,786
+1,20,2.0,expression PCA,9.487,0.975,1531,15309,779
+1,20,2.0,BANKSY lambda 0.2,5.129,0.642,1531,15309,764
+1,20,2.0,"BANKSY lambda 0.2, coordinates shuffled within cell type",2.583,0.157,1531,15309,771
+2,5,0.0,expression PCA,1.605,0.003,1531,15309,748
+2,5,0.0,BANKSY lambda 0.2,2.148,0.026,1531,15309,757
+2,5,0.0,"BANKSY lambda 0.2, coordinates shuffled within cell type",1.233,0.001,1531,15309,779
+2,5,0.25,expression PCA,1.714,0.002,1531,15309,811
+2,5,0.25,BANKSY lambda 0.2,2.226,0.08,1531,15309,754
+2,5,0.25,"BANKSY lambda 0.2, coordinates shuffled within cell type",1.283,0.003,1531,15309,785
+2,5,0.5,expression PCA,1.725,0.005,1531,15309,789
+2,5,0.5,BANKSY lambda 0.2,2.255,0.114,1531,15309,757
+2,5,0.5,"BANKSY lambda 0.2, coordinates shuffled within cell type",1.306,0.0,1531,15309,780
+2,5,1.0,expression PCA,1.944,0.027,1531,15309,743
+2,5,1.0,BANKSY lambda 0.2,2.332,0.108,1531,15309,767
+2,5,1.0,"BANKSY lambda 0.2, coordinates shuffled within cell type",1.36,0.002,1531,15309,798
+2,5,1.5,expression PCA,2.457,0.14,1531,15309,756
+2,5,1.5,BANKSY lambda 0.2,2.471,0.102,1531,15309,760
+2,5,1.5,"BANKSY lambda 0.2, coordinates shuffled within cell type",1.492,0.003,1531,15309,766
+2,5,2.0,expression PCA,3.482,0.276,1531,15309,742
+2,5,2.0,BANKSY lambda 0.2,2.506,0.107,1531,15309,760
+2,5,2.0,"BANKSY lambda 0.2, coordinates shuffled within cell type",1.623,0.001,1531,15309,778
+2,20,0.0,expression PCA,1.605,0.003,1531,15309,748
+2,20,0.0,BANKSY lambda 0.2,2.148,0.026,1531,15309,757
+2,20,0.0,"BANKSY lambda 0.2, coordinates shuffled within cell type",1.233,0.001,1531,15309,779
+2,20,0.25,expression PCA,1.723,0.005,1531,15309,749
+2,20,0.25,BANKSY lambda 0.2,2.174,0.044,1531,15309,759
+2,20,0.25,"BANKSY lambda 0.2, coordinates shuffled within cell type",1.265,0.001,1531,15309,795
+2,20,0.5,expression PCA,1.744,0.011,1531,15309,791
+2,20,0.5,BANKSY lambda 0.2,2.223,0.088,1531,15309,759
+2,20,0.5,"BANKSY lambda 0.2, coordinates shuffled within cell type",1.275,0.0,1531,15309,787
+2,20,1.0,expression PCA,2.476,0.167,1531,15309,811
+2,20,1.0,BANKSY lambda 0.2,2.322,0.041,1531,15309,776
+2,20,1.0,"BANKSY lambda 0.2, coordinates shuffled within cell type",1.35,0.005,1531,15309,784
+2,20,1.5,expression PCA,4.093,0.43,1531,15309,750
+2,20,1.5,BANKSY lambda 0.2,2.857,0.22,1531,15309,774
+2,20,1.5,"BANKSY lambda 0.2, coordinates shuffled within cell type",1.449,0.001,1531,15309,786
+2,20,2.0,expression PCA,6.676,0.718,1531,15309,791
+2,20,2.0,BANKSY lambda 0.2,6.393,0.726,1531,15309,757
+2,20,2.0,"BANKSY lambda 0.2, coordinates shuffled within cell type",2.219,0.082,1531,15309,783

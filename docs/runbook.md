@@ -425,3 +425,15 @@ Same chain on the other datasets, with these differences:
 - **Writes:** `runs/spatial_discovery/<dataset>/groups_*/assignments.csv` (git-ignored) and
   `results/spatial_discovery/<dataset>/states_*/` (`states.csv`, `pairs.csv`, `genes.csv`, `genes_spillover_checked.csv`).
 
+## 10. Planted niche effect: detection curves (~15 min per sample)
+
+```
+python discovery/planted_effect.py --h5ad datasets/raw/pentimalli2025_nsclc3d/preprocessed_objects/preprocessed_objects/cosmx.h5ad \
+  --cell-type celltypes --sample-col section --sample section_28 \
+  --out results/spatial_discovery/pentimalli2025_nsclc3d/planted_effect_section_28
+# add --write-planted runs/spatial_discovery/pentimalli2025_nsclc3d/planted_section_28 to save the
+# planted AnnData files for a method that has to be trained on them
+```
+
+- **Writes:** `curve.csv` (one row per lfc x number of genes x seed x grouping), `summary.csv`, `run.json`.
+
