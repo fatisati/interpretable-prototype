@@ -40,6 +40,10 @@ p.add_argument("--n-waypoint-eigs", type=int, default=10)
 p.add_argument("--min-iter", type=int, default=10)
 p.add_argument("--max-iter", type=int, default=50)
 p.add_argument("--seed", type=int, default=0)
+p.add_argument("--fast", action="store_true",
+               help="the repo baseline's settings (baselines/seacells_baseline.py): kernel built sparse by "
+                    "evaluation/affinity.build_affinity_graph (k=15, union) and handed to SEACells, convergence 1e-3. "
+                    "Minutes instead of hours; without it SEACells builds its own kernel and uses 1e-5.")
 p.add_argument("--banksy-lam", type=float, default=None,
                help="build SEACells' kernel on the PCA of the BANKSY matrix at this lambda instead of expression PCA")
 args = p.parse_args()
@@ -70,8 +74,12 @@ else:                          # same BANKSY settings as discovery/niche_mixing_
 K = a.n_obs // args.cells_per_group
 t0 = time.time()
 model = SEACells.core.SEACells(a, build_kernel_on="X_pca", n_SEACells=int(K),
-                               n_waypoint_eigs=args.n_waypoint_eigs, convergence_epsilon=1e-5)
-model.construct_kernel_matrix()
+                               n_waypoint_eigs=args.n_waypoint_eigs, convergence_epsilon=1e-3 if args.fast else 1e-5)
+if args.fast:
+    from evaluation.affinity import build_affinity_graph
+    model.add_precomputed_kernel_matrix(build_affinity_graph(a.obsm["X_pca"], k=15, graph_construction="union"))
+else:
+    model.construct_kernel_matrix()
 model.initialize_archetypes()
 converged = True
 try:
