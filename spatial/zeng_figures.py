@@ -161,13 +161,13 @@ for row, (title, mask, near_r, gl) in zip(axes, panels):
     ax.scatter(U[~is_near & ~is_far, 0], U[~is_near & ~is_far, 1], s=8, color=MID, lw=0, label="in between")
     ax.scatter(U[is_far, 0], U[is_far, 1], s=10, color=FAR, lw=0, label=f"far ({is_far.sum()})")
     ax.scatter(U[is_near, 0], U[is_near, 1], s=34, color=NEAR, edgecolor="white", lw=0.6, label=f"near ({is_near.sum()})")
-    ax.set_title(f"{title}: coloured by distance to plaque\nnear cells are scattered, not one group", loc="left")
+    ax.set_title(f"{title}, coloured by distance\nnear cells are spread out, not one tight group", loc="left")
     ax.legend(frameon=False, fontsize=8); ax.set_xticks([]); ax.set_yticks([])
     ax = row[1]
     s = niche_score(cells, gl)
     im = ax.scatter(U[:, 0], U[:, 1], s=10, c=s, cmap="Blues", vmin=np.quantile(s, 0.02), vmax=np.quantile(s, 0.98), lw=0)
     plt.colorbar(im, ax=ax, fraction=0.04, label="niche score")
-    ax.set_title(f"{title}: coloured by niche score\nthe niche program is not what organises the map", loc="left")
+    ax.set_title(f"{title}, coloured by niche score\nthe niche program does not organise the map", loc="left")
     ax.set_xticks([]); ax.set_yticks([])
 fig.suptitle(f"Cells laid out by expression similarity (UMAP of the PCA that SEACells uses); {MOUSE}, cortex only",
              x=0.01, ha="left", color=INK)
