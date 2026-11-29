@@ -167,13 +167,15 @@ far before any averaging happens.
 
 ![niche score](../results/spatial_metacells/zeng2023_starmap_ad/figures/fig3_niche_score.png)
 
-*Figure 3. Near cells (blue) score higher than far cells (orange), but the two groups overlap.*
+*Figure 3. Near cells (blue) score higher than far cells (orange), but the two groups overlap.
+The figure pools all 4 mice and regions, so its AUCs (0.87, 0.69) differ slightly from the table
+below, which scores each mouse and region separately and then averages.*
 
 ![umap](../results/spatial_metacells/zeng2023_starmap_ad/figures/fig4_umap_mixing.png)
 
-*Figure 4. One mouse, cortex only. Left: near cells (blue) are spread among far cells (orange),
-not in a corner of their own. Right: high niche scores are scattered too, so the niche program is
-not what shapes the map.*
+*Figure 4. One mouse, cortex only; top row astrocytes, bottom row "normal" microglia. Left
+column: near cells (blue) are spread among far cells (orange), not in a corner of their own.
+Right column: high niche scores are scattered too, so the niche program is not what shapes the map.*
 
 | Cells compared | Near cells | Niche-score AUC | PCA enrichment | Noise level |
 |---|---|---|---|---|
@@ -215,7 +217,7 @@ group mixes near and far cells, the near-vs-far difference is averaged away.
 The closer a marker moves to 1×, the more of that gene's signal is lost.*
 
 Two notes on reading Figure 5:
-- This simple calculation is noisier than DESeq2: Aqp4, Pfkp and Cd9 show almost no difference even in single cells. The astrocyte number is driven by Nrgn, Mfge8, Vim and Gfap.
+- This simple calculation (counts added up per mouse and region, no model) is noisier than DESeq2, so its fold changes are smaller: Vim is 1.77× here vs 3× from DESeq2 in section 3. Aqp4, Pfkp and Cd9 show almost no difference even in single cells. The astrocyte number is driven by Nrgn, Mfge8, Vim and Gfap.
 - The right panel uses the microglia niche genes, measured in Micro1 cells.
 
 ![signal kept](../results/spatial_metacells/zeng2023_starmap_ad/figures/fig6_signal_kept.png)
@@ -232,7 +234,7 @@ cells grouped mainly with other near cells.*
 
 **What it means.**
 - **Both baselines average most of the niche signal away.** 92–94% of near-plaque astrocytes
-  share a group with mostly far astrocytes. Their average then looks normal, and 83% (SEACells) or
+  sit in a group where at least half of the astrocytes are far. Their average then looks normal, and 83% (SEACells) or
   71% (scVI) of the reactive signal is lost.
 - **The loss comes from mixing, not from averaging itself.** Groups that held only near cells
   would keep the signal; these groups are far from that.
@@ -241,7 +243,7 @@ cells grouped mainly with other near cells.*
 - **scVI is the stronger baseline but still loses most of it.** So **scProto must beat scVI**, not only SEACells.
 - **scVI checks passed:**
   - **Batch effect removed:** 0.72 → 0.11.
-  - **Disease states not erased:** only 8% of near microglia's similar cells come from control mice, vs 25% if fully mixed. So scVI's weak result isn't caused by batch correction.
+  - **Disease states not erased:** at 13 months, only 8% of near microglia's similar cells come from control mice, vs 25% if fully mixed (8 months: 16% vs 39%). So scVI's weak result isn't caused by batch correction.
 - **"All microglia" looks better only by chance:** near cells are about half of all microglia in 13-month mice.
 
 ## 6. Batch effect between mice
@@ -264,8 +266,7 @@ perfectly; 1 = all similar cells come from its own mouse.
 Median over all types: **0.72** in PCA, **0.11** after scVI. Shuffled mouse labels give 0.00.
 
 **What it means.** It's a strong batch effect: cells group by mouse unless a method removes it.
-That's good for scProto's story (unlike NSCLC), and it's why every score above is computed
-inside one mouse. **Limit:** lab run, individual mouse and slice position can't be told apart.
+That's why every score above is computed inside one mouse. **Limit:** lab run, individual mouse and slice position can't be told apart.
 
 ## 7. Caveats
 
