@@ -1,52 +1,54 @@
 {
   "k": 15,
   "n_pcs": 50,
+  "strata": "mouse x region_merged",
+  "genes": "results\\spatial_metacells\\zeng2023_starmap_ad\\deseq2\\genes.csv",
   "pca": "evaluation/common.compute_pca (same as SEACells baseline)",
   "groups": [
     {
-      "group": "Astro 10-30",
-      "mice": 4.0,
-      "near_cells": 322.0,
-      "enrichment_pca": 1.15,
-      "shuffled_95pct": 1.25,
-      "enrichment_niche_genes": 1.35,
-      "niche_score_auc": 0.72
-    },
-    {
       "group": "Micro 0-10",
+      "strata": 8.0,
       "mice": 4.0,
-      "near_cells": 593.0,
-      "enrichment_pca": 1.38,
-      "shuffled_95pct": 1.12,
-      "enrichment_niche_genes": 1.02,
-      "niche_score_auc": 0.88
+      "near_cells": 589.0,
+      "enrichment_pca": 1.37,
+      "shuffled_95pct": 1.14,
+      "niche_score_auc": 0.85
     },
     {
       "group": "Micro1 0-10",
+      "strata": 6.0,
       "mice": 4.0,
-      "near_cells": 81.0,
-      "enrichment_pca": 1.24,
-      "shuffled_95pct": 1.43,
-      "enrichment_niche_genes": 1.43,
-      "niche_score_auc": 0.73
+      "near_cells": 78.0,
+      "enrichment_pca": 1.17,
+      "shuffled_95pct": 1.45,
+      "niche_score_auc": 0.79
     },
     {
       "group": "Micro2 0-10",
+      "strata": 4.0,
       "mice": 3.0,
-      "near_cells": 76.0,
-      "enrichment_pca": 1.58,
-      "shuffled_95pct": 1.25,
-      "enrichment_niche_genes": 1.47,
-      "niche_score_auc": 0.82
+      "near_cells": 57.0,
+      "enrichment_pca": 1.43,
+      "shuffled_95pct": 1.35,
+      "niche_score_auc": 0.84
     },
     {
       "group": "Micro3 0-10",
+      "strata": 6.0,
       "mice": 4.0,
-      "near_cells": 434.0,
-      "enrichment_pca": 1.0,
-      "shuffled_95pct": 1.08,
-      "enrichment_niche_genes": 1.01,
-      "niche_score_auc": 0.64
+      "near_cells": 403.0,
+      "enrichment_pca": 1.02,
+      "shuffled_95pct": 1.09,
+      "niche_score_auc": 0.67
+    },
+    {
+      "group": "Astro 10-30",
+      "strata": 9.0,
+      "mice": 4.0,
+      "near_cells": 314.0,
+      "enrichment_pca": 1.18,
+      "shuffled_95pct": 1.34,
+      "niche_score_auc": 0.7
     }
   ],
   "environment": {
@@ -61,12 +63,12 @@
     {
       "script": "spatial/zeng_pca_check.py",
       "command": "python spatial/zeng_pca_check.py",
-      "git_commit": "5d9bdc39ed4c7e46bf3b35a5c9d2152bac04ea96",
+      "git_commit": "c6caabdcf70f037c651ebc27a184cf7f9f61f3ea",
       "git_dirty": false,
       "git_dirty_files": [],
       "script_committed": true,
-      "started_at": "2026-11-29T12:44:16+03:30",
-      "finished_at": "2026-11-29T12:44:29+03:30"
+      "started_at": "2026-11-29T14:12:26+03:30",
+      "finished_at": "2026-11-29T14:12:49+03:30"
     }
   ]
 }

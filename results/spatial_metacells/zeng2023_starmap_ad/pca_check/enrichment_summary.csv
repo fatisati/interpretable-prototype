@@ -1,6 +1,6 @@
-group,mice,near_cells,enrichment_pca,shuffled_95pct,enrichment_niche_genes,niche_score_auc
-Astro 10-30,4.0,322.0,1.15,1.25,1.35,0.72
-Micro 0-10,4.0,593.0,1.38,1.12,1.02,0.88
-Micro1 0-10,4.0,81.0,1.24,1.43,1.43,0.73
-Micro2 0-10,3.0,76.0,1.58,1.25,1.47,0.82
-Micro3 0-10,4.0,434.0,1.0,1.08,1.01,0.64
+group,strata,mice,near_cells,enrichment_pca,shuffled_95pct,niche_score_auc
+Micro 0-10,8.0,4.0,589.0,1.37,1.14,0.85
+Micro1 0-10,6.0,4.0,78.0,1.17,1.45,0.79
+Micro2 0-10,4.0,3.0,57.0,1.43,1.35,0.84
+Micro3 0-10,6.0,4.0,403.0,1.02,1.09,0.67
+Astro 10-30,9.0,4.0,314.0,1.18,1.34,0.7
