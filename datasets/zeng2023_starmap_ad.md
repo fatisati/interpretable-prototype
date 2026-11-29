@@ -10,8 +10,8 @@ plaque is from a stain, not from the genes, so the niche label is independent of
 
 | Question | Answer | Section |
 |---|---|---|
-| Do cells change genes near plaques? | **Yes.** Microglia at a plaque switch on attack genes (Cst7, Gpnmb, Apoe, Trem2 up about 2–5×; P2ry12 down) in every mouse. Astrocytes 10–30 µm out switch on Gfap and Vim | 3 |
-| Does part of it hide inside the authors' clusters? | **Yes.** Microglia the clustering called "normal" (Micro1, Micro2) still switch on attack genes at a plaque | 3 |
+| Do cells change genes near plaques? | **Yes.** With the standard test (DESeq2, region in the model): microglia at a plaque, 42 genes (Cst7, Apoe, Ctsl, Trem2 up about 2–5×; P2ry12 down). Astrocytes 10–30 µm out, 7 genes (Vim, Gfap). The same genes appear in another lab's Alzheimer's mouse | 3, 8 |
+| Does part of it hide inside the authors' clusters? | **Partly.** "Normal" microglia (Micro1) at a plaque switch on Apoe and Ctsb, but on few cells | 3 |
 | Does PCA (genes only) separate near from far cells? | **Mostly no**, although the genes do differ per cell | 4 |
 | Does SEACells keep them apart? | **No.** 97% of near-plaque astrocytes land in metacells dominated by far astrocytes | 5 |
 | Batch effect between mice? | **Strong** (score 0.72 of 1). Good for scProto's story | 6 |
@@ -112,26 +112,33 @@ So Cst7 is about 4× higher near plaques in every mouse.
 *One cell holds only 0–4 counts of a gene, so a single cell is a weak signal. Adding cells up
 makes it clear.*
 
-### Results
+### Results: standard test (DESeq2) first
 
-| Cells compared (near vs >50 µm) | Niche genes | Cortex cells only | Main genes (↑ near plaque, ↓) |
+**Standard test** (`spatial/zeng_deseq2.py`): the same added-up profiles, but per
+**mouse × brain region × near/far** (a profile needs ≥ 10 cells). Rare genes are dropped
+(edgeR-style filter), then DESeq2 runs with design `~ mouse + region + niche`. A niche gene
+needs adjusted P < 0.05 and ≥ 1.4-fold. This removes the brain-region problem (section 7).
+
+| Cells compared (near vs >50 µm) | DESeq2 niche genes (genes tested) | Without region in the model | Main genes (↑ near plaque, ↓) |
 |---|---|---|---|
-| **Micro, 0–10 µm** | 78 | 29 | ↑ Cst7, Gpnmb, Apoe, Trem2, Cd9, Ctsb; ↓ P2ry12 (the "calm microglia" gene) |
-| **Astro, 10–30 µm** | 12 | 2 | ↑ Gfap, Vim |
-| **Inside Micro1** ("normal"), 0–10 µm | 7 | — | ↑ Cst7, Apoe, Ctsb, Cd9 (about 80 near cells) |
-| **Inside Micro2** ("normal"), 0–10 µm | 11 | — | ↑ Cst7, Ccl3, Trem2, Apoe, Clec7a, Cd63 (76 near cells) |
-| Inside Micro3 (DAM), 0–10 µm | 2 | — | ↑ Gpnmb, Apoe |
+| **Micro 0–10 µm** | **42** (236) | 37 | ↑ Cst7, Apoe, Clec7a, Lyz2, Ctsl, Ccl6, Trem2, Ctsb, Ctsd; ↓ P2ry12 |
+| Micro 10–30 µm | 18 (248) | 23 | weaker version: ↑ Cst7, Clec7a, Apoe; ↓ P2ry12, Siglech, Selplg |
+| **Astro 10–30 µm** | **7** (280) | 2 | ↑ Vim, Gfap, Cd9, Aqp4, Pfkp; ↓ Mfge8, Nrgn |
+| Oligo 10–30 µm | 4 (550) | 1 | Vim, Gfap, Cd63: likely other cells' RNA (section 7) |
+| Endo, CTX-Ex, OPC 10–30 µm | 0–2 | | Gfap, C1qa, Plp1: other cells' RNA |
+| **Inside Micro1** ("normal"), 0–10 µm | **2** (112) | 4 | ↑ Apoe, Ctsb |
+| Inside Micro2 ("normal") | not testable | | only 2 mice have both near and far profiles |
+| Inside Micro3, Astro1–3 | 0–1 | | Gfap in Astro1 |
 
-- **Checks passed:**
-  - With rings shuffled within each mouse, the test finds 11 genes in total (0 in microglia), vs 264 on real rings.
-  - We recover 10 of the paper's 11 microglia genes and 2 of its 3 astrocyte genes; none of its 7 oligodendrocyte genes.
-- **"Cortex cells only" column:** near cells sit more often in the cortex (section 7). Using
-  cortex cells only removes that difference. The core genes survive; many lost ones are
-  brain-area or neuron markers (Bcl11b, Isl1, Hpca). **Trust the core genes; the full lists
-  are inflated.**
-- **Why the "inside Micro1/2" rows matter:** clustering treated all Micro1 cells as the same.
-  Genes that still differ near vs far inside Micro1 are a niche program that clustering
-  missed. That is exactly the task's idea.
+- **False alarms:** with rings shuffled within each mouse and region, DESeq2 finds **0** genes in every group.
+- **Only 112–550 of 2,766 genes can be tested:** the standard filter drops genes with too few
+  counts in the small near-plaque profiles.
+- **Our simpler first test agrees on the core genes.** It found more genes (78 for microglia),
+  but many of the extras were brain-area markers. With cortex cells only, it kept 29.
+- **Inside "normal" microglia** the signal is now weaker: Apoe and Ctsb in Micro1; Micro2 is
+  too small to test. So the "hidden niche program" is real but rests on few cells.
+- **Matches other studies:** see section 8. For example, 6 of the 10 genes the C-SIDE paper
+  reports in a different Alzheimer's mouse are DESeq2 hits here, with the same direction.
 
 ## 4. Can PCA separate near from far cells?
 
@@ -200,8 +207,8 @@ individual mouse and slice position can't be told apart.
 ## 7. Caveats
 
 - **Brain region:** near-plaque microglia are 51–100% in cortex, far ones 24–51%. Part of
-  "near vs far" is "cortex vs hippocampus". The core genes survive a cortex-only test
-  (section 3). The proper fix is a model with region in it (section 9).
+  "near vs far" is "cortex vs hippocampus". **Handled:** DESeq2 has region in its model
+  (section 3), and the core genes also survive a cortex-only test.
 - **Other cells' RNA ("spillover"):** RNA from a neighbour's thin arms can land on a cell. Our
   check for it is too weak (it kept 263 of 264 genes). Distrust another type's markers:
   Gfap or Vim in non-astrocytes; C1qa, Cst7 or Cd68 in non-microglia. Genes in their own
@@ -250,21 +257,46 @@ Not standard:
 
 ### Standard methods
 
-| Method | What it does | Fit |
+| Method | What it does | Status |
 |---|---|---|
-| **Pseudobulk + DESeq2 / edgeR** ([Squair 2021](https://www.nature.com/articles/s41467-021-25960-2), [Crowell 2020](https://doi.org/10.1038/s41467-020-19894-4)) | One profile per mouse and group, then a negative-binomial test with mouse as the replicate. The accepted best practice | **Ours is a simple version.** DESeq2 with `~ mouse + region + niche` would make it standard and fix the region caveat |
-| **C-SIDE** ([Cable 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC10463137/)) | Cell-type change along a covariate such as distance to a landmark, corrected for other cells' RNA. Includes an Alzheimer's dataset | **Good fit:** would fix the spillover caveat |
-| **niche-DE** ([2024](https://link.springer.com/article/10.1186/s13059-023-03159-6)) | Change with *which cell types surround a cell* | Less direct; our niche is a distance |
+| **Pseudobulk + DESeq2** ([Squair 2021](https://www.nature.com/articles/s41467-021-25960-2), [Crowell 2020](https://doi.org/10.1038/s41467-020-19894-4)) | One profile per sample and group, then a negative-binomial test with mouse as the replicate. The accepted best practice | **Done** (section 3). It's now our main test |
+| **C-SIDE** ([Cable 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC10463137/)) | Change in one cell type along a covariate such as plaque density, corrected for RNA from other cell types | **Compared via its paper**, not run (below) |
+| niche-DE ([2024](https://link.springer.com/article/10.1186/s13059-023-03159-6)) | Change with *which cell types surround a cell* | Not used: our niche is a distance |
+
+No study we found has run pseudobulk DESeq2 or C-SIDE on this dataset (web search, 2026-11-29).
+
+**C-SIDE paper vs us.** C-SIDE analysed a *different* Alzheimer's mouse (J20, Slide-seq,
+hippocampus, 4 slices) against plaque density. Its reported genes, next to ours:
+
+| Cell type | Gene | C-SIDE log2FC | Our DESeq2 log2FC (adjusted P) | Agree? |
+|---|---|---|---|---|
+| Astro | Gfap | +1.35 | +1.16 (3e-14) | ✓ |
+| Astro | C4b | +0.85 | not tested (too few counts) | — |
+| Micro | Ctsb | +1.65 | +1.02 (7e-07) | ✓ |
+| Micro | Ctsd | +1.30 | +0.98 (2e-05) | ✓ |
+| Micro | Ctsl | +1.96 | +1.48 (2e-11) | ✓ |
+| Micro | Ctsz | +1.11 | not tested (too few counts) | — |
+| Micro | P2ry12 | −1.33 | −1.42 (2e-06) | ✓ |
+| Micro | Cx3cr1 | −0.68 | −0.24 (n.s.) | same direction, weaker |
+| Micro | Apoe | +1.58 | +1.79 (6e-13) | ✓ |
+| Micro | Grn | +0.79 | +0.48 (0.06) | same direction, borderline |
+
+**8 of 8 testable genes go the same direction, and 6 are significant.** A different mouse
+model and technology finds the same plaque program, which supports our ground truth.
+Running C-SIDE itself would mainly fix spillover. It needs R, which isn't installed, plus a
+reference and a long fit: about half a day. Not worth it now.
 
 **Our preprocessing vs the standard:**
 - **Matches the standard:** cells were quality-filtered by the authors; we add up raw counts, drop small groups and drop rare genes.
 - **Simpler:** we correct for profile size with CPM, where DESeq2 and edgeR use size factors.
-- **Not standard:** the test itself, and the missing brain region in the model.
+- **Our first test was not standard;** DESeq2 with region (section 3) now is.
 
 ## 9. Next
 
-1. **DESeq2 with `~ mouse + region + niche`** as the standard gene test (needs `pydeseq2`).
-2. **Signal lost in metacells:** how much of each niche gene's near-vs-far difference survives SEACells averaging.
+1. **Score metacells within one brain region** (or per region, then averaged), so scProto can't
+   "win" by separating cortex from hippocampus. Re-check SEACells with that scoring.
+2. **Signal lost in metacells:** how much of each DESeq2 niche gene's near-vs-far difference
+   survives SEACells averaging.
 3. **Leiden on scVI**, then **scProto** (spatial graph vs expression-only graph), scored the same way.
 
 ## 10. Reference
@@ -282,6 +314,7 @@ Not standard:
 |---|---|---|
 | `datasets/scripts/convert_zeng.py` | data | `datasets/processed/zeng2023_starmap_ad/` |
 | `zeng_niche_genes.py` (`--shuffle`, `--region Cortex`) | 3 | `niche_genes/`, `_shuffled/`, `_cortex/` |
+| `zeng_deseq2.py` (`--shuffle`) | 3 (main test) | `deseq2/`, `deseq2_shuffled/` |
 | `zeng_niche_examples.py` | 3, 8 | `niche_examples/` |
 | `zeng_pca_check.py` | 4 | `pca_check/` |
 | `zeng_seacells.py` | 5 | `seacells/` |
@@ -291,4 +324,4 @@ Not standard:
 
 - **Environment** (Windows laptop, 2026-11-29): Python 3.13.11, anndata 0.13.2, pandas 3.0.5,
   numpy 2.4.6, scipy 1.18.0, scikit-learn 1.9.0, scanpy 1.12.4, matplotlib 3.11.1,
-  SEACells 0.3.3.
+  SEACells 0.3.3, pydeseq2 0.7.0, formulaic 1.2.2.

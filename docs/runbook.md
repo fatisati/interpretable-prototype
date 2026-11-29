@@ -136,6 +136,8 @@ python spatial/zeng_niche_genes.py           # ~1 min, cells per type x plaque r
 python spatial/zeng_niche_genes.py --shuffle # ~1 min, same with rings shuffled within each mouse (false-alarm count) -> .../niche_genes_shuffled/
 python spatial/zeng_niche_genes.py --region Cortex  # ~30 s, cortex cells only (near and far from the same region) -> .../niche_genes_cortex/
 python spatial/zeng_niche_examples.py        # ~30 s, numbers + plots behind the test, per-mouse single-cell alternative -> .../niche_examples/
+python spatial/zeng_deseq2.py                # ~1 min, standard test: pseudobulk + DESeq2 (~ mouse + region + niche) -> .../deseq2/  (needs pip install pydeseq2==0.7.0)
+python spatial/zeng_deseq2.py --shuffle      # ~1 min, same on shuffled rings (false alarms) -> .../deseq2_shuffled/
                                              #   -> results/spatial_metacells/zeng2023_starmap_ad/niche_genes/
 python spatial/zeng_paper_sdeg.py            # ~30 s, the paper's own near-plaque test (SDEGs) -> .../paper_sdeg/
 python spatial/zeng_paper_sdeg.py --shuffle  # ~30 s, same on shuffled distances (false-alarm count) -> .../paper_sdeg_shuffled/
