@@ -207,7 +207,71 @@ states, but so far they are known biology or label granularity, not new subtypes
 panels (Zeng 2,766 genes; whole-transcriptome datasets in tier 2) are the better place to look
 for new markers.
 
-## 6. What is not done
+## 6. Small effects: T-cell proximity in the aging brain (Sun 2025)
+
+The paper reports that cells within about 20-27 um of a T cell differ from matched cells far
+away (Stat1 and Bst2 up, interferon response). Control list: `discovery/controls/sun2025_merfish_aging.md`.
+
+- With the default settings the screen misses it: nothing passes per cell type or pooled.
+- A direct look shows why: the effect is real but tiny. Matched on mouse, subregion and cell
+  type, cells within 25 um of a T cell have Stat1 +0.015, Bst2 +0.022, B2m +0.065, H2-K1 +0.082
+  log units, in 15 to 19 of 20 mice.
+- With the comparison matched on subregion and cell type (`--stratify`), all target cell types
+  pooled (`--cell-type __all__`), an across-mouse test and an effect floor of 0.01, it is
+  recovered: 52 genes within 30 um, led by H2-K1, B2m, C4b, Ifit1, H2-D1, Bst2, Ifi27, Ifngr1,
+  Cd274 (PD-L1), Ifitm3 and Stat1. Folder: `sun2025_merfish_aging/T_cell_ring_all_cell_types_pooled/`.
+- The genes going down near T cells (Slc1a2, Aldoc, Gpm6b, neuronal genes) are more likely
+  dilution or location (T cells sit at vessels and borders) than a response. Not spillover-checked.
+- "Near a neural stem cell" is mostly anatomy even after matching on subregion (neuroblast and
+  stem-cell genes such as Dcx, Sox11, Thbs4 rise): the subventricular zone is finer than the
+  subregion labels.
+
+Lesson for the benchmark: effect size matters as much as the method. A positive control like
+this one needs many animals and a matched design, and no grouping of 75 cells will show it.
+
+## 7. Finding states without niche labels (the pipeline every method will go through)
+
+Scripts: `make_groups.py` (reference groupings), `niche_ground_truth.py --niche-csv`,
+`spillover_check.py --niche-csv`, `state_summary.py`. A candidate state is the cells of one
+annotated type inside one group. Because groups made from expression differ in expression by
+construction, a state is judged on evidence the grouping did not use: does it sit together in
+the tissue (spatial lift), is it in several patients, is it enriched in a condition or a
+labelled region.
+
+**Zeng Alzheimer's model, about 400 cells per group** (`zeng2023_starmap_ad/states_{pca,banksy}_400/`):
+- The known state comes out on its own. Expression groups: one microglia state, 8 times more
+  frequent in diseased mice, twice as likely within 10 um of a plaque, genes C1qa, Ctsb, Apoe,
+  Cd9, Trem2 (68% of its cells carry the paper's Micro3 label). BANKSY groups: the same state
+  split into a cortex and a hippocampus part, 25 to 31 times enriched in disease.
+- One further disease-enriched state: oligodendrocytes (208 cells, 2.6 times, 4.4 times more
+  often within 10 um of a plaque) with microglial genes up (C1qa, Cst3, Ctss, Hexb) and Plp1
+  down. Only 56% of that group is oligodendrocytes, so this is most likely oligodendrocytes
+  overlapping plaque-associated microglia in the segmentation, not a new state.
+- BANKSY groups also give neurons "near plaques" with no gene change: position without state.
+- With only 4 diseased and 4 control mice the smallest possible p-value is 0.029.
+
+**Vannan lung fibrosis, about 2,000 cells per group** (`vannan2025_xenium/states_pca_2000/`):
+1,945 states; 473 pass basic filters (8 or more patients, no patient above 40%, the state is at
+least half of its group, 2 or more surviving genes); 60 of those are at least 5 times enriched
+in disease (p < 0.01 across 26 diseased and 9 control patients). Most are cells labelled
+alveolar fibroblasts carrying the fibrotic program (POSTN, COL1A1, COL3A1 up, MEG3 and CCN2
+shifted), i.e. the known activated state under a broader label; then venous endothelium
+(ACKR1, POSTN, CCN2), AT2 cells in hyperplastic regions (ICAM1, CCN2, KRT8, KRT18 up, DMBT1
+down: the known injured or transitional AT2 phenotype), and several states defined by
+plasma-cell or myeloid transcripts (JCHAIN, XBP1, LYZ, HLA-DRA) that are spillover.
+The spillover check passes 99% of the genes here: it cannot protect when the groups themselves
+were formed on the spilled-over expression. Not yet assessed against the literature.
+
+**Schott lymph node, whole transcriptome** (`schott2024_openst_hnscc/states_pca_2000/`):
+first pass only, and not informative. The hits are antibody genes in tumor and T cells,
+collagens in macrophages, and ribosomal or mitochondrial genes: spillover and sequencing depth.
+Two reasons: Open-ST assigns diffusing transcripts to segmented cells, and with about 400 genes
+per cell a difference of log1p means can only be large for highly expressed genes. A log
+fold-change variant was tried and dropped (hundreds of noisy hits in small groups). This
+dataset needs a count-based pseudobulk model and a much stricter spillover model before it
+can be used for discovery.
+
+## 8. What is not done
 
 - No scProto run, no SEACells, no scVIVA: those belong to the baseline pipeline.
 - No per-cell spillover test; no second-cohort replication of any candidate.
