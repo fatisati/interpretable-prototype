@@ -26,6 +26,7 @@ Checks per hit:
 
 Run from the repo root (input made by datasets/scripts/convert_zeng.py):
     python spatial/zeng_niche_genes.py
+    python spatial/zeng_niche_genes.py --shuffle   # false-alarm count (rings shuffled within each mouse)
 Output: results/spatial_metacells/zeng2023_starmap_ad/niche_genes/
 """
 import json
@@ -47,7 +48,12 @@ from evaluation.run_record import record_run  # noqa: E402
 import tracking  # noqa: E402  live progress page: python evaluation/dashboard.py
 
 H5AD = Path("datasets/processed/zeng2023_starmap_ad/zeng2023_starmap_ad.h5ad")
-OUT = Path("results/spatial_metacells/zeng2023_starmap_ad/niche_genes")
+import argparse  # noqa: E402
+_ap = argparse.ArgumentParser()
+_ap.add_argument("--shuffle", action="store_true",
+                 help="shuffle plaque rings among cells of the same mouse: every hit is then a false alarm")
+ARGS = _ap.parse_args()
+OUT = Path("results/spatial_metacells/zeng2023_starmap_ad/niche_genes" + ("_shuffled" if ARGS.shuffle else ""))
 OUT.mkdir(parents=True, exist_ok=True)
 
 NEAR_RINGS = ["0-10", "10-20", "20-30"]
@@ -80,6 +86,13 @@ X = sp.csr_matrix(a.X)
 genes = np.array(a.var_names)
 obs = a.obs.copy()
 obs["ring"] = obs["plaque_ring"].astype(str)
+if ARGS.shuffle:
+    _rng = np.random.default_rng(0)
+    _r = obs["ring"].to_numpy().copy(); _lab = obs["label"].astype(str).to_numpy()
+    for _m in np.unique(_lab):
+        _i = np.where(_lab == _m)[0]
+        _r[_i] = _rng.permutation(_r[_i])
+    obs["ring"] = _r
 lib = np.asarray(X.sum(1)).ravel()
 logn = X.multiply(1e4 / np.maximum(lib, 1)[:, None]).tocsr()
 logn.data = np.log1p(logn.data)
