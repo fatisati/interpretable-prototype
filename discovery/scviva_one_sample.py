@@ -58,6 +58,7 @@ a = a[(a.obs[args.sample_col].astype(str) == args.sample).values].copy()
 a.obs_names_make_unique()
 a.layers["counts"] = sp.csr_matrix(a.X).astype(np.float32)
 a.obs["cell_type"] = a.obs[args.cell_type].astype(str).astype("category")
+a.obs["sample_for_scviva"] = args.sample      # scVIVA needs a sample column even for one sample
 xy = np.asarray(a.obsm["spatial"], dtype=np.float64)[:, :2]
 if args.shuffle_coords:
     rng = np.random.default_rng(args.seed)
@@ -72,9 +73,9 @@ scvi.model.SCVI.setup_anndata(a, layer="counts")
 m0 = scvi.model.SCVI(a, n_latent=10)
 m0.train(max_epochs=args.scvi_epochs, accelerator=args.accelerator)
 a.obsm["X_scVI"] = m0.get_latent_representation()
-SCVIVA.preprocessing_anndata(a, k_nn=args.k_nn, labels_key="cell_type", cell_coordinates_key="spatial",
+SCVIVA.preprocessing_anndata(a, k_nn=args.k_nn, sample_key="sample_for_scviva", labels_key="cell_type", cell_coordinates_key="spatial",
                              expression_embedding_key="X_scVI")
-SCVIVA.setup_anndata(a, layer="counts", labels_key="cell_type", cell_coordinates_key="spatial",
+SCVIVA.setup_anndata(a, layer="counts", sample_key="sample_for_scviva", labels_key="cell_type", cell_coordinates_key="spatial",
                      expression_embedding_key="X_scVI")
 m1 = SCVIVA(a)
 m1.train(max_epochs=args.scviva_epochs, accelerator=args.accelerator)
