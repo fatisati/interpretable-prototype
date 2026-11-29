@@ -147,7 +147,7 @@ for ax, (gname, g) in zip(axes, HIST_GENES):
     for s in ["top", "right"]:
         ax.spines[s].set_visible(False)
 axes[0].set_ylabel("share of cells", color=INK)
-fig.suptitle("Single cells are sparse: most cells have 0 counts of a gene, near or far (4 diseased mice pooled)",
+fig.suptitle("Single cells are sparse: one cell has only 0-4 counts of a gene (4 diseased mice pooled)",
              x=0.01, ha="left", color=INK)
 fig.tight_layout(); fig.savefig(OUT / "fig_counts_per_cell.png", dpi=150); plt.close(fig)
 

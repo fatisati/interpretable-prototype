@@ -27,6 +27,7 @@ Checks per hit:
 Run from the repo root (input made by datasets/scripts/convert_zeng.py):
     python spatial/zeng_niche_genes.py
     python spatial/zeng_niche_genes.py --shuffle   # false-alarm count (rings shuffled within each mouse)
+    python spatial/zeng_niche_genes.py --region Cortex   # near and far cells from the same region only
 Output: results/spatial_metacells/zeng2023_starmap_ad/niche_genes/
 """
 import json
@@ -52,8 +53,11 @@ import argparse  # noqa: E402
 _ap = argparse.ArgumentParser()
 _ap.add_argument("--shuffle", action="store_true",
                  help="shuffle plaque rings among cells of the same mouse: every hit is then a false alarm")
+_ap.add_argument("--region", default=None,
+                 help="use only cells of this brain region (e.g. Cortex): near and far cells then come from the same region")
 ARGS = _ap.parse_args()
-OUT = Path("results/spatial_metacells/zeng2023_starmap_ad/niche_genes" + ("_shuffled" if ARGS.shuffle else ""))
+OUT = Path("results/spatial_metacells/zeng2023_starmap_ad/niche_genes" + ("_shuffled" if ARGS.shuffle else "")
+           + (f"_{ARGS.region.lower().replace(' ', '_')}" if ARGS.region else ""))
 OUT.mkdir(parents=True, exist_ok=True)
 
 NEAR_RINGS = ["0-10", "10-20", "20-30"]
@@ -82,6 +86,8 @@ tracking.start(OUT, kind="analysis", params=dict(min_cells=MIN_CELLS, min_mice=M
                stages=["load", "counts", "niche genes", "checks"])
 log("loading")
 a = ad.read_h5ad(H5AD)
+if ARGS.region:
+    a = a[a.obs["region"].astype(str) == ARGS.region].copy()
 X = sp.csr_matrix(a.X)
 genes = np.array(a.var_names)
 obs = a.obs.copy()
