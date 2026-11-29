@@ -149,6 +149,8 @@ python spatial/zeng_batch_check.py           # ~1 min, batch effect between repl
 python spatial/zeng_pca_check.py             # ~1 min, step 4: does PCA separate near from far cells -> .../pca_check/
 python spatial/zeng_seacells.py              # ~12 min, SEACells per diseased mouse + near/far mixing scores -> .../seacells/
 python spatial/zeng_seacells.py --score-only # seconds, re-score saved metacells (within mouse x region, DESeq2 genes) -> .../seacells/
+python spatial/zeng_scvi.py                  # ~65 min CPU (100 epochs), one scVI on all mice (batch = mouse) + Leiden per diseased mouse at SEACells' cluster count; same scores + batch/disease-pull checks -> .../scvi/
+python spatial/zeng_scvi.py --skip-train     # ~2 min, reuse saved scVI latent, redo Leiden + scoring -> .../scvi/
 ```
 (The three `zeng_paper_sdeg` / `zeng_compare_tests` lines are the earlier attempt from the Methods
 text; `zeng_paper_code_sdeg.py` replaces them.)

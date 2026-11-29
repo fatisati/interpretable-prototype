@@ -1,0 +1,217 @@
+{
+  "settings": {
+    "model": "one scVI on all 8 mice",
+    "batch_key": "label",
+    "n_latent": 10,
+    "gene_likelihood": "nb",
+    "max_epochs": 100,
+    "early_stopping": true,
+    "seed": 0,
+    "leiden": {
+      "per": "diseased mouse",
+      "n_neighbors": 15,
+      "cells_per_cluster": 75,
+      "flavor": "igraph",
+      "n_iterations": 2
+    },
+    "scoring_strata": "mouse x region_merged",
+    "genes": "results\\spatial_metacells\\zeng2023_starmap_ad\\deseq2\\genes.csv"
+  },
+  "skip_train": false,
+  "train": {
+    "epochs_trained": 100,
+    "device": "cpu",
+    "final_elbo_train": 546.4716186523438,
+    "final_elbo_validation": 548.32763671875
+  },
+  "leiden_per_mouse": {
+    "13months-disease-replicate_1": {
+      "cells": 10372,
+      "target_clusters": 138,
+      "clusters": 136,
+      "resolution": 10.268,
+      "size_median": 73,
+      "size_min": 6,
+      "size_max": 211
+    },
+    "13months-disease-replicate_2": {
+      "cells": 9634,
+      "target_clusters": 128,
+      "clusters": 129,
+      "resolution": 10.268,
+      "size_median": 68,
+      "size_min": 22,
+      "size_max": 203
+    },
+    "8months-disease-replicate_1": {
+      "cells": 8186,
+      "target_clusters": 109,
+      "clusters": 109,
+      "resolution": 8.274,
+      "size_median": 71,
+      "size_min": 10,
+      "size_max": 212
+    },
+    "8months-disease-replicate_2": {
+      "cells": 8202,
+      "target_clusters": 109,
+      "clusters": 109,
+      "resolution": 7.839,
+      "size_median": 69,
+      "size_min": 18,
+      "size_max": 207
+    }
+  },
+  "cell_type_purity_per_mouse": {
+    "13months-disease-replicate_1": 0.92,
+    "13months-disease-replicate_2": 0.899,
+    "8months-disease-replicate_1": 0.881,
+    "8months-disease-replicate_2": 0.879
+  },
+  "groups": [
+    {
+      "group": "Micro 0-10",
+      "strata": 8.0,
+      "mice": 4.0,
+      "near_cells": 589.0,
+      "enrichment": 1.54,
+      "max_possible": 3.0,
+      "near_in_near_majority": 0.59,
+      "signal_kept": 0.55
+    },
+    {
+      "group": "Micro1 0-10",
+      "strata": 6.0,
+      "mice": 4.0,
+      "near_cells": 78.0,
+      "enrichment": 1.63,
+      "max_possible": 8.98,
+      "near_in_near_majority": 0.17,
+      "signal_kept": 0.11
+    },
+    {
+      "group": "Micro2 0-10",
+      "strata": 4.0,
+      "mice": 3.0,
+      "near_cells": 57.0,
+      "enrichment": 1.66,
+      "max_possible": 4.29,
+      "near_in_near_majority": 0.53,
+      "signal_kept": 0.33
+    },
+    {
+      "group": "Micro3 0-10",
+      "strata": 6.0,
+      "mice": 4.0,
+      "near_cells": 403.0,
+      "enrichment": 1.03,
+      "max_possible": 1.54,
+      "near_in_near_majority": 0.92,
+      "signal_kept": 0.19
+    },
+    {
+      "group": "Astro 10-30",
+      "strata": 9.0,
+      "mice": 4.0,
+      "near_cells": 314.0,
+      "enrichment": 1.35,
+      "max_possible": 9.62,
+      "near_in_near_majority": 0.06,
+      "signal_kept": 0.29
+    }
+  ],
+  "batch_score_median": {
+    "pca": 0.722,
+    "scvi": 0.1075
+  },
+  "disease_pull": [
+    {
+      "age": "13months",
+      "space": "pca",
+      "disease_cells": "near 0-10",
+      "n": 498,
+      "control_share": 0.037,
+      "expected": 0.25
+    },
+    {
+      "age": "13months",
+      "space": "pca",
+      "disease_cells": "far >50",
+      "n": 734,
+      "control_share": 0.276,
+      "expected": 0.25
+    },
+    {
+      "age": "13months",
+      "space": "scvi",
+      "disease_cells": "near 0-10",
+      "n": 498,
+      "control_share": 0.077,
+      "expected": 0.25
+    },
+    {
+      "age": "13months",
+      "space": "scvi",
+      "disease_cells": "far >50",
+      "n": 734,
+      "control_share": 0.296,
+      "expected": 0.25
+    },
+    {
+      "age": "8months",
+      "space": "pca",
+      "disease_cells": "near 0-10",
+      "n": 95,
+      "control_share": 0.058,
+      "expected": 0.388
+    },
+    {
+      "age": "8months",
+      "space": "pca",
+      "disease_cells": "far >50",
+      "n": 586,
+      "control_share": 0.304,
+      "expected": 0.388
+    },
+    {
+      "age": "8months",
+      "space": "scvi",
+      "disease_cells": "near 0-10",
+      "n": 95,
+      "control_share": 0.158,
+      "expected": 0.388
+    },
+    {
+      "age": "8months",
+      "space": "scvi",
+      "disease_cells": "far >50",
+      "n": 586,
+      "control_share": 0.383,
+      "expected": 0.388
+    }
+  ],
+  "environment": {
+    "python": "3.13.11",
+    "scvi-tools": "1.5.0.post1",
+    "torch": "2.13.0+cpu",
+    "anndata": "0.13.2",
+    "scanpy": "1.12.4",
+    "leidenalg": "0.12.0",
+    "igraph": "1.0.0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "scikit-learn": "1.9.0"
+  },
+  "run_history": [
+    {
+      "script": "spatial/zeng_scvi.py",
+      "command": "python spatial/zeng_scvi.py",
+      "git_commit": "02363361534f5780afab615e583b629ab6242cba",
+      "git_dirty": false,
+      "git_dirty_files": [],
+      "script_committed": true,
+      "started_at": "2026-11-29T14:23:01+03:30",
+      "finished_at": "2026-11-29T15:26:05+03:30"
+    }
+  ]
+}

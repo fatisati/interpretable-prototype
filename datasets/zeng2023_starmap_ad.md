@@ -2,7 +2,7 @@
 
 Spatial pick 1 for `tasks/spatial_metacells.md`. Commands: `docs/runbook.md` (search "Zeng").
 How niche genes are chosen: `docs/decisions/0003-niche-gene-test.md`.
-**Done** (2026-11-29): niche genes (DESeq2), batch effect, PCA check, SEACells. **Not done:** Leiden-on-scVI, scProto.
+**Done** (2026-11-29): niche genes (DESeq2), batch effect, PCA check, SEACells, Leiden on scVI. **Not done:** scProto.
 
 ## Summary
 
@@ -15,10 +15,11 @@ plaque is from a stain, not from the genes, so the niche label is independent of
 | Does part of it hide inside the authors' clusters? | **Partly.** "Normal" microglia (Micro1) at a plaque switch on Apoe and Ctsb, but on few cells | 3 |
 | Does PCA (genes only) separate near from far cells? | **Mostly no** (enrichment 1.0–1.4, where 1 = fully mixed), though single cells do differ on the niche genes | 4 |
 | Does SEACells keep them apart? | **No.** Only 8% of near-plaque astrocytes sit in a mostly-near metacell. Metacells keep only **14–32%** of the niche signal | 5 |
-| Batch effect between mice? | **Strong** (score 0.72; 0 = mixed, 1 = fully separated). Good for scProto's story | 6 |
+| Does Leiden on scVI keep them apart? | **Somewhat better than SEACells, still mostly no.** Keeps 29% of the astrocyte signal (SEACells 17%), 11% for normal microglia (Micro1). Only 6% of near astrocytes sit in a mostly-near cluster | 5b |
+| Batch effect between mice? | **Strong** (score 0.72; 0 = mixed, 1 = fully separated). scVI removes most of it (0.11) | 6, 5b |
 
 **So the gap scProto must close exists:** niche genes are real, and standard metacells average
-most of them away. All scores are computed within one mouse and one brain region.
+most of them away, with or without scVI. All scores are computed within one mouse and one brain region.
 
 ---
 
@@ -167,6 +168,39 @@ mouse and one brain region, take each near cell's 15 most similar cells of the s
 - It keeps cell type fairly well: 77–84% of a metacell's cells are one type.
 - Same picture as PCA, as expected, since SEACells is built on PCA neighbours.
 
+## 5b. Does Leiden on scVI keep near and far cells apart?
+
+**How:** one scVI model on all 8 mice, with each mouse as a batch (so scVI removes mouse
+differences). Repo baseline settings: raw counts, 10 latent dimensions, 100 epochs (63 min on
+CPU). Then, per diseased mouse, Leiden clustering on the scVI embedding, with resolution tuned
+so the cluster count equals SEACells' metacell count (about 75 cells per cluster; sizes vary
+6–212). Scored by exactly the same code as section 5 (`spatial/zeng_metacell_score.py`).
+
+| Cells compared | Near cells | In a mostly-near cluster (SEACells) | Enrichment (best possible) (SEACells) | **Signal kept** (SEACells) |
+|---|---|---|---|---|
+| **Astro 10–30 µm** | 314 | **6%** (8%) | 1.35 (9.6) (1.17) | **29%** (17%) |
+| **Micro1 0–10 µm** | 78 | 17% (26%) | 1.63 (9.0) (1.19) | **11%** (16%) |
+| **Micro2 0–10 µm** | 57 | 53% (40%) | 1.66 (4.3) (1.32) | **33%** (16%) |
+| Micro 0–10 µm | 589 | 59%* (62%) | 1.54 (3.0) (1.27) | 55% (32%) |
+| Micro3 0–10 µm | 403 | 92%* (90%) | 1.03 (1.5) (1.01) | 19% (14%) |
+
+\* Inflated by chance, as in section 5.
+
+- **scVI is a stronger baseline than SEACells, but still loses most of the niche signal.**
+  Astrocytes keep 29% (vs 17%), all microglia 55% (vs 32%). Normal microglia (Micro1) are no
+  better: 11%. Enrichment stays far below the best possible.
+- **So scProto must beat scVI, not only SEACells:** the target is clearly above 29% signal kept
+  for astrocytes and above 11–33% for normal microglia.
+- Cell type is kept better than SEACells: 88–92% of a cluster's cells are one type (77–84%).
+
+**Checks of scVI itself** (all 8 mice, scVI embedding vs the 30-PC PCA of section 6):
+- **Batch effect removed:** median batch score 0.72 in PCA → **0.11** in scVI (0 = mixed).
+- **Disease states not erased:** a risk of batch correction is that it pushes disease-only cells
+  (attack-mode microglia) onto control cells. For near-plaque microglia, the share of their 30
+  most similar microglia that come from control mice rises only from 4% (PCA) to 8% (scVI), at
+  13 months, vs 25% if fully mixed. At 8 months: 6% → 16%, vs 39%. So they stay distinct;
+  scVI's weak niche result is not caused by batch correction.
+
 ## 6. Batch effect between mice
 
 **How:** the 2 mice of one age and group are biologically alike but were processed in
@@ -220,8 +254,7 @@ Other options we tried and rejected are in ADR 0003: a single-cell test in each 
 
 ## 9. Next
 
-1. **Leiden on scVI**, scored the same way (sections 4–5).
-2. **scProto**: the spatial (BANKSY) graph vs the expression-only graph, scored the same way. Goal: beat SEACells' 16–17% signal kept for astrocytes and normal microglia.
+1. **scProto**: the spatial (BANKSY) graph vs the expression-only graph, scored the same way. Goal: beat both baselines' signal kept: astrocytes above 29% (scVI; SEACells 17%), normal microglia (Micro1) above 16%.
 
 ## 10. Reference
 
@@ -242,10 +275,13 @@ Other options we tried and rejected are in ADR 0003: a single-cell test in each 
 | `zeng_niche_examples.py` | 3 (Cst7 example, plots); ADR 0003 option 2 | `niche_examples/` |
 | `zeng_pca_check.py` | 4 | `pca_check/` |
 | `zeng_seacells.py` (`--score-only`) | 5 | `seacells/` (metacells in `runs/…/seacells/assignments.csv`) |
+| `zeng_scvi.py` (`--skip-train`) | 5b | `scvi/` (embedding and clusters in `runs/…/scvi/`) |
+| `zeng_metacell_score.py` | 5, 5b (shared scoring, imported) | — |
 | `zeng_batch_check.py` | 6 | `batch_check/` |
 | `zeng_paper_code_sdeg.py` (`--shuffle`, `--seed`, `--dist-shift-um`) | 8 | `paper_code_sdeg*/` |
 | `zeng_paper_sdeg.py`, `zeng_compare_tests.py` | superseded first attempt | `paper_sdeg*/` |
 
 - **Environment** (Windows laptop, 2026-11-29): Python 3.13.11, anndata 0.13.2, pandas 3.0.5,
   numpy 2.4.6, scipy 1.18.0, scikit-learn 1.9.0, scanpy 1.12.4, matplotlib 3.11.1,
-  SEACells 0.3.3, pydeseq2 0.7.0, formulaic 1.2.2.
+  SEACells 0.3.3, pydeseq2 0.7.0, formulaic 1.2.2. Section 5b also: scvi-tools 1.5.0.post1,
+  torch 2.13.0+cpu (CPU only), leidenalg 0.12.0, igraph 1.0.0.
