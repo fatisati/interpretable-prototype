@@ -1,0 +1,29 @@
+# aria2c input list: Zeng 2023 STARmap PLUS (Zenodo 7332091). Use: aria2c -i datasets/scripts/zeng2023_aria2.txt -d datasets/raw/zeng2023_starmap_ad -c -j 3 -x 4
+https://zenodo.org/api/records/7332091/files/expression_matrix_raw.csv/content
+  out=expression_matrix_raw.csv
+https://zenodo.org/api/records/7332091/files/metadata.csv/content
+  out=metadata.csv
+https://zenodo.org/api/records/7332091/files/spatial_8months-control-replicate_1.csv/content
+  out=spatial_8months-control-replicate_1.csv
+https://zenodo.org/api/records/7332091/files/spatial_8months-control-replicate_2.csv/content
+  out=spatial_8months-control-replicate_2.csv
+https://zenodo.org/api/records/7332091/files/spatial_8months-disease-replicate_1.csv/content
+  out=spatial_8months-disease-replicate_1.csv
+https://zenodo.org/api/records/7332091/files/spatial_8months-disease-replicate_2.csv/content
+  out=spatial_8months-disease-replicate_2.csv
+https://zenodo.org/api/records/7332091/files/spatial_13months-control-replicate_1.csv/content
+  out=spatial_13months-control-replicate_1.csv
+https://zenodo.org/api/records/7332091/files/spatial_13months-control-replicate_2.csv/content
+  out=spatial_13months-control-replicate_2.csv
+https://zenodo.org/api/records/7332091/files/spatial_13months-disease-replicate_1.csv/content
+  out=spatial_13months-disease-replicate_1.csv
+https://zenodo.org/api/records/7332091/files/spatial_13months-disease-replicate_2.csv/content
+  out=spatial_13months-disease-replicate_2.csv
+https://zenodo.org/api/records/7332091/files/plaque_8months-disease-replicate_1.csv/content
+  out=plaque_8months-disease-replicate_1.csv
+https://zenodo.org/api/records/7332091/files/plaque_8months-disease-replicate_2.csv/content
+  out=plaque_8months-disease-replicate_2.csv
+https://zenodo.org/api/records/7332091/files/plaque_13months-disease-replicate_1.csv/content
+  out=plaque_13months-disease-replicate_1.csv
+https://zenodo.org/api/records/7332091/files/plaque_13months-disease-replicate_2.csv/content
+  out=plaque_13months-disease-replicate_2.csv

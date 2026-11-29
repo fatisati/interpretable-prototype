@@ -103,6 +103,27 @@ curl -L -o datasets/raw/haber2017_intestine/GSE92332_SalmHelm_UMIcounts.txt.gz \
 Lung fibrosis trio (Adams 2020 + Habermann 2020 + Vannan 2025, GEO, ~4.3 GB, downloaded
 2026-11-28): download commands are in [`datasets/lung_fibrosis.md`](../datasets/lung_fibrosis.md).
 
+Vannan 2025 Xenium, convert the R `.rds` to `.h5ad` (scripts from Mahmoud's `spatial-discovery`
+branch). Needs R with SeuratObject; one-time setup in its own conda env (~10–15 min):
+
+```
+conda create -y -n r-convert -c conda-forge r-base r-seuratobject r-matrix
+mkdir -p datasets/raw/vannan2025_xenium/HE_annotations
+tar -xzf datasets/raw/vannan2025_xenium/GSE250346_HE_annotations.tar.gz -C datasets/raw/vannan2025_xenium/HE_annotations
+conda run -n r-convert Rscript datasets/scripts/convert_vannan_step1.R   # ~10 min, ~6–8 GB RAM -> datasets/processed/vannan2025_xenium/from_rds/
+python datasets/scripts/convert_vannan_step2.py                         # ~3 min -> vannan2025_xenium.h5ad + .json
+```
+
+Zeng 2023 STARmap PLUS Alzheimer's mouse (Zenodo 7332091, ~820 MB, 14 files; spatial pick 1 in
+`docs/dataset-options.md`). Live progress (percent, speed, time left) with aria2c:
+
+```
+aria2c -i datasets/scripts/zeng2023_aria2.txt -d datasets/raw/zeng2023_starmap_ad -c -j 3 -x 4
+```
+
+`-c` resumes, `-j 3` = 3 files at once, `-x 4` = 4 connections per file. Skipped on purpose:
+`expression_matrix_normalized.csv` (870 MB, not needed; we normalize ourselves) and the image zips (14.8 GB).
+
 Moffitt 2018 MERFISH hypothalamus (Dryad doi:10.5061/dryad.8t8s248, 1.03 GB): the download is
 **manual**, because Dryad blocks scripted downloads (it returns 401 or 403). Open
 https://datadryad.org/dataset/doi:10.5061/dryad.8t8s248 in a browser, download
