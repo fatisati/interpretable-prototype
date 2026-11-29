@@ -133,6 +133,7 @@ Then convert and run the first spatial checks (results explained in `datasets/ze
 ```
 python datasets/scripts/convert_zeng.py      # ~8 min (reading the 800 MB CSV), -> datasets/processed/zeng2023_starmap_ad/
 python spatial/zeng_niche_genes.py           # ~1 min, cells per type x plaque ring + niche genes
+python spatial/zeng_niche_genes.py --shuffle # ~1 min, same with rings shuffled within each mouse (false-alarm count) -> .../niche_genes_shuffled/
                                              #   -> results/spatial_metacells/zeng2023_starmap_ad/niche_genes/
 python spatial/zeng_paper_sdeg.py            # ~30 s, the paper's own near-plaque test (SDEGs) -> .../paper_sdeg/
 python spatial/zeng_paper_sdeg.py --shuffle  # ~30 s, same on shuffled distances (false-alarm count) -> .../paper_sdeg_shuffled/

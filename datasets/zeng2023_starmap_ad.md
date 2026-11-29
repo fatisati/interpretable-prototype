@@ -149,6 +149,8 @@ profiles, with mouse as a paired factor; with 4 mice it should give similar gene
 | Inside Micro3 (DAM), 0–10 | 2 | ↑ Gpnmb, Apoe |
 | Inside Astro1, Astro2, 20–30 | 2 each | ↑ Gfap |
 
+- **False alarms are rare:** with rings shuffled within each mouse, the same test finds 11
+  genes in total (0 in microglia), vs 264 on real rings (`niche_genes_shuffled/`).
 - **Matches the paper:** we recover 10 of its 11 microglia genes and 2 of its 3 astrocyte
   genes. We find none of its 7 oligodendrocyte genes.
 - **Key point:** "normal" microglia at a plaque already run part of the attack program, yet
@@ -169,6 +171,7 @@ Goal of all three: find genes that change in **one cell type** near plaques vs f
 | 4. Test | Fold change per mouse; must go the same way in every mouse; a per-cell test must agree | Wilcoxon test: cells in the peak ring vs all other cells of that type |
 | 5. Cutoff | ≥ 1.4-fold, all mice agree, FDR < 0.05, ≥ 20 counts | P < 0.05, no correction for testing ~2,700 genes |
 | Result for microglia | 78 genes; shuffled distances give 0 | 526 genes; shuffled distances give 556 |
+| Result, all cell types | 264 genes; shuffled give 11 (about 4% false alarms) | 1,469 genes; shuffled give 1,360 |
 
 Why the paper's version gives false alarms: step 2 picks each gene's highest ring first,
 then step 4 tests whether that ring is high. Some ring is always high by chance. With no
