@@ -1,8 +1,8 @@
 # Zeng 2023: Alzheimer's mouse brains, spatial (STARmap PLUS)
 
 Spatial pick 1 for `tasks/spatial_metacells.md`. Commands: `docs/runbook.md` (search "Zeng").
-Status (2026-11-29): downloaded, converted; cell counts, niche genes and batch effect checked.
-Not done yet: can PCA separate near from far cells (step 4); SEACells; scProto.
+Status (2026-11-29): downloaded, converted; cell counts, niche genes, batch effect and the
+PCA check (step 4) done. Not done yet: SEACells, Leiden-on-scVI, scProto.
 
 **In one sentence:** some brain cells switch genes on when they sit close to an Alzheimer's
 plaque, and we know where every plaque is from a stain, not from the genes.
@@ -15,7 +15,9 @@ plaque, and we know where every plaque is from a stain, not from the genes.
    case our task is about.
 3. **There is a strong batch effect between mice.** Good for scProto's story, but every
    comparison must be made within one mouse first.
-4. **Few cells near plaques:** 50–600 per cell type over 4 mice; the smallest mouse can have under 20.
+4. **PCA mostly mixes near and far cells** (4.6), although the niche genes do differ per cell.
+   So standard metacells likely mix them too: a gap for scProto, still to confirm with SEACells.
+5. **Few cells near plaques:** 50–600 per cell type over 4 mice; the smallest mouse can have under 20.
 
 ---
 
@@ -68,7 +70,7 @@ niche column: we build the niche from the plaque stain.
 | Niche label that is **not made from genes** | ✓ Main reason: plaques come from a stain |
 | A cell type that changes genes by niche | ✓ Microglia, astrocytes (section 4.2) |
 | Several mice | ~ 8 mice, but only 4 have plaques |
-| Baselines mix near and far cells | **? Not tested yet** (step 4) |
+| Baselines mix near and far cells | Likely: PCA mixes them (4.6); SEACells not run yet |
 
 Risks:
 - **The microglia signal may be too strong:** clustering already found Micro3, so baselines
@@ -239,31 +241,51 @@ score itself works.
   the whole diseased brain is inflamed. So near vs far *underestimates* the effect.
 - **4 diseased mice** is little. "Same direction in all mice" is the strongest evidence possible.
 
+### 4.6 Step 4: can PCA separate near from far cells?
+
+**How** (`spatial/zeng_pca_check.py`): PCA made exactly as the SEACells baseline makes it
+(all cells, all genes, 50 PCs). Inside one mouse and one cell type, for each near cell, take
+its 15 most similar cells. **Enrichment** = share of those that are also near, divided by the
+share expected by chance. 1 = PCA mixes near and far; above about 3 = PCA separates them.
+Noise level: the same with near/far labels shuffled.
+
+| Group (near vs far >50 µm) | Near cells (4 mice) | Enrichment in PCA | Noise level (shuffled, 95%) | Niche-score AUC |
+|---|---|---|---|---|
+| Micro 0–10 | 593 | **1.38** | 1.12 | 0.88 |
+| Micro1 0–10 ("normal") | 81 | **1.24** | 1.43 | 0.73 |
+| Micro2 0–10 ("normal") | 76 | **1.58** | 1.25 | 0.82 |
+| Micro3 0–10 (DAM) | 434 | 1.00 | 1.08 | 0.64 |
+| Astro 10–30 | 322 | **1.15** | 1.25 | 0.72 |
+
+**Niche-score AUC:** one score per cell, the mean of its up niche genes minus the mean of its
+down niche genes. AUC is the chance that a random near cell scores higher than a random far
+cell: 0.5 = no difference, 1 = perfect. It is optimistic, because the genes were picked with
+these same labels.
+
+What this says:
+- **PCA mostly mixes near and far cells.** Enrichment is 1.0–1.6 everywhere. Micro1 and
+  astrocytes are within noise; all microglia and Micro2 are only slightly above it.
+- **But the niche signal is there in single cells** when you look at the right few genes
+  (AUC 0.72–0.88). It is just drowned out in PCA by the big cell-type and noise directions.
+  This is exactly the task's claim: a small niche program on top of a large shared program.
+- **So a gap likely exists:** SEACells builds metacells from these PCA neighbours, so it should
+  mix near and far cells. That must be confirmed by running it (section 5).
+- **Where near "normal" microglia sit:** among their PCA neighbours, 55–62% are Micro3
+  (attack-mode), vs 39–42% for far Micro2 cells. Near Micro1: 45–48% vs 37–39%. So they lean
+  towards attack-mode cells but still sit mostly among normal ones. They are partly, not
+  fully, hidden.
+- Using only the niche genes as the space (not shown) did not help (1.0–1.5). Likely cause:
+  on cells this sparse, a few rare genes dominate the distances. The AUC is the fairer check.
+
+Files: `pca_check/enrichment_by_mouse.csv` (each mouse), `enrichment_summary.csv`,
+`micro12_neighbours_micro3.csv`.
+
 ## 5. Next
 
-**Step 4: can PCA (genes only, no positions) separate the niche groups from 4.2?**
-
-Groups to test (near vs far = >50 µm): Micro 0–10; Micro1 0–10; Micro2 0–10; Astro 10–30.
-
-1. **PCA as the baselines see it:** on all cells and all genes. This is the same input SEACells uses.
-2. **Within one mouse and one cell type** (because of the batch effect), for each near cell,
-   find its 15 most similar cells in PCA.
-3. **Main number, enrichment:** the share of those similar cells that are also near, divided
-   by the share expected by chance (the near cells' share of that type in that mouse).
-   - About 1 means PCA mixes near and far cells. Baselines will likely mix them too, so
-     **there is a gap for scProto**.
-   - Much above 1 (say over 3) means PCA already separates them, so baselines likely will too.
-4. **Noise level:** the same with near/far labels shuffled (should be about 1). Groups are
-   small, so report each mouse and check they agree.
-5. **Ceiling:** the same using only the niche genes from 4.2 instead of all genes. If even
-   these can't separate single cells, the signal is too weak per cell, and only averaging
-   cells (metacells) can show it.
-6. **Where do near Micro1/2 cells sit?** The share of their similar cells that are Micro3. A
-   high share means they already look like attack-mode microglia (mislabeled); a low share
-   means they really sit among normal microglia.
-
-Decision: a group with niche genes (4.2) but enrichment near 1 in step 3 is a real test case.
-Then run SEACells and Leiden-on-scVI to confirm they mix it.
+1. **Confirm with real metacells:** run SEACells and Leiden-on-scVI and measure, per group in
+   4.6, whether their metacells mix near and far cells. Prediction from 4.6: they will.
+2. **Then scProto** with the spatial (BANKSY) graph vs its expression-only graph.
+3. Open: a better spillover check (4.5); DESeq2 as a standard cross-check of 4.2.
 
 ## 6. Reference
 
@@ -282,6 +304,7 @@ Then run SEACells and Leiden-on-scVI to confirm they mix it.
 | `zeng_niche_genes.py` | 4.1 counts, 4.2 niche genes | `niche_genes/` |
 | `zeng_paper_code_sdeg.py` (+ `--shuffle`) | 4.3 authors' method | `paper_code_sdeg/`, `paper_code_sdeg_shuffled/` |
 | `zeng_batch_check.py` | 4.4 batch effect | `batch_check/` |
+| `zeng_pca_check.py` | 4.6 PCA check | `pca_check/` |
 | `zeng_paper_sdeg.py`, `zeng_compare_tests.py` | earlier attempt from the Methods text only; superseded | `paper_sdeg/`, `paper_sdeg_shuffled/` |
 
 Each output folder has a `summary.json` with the exact command, commit and package versions.

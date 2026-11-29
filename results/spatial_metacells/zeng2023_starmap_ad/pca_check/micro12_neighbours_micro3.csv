@@ -1,0 +1,16 @@
+mouse,subtype,where,cells,micro3_share_of_neighbours,micro3_share_of_all_microglia
+13months-disease-replicate_1,Micro1,near 0-10,37,0.449,0.458
+13months-disease-replicate_1,Micro1,far >50,222,0.385,0.458
+13months-disease-replicate_1,Micro2,near 0-10,29,0.618,0.458
+13months-disease-replicate_1,Micro2,far >50,67,0.417,0.458
+13months-disease-replicate_2,Micro1,near 0-10,18,0.478,0.376
+13months-disease-replicate_2,Micro1,far >50,206,0.373,0.376
+13months-disease-replicate_2,Micro2,near 0-10,37,0.553,0.376
+13months-disease-replicate_2,Micro2,far >50,97,0.391,0.376
+8months-disease-replicate_1,Micro1,near 0-10,5,0.333,0.368
+8months-disease-replicate_1,Micro1,far >50,189,0.301,0.368
+8months-disease-replicate_1,Micro2,far >50,51,0.319,0.368
+8months-disease-replicate_2,Micro1,near 0-10,21,0.33,0.296
+8months-disease-replicate_2,Micro1,far >50,168,0.281,0.296
+8months-disease-replicate_2,Micro2,near 0-10,10,0.433,0.296
+8months-disease-replicate_2,Micro2,far >50,65,0.325,0.296

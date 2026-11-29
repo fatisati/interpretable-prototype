@@ -141,6 +141,7 @@ python spatial/zeng_paper_code_sdeg.py       # ~30 s, SDEGs exactly as the autho
 python spatial/zeng_paper_code_sdeg.py --shuffle   # ~30 s, same on shuffled distances -> .../paper_code_sdeg_shuffled/
 # why counts differ from the paper (each ~15 s; options: --seed N, --max-peak-um 40, --dist-shift-um=-5): see datasets/zeng2023_starmap_ad.md 4.3
 python spatial/zeng_batch_check.py           # ~1 min, batch effect between replicate mice -> .../batch_check/
+python spatial/zeng_pca_check.py             # ~1 min, step 4: does PCA separate near from far cells -> .../pca_check/
 ```
 (The three `zeng_paper_sdeg` / `zeng_compare_tests` lines are the earlier attempt from the Methods
 text; `zeng_paper_code_sdeg.py` replaces them.)
