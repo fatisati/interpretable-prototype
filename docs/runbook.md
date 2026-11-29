@@ -139,6 +139,7 @@ python spatial/zeng_paper_sdeg.py --shuffle  # ~30 s, same on shuffled distances
 python spatial/zeng_compare_tests.py         # seconds, paper's test vs shuffled vs ours -> .../paper_sdeg/compare_with_null_and_ours.csv
 python spatial/zeng_paper_code_sdeg.py       # ~30 s, SDEGs exactly as the authors' code computes them -> .../paper_code_sdeg/
 python spatial/zeng_paper_code_sdeg.py --shuffle   # ~30 s, same on shuffled distances -> .../paper_code_sdeg_shuffled/
+# why counts differ from the paper (each ~15 s; options: --seed N, --max-peak-um 40, --dist-shift-um=-5): see datasets/zeng2023_starmap_ad.md 4.3
 python spatial/zeng_batch_check.py           # ~1 min, batch effect between replicate mice -> .../batch_check/
 ```
 (The three `zeng_paper_sdeg` / `zeng_compare_tests` lines are the earlier attempt from the Methods

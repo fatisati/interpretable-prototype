@@ -166,7 +166,32 @@ the same mouse; every gene found then is a false alarm.
 | Microglia, genes in their figures | — | 38 | 7 |
 | Each cell type, full list | — | 430–530 | 390–560 |
 
-- Their main list **reproduces**. It mostly says "more microglia near plaques", which is a
+**Their method, in their code:**
+- **All-cells list:**
+  1. Keep genes found in more than 5% of cells.
+  2. Per age, pool the 2 mice and average each gene in the rings 0–10 … 30–40 and >40 µm.
+  3. Group genes by distance profile (K-means, 6 groups, both ages together). Each group's peak ring is looked for only within 0–40 µm.
+  4. Per gene: cells in its group's peak ring vs all other cells (one-sided Wilcoxon), with Holm correction.
+  5. Keep genes in groups peaking within 0–30 µm with corrected P < 0.05.
+- **Cell-type lists:** each gene's own peak ring (0–30 µm). Cells of that type in the ring vs
+  the rest of that type, 4 mice pooled, P < 0.05 with no correction. Genes in their figures
+  also need P < 0.01 and must not be common in other cell types.
+
+**Why 8 months only half-reproduces** (24 vs 49 genes). We tested the likely causes:
+
+| Possible cause | Test | Effect on the 8-month count |
+|---|---|---|
+| K-means randomness | 5 different seeds | 23–24: no |
+| Which gene groups count (peak up to 30 or 40 µm) | allow 40 µm | 25: no |
+| **How rings are drawn** | shift every distance by −5 … +5 µm | **21–34: yes, large** |
+
+So the gap most likely comes from ring drawing. They grow each plaque's real outline from
+the image; we treat each plaque as a circle. 8-month mice have few cells near plaques, so
+borderline genes flip easily; 13 months stays at 62–71. To remove this we would need the
+plaque images (14.8 GB, not downloaded). A gene-by-gene comparison would also need their
+Supplementary Table 4 (on the journal site), which we don't have yet.
+
+- Their main list **reproduces** at 13 months. It mostly says "more microglia near plaques", which is a
   change in cell mix, not inside a cell type.
 - Their full per-cell-type lists are **mostly noise**: shuffled distances give as many genes.
 - Both methods agree on the core genes. **We use our test (4.2) as ground truth.**

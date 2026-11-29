@@ -1,0 +1,45 @@
+{
+  "input": "datasets\\processed\\zeng2023_starmap_ad\\zeng2023_starmap_ad.h5ad",
+  "shuffled": false,
+  "authors_code": "github.com/wanglab-broad/mAD-analysis@4948a99",
+  "all_cells_sdegs": {
+    "13months": 65,
+    "8months": 23
+  },
+  "all_cells_shared_8_and_13": 19,
+  "paper_reports_all_cells": {
+    "8months": 49,
+    "13months": 76,
+    "shared": 36
+  },
+  "cell_type_sdegs": {
+    "Astro": 423,
+    "Micro": 561,
+    "Oligo": 452
+  },
+  "cell_type_figure_subset": {
+    "Astro": 27,
+    "Micro": 44,
+    "Oligo": 39
+  },
+  "environment": {
+    "python": "3.13.11",
+    "anndata": "0.13.2",
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.9.0"
+  },
+  "run_history": [
+    {
+      "script": "spatial/zeng_paper_code_sdeg.py",
+      "command": "python spatial/zeng_paper_code_sdeg.py --dist-shift-um=3",
+      "git_commit": "2e086a45aaef271859c039d740e05e66570620e1",
+      "git_dirty": false,
+      "git_dirty_files": [],
+      "script_committed": true,
+      "started_at": "2026-11-29T12:39:27+03:30",
+      "finished_at": "2026-11-29T12:39:41+03:30"
+    }
+  ]
+}
