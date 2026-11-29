@@ -59,6 +59,7 @@ p.add_argument("--h5ad", required=True)
 p.add_argument("--comparisons", required=True)
 p.add_argument("--genes", required=True)
 p.add_argument("--niche", required=True)
+p.add_argument("--niche-csv", default=None, help="take the niche label from this csv (cell_id, group); --niche is then only a name")
 p.add_argument("--strata", nargs="+", required=True)
 p.add_argument("--sample-col", required=True, help="reference groupings are built inside each sample")
 p.add_argument("--purity-col", required=True)
@@ -79,6 +80,9 @@ if args.keep:
     col, val = args.keep.split("=", 1)
     a = a[a.obs[col].astype(str).values == val].copy()
 a.obs_names = a.obs_names.astype(str)
+if args.niche_csv:
+    _g = pd.read_csv(args.niche_csv, dtype=str, keep_default_na=False).set_index("cell_id")["group"]
+    a.obs[args.niche] = _g.reindex(a.obs_names).fillna("").values
 o = a.obs
 n = a.n_obs
 X = sp.csr_matrix(a.X).astype(np.float64)

@@ -21,6 +21,8 @@ p.add_argument("--truth", required=True)
 p.add_argument("--h5ad", required=True)
 p.add_argument("--cell-type", required=True)
 p.add_argument("--niche", required=True)
+p.add_argument("--niche-csv", default=None)
+p.add_argument("--only-niche", nargs="*", default=None, help="keep only comparisons whose near niche is one of these")
 p.add_argument("--exclude-niche", nargs="*", default=["", "multiple"])
 p.add_argument("--min-genes", type=int, default=3)
 args = p.parse_args()
@@ -32,7 +34,13 @@ if chk.exists():
 else:
     g = pd.read_csv(d / "genes.csv")
     g = g[g["spillover_flag"].astype(str).str.lower() != "true"]
-niches = [x for x in ad.read_h5ad(args.h5ad, backed="r").obs[args.niche].astype(str).unique() if x not in args.exclude_niche]
+if args.niche_csv:
+    vals = pd.read_csv(args.niche_csv, dtype=str, keep_default_na=False)["group"].unique()
+else:
+    vals = ad.read_h5ad(args.h5ad, backed="r").obs[args.niche].astype(str).unique()
+niches = [x for x in vals if x not in args.exclude_niche]
+if args.only_niche:
+    g = g[g["niche"].astype(str).isin(args.only_niche)]
 g = g.assign(group=g["cell_type"].astype(str) + " | " + g["niche"].astype(str))
 n = g.groupby("group")["gene"].nunique()
 g = g[g["group"].isin(n[n >= args.min_genes].index)]
