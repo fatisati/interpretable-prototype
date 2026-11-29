@@ -1,0 +1,65 @@
+{
+  "params": {
+    "h5ad": "datasets/processed/vannan2025_xenium/vannan2025_xenium.h5ad",
+    "cell_type": "final_CT",
+    "sample_col": "sample",
+    "sample": "VUILD106MA",
+    "out": "results/spatial_discovery/vannan2025_xenium/planted_effect_VUILD106MA",
+    "cell_type_value": null,
+    "patch_frac": 0.1,
+    "lfcs": [
+      0.0,
+      0.5,
+      1.0,
+      1.5,
+      2.0
+    ],
+    "n_genes": [
+      20
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "lambdas": [
+      0.2
+    ],
+    "min_gene_mean": 0.05,
+    "cells_per_group": 75,
+    "write_planted": null
+  },
+  "n_cells": 124717,
+  "target_cell_type": "Alveolar FBs",
+  "cells_of_type": 21530,
+  "eligible_genes": 136,
+  "target_groups": 1662,
+  "environment": {
+    "python": "3.11.18",
+    "anndata": "0.12.19",
+    "scanpy": "1.11.5",
+    "pybanksy": "1.3.5",
+    "leidenalg": "0.12.0",
+    "igraph": "1.0.0",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1"
+  },
+  "run_history": [
+    {
+      "script": "discovery/planted_effect.py",
+      "command": "python discovery/planted_effect.py --h5ad datasets/processed/vannan2025_xenium/vannan2025_xenium.h5ad --cell-type final_CT --sample-col sample --sample VUILD106MA --seeds 0 1 2 3 4 --n-genes 20 --lfcs 0 0.5 1.0 1.5 2.0 --out results/spatial_discovery/vannan2025_xenium/planted_effect_VUILD106MA",
+      "git_commit": "4831206d27dbb62ba72b53a11f287471784cc4b0",
+      "git_dirty": true,
+      "git_dirty_files": [
+        "results/spatial_discovery/zeng2023_starmap_ad/planted_effect_13months-disease-replicate_1/curve.csv"
+      ],
+      "script_committed": true,
+      "started_at": "2026-11-28T19:41:28-05:00",
+      "finished_at": "2026-11-28T20:11:24-05:00"
+    }
+  ]
+}

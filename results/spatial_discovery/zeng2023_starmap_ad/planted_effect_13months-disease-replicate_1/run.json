@@ -1,0 +1,70 @@
+{
+  "params": {
+    "h5ad": "datasets/processed/zeng2023_starmap_ad/zeng2023_starmap_ad.h5ad",
+    "cell_type": "top_level_cell_type",
+    "sample_col": "label",
+    "sample": "13months-disease-replicate_1",
+    "out": "results/spatial_discovery/zeng2023_starmap_ad/planted_effect_13months-disease-replicate_1",
+    "cell_type_value": null,
+    "patch_frac": 0.1,
+    "lfcs": [
+      0,
+      0.25,
+      0.5,
+      1.0,
+      1.5,
+      2.0
+    ],
+    "n_genes": [
+      5,
+      20
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "lambdas": [
+      0.2
+    ],
+    "min_gene_mean": 0.05,
+    "cells_per_group": 75,
+    "write_planted": null
+  },
+  "n_cells": 10372,
+  "target_cell_type": "CTX-Ex",
+  "cells_of_type": 1929,
+  "eligible_genes": 1225,
+  "target_groups": 138,
+  "environment": {
+    "python": "3.11.18",
+    "anndata": "0.12.19",
+    "scanpy": "1.11.5",
+    "pybanksy": "1.3.5",
+    "leidenalg": "0.12.0",
+    "igraph": "1.0.0",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1"
+  },
+  "run_history": [
+    {
+      "script": "discovery/planted_effect.py",
+      "command": "python discovery/planted_effect.py --h5ad datasets/processed/zeng2023_starmap_ad/zeng2023_starmap_ad.h5ad --cell-type top_level_cell_type --sample-col label --sample 13months-disease-replicate_1 --seeds 0 1 2 3 4 5 6 7 8 9 --out results/spatial_discovery/zeng2023_starmap_ad/planted_effect_13months-disease-replicate_1",
+      "git_commit": "826a6814d75821ab348c3e7e5d63de118d638de1",
+      "git_dirty": false,
+      "git_dirty_files": [],
+      "script_committed": true,
+      "started_at": "2026-11-28T19:19:27-05:00",
+      "finished_at": "2026-11-28T19:41:26-05:00"
+    }
+  ]
+}
