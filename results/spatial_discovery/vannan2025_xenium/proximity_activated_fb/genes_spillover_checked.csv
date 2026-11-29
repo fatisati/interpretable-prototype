@@ -1,0 +1,429 @@
+cell_type,niche,gene,delta,patients_checked,delta_same_patients,delta_adjusted,retained,frac_patients_adjusted_same_direction,survives,composition_flag
+AT1,far,AGER,0.204,20,0.204,0.213,1.04,0.9,True,False
+AT1,far,COL1A1,-0.277,20,-0.277,-0.161,0.58,0.8,True,True
+AT1,far,COL3A1,-0.196,20,-0.196,-0.156,0.8,0.85,True,True
+AT1,far,NAPSA,-0.167,18,-0.163,-0.182,1.12,0.78,True,False
+AT1,far,RTKN2,0.306,20,0.306,0.278,0.91,0.9,True,False
+AT1,far,VEGFA,0.209,20,0.209,0.2,0.95,0.8,True,False
+AT1,near,AGER,-0.204,20,-0.204,-0.213,1.04,0.9,True,False
+AT1,near,COL1A1,0.277,20,0.277,0.161,0.58,0.8,True,True
+AT1,near,COL3A1,0.196,20,0.196,0.156,0.8,0.85,True,True
+AT1,near,NAPSA,0.167,18,0.163,0.182,1.12,0.78,True,False
+AT1,near,RTKN2,-0.306,20,-0.306,-0.278,0.91,0.9,True,False
+AT1,near,VEGFA,-0.209,20,-0.209,-0.2,0.95,0.8,True,False
+AT2,far,CEACAM6,-0.164,26,-0.164,-0.16,0.97,0.85,True,False
+AT2,far,COL1A1,-0.362,26,-0.362,-0.2,0.55,0.92,True,True
+AT2,far,COL1A2,-0.24,26,-0.24,-0.169,0.7,0.92,True,True
+AT2,far,COL3A1,-0.35,26,-0.35,-0.22,0.63,0.92,True,True
+AT2,far,DMBT1,0.211,26,0.211,0.159,0.75,0.77,True,False
+AT2,far,FN1,-0.167,26,-0.167,-0.115,0.69,0.92,True,True
+AT2,far,ICAM1,-0.179,26,-0.179,-0.183,1.02,0.81,True,False
+AT2,far,KRT8,-0.166,26,-0.166,-0.156,0.94,0.81,True,False
+AT2,near,CEACAM6,0.164,26,0.164,0.16,0.97,0.85,True,False
+AT2,near,COL1A1,0.362,26,0.362,0.2,0.55,0.92,True,True
+AT2,near,COL1A2,0.24,26,0.24,0.169,0.7,0.92,True,True
+AT2,near,COL3A1,0.35,26,0.35,0.22,0.63,0.92,True,True
+AT2,near,DMBT1,-0.211,26,-0.211,-0.159,0.75,0.77,True,False
+AT2,near,FN1,0.167,26,0.167,0.115,0.69,0.92,True,True
+AT2,near,ICAM1,0.179,26,0.179,0.183,1.02,0.81,True,False
+AT2,near,KRT8,0.166,26,0.166,0.156,0.94,0.81,True,False
+Alveolar FBs,far,CCN2,0.227,32,0.227,0.224,0.99,0.91,True,False
+Alveolar FBs,far,COL1A1,-0.604,32,-0.604,-0.408,0.68,0.97,True,False
+Alveolar FBs,far,COL1A2,-0.333,32,-0.333,-0.271,0.82,0.94,True,False
+Alveolar FBs,far,COL3A1,-0.615,32,-0.615,-0.434,0.71,0.94,True,False
+Alveolar FBs,far,LUM,-0.216,32,-0.216,-0.074,0.34,0.62,False,False
+Alveolar FBs,far,POSTN,-0.51,32,-0.51,-0.407,0.8,0.97,True,True
+Alveolar FBs,far,PTGDS,0.171,32,0.171,0.189,1.1,0.81,True,False
+Alveolar FBs,far,SOD2,0.161,32,0.161,0.13,0.81,0.88,True,False
+Alveolar FBs,far,SPARCL1,0.185,32,0.185,0.157,0.85,0.94,True,False
+Alveolar FBs,near,CCN2,-0.227,32,-0.227,-0.224,0.99,0.91,True,False
+Alveolar FBs,near,COL1A1,0.604,32,0.604,0.408,0.68,0.97,True,False
+Alveolar FBs,near,COL1A2,0.333,32,0.333,0.271,0.82,0.94,True,False
+Alveolar FBs,near,COL3A1,0.615,32,0.615,0.434,0.71,0.94,True,False
+Alveolar FBs,near,LUM,0.216,32,0.216,0.074,0.34,0.62,False,False
+Alveolar FBs,near,POSTN,0.51,32,0.51,0.407,0.8,0.97,True,False
+Alveolar FBs,near,PTGDS,-0.171,32,-0.171,-0.189,1.1,0.81,True,False
+Alveolar FBs,near,SOD2,-0.161,32,-0.161,-0.13,0.81,0.88,True,False
+Alveolar FBs,near,SPARCL1,-0.185,32,-0.185,-0.157,0.85,0.94,True,False
+Alveolar Macrophages,far,COL1A1,-0.424,9,-0.419,-0.299,0.71,1.0,True,True
+Alveolar Macrophages,far,COL1A2,-0.33,10,-0.33,-0.175,0.53,0.8,True,True
+Alveolar Macrophages,far,COL3A1,-0.487,10,-0.487,-0.343,0.7,1.0,True,True
+Alveolar Macrophages,far,LUM,-0.151,10,-0.151,-0.077,0.51,0.9,True,True
+Alveolar Macrophages,far,MCEMP1,0.259,10,0.259,0.221,0.85,1.0,True,False
+Alveolar Macrophages,near,COL1A1,0.424,9,0.419,0.299,0.71,1.0,True,True
+Alveolar Macrophages,near,COL1A2,0.33,10,0.33,0.175,0.53,0.8,True,True
+Alveolar Macrophages,near,COL3A1,0.487,10,0.487,0.343,0.7,1.0,True,True
+Alveolar Macrophages,near,LUM,0.151,10,0.151,0.077,0.51,0.9,True,True
+Alveolar Macrophages,near,MCEMP1,-0.259,10,-0.259,-0.221,0.85,1.0,True,False
+B cells,far,COL1A1,-0.667,15,-0.667,-0.466,0.7,1.0,True,True
+B cells,far,COL1A2,-0.564,15,-0.564,-0.366,0.65,1.0,True,True
+B cells,far,COL3A1,-0.759,15,-0.759,-0.499,0.66,1.0,True,True
+B cells,far,CXCL13,0.434,15,0.434,0.25,0.58,0.73,True,False
+B cells,far,CXCR4,0.263,15,0.263,0.217,0.82,0.93,True,False
+B cells,far,DCN,-0.16,15,-0.16,-0.076,0.47,0.87,False,True
+B cells,far,FN1,-0.274,15,-0.274,-0.148,0.54,0.87,True,True
+B cells,far,LUM,-0.401,15,-0.401,-0.205,0.51,0.87,True,True
+B cells,far,POSTN,-0.323,15,-0.323,-0.228,0.71,0.93,True,True
+B cells,far,SFRP2,-0.187,15,-0.187,-0.0,0.0,0.53,False,True
+B cells,far,TNFRSF13C,0.177,15,0.177,0.152,0.86,0.93,True,False
+B cells,near,COL1A1,0.667,15,0.667,0.466,0.7,1.0,True,True
+B cells,near,COL1A2,0.564,15,0.564,0.366,0.65,1.0,True,True
+B cells,near,COL3A1,0.759,15,0.759,0.499,0.66,1.0,True,True
+B cells,near,CXCL13,-0.434,15,-0.434,-0.25,0.58,0.73,True,False
+B cells,near,CXCR4,-0.263,15,-0.263,-0.217,0.82,0.93,True,False
+B cells,near,DCN,0.16,15,0.16,0.076,0.47,0.87,False,True
+B cells,near,FN1,0.274,15,0.274,0.148,0.54,0.87,True,True
+B cells,near,LUM,0.401,15,0.401,0.205,0.51,0.87,True,True
+B cells,near,POSTN,0.323,15,0.323,0.228,0.71,0.93,True,False
+B cells,near,SFRP2,0.187,15,0.187,0.0,0.0,0.53,False,True
+B cells,near,TNFRSF13C,-0.177,15,-0.177,-0.152,0.86,0.93,True,False
+Basal,far,COL1A1,-0.375,19,-0.375,-0.186,0.5,0.84,False,True
+Basal,far,COL1A2,-0.228,19,-0.228,-0.119,0.52,0.84,True,True
+Basal,far,COL3A1,-0.321,19,-0.321,-0.191,0.59,0.95,True,True
+Basal,far,CXCL14,-0.217,19,-0.217,-0.166,0.77,0.89,True,True
+Basal,far,EPAS1,0.196,19,0.196,0.173,0.88,0.89,True,False
+Basal,far,FN1,-0.266,19,-0.266,-0.132,0.49,0.84,False,True
+Basal,far,ITGAV,-0.162,19,-0.162,-0.146,0.9,1.0,True,False
+Basal,far,KRT5,-0.301,19,-0.301,-0.284,0.94,0.84,True,False
+Basal,far,KRT6A,-0.233,19,-0.233,-0.186,0.8,0.84,True,False
+Basal,far,MMP7,-0.254,19,-0.254,-0.18,0.71,0.89,True,False
+Basal,far,S100A2,-0.313,19,-0.313,-0.308,0.98,0.89,True,False
+Basal,far,SCGB1A1,0.54,19,0.54,0.13,0.24,0.95,False,False
+Basal,far,SOD2,0.187,19,0.187,0.152,0.81,0.84,True,False
+Basal,far,XBP1,0.274,19,0.274,0.166,0.61,0.89,True,False
+Basal,near,COL1A1,0.375,19,0.375,0.186,0.5,0.84,False,True
+Basal,near,COL1A2,0.228,19,0.228,0.119,0.52,0.84,True,True
+Basal,near,COL3A1,0.321,19,0.321,0.191,0.59,0.95,True,True
+Basal,near,CXCL14,0.217,19,0.217,0.166,0.77,0.89,True,True
+Basal,near,EPAS1,-0.196,19,-0.196,-0.173,0.88,0.89,True,False
+Basal,near,FN1,0.266,19,0.266,0.132,0.49,0.84,False,True
+Basal,near,ITGAV,0.162,19,0.162,0.146,0.9,1.0,True,False
+Basal,near,KRT5,0.301,19,0.301,0.284,0.94,0.84,True,False
+Basal,near,KRT6A,0.233,19,0.233,0.186,0.8,0.84,True,False
+Basal,near,MMP7,0.254,19,0.254,0.18,0.71,0.89,True,False
+Basal,near,S100A2,0.313,19,0.313,0.308,0.98,0.89,True,False
+Basal,near,SCGB1A1,-0.54,19,-0.54,-0.13,0.24,0.95,False,False
+Basal,near,SOD2,-0.187,19,-0.187,-0.152,0.81,0.84,True,False
+Basal,near,XBP1,-0.274,19,-0.274,-0.166,0.61,0.89,True,False
+CD4+ T-cells,far,COL1A1,-0.525,25,-0.525,-0.324,0.62,1.0,True,True
+CD4+ T-cells,far,COL1A2,-0.377,25,-0.377,-0.234,0.62,0.96,True,True
+CD4+ T-cells,far,COL3A1,-0.561,25,-0.561,-0.347,0.62,1.0,True,True
+CD4+ T-cells,far,JCHAIN,0.168,25,0.168,0.041,0.24,0.72,False,True
+CD4+ T-cells,far,LUM,-0.239,25,-0.239,-0.095,0.4,0.84,False,False
+CD4+ T-cells,far,POSTN,-0.164,25,-0.164,-0.101,0.62,0.88,True,True
+CD4+ T-cells,near,COL1A1,0.525,25,0.525,0.324,0.62,1.0,True,True
+CD4+ T-cells,near,COL1A2,0.377,25,0.377,0.234,0.62,0.96,True,True
+CD4+ T-cells,near,COL3A1,0.561,25,0.561,0.347,0.62,1.0,True,True
+CD4+ T-cells,near,JCHAIN,-0.168,25,-0.168,-0.041,0.24,0.72,False,False
+CD4+ T-cells,near,LUM,0.239,25,0.239,0.095,0.4,0.84,False,False
+CD4+ T-cells,near,POSTN,0.164,25,0.164,0.101,0.62,0.88,True,False
+CD8+ T-cells,far,CCL5,0.189,23,0.189,0.19,1.01,0.87,True,False
+CD8+ T-cells,far,CD8A,0.183,23,0.183,0.171,0.94,0.91,True,False
+CD8+ T-cells,far,COL1A1,-0.784,23,-0.784,-0.507,0.65,1.0,True,False
+CD8+ T-cells,far,COL1A2,-0.587,23,-0.587,-0.402,0.68,0.96,True,False
+CD8+ T-cells,far,COL3A1,-0.787,23,-0.787,-0.5,0.63,1.0,True,False
+CD8+ T-cells,far,CXCR4,0.16,23,0.16,0.157,0.98,0.87,True,False
+CD8+ T-cells,far,FN1,-0.237,23,-0.237,-0.159,0.67,0.96,True,False
+CD8+ T-cells,far,GZMA,0.209,23,0.209,0.183,0.88,0.87,True,False
+CD8+ T-cells,far,GZMK,0.202,23,0.202,0.192,0.95,0.87,True,False
+CD8+ T-cells,far,JCHAIN,0.23,23,0.23,0.074,0.32,0.87,False,True
+CD8+ T-cells,far,LUM,-0.412,22,-0.416,-0.262,0.63,0.95,True,False
+CD8+ T-cells,far,POSTN,-0.379,23,-0.379,-0.266,0.7,0.91,True,True
+CD8+ T-cells,far,SFRP2,-0.214,23,-0.214,-0.075,0.35,0.83,False,True
+CD8+ T-cells,near,CCL5,-0.189,23,-0.189,-0.19,1.01,0.87,True,False
+CD8+ T-cells,near,CD8A,-0.183,23,-0.183,-0.171,0.94,0.91,True,False
+CD8+ T-cells,near,COL1A1,0.784,23,0.784,0.507,0.65,1.0,True,False
+CD8+ T-cells,near,COL1A2,0.587,23,0.587,0.402,0.68,0.96,True,False
+CD8+ T-cells,near,COL3A1,0.787,23,0.787,0.5,0.63,1.0,True,False
+CD8+ T-cells,near,CXCR4,-0.16,23,-0.16,-0.157,0.98,0.87,True,False
+CD8+ T-cells,near,FN1,0.237,23,0.237,0.159,0.67,0.96,True,False
+CD8+ T-cells,near,GZMA,-0.209,23,-0.209,-0.183,0.88,0.87,True,False
+CD8+ T-cells,near,GZMK,-0.202,23,-0.202,-0.192,0.95,0.87,True,False
+CD8+ T-cells,near,JCHAIN,-0.23,23,-0.23,-0.074,0.32,0.87,False,False
+CD8+ T-cells,near,LUM,0.412,22,0.416,0.262,0.63,0.95,True,False
+CD8+ T-cells,near,POSTN,0.379,23,0.379,0.266,0.7,0.91,True,False
+CD8+ T-cells,near,SFRP2,0.214,23,0.214,0.075,0.35,0.83,False,True
+Capillary,far,COL1A1,-0.337,28,-0.337,-0.216,0.64,0.93,True,True
+Capillary,far,COL1A2,-0.288,28,-0.288,-0.195,0.68,0.96,True,True
+Capillary,far,COL3A1,-0.414,28,-0.414,-0.271,0.65,0.96,True,True
+Capillary,far,LUM,-0.161,28,-0.161,-0.08,0.5,0.86,False,True
+Capillary,far,POSTN,-0.177,28,-0.177,0.002,-0.01,0.43,False,True
+Capillary,near,COL1A1,0.337,28,0.337,0.216,0.64,0.93,True,True
+Capillary,near,COL1A2,0.288,28,0.288,0.195,0.68,0.96,True,True
+Capillary,near,COL3A1,0.414,28,0.414,0.271,0.65,0.96,True,True
+Capillary,near,LUM,0.161,28,0.161,0.08,0.5,0.86,False,True
+Capillary,near,POSTN,0.177,28,0.177,-0.002,-0.01,0.43,False,False
+Inflammatory FBs,far,COL1A1,-0.405,21,-0.405,-0.225,0.55,0.95,True,False
+Inflammatory FBs,far,COL1A2,-0.251,21,-0.251,-0.162,0.65,0.9,True,False
+Inflammatory FBs,far,COL3A1,-0.436,21,-0.436,-0.269,0.62,0.95,True,False
+Inflammatory FBs,far,ICAM1,0.16,21,0.16,0.121,0.76,0.9,True,False
+Inflammatory FBs,far,MEG3,-0.237,21,-0.237,-0.127,0.54,0.76,True,False
+Inflammatory FBs,far,POSTN,-0.246,21,-0.246,-0.18,0.73,0.86,True,True
+Inflammatory FBs,far,SFRP2,-0.294,21,-0.294,-0.066,0.22,0.71,False,True
+Inflammatory FBs,far,SOD2,0.174,21,0.174,0.12,0.69,0.86,True,False
+Inflammatory FBs,near,COL1A1,0.405,21,0.405,0.225,0.55,0.95,True,False
+Inflammatory FBs,near,COL1A2,0.251,21,0.251,0.162,0.65,0.9,True,False
+Inflammatory FBs,near,COL3A1,0.436,21,0.436,0.269,0.62,0.95,True,False
+Inflammatory FBs,near,ICAM1,-0.16,21,-0.16,-0.121,0.76,0.9,True,False
+Inflammatory FBs,near,MEG3,0.237,21,0.237,0.127,0.54,0.76,True,False
+Inflammatory FBs,near,POSTN,0.246,21,0.246,0.18,0.73,0.86,True,False
+Inflammatory FBs,near,SFRP2,0.294,21,0.294,0.066,0.22,0.71,False,True
+Inflammatory FBs,near,SOD2,-0.174,21,-0.174,-0.12,0.69,0.86,True,False
+Interstitial Macrophages,far,COL1A1,-0.496,29,-0.496,-0.314,0.63,1.0,True,True
+Interstitial Macrophages,far,COL1A2,-0.338,29,-0.338,-0.198,0.59,1.0,True,True
+Interstitial Macrophages,far,COL3A1,-0.531,29,-0.531,-0.323,0.61,0.97,True,True
+Interstitial Macrophages,far,HLA-DQA1,-0.199,29,-0.199,-0.19,0.96,0.97,True,False
+Interstitial Macrophages,far,LUM,-0.205,29,-0.205,-0.069,0.34,0.83,False,True
+Interstitial Macrophages,far,LYZ,-0.257,29,-0.257,-0.257,1.0,0.93,True,False
+Interstitial Macrophages,far,POSTN,-0.168,29,-0.168,-0.095,0.56,0.83,True,True
+Interstitial Macrophages,near,COL1A1,0.496,29,0.496,0.314,0.63,1.0,True,True
+Interstitial Macrophages,near,COL1A2,0.338,29,0.338,0.198,0.59,1.0,True,True
+Interstitial Macrophages,near,COL3A1,0.531,29,0.531,0.323,0.61,0.97,True,True
+Interstitial Macrophages,near,HLA-DQA1,0.199,29,0.199,0.19,0.96,0.97,True,False
+Interstitial Macrophages,near,LUM,0.205,29,0.205,0.069,0.34,0.83,False,True
+Interstitial Macrophages,near,LYZ,0.257,29,0.257,0.257,1.0,0.93,True,False
+Interstitial Macrophages,near,POSTN,0.168,29,0.168,0.095,0.56,0.83,True,False
+Lymphatic,far,COL1A1,-0.491,12,-0.491,-0.4,0.81,1.0,True,True
+Lymphatic,far,COL1A2,-0.381,12,-0.381,-0.333,0.87,0.92,True,True
+Lymphatic,far,COL3A1,-0.533,12,-0.533,-0.359,0.67,1.0,True,True
+Lymphatic,far,LUM,-0.2,12,-0.2,-0.135,0.67,0.92,True,True
+Lymphatic,near,COL1A1,0.491,12,0.491,0.4,0.81,1.0,True,True
+Lymphatic,near,COL1A2,0.381,12,0.381,0.333,0.87,0.92,True,True
+Lymphatic,near,COL3A1,0.533,12,0.533,0.359,0.67,1.0,True,True
+Lymphatic,near,LUM,0.2,12,0.2,0.135,0.67,0.92,True,True
+Mast,far,COL1A1,-0.679,21,-0.679,-0.399,0.59,0.95,True,True
+Mast,far,COL1A2,-0.462,21,-0.462,-0.325,0.7,1.0,True,False
+Mast,far,COL3A1,-0.689,21,-0.689,-0.401,0.58,0.95,True,True
+Mast,far,JCHAIN,0.236,21,0.236,0.061,0.26,0.76,False,True
+Mast,far,LUM,-0.278,21,-0.278,-0.169,0.61,0.95,True,False
+Mast,far,POSTN,-0.25,21,-0.25,-0.16,0.64,0.95,True,True
+Mast,near,COL1A1,0.679,21,0.679,0.399,0.59,0.95,True,True
+Mast,near,COL1A2,0.462,21,0.462,0.325,0.7,1.0,True,False
+Mast,near,COL3A1,0.689,21,0.689,0.401,0.58,0.95,True,True
+Mast,near,JCHAIN,-0.236,21,-0.236,-0.061,0.26,0.76,False,False
+Mast,near,LUM,0.278,21,0.278,0.169,0.61,0.95,True,False
+Mast,near,POSTN,0.25,21,0.25,0.16,0.64,0.95,True,False
+Migratory DCs,far,AIF1,-0.18,10,-0.18,-0.201,1.12,1.0,True,False
+Migratory DCs,far,CCL21,0.168,10,0.168,0.043,0.26,0.6,False,True
+Migratory DCs,far,CCL22,0.38,10,0.38,0.145,0.38,0.7,False,False
+Migratory DCs,far,CCR7,0.54,10,0.54,0.469,0.87,1.0,True,False
+Migratory DCs,far,CD1C,-0.202,10,-0.202,-0.199,0.99,0.9,True,False
+Migratory DCs,far,CD44,0.205,10,0.205,0.182,0.89,1.0,True,False
+Migratory DCs,far,COL1A1,-0.695,9,-0.727,-0.295,0.41,0.89,False,True
+Migratory DCs,far,COL1A2,-0.507,10,-0.507,-0.239,0.47,0.9,False,False
+Migratory DCs,far,COL3A1,-0.716,10,-0.716,-0.224,0.31,0.8,False,False
+Migratory DCs,far,CST3,-0.448,10,-0.448,-0.416,0.93,1.0,True,False
+Migratory DCs,far,FCER1A,-0.28,10,-0.28,-0.242,0.87,1.0,True,False
+Migratory DCs,far,FCER1G,-0.161,10,-0.161,-0.173,1.08,1.0,True,False
+Migratory DCs,far,FN1,-0.254,10,-0.254,-0.054,0.21,0.7,False,False
+Migratory DCs,far,HLA-DQA1,-0.265,10,-0.265,-0.261,0.99,0.8,True,False
+Migratory DCs,far,HLA-DRA,-0.24,10,-0.24,-0.281,1.17,1.0,True,False
+Migratory DCs,far,IL7R,0.53,10,0.53,0.336,0.63,1.0,True,False
+Migratory DCs,far,ITGAX,-0.227,10,-0.227,-0.269,1.19,1.0,True,False
+Migratory DCs,far,LAMP3,0.629,10,0.629,0.506,0.8,0.9,True,False
+Migratory DCs,far,LUM,-0.265,10,-0.265,-0.128,0.48,0.7,False,False
+Migratory DCs,far,LYZ,-0.514,10,-0.514,-0.506,0.99,0.9,True,False
+Migratory DCs,far,MRC1,-0.218,10,-0.218,-0.208,0.95,0.9,True,False
+Migratory DCs,far,MS4A7,-0.268,10,-0.268,-0.197,0.73,0.9,True,False
+Migratory DCs,far,NFKB1,0.184,10,0.184,0.147,0.8,0.8,True,False
+Migratory DCs,far,POSTN,-0.361,8,-0.382,-0.172,0.45,1.0,False,True
+Migratory DCs,far,SFRP2,-0.178,10,-0.178,-0.019,0.1,0.6,False,True
+Migratory DCs,far,TRAC,0.162,10,0.162,0.071,0.44,0.7,False,False
+Migratory DCs,near,AIF1,0.18,10,0.18,0.201,1.12,1.0,True,False
+Migratory DCs,near,CCL21,-0.168,10,-0.168,-0.043,0.26,0.6,False,False
+Migratory DCs,near,CCL22,-0.38,10,-0.38,-0.145,0.38,0.7,False,False
+Migratory DCs,near,CCR7,-0.54,10,-0.54,-0.469,0.87,1.0,True,False
+Migratory DCs,near,CD1C,0.202,10,0.202,0.199,0.99,0.9,True,True
+Migratory DCs,near,CD44,-0.205,10,-0.205,-0.182,0.89,1.0,True,False
+Migratory DCs,near,COL1A1,0.695,9,0.727,0.295,0.41,0.89,False,True
+Migratory DCs,near,COL1A2,0.507,10,0.507,0.239,0.47,0.9,False,False
+Migratory DCs,near,COL3A1,0.716,10,0.716,0.224,0.31,0.8,False,False
+Migratory DCs,near,CST3,0.448,10,0.448,0.416,0.93,1.0,True,False
+Migratory DCs,near,FCER1A,0.28,10,0.28,0.242,0.87,1.0,True,False
+Migratory DCs,near,FCER1G,0.161,10,0.161,0.173,1.08,1.0,True,True
+Migratory DCs,near,FN1,0.254,10,0.254,0.054,0.21,0.7,False,False
+Migratory DCs,near,HLA-DQA1,0.265,10,0.265,0.261,0.99,0.8,True,False
+Migratory DCs,near,HLA-DRA,0.24,10,0.24,0.281,1.17,1.0,True,False
+Migratory DCs,near,IL7R,-0.53,10,-0.53,-0.336,0.63,1.0,True,False
+Migratory DCs,near,ITGAX,0.227,10,0.227,0.269,1.19,1.0,True,False
+Migratory DCs,near,LAMP3,-0.629,10,-0.629,-0.506,0.8,0.9,True,False
+Migratory DCs,near,LUM,0.265,10,0.265,0.128,0.48,0.7,False,False
+Migratory DCs,near,LYZ,0.514,10,0.514,0.506,0.99,0.9,True,False
+Migratory DCs,near,MRC1,0.218,10,0.218,0.208,0.95,0.9,True,True
+Migratory DCs,near,MS4A7,0.268,10,0.268,0.197,0.73,0.9,True,True
+Migratory DCs,near,NFKB1,-0.184,10,-0.184,-0.147,0.8,0.8,True,False
+Migratory DCs,near,POSTN,0.361,8,0.382,0.172,0.45,1.0,False,False
+Migratory DCs,near,SFRP2,0.178,10,0.178,0.019,0.1,0.6,False,True
+Migratory DCs,near,TRAC,-0.162,10,-0.162,-0.071,0.44,0.7,False,False
+Monocytes/MDMs,far,COL1A1,-0.374,22,-0.374,-0.204,0.55,0.95,True,True
+Monocytes/MDMs,far,COL1A2,-0.311,22,-0.311,-0.201,0.65,0.91,True,True
+Monocytes/MDMs,far,COL3A1,-0.472,22,-0.472,-0.294,0.62,1.0,True,True
+Monocytes/MDMs,far,FN1,-0.2,22,-0.2,-0.145,0.73,0.73,True,True
+Monocytes/MDMs,far,HLA-DQA1,-0.162,22,-0.162,-0.152,0.93,0.73,True,False
+Monocytes/MDMs,far,HLA-DRA,-0.169,22,-0.169,-0.17,1.01,0.77,True,False
+Monocytes/MDMs,far,LUM,-0.232,22,-0.232,-0.127,0.55,0.82,True,True
+Monocytes/MDMs,far,MRC1,-0.2,22,-0.2,-0.193,0.96,0.91,True,False
+Monocytes/MDMs,far,S100A8,0.23,22,0.23,0.122,0.53,0.82,True,False
+Monocytes/MDMs,far,S100A9,0.166,22,0.166,0.082,0.49,0.73,False,False
+Monocytes/MDMs,far,SOD2,0.194,22,0.194,0.114,0.59,0.86,True,False
+Monocytes/MDMs,near,COL1A1,0.374,22,0.374,0.204,0.55,0.95,True,True
+Monocytes/MDMs,near,COL1A2,0.311,22,0.311,0.201,0.65,0.91,True,True
+Monocytes/MDMs,near,COL3A1,0.472,22,0.472,0.294,0.62,1.0,True,True
+Monocytes/MDMs,near,FN1,0.2,22,0.2,0.145,0.73,0.73,True,True
+Monocytes/MDMs,near,HLA-DQA1,0.162,22,0.162,0.152,0.93,0.73,True,True
+Monocytes/MDMs,near,HLA-DRA,0.169,22,0.169,0.17,1.01,0.77,True,False
+Monocytes/MDMs,near,LUM,0.232,22,0.232,0.127,0.55,0.82,True,True
+Monocytes/MDMs,near,MRC1,0.2,22,0.2,0.193,0.96,0.91,True,False
+Monocytes/MDMs,near,S100A8,-0.23,22,-0.23,-0.122,0.53,0.82,True,False
+Monocytes/MDMs,near,S100A9,-0.166,22,-0.166,-0.082,0.49,0.73,False,False
+Monocytes/MDMs,near,SOD2,-0.194,22,-0.194,-0.114,0.59,0.86,True,False
+Multiciliated,far,SCGB1A1,0.462,8,0.462,0.262,0.57,1.0,True,False
+Multiciliated,near,SCGB1A1,-0.462,8,-0.462,-0.262,0.57,1.0,True,False
+Myofibroblasts,far,CCL2,0.151,11,0.151,0.165,1.09,0.91,True,False
+Myofibroblasts,far,CEACAM6,-0.157,11,-0.157,-0.148,0.94,0.91,True,False
+Myofibroblasts,far,COL1A1,-0.573,10,-0.552,-0.419,0.76,1.0,True,False
+Myofibroblasts,far,COL1A2,-0.317,11,-0.317,-0.263,0.83,1.0,True,False
+Myofibroblasts,far,COL3A1,-0.395,11,-0.395,-0.318,0.8,1.0,True,False
+Myofibroblasts,far,DCN,0.284,11,0.284,0.293,1.03,0.91,True,False
+Myofibroblasts,far,MEG3,0.23,11,0.23,0.236,1.03,0.91,True,False
+Myofibroblasts,far,PDGFRA,0.245,10,0.258,0.233,0.9,0.9,True,False
+Myofibroblasts,far,POSTN,-0.635,10,-0.617,-0.416,0.67,1.0,True,False
+Myofibroblasts,far,PTGDS,0.511,11,0.511,0.418,0.82,0.82,True,False
+Myofibroblasts,far,SCGB1A1,0.428,11,0.428,0.132,0.31,0.82,False,False
+Myofibroblasts,far,SPARCL1,0.229,11,0.229,0.268,1.17,1.0,True,False
+Myofibroblasts,near,CCL2,-0.151,11,-0.151,-0.165,1.09,0.91,True,False
+Myofibroblasts,near,CEACAM6,0.157,11,0.157,0.148,0.94,0.91,True,False
+Myofibroblasts,near,COL1A1,0.573,10,0.552,0.419,0.76,1.0,True,False
+Myofibroblasts,near,COL1A2,0.317,11,0.317,0.263,0.83,1.0,True,False
+Myofibroblasts,near,COL3A1,0.395,11,0.395,0.318,0.8,1.0,True,False
+Myofibroblasts,near,DCN,-0.284,11,-0.284,-0.293,1.03,0.91,True,False
+Myofibroblasts,near,MEG3,-0.23,11,-0.23,-0.236,1.03,0.91,True,False
+Myofibroblasts,near,PDGFRA,-0.245,10,-0.258,-0.233,0.9,0.9,True,False
+Myofibroblasts,near,POSTN,0.635,10,0.617,0.416,0.67,1.0,True,False
+Myofibroblasts,near,PTGDS,-0.511,11,-0.511,-0.418,0.82,0.82,True,False
+Myofibroblasts,near,SCGB1A1,-0.428,11,-0.428,-0.132,0.31,0.82,False,False
+Myofibroblasts,near,SPARCL1,-0.229,11,-0.229,-0.268,1.17,1.0,True,False
+NK/NKT,far,COL1A1,-0.502,18,-0.502,-0.248,0.49,0.94,False,True
+NK/NKT,far,COL1A2,-0.347,18,-0.347,-0.253,0.73,0.89,True,True
+NK/NKT,far,COL3A1,-0.492,18,-0.492,-0.292,0.59,1.0,True,True
+NK/NKT,far,LUM,-0.197,18,-0.197,-0.05,0.25,0.67,False,True
+NK/NKT,near,COL1A1,0.502,18,0.502,0.248,0.49,0.94,False,True
+NK/NKT,near,COL1A2,0.347,18,0.347,0.253,0.73,0.89,True,True
+NK/NKT,near,COL3A1,0.492,18,0.492,0.292,0.59,1.0,True,True
+NK/NKT,near,LUM,0.197,18,0.197,0.05,0.25,0.67,False,True
+Neutrophils,far,COL1A1,-0.442,20,-0.442,-0.286,0.65,0.85,True,True
+Neutrophils,far,COL1A2,-0.434,20,-0.434,-0.325,0.75,0.9,True,True
+Neutrophils,far,COL3A1,-0.537,20,-0.537,-0.366,0.68,0.95,True,True
+Neutrophils,far,LUM,-0.244,20,-0.244,-0.137,0.56,0.85,True,True
+Neutrophils,far,SOD2,0.221,20,0.221,0.137,0.62,0.7,True,False
+Neutrophils,near,COL1A1,0.442,20,0.442,0.286,0.65,0.85,True,True
+Neutrophils,near,COL1A2,0.434,20,0.434,0.325,0.75,0.9,True,True
+Neutrophils,near,COL3A1,0.537,20,0.537,0.366,0.68,0.95,True,True
+Neutrophils,near,LUM,0.244,20,0.244,0.137,0.56,0.85,True,True
+Neutrophils,near,SOD2,-0.221,20,-0.221,-0.137,0.62,0.7,True,False
+Plasma,far,COL1A1,-0.41,17,-0.41,-0.31,0.76,1.0,True,True
+Plasma,far,COL1A2,-0.289,17,-0.289,-0.241,0.83,1.0,True,True
+Plasma,far,COL3A1,-0.451,17,-0.451,-0.328,0.73,1.0,True,True
+Plasma,far,LUM,-0.16,17,-0.16,-0.096,0.6,0.76,True,True
+Plasma,far,POSTN,-0.172,17,-0.172,-0.135,0.79,0.94,True,True
+Plasma,near,COL1A1,0.41,17,0.41,0.31,0.76,1.0,True,True
+Plasma,near,COL1A2,0.289,17,0.289,0.241,0.83,1.0,True,True
+Plasma,near,COL3A1,0.451,17,0.451,0.328,0.73,1.0,True,True
+Plasma,near,LUM,0.16,17,0.16,0.096,0.6,0.76,True,True
+Plasma,near,POSTN,0.172,17,0.172,0.135,0.79,0.94,True,False
+Proliferating FBs,far,ACTA2,0.662,18,0.662,0.414,0.63,1.0,True,False
+Proliferating FBs,far,CCN2,0.221,18,0.221,0.136,0.61,0.72,True,False
+Proliferating FBs,far,COL1A1,-0.897,18,-0.897,-0.532,0.59,0.94,True,False
+Proliferating FBs,far,COL1A2,-0.64,18,-0.64,-0.464,0.72,1.0,True,False
+Proliferating FBs,far,COL3A1,-0.952,18,-0.952,-0.705,0.74,1.0,True,False
+Proliferating FBs,far,CSPG4,0.157,18,0.157,0.09,0.57,0.78,True,False
+Proliferating FBs,far,CTHRC1,-0.241,18,-0.241,-0.158,0.65,1.0,True,False
+Proliferating FBs,far,CTNNB1,0.158,18,0.158,0.149,0.94,0.89,True,False
+Proliferating FBs,far,EPAS1,0.272,18,0.272,0.174,0.64,0.89,True,True
+Proliferating FBs,far,FN1,-0.182,18,-0.182,-0.088,0.49,0.61,False,False
+Proliferating FBs,far,HIF1A,0.193,18,0.193,0.129,0.67,0.94,True,False
+Proliferating FBs,far,LUM,-0.574,18,-0.574,-0.289,0.5,1.0,True,False
+Proliferating FBs,far,MEG3,-0.574,18,-0.574,-0.353,0.62,0.94,True,False
+Proliferating FBs,far,PDGFRB,0.216,18,0.216,0.169,0.78,1.0,True,False
+Proliferating FBs,far,POSTN,-0.893,18,-0.893,-0.537,0.6,0.94,True,False
+Proliferating FBs,far,SFRP2,-0.157,18,-0.157,-0.017,0.11,0.61,False,True
+Proliferating FBs,far,SFRP4,-0.21,18,-0.21,-0.075,0.36,0.78,False,True
+Proliferating FBs,far,SOD2,0.157,18,0.157,0.114,0.73,0.72,True,True
+Proliferating FBs,far,SPARCL1,0.333,18,0.333,0.202,0.61,0.72,True,False
+Proliferating FBs,near,ACTA2,-0.662,18,-0.662,-0.414,0.63,1.0,True,False
+Proliferating FBs,near,CCN2,-0.221,18,-0.221,-0.136,0.61,0.72,True,False
+Proliferating FBs,near,COL1A1,0.897,18,0.897,0.532,0.59,0.94,True,False
+Proliferating FBs,near,COL1A2,0.64,18,0.64,0.464,0.72,1.0,True,False
+Proliferating FBs,near,COL3A1,0.952,18,0.952,0.705,0.74,1.0,True,False
+Proliferating FBs,near,CSPG4,-0.157,18,-0.157,-0.09,0.57,0.78,True,False
+Proliferating FBs,near,CTHRC1,0.241,18,0.241,0.158,0.65,1.0,True,False
+Proliferating FBs,near,CTNNB1,-0.158,18,-0.158,-0.149,0.94,0.89,True,False
+Proliferating FBs,near,EPAS1,-0.272,18,-0.272,-0.174,0.64,0.89,True,True
+Proliferating FBs,near,FN1,0.182,18,0.182,0.088,0.49,0.61,False,False
+Proliferating FBs,near,HIF1A,-0.193,18,-0.193,-0.129,0.67,0.94,True,False
+Proliferating FBs,near,LUM,0.574,18,0.574,0.289,0.5,1.0,True,False
+Proliferating FBs,near,MEG3,0.574,18,0.574,0.353,0.62,0.94,True,False
+Proliferating FBs,near,PDGFRB,-0.216,18,-0.216,-0.169,0.78,1.0,True,False
+Proliferating FBs,near,POSTN,0.893,18,0.893,0.537,0.6,0.94,True,False
+Proliferating FBs,near,SFRP2,0.157,18,0.157,0.017,0.11,0.61,False,True
+Proliferating FBs,near,SFRP4,0.21,18,0.21,0.075,0.36,0.78,False,False
+Proliferating FBs,near,SOD2,-0.157,18,-0.157,-0.114,0.73,0.72,True,False
+Proliferating FBs,near,SPARCL1,-0.333,18,-0.333,-0.202,0.61,0.72,True,False
+Proliferating Myeloid,far,COL3A1,-0.587,8,-0.587,-0.397,0.68,1.0,True,True
+Proliferating Myeloid,near,COL3A1,0.587,8,0.587,0.397,0.68,1.0,True,True
+SMCs/Pericytes,far,ACTA2,0.517,27,0.517,0.402,0.78,0.96,True,False
+SMCs/Pericytes,far,COL1A1,-0.339,27,-0.339,-0.246,0.73,0.93,True,False
+SMCs/Pericytes,far,COL1A2,-0.476,27,-0.476,-0.423,0.89,0.96,True,False
+SMCs/Pericytes,far,COL3A1,-0.571,27,-0.571,-0.463,0.81,1.0,True,False
+SMCs/Pericytes,far,DCN,-0.182,27,-0.182,-0.131,0.72,0.85,True,True
+SMCs/Pericytes,far,LUM,-0.313,27,-0.313,-0.223,0.71,0.93,True,True
+SMCs/Pericytes,far,MEG3,-0.368,27,-0.368,-0.342,0.93,1.0,True,True
+SMCs/Pericytes,far,POSTN,-0.189,27,-0.189,-0.122,0.64,0.89,True,True
+SMCs/Pericytes,far,SPARCL1,0.157,27,0.157,0.106,0.67,0.78,True,False
+SMCs/Pericytes,near,ACTA2,-0.517,27,-0.517,-0.402,0.78,0.96,True,False
+SMCs/Pericytes,near,COL1A1,0.339,27,0.339,0.246,0.73,0.93,True,False
+SMCs/Pericytes,near,COL1A2,0.476,27,0.476,0.423,0.89,0.96,True,False
+SMCs/Pericytes,near,COL3A1,0.571,27,0.571,0.463,0.81,1.0,True,False
+SMCs/Pericytes,near,DCN,0.182,27,0.182,0.131,0.72,0.85,True,True
+SMCs/Pericytes,near,LUM,0.313,27,0.313,0.223,0.71,0.93,True,True
+SMCs/Pericytes,near,MEG3,0.368,27,0.368,0.342,0.93,1.0,True,False
+SMCs/Pericytes,near,POSTN,0.189,27,0.189,0.122,0.64,0.89,True,False
+SMCs/Pericytes,near,SPARCL1,-0.157,27,-0.157,-0.106,0.67,0.78,True,False
+Transitional AT2,far,COL1A1,-0.257,12,-0.22,-0.138,0.63,1.0,True,True
+Transitional AT2,far,COL3A1,-0.169,13,-0.174,-0.085,0.49,0.77,False,True
+Transitional AT2,far,ICAM1,-0.258,14,-0.258,-0.246,0.95,1.0,True,False
+Transitional AT2,far,KRT18,-0.181,14,-0.181,-0.177,0.98,1.0,True,False
+Transitional AT2,near,COL1A1,0.257,12,0.22,0.138,0.63,1.0,True,True
+Transitional AT2,near,COL3A1,0.169,13,0.174,0.085,0.49,0.77,False,True
+Transitional AT2,near,ICAM1,0.258,14,0.258,0.246,0.95,1.0,True,False
+Transitional AT2,near,KRT18,0.181,14,0.181,0.177,0.98,1.0,True,False
+Tregs,far,COL1A1,-0.583,13,-0.583,-0.426,0.73,1.0,True,True
+Tregs,far,COL1A2,-0.393,13,-0.393,-0.292,0.74,1.0,True,True
+Tregs,far,COL3A1,-0.617,13,-0.617,-0.438,0.71,1.0,True,True
+Tregs,far,POSTN,-0.225,13,-0.225,-0.171,0.76,1.0,True,True
+Tregs,near,COL1A1,0.583,13,0.583,0.426,0.73,1.0,True,True
+Tregs,near,COL1A2,0.393,13,0.393,0.292,0.74,1.0,True,True
+Tregs,near,COL3A1,0.617,13,0.617,0.438,0.71,1.0,True,True
+Tregs,near,POSTN,0.225,13,0.225,0.171,0.76,1.0,True,False
+Venous,far,ACKR1,0.264,26,0.264,0.214,0.81,0.88,True,False
+Venous,far,CD34,-0.202,26,-0.202,-0.2,0.99,0.88,True,False
+Venous,far,COL15A1,-0.262,26,-0.262,-0.226,0.86,0.96,True,False
+Venous,far,COL1A1,-0.352,26,-0.352,-0.297,0.84,1.0,True,True
+Venous,far,COL1A2,-0.262,26,-0.262,-0.252,0.96,1.0,True,True
+Venous,far,COL3A1,-0.366,26,-0.366,-0.285,0.78,0.96,True,True
+Venous,far,KDR,-0.178,26,-0.178,-0.172,0.97,0.96,True,False
+Venous,far,PLVAP,-0.168,26,-0.168,-0.168,1.0,0.85,True,False
+Venous,far,SOD2,0.191,26,0.191,0.157,0.82,1.0,True,True
+Venous,near,ACKR1,-0.264,26,-0.264,-0.214,0.81,0.88,True,False
+Venous,near,CD34,0.202,26,0.202,0.2,0.99,0.88,True,False
+Venous,near,COL15A1,0.262,26,0.262,0.226,0.86,0.96,True,False
+Venous,near,COL1A1,0.352,26,0.352,0.297,0.84,1.0,True,True
+Venous,near,COL1A2,0.262,26,0.262,0.252,0.96,1.0,True,True
+Venous,near,COL3A1,0.366,26,0.366,0.285,0.78,0.96,True,True
+Venous,near,KDR,0.178,26,0.178,0.172,0.97,0.96,True,False
+Venous,near,PLVAP,0.168,26,0.168,0.168,1.0,0.85,True,False
+Venous,near,SOD2,-0.191,26,-0.191,-0.157,0.82,1.0,True,False
+cDCs,far,COL3A1,-0.368,10,-0.357,-0.083,0.23,0.8,False,True
+cDCs,far,LUM,-0.189,11,-0.189,-0.062,0.33,0.82,False,True
+cDCs,near,COL3A1,0.368,10,0.357,0.083,0.23,0.8,False,True
+cDCs,near,LUM,0.189,11,0.189,0.062,0.33,0.82,False,True

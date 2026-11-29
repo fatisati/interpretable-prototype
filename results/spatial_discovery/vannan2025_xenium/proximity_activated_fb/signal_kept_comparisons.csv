@@ -1,0 +1,24 @@
+name,label_col,label,near,far,genes_group
+AT1 | near,final_CT,AT1,near,far,AT1 | near
+AT2 | near,final_CT,AT2,near,far,AT2 | near
+Alveolar FBs | near,final_CT,Alveolar FBs,near,far,Alveolar FBs | near
+Alveolar Macrophages | near,final_CT,Alveolar Macrophages,near,far,Alveolar Macrophages | near
+B cells | near,final_CT,B cells,near,far,B cells | near
+Basal | near,final_CT,Basal,near,far,Basal | near
+CD4+ T-cells | near,final_CT,CD4+ T-cells,near,far,CD4+ T-cells | near
+CD8+ T-cells | near,final_CT,CD8+ T-cells,near,far,CD8+ T-cells | near
+Capillary | near,final_CT,Capillary,near,far,Capillary | near
+Inflammatory FBs | near,final_CT,Inflammatory FBs,near,far,Inflammatory FBs | near
+Interstitial Macrophages | near,final_CT,Interstitial Macrophages,near,far,Interstitial Macrophages | near
+Lymphatic | near,final_CT,Lymphatic,near,far,Lymphatic | near
+Mast | near,final_CT,Mast,near,far,Mast | near
+Migratory DCs | near,final_CT,Migratory DCs,near,far,Migratory DCs | near
+Monocytes/MDMs | near,final_CT,Monocytes/MDMs,near,far,Monocytes/MDMs | near
+Myofibroblasts | near,final_CT,Myofibroblasts,near,far,Myofibroblasts | near
+Neutrophils | near,final_CT,Neutrophils,near,far,Neutrophils | near
+Plasma | near,final_CT,Plasma,near,far,Plasma | near
+Proliferating FBs | near,final_CT,Proliferating FBs,near,far,Proliferating FBs | near
+SMCs/Pericytes | near,final_CT,SMCs/Pericytes,near,far,SMCs/Pericytes | near
+Transitional AT2 | near,final_CT,Transitional AT2,near,far,Transitional AT2 | near
+Tregs | near,final_CT,Tregs,near,far,Tregs | near
+Venous | near,final_CT,Venous,near,far,Venous | near

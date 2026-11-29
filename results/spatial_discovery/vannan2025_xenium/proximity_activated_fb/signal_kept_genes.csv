@@ -1,0 +1,176 @@
+group,gene,delta
+AT1 | near,AGER,-0.204
+AT1 | near,COL1A1,0.277
+AT1 | near,COL3A1,0.196
+AT1 | near,NAPSA,0.167
+AT1 | near,RTKN2,-0.306
+AT1 | near,VEGFA,-0.209
+AT2 | near,CEACAM6,0.164
+AT2 | near,COL1A1,0.362
+AT2 | near,COL1A2,0.24
+AT2 | near,COL3A1,0.35
+AT2 | near,DMBT1,-0.211
+AT2 | near,FN1,0.167
+AT2 | near,ICAM1,0.179
+AT2 | near,KRT8,0.166
+Alveolar FBs | near,CCN2,-0.227
+Alveolar FBs | near,COL1A1,0.604
+Alveolar FBs | near,COL1A2,0.333
+Alveolar FBs | near,COL3A1,0.615
+Alveolar FBs | near,POSTN,0.51
+Alveolar FBs | near,PTGDS,-0.171
+Alveolar FBs | near,SOD2,-0.161
+Alveolar FBs | near,SPARCL1,-0.185
+Alveolar Macrophages | near,COL1A1,0.424
+Alveolar Macrophages | near,COL1A2,0.33
+Alveolar Macrophages | near,COL3A1,0.487
+Alveolar Macrophages | near,LUM,0.151
+Alveolar Macrophages | near,MCEMP1,-0.259
+B cells | near,COL1A1,0.667
+B cells | near,COL1A2,0.564
+B cells | near,COL3A1,0.759
+B cells | near,CXCL13,-0.434
+B cells | near,CXCR4,-0.263
+B cells | near,FN1,0.274
+B cells | near,LUM,0.401
+B cells | near,POSTN,0.323
+B cells | near,TNFRSF13C,-0.177
+Basal | near,COL1A2,0.228
+Basal | near,COL3A1,0.321
+Basal | near,CXCL14,0.217
+Basal | near,EPAS1,-0.196
+Basal | near,ITGAV,0.162
+Basal | near,KRT5,0.301
+Basal | near,KRT6A,0.233
+Basal | near,MMP7,0.254
+Basal | near,S100A2,0.313
+Basal | near,SOD2,-0.187
+Basal | near,XBP1,-0.274
+CD4+ T-cells | near,COL1A1,0.525
+CD4+ T-cells | near,COL1A2,0.377
+CD4+ T-cells | near,COL3A1,0.561
+CD4+ T-cells | near,POSTN,0.164
+CD8+ T-cells | near,CCL5,-0.189
+CD8+ T-cells | near,CD8A,-0.183
+CD8+ T-cells | near,COL1A1,0.784
+CD8+ T-cells | near,COL1A2,0.587
+CD8+ T-cells | near,COL3A1,0.787
+CD8+ T-cells | near,CXCR4,-0.16
+CD8+ T-cells | near,FN1,0.237
+CD8+ T-cells | near,GZMA,-0.209
+CD8+ T-cells | near,GZMK,-0.202
+CD8+ T-cells | near,LUM,0.412
+CD8+ T-cells | near,POSTN,0.379
+Capillary | near,COL1A1,0.337
+Capillary | near,COL1A2,0.288
+Capillary | near,COL3A1,0.414
+Inflammatory FBs | near,COL1A1,0.405
+Inflammatory FBs | near,COL1A2,0.251
+Inflammatory FBs | near,COL3A1,0.436
+Inflammatory FBs | near,ICAM1,-0.16
+Inflammatory FBs | near,MEG3,0.237
+Inflammatory FBs | near,POSTN,0.246
+Inflammatory FBs | near,SOD2,-0.174
+Interstitial Macrophages | near,COL1A1,0.496
+Interstitial Macrophages | near,COL1A2,0.338
+Interstitial Macrophages | near,COL3A1,0.531
+Interstitial Macrophages | near,HLA-DQA1,0.199
+Interstitial Macrophages | near,LYZ,0.257
+Interstitial Macrophages | near,POSTN,0.168
+Lymphatic | near,COL1A1,0.491
+Lymphatic | near,COL1A2,0.381
+Lymphatic | near,COL3A1,0.533
+Lymphatic | near,LUM,0.2
+Mast | near,COL1A1,0.679
+Mast | near,COL1A2,0.462
+Mast | near,COL3A1,0.689
+Mast | near,LUM,0.278
+Mast | near,POSTN,0.25
+Migratory DCs | near,AIF1,0.18
+Migratory DCs | near,CCR7,-0.54
+Migratory DCs | near,CD1C,0.202
+Migratory DCs | near,CD44,-0.205
+Migratory DCs | near,CST3,0.448
+Migratory DCs | near,FCER1A,0.28
+Migratory DCs | near,FCER1G,0.161
+Migratory DCs | near,HLA-DQA1,0.265
+Migratory DCs | near,HLA-DRA,0.24
+Migratory DCs | near,IL7R,-0.53
+Migratory DCs | near,ITGAX,0.227
+Migratory DCs | near,LAMP3,-0.629
+Migratory DCs | near,LYZ,0.514
+Migratory DCs | near,MRC1,0.218
+Migratory DCs | near,MS4A7,0.268
+Migratory DCs | near,NFKB1,-0.184
+Monocytes/MDMs | near,COL1A1,0.374
+Monocytes/MDMs | near,COL1A2,0.311
+Monocytes/MDMs | near,COL3A1,0.472
+Monocytes/MDMs | near,FN1,0.2
+Monocytes/MDMs | near,HLA-DQA1,0.162
+Monocytes/MDMs | near,HLA-DRA,0.169
+Monocytes/MDMs | near,LUM,0.232
+Monocytes/MDMs | near,MRC1,0.2
+Monocytes/MDMs | near,S100A8,-0.23
+Monocytes/MDMs | near,SOD2,-0.194
+Myofibroblasts | near,CCL2,-0.151
+Myofibroblasts | near,CEACAM6,0.157
+Myofibroblasts | near,COL1A1,0.573
+Myofibroblasts | near,COL1A2,0.317
+Myofibroblasts | near,COL3A1,0.395
+Myofibroblasts | near,DCN,-0.284
+Myofibroblasts | near,MEG3,-0.23
+Myofibroblasts | near,PDGFRA,-0.245
+Myofibroblasts | near,POSTN,0.635
+Myofibroblasts | near,PTGDS,-0.511
+Myofibroblasts | near,SPARCL1,-0.229
+Neutrophils | near,COL1A1,0.442
+Neutrophils | near,COL1A2,0.434
+Neutrophils | near,COL3A1,0.537
+Neutrophils | near,LUM,0.244
+Neutrophils | near,SOD2,-0.221
+Plasma | near,COL1A1,0.41
+Plasma | near,COL1A2,0.289
+Plasma | near,COL3A1,0.451
+Plasma | near,LUM,0.16
+Plasma | near,POSTN,0.172
+Proliferating FBs | near,ACTA2,-0.662
+Proliferating FBs | near,CCN2,-0.221
+Proliferating FBs | near,COL1A1,0.897
+Proliferating FBs | near,COL1A2,0.64
+Proliferating FBs | near,COL3A1,0.952
+Proliferating FBs | near,CSPG4,-0.157
+Proliferating FBs | near,CTHRC1,0.241
+Proliferating FBs | near,CTNNB1,-0.158
+Proliferating FBs | near,EPAS1,-0.272
+Proliferating FBs | near,HIF1A,-0.193
+Proliferating FBs | near,LUM,0.574
+Proliferating FBs | near,MEG3,0.574
+Proliferating FBs | near,PDGFRB,-0.216
+Proliferating FBs | near,POSTN,0.893
+Proliferating FBs | near,SOD2,-0.157
+Proliferating FBs | near,SPARCL1,-0.333
+SMCs/Pericytes | near,ACTA2,-0.517
+SMCs/Pericytes | near,COL1A1,0.339
+SMCs/Pericytes | near,COL1A2,0.476
+SMCs/Pericytes | near,COL3A1,0.571
+SMCs/Pericytes | near,DCN,0.182
+SMCs/Pericytes | near,LUM,0.313
+SMCs/Pericytes | near,MEG3,0.368
+SMCs/Pericytes | near,POSTN,0.189
+SMCs/Pericytes | near,SPARCL1,-0.157
+Transitional AT2 | near,COL1A1,0.257
+Transitional AT2 | near,ICAM1,0.258
+Transitional AT2 | near,KRT18,0.181
+Tregs | near,COL1A1,0.583
+Tregs | near,COL1A2,0.393
+Tregs | near,COL3A1,0.617
+Tregs | near,POSTN,0.225
+Venous | near,ACKR1,-0.264
+Venous | near,CD34,0.202
+Venous | near,COL15A1,0.262
+Venous | near,COL1A1,0.352
+Venous | near,COL1A2,0.262
+Venous | near,COL3A1,0.366
+Venous | near,KDR,0.178
+Venous | near,PLVAP,0.168
+Venous | near,SOD2,-0.191

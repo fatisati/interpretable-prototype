@@ -1,0 +1,44 @@
+{
+  "params": {
+    "h5ad": "datasets/processed/vannan2025_xenium/vannan2025_xenium.h5ad",
+    "cell_type": "final_CT",
+    "niche": "fb_proximity",
+    "niche_csv": "runs/spatial_discovery/vannan2025_xenium/proximity_activated_fb.csv",
+    "patient": "patient",
+    "sample_col": "sample",
+    "hits": "results/spatial_discovery/vannan2025_xenium/proximity_activated_fb/genes.csv",
+    "exclude_niche": [
+      "",
+      "mid"
+    ],
+    "k": 10,
+    "bins": 4,
+    "min_bin": 5,
+    "min_cells": 20,
+    "retain": 0.5
+  },
+  "hits": 428,
+  "checked": 428,
+  "survive": 358,
+  "do_not_survive": 70,
+  "environment": {
+    "python": "3.11.18",
+    "anndata": "0.12.19",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1"
+  },
+  "run_history": [
+    {
+      "script": "discovery/spillover_check.py",
+      "command": "python discovery/spillover_check.py --h5ad datasets/processed/vannan2025_xenium/vannan2025_xenium.h5ad --cell-type final_CT --niche fb_proximity --niche-csv runs/spatial_discovery/vannan2025_xenium/proximity_activated_fb.csv --patient patient --sample-col sample --exclude-niche '' mid --hits results/spatial_discovery/vannan2025_xenium/proximity_activated_fb/genes.csv",
+      "git_commit": "b18ccf5268e3a7dc67a862c2bd14432988e6d1b2",
+      "git_dirty": false,
+      "git_dirty_files": [],
+      "script_committed": true,
+      "started_at": "2026-11-29T16:34:57-05:00",
+      "finished_at": "2026-11-29T16:35:13-05:00"
+    }
+  ]
+}

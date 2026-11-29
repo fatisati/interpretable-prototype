@@ -1,0 +1,12 @@
+name,label_col,label,near,far,genes_group
+AT1 | near,final_CT,AT1,near,far,AT1 | near
+AT2 | near,final_CT,AT2,near,far,AT2 | near
+Alveolar FBs | near,final_CT,Alveolar FBs,near,far,Alveolar FBs | near
+B cells | near,final_CT,B cells,near,far,B cells | near
+Basal | near,final_CT,Basal,near,far,Basal | near
+CD8+ T-cells | near,final_CT,CD8+ T-cells,near,far,CD8+ T-cells | near
+Migratory DCs | near,final_CT,Migratory DCs,near,far,Migratory DCs | near
+Monocytes/MDMs | near,final_CT,Monocytes/MDMs,near,far,Monocytes/MDMs | near
+Myofibroblasts | near,final_CT,Myofibroblasts,near,far,Myofibroblasts | near
+Proliferating FBs | near,final_CT,Proliferating FBs,near,far,Proliferating FBs | near
+Venous | near,final_CT,Venous,near,far,Venous | near

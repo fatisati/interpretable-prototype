@@ -1,0 +1,45 @@
+{
+  "params": {
+    "h5ad": "datasets/processed/vannan2025_xenium/vannan2025_xenium.h5ad",
+    "cell_type": "final_CT",
+    "niche": "fb_proximity",
+    "niche_csv": "runs/spatial_discovery/vannan2025_xenium/proximity_activated_fb.csv",
+    "patient": "patient",
+    "out": "results/spatial_discovery/vannan2025_xenium/proximity_activated_fb",
+    "exclude_niche": [
+      "",
+      "mid"
+    ],
+    "min_cells": 20,
+    "min_patients": 5,
+    "min_delta": 0.15,
+    "spill_frac": 0.3,
+    "stratify": null,
+    "min_gene_frac": 0.0,
+    "rule": "across-patients"
+  },
+  "n_cells_used": 787879,
+  "n_genes": 343,
+  "pairs_with_cells": 92,
+  "pairs_tested": 62,
+  "pairs_with_a_change": 43,
+  "environment": {
+    "python": "3.11.18",
+    "anndata": "0.12.19",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1"
+  },
+  "run_history": [
+    {
+      "script": "discovery/niche_ground_truth.py",
+      "command": "python discovery/niche_ground_truth.py --h5ad datasets/processed/vannan2025_xenium/vannan2025_xenium.h5ad --cell-type final_CT --niche fb_proximity --niche-csv runs/spatial_discovery/vannan2025_xenium/proximity_activated_fb.csv --patient patient --min-delta 0.15 --exclude-niche '' mid --out results/spatial_discovery/vannan2025_xenium/proximity_activated_fb",
+      "git_commit": "b18ccf5268e3a7dc67a862c2bd14432988e6d1b2",
+      "git_dirty": false,
+      "git_dirty_files": [],
+      "script_committed": true,
+      "started_at": "2026-11-29T16:34:44-05:00",
+      "finished_at": "2026-11-29T16:34:54-05:00"
+    }
+  ]
+}

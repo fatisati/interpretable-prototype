@@ -1,0 +1,429 @@
+cell_type,niche,gene,delta,fdr,patients,frac_patients_same_direction,spillover_flag,top_expressing_type
+AT1,far,AGER,0.204,0.0013016476849528169,20,0.9,False,AT1
+AT1,far,COL1A1,-0.277,5.602339209684852e-08,20,1.0,True,Activated Fibrotic FBs
+AT1,far,COL3A1,-0.196,0.00044163049149112166,20,0.9,True,Activated Fibrotic FBs
+AT1,far,NAPSA,-0.167,0.030130513415736044,20,0.85,False,AT2
+AT1,far,RTKN2,0.306,0.0030426225307972547,20,0.9,False,AT1
+AT1,far,VEGFA,0.209,0.0030426225307972547,20,0.85,False,AT1
+AT1,near,AGER,-0.204,0.0013016083528592686,20,0.9,False,AT1
+AT1,near,COL1A1,0.277,5.602288425289042e-08,20,1.0,True,Activated Fibrotic FBs
+AT1,near,COL3A1,0.196,0.0004416311377972777,20,0.9,True,Activated Fibrotic FBs
+AT1,near,NAPSA,0.167,0.030131460486143694,20,0.85,False,AT2
+AT1,near,RTKN2,-0.306,0.003042586780565825,20,0.9,False,AT1
+AT1,near,VEGFA,-0.209,0.003042586780565825,20,0.85,False,AT1
+AT2,far,CEACAM6,-0.164,0.008603319415610268,26,0.77,False,RASC
+AT2,far,COL1A1,-0.362,7.685380706510166e-06,26,0.96,True,Activated Fibrotic FBs
+AT2,far,COL1A2,-0.24,7.685380706510166e-06,26,0.92,True,Activated Fibrotic FBs
+AT2,far,COL3A1,-0.35,1.1732067871448767e-05,26,0.92,True,Activated Fibrotic FBs
+AT2,far,DMBT1,0.211,0.011961647331630553,26,0.85,False,Proliferating AT2
+AT2,far,FN1,-0.167,0.0017570011585285679,26,0.96,True,Inflammatory FBs
+AT2,far,ICAM1,-0.179,0.008185418845390773,26,0.77,False,KRT5-/KRT17+
+AT2,far,KRT8,-0.166,0.00014015601407994907,26,0.88,False,KRT5-/KRT17+
+AT2,near,CEACAM6,0.164,0.008603659265272488,26,0.77,False,RASC
+AT2,near,COL1A1,0.362,7.685222450268211e-06,26,0.96,True,Activated Fibrotic FBs
+AT2,near,COL1A2,0.24,7.685222450268211e-06,26,0.92,True,Activated Fibrotic FBs
+AT2,near,COL3A1,0.35,1.1732134910547598e-05,26,0.92,True,Activated Fibrotic FBs
+AT2,near,DMBT1,-0.211,0.011961219296006959,26,0.85,False,Proliferating AT2
+AT2,near,FN1,0.167,0.0017571146179252662,26,0.96,True,Inflammatory FBs
+AT2,near,ICAM1,0.179,0.008180712385640006,26,0.77,False,KRT5-/KRT17+
+AT2,near,KRT8,0.166,0.00014015532672263946,26,0.88,False,KRT5-/KRT17+
+Alveolar FBs,far,CCN2,0.227,2.9563646690406765e-05,32,0.84,False,Multiciliated
+Alveolar FBs,far,COL1A1,-0.604,5.352306436429257e-11,32,0.97,False,Activated Fibrotic FBs
+Alveolar FBs,far,COL1A2,-0.333,5.338887316798784e-11,32,0.97,False,Activated Fibrotic FBs
+Alveolar FBs,far,COL3A1,-0.615,3.888250768045512e-11,32,0.97,False,Activated Fibrotic FBs
+Alveolar FBs,far,LUM,-0.216,4.686746143625515e-05,32,0.88,False,Activated Fibrotic FBs
+Alveolar FBs,far,POSTN,-0.51,4.211991577964505e-10,32,0.97,True,Activated Fibrotic FBs
+Alveolar FBs,far,PTGDS,0.171,0.0002055421529969932,32,0.78,False,Inflammatory FBs
+Alveolar FBs,far,SOD2,0.161,1.5293804334899206e-05,32,0.91,False,Mesothelial
+Alveolar FBs,far,SPARCL1,0.185,3.911321692332007e-08,32,0.97,False,Venous
+Alveolar FBs,near,CCN2,-0.227,2.956815947102504e-05,32,0.84,False,Multiciliated
+Alveolar FBs,near,COL1A1,0.604,5.3521552951439636e-11,32,0.97,False,Activated Fibrotic FBs
+Alveolar FBs,near,COL1A2,0.333,5.336310425885403e-11,32,0.97,False,Activated Fibrotic FBs
+Alveolar FBs,near,COL3A1,0.615,3.8878603853376105e-11,32,0.97,False,Activated Fibrotic FBs
+Alveolar FBs,near,LUM,0.216,4.687369868109926e-05,32,0.88,False,Activated Fibrotic FBs
+Alveolar FBs,near,POSTN,0.51,4.2120145014167753e-10,32,0.97,False,Activated Fibrotic FBs
+Alveolar FBs,near,PTGDS,-0.171,0.00020555624470472737,32,0.78,False,Inflammatory FBs
+Alveolar FBs,near,SOD2,-0.161,1.529567327281872e-05,32,0.91,False,Mesothelial
+Alveolar FBs,near,SPARCL1,-0.185,3.912988122279323e-08,32,0.97,False,Venous
+Alveolar Macrophages,far,COL1A1,-0.424,0.012902745394434187,10,1.0,True,Activated Fibrotic FBs
+Alveolar Macrophages,far,COL1A2,-0.33,0.015183030820148626,10,1.0,True,Activated Fibrotic FBs
+Alveolar Macrophages,far,COL3A1,-0.487,0.00929064654280593,10,1.0,True,Activated Fibrotic FBs
+Alveolar Macrophages,far,LUM,-0.151,0.00929064654280593,10,1.0,True,Activated Fibrotic FBs
+Alveolar Macrophages,far,MCEMP1,0.259,0.01264529509988582,10,1.0,False,Alveolar Macrophages
+Alveolar Macrophages,near,COL1A1,0.424,0.0129027576893848,10,1.0,True,Activated Fibrotic FBs
+Alveolar Macrophages,near,COL1A2,0.33,0.015183024386641977,10,1.0,True,Activated Fibrotic FBs
+Alveolar Macrophages,near,COL3A1,0.487,0.009290661669228564,10,1.0,True,Activated Fibrotic FBs
+Alveolar Macrophages,near,LUM,0.151,0.009290661669228564,10,1.0,True,Activated Fibrotic FBs
+Alveolar Macrophages,near,MCEMP1,-0.259,0.012644827611163346,10,1.0,False,Alveolar Macrophages
+B cells,far,COL1A1,-0.667,1.1153926365261205e-05,15,1.0,True,Activated Fibrotic FBs
+B cells,far,COL1A2,-0.564,6.635533762650615e-05,15,1.0,True,Activated Fibrotic FBs
+B cells,far,COL3A1,-0.759,2.5783157444669624e-06,15,1.0,True,Activated Fibrotic FBs
+B cells,far,CXCL13,0.434,0.016940017069161404,15,0.8,False,Proliferating B cells
+B cells,far,CXCR4,0.263,0.00011413816694247769,15,0.93,False,B cells
+B cells,far,DCN,-0.16,0.017323228377726627,15,0.87,True,Adventitial FBs
+B cells,far,FN1,-0.274,0.012074701217053542,15,0.93,True,Inflammatory FBs
+B cells,far,LUM,-0.401,6.635533762650615e-05,15,0.93,True,Activated Fibrotic FBs
+B cells,far,POSTN,-0.323,0.00013186198984472958,15,1.0,True,Activated Fibrotic FBs
+B cells,far,SFRP2,-0.187,0.017323228377726627,15,0.87,True,Adventitial FBs
+B cells,far,TNFRSF13C,0.177,0.016940017069161404,15,0.93,False,B cells
+B cells,near,COL1A1,0.667,1.1153815420597768e-05,15,1.0,True,Activated Fibrotic FBs
+B cells,near,COL1A2,0.564,6.63574097361863e-05,15,1.0,True,Activated Fibrotic FBs
+B cells,near,COL3A1,0.759,2.578307467262457e-06,15,1.0,True,Activated Fibrotic FBs
+B cells,near,CXCL13,-0.434,0.016939969196526183,15,0.8,False,Proliferating B cells
+B cells,near,CXCR4,-0.263,0.00011414609720565992,15,0.93,False,B cells
+B cells,near,DCN,0.16,0.017323461953447382,15,0.87,True,Adventitial FBs
+B cells,near,FN1,0.274,0.012074821801110717,15,0.93,True,Inflammatory FBs
+B cells,near,LUM,0.401,6.63574097361863e-05,15,0.93,True,Activated Fibrotic FBs
+B cells,near,POSTN,0.323,0.00013186172177804065,15,1.0,False,Activated Fibrotic FBs
+B cells,near,SFRP2,0.187,0.017323461953447382,15,0.87,True,Adventitial FBs
+B cells,near,TNFRSF13C,-0.177,0.016939969196526183,15,0.93,False,B cells
+Basal,far,COL1A1,-0.375,4.756941722745617e-05,19,1.0,True,Activated Fibrotic FBs
+Basal,far,COL1A2,-0.228,7.253963712220981e-05,19,0.89,True,Activated Fibrotic FBs
+Basal,far,COL3A1,-0.321,2.6018072333558292e-05,19,1.0,True,Activated Fibrotic FBs
+Basal,far,CXCL14,-0.217,0.002380772153513741,19,0.95,True,Adventitial FBs
+Basal,far,EPAS1,0.196,0.0037256278186099476,19,0.79,False,Arteriole
+Basal,far,FN1,-0.266,4.756941722745617e-05,19,0.89,True,Inflammatory FBs
+Basal,far,ITGAV,-0.162,0.0003216633053322194,19,1.0,False,KRT5-/KRT17+
+Basal,far,KRT5,-0.301,0.0022429237902167817,19,0.89,False,Basal
+Basal,far,KRT6A,-0.233,0.008477359385288092,19,0.89,False,Proliferating Airway
+Basal,far,MMP7,-0.254,0.003492933979750568,19,0.89,False,RASC
+Basal,far,S100A2,-0.313,0.002122570338156307,19,0.89,False,Proliferating Airway
+Basal,far,SCGB1A1,0.54,4.611731308444427e-05,19,1.0,False,Goblet
+Basal,far,SOD2,0.187,0.0019348307801421367,19,0.89,False,Mesothelial
+Basal,far,XBP1,0.274,7.748974014729406e-05,19,1.0,False,Plasma
+Basal,near,COL1A1,0.375,4.75684885420574e-05,19,1.0,True,Activated Fibrotic FBs
+Basal,near,COL1A2,0.228,7.254011791047566e-05,19,0.89,True,Activated Fibrotic FBs
+Basal,near,COL3A1,0.321,2.6018124113356156e-05,19,1.0,True,Activated Fibrotic FBs
+Basal,near,CXCL14,0.217,0.0023807692174524467,19,0.95,True,Adventitial FBs
+Basal,near,EPAS1,-0.196,0.0037255805768619307,19,0.79,False,Arteriole
+Basal,near,FN1,0.266,4.75684885420574e-05,19,0.89,True,Inflammatory FBs
+Basal,near,ITGAV,0.162,0.0003216669308977043,19,1.0,False,KRT5-/KRT17+
+Basal,near,KRT5,0.301,0.0022429892222182043,19,0.89,False,Basal
+Basal,near,KRT6A,0.233,0.00847726839781966,19,0.89,False,Proliferating Airway
+Basal,near,MMP7,0.254,0.003492879758233575,19,0.89,False,RASC
+Basal,near,S100A2,0.313,0.002122572629241384,19,0.89,False,Proliferating Airway
+Basal,near,SCGB1A1,-0.54,4.61169430315462e-05,19,1.0,False,Goblet
+Basal,near,SOD2,-0.187,0.0019348440982904368,19,0.89,False,Mesothelial
+Basal,near,XBP1,-0.274,7.749143461732941e-05,19,1.0,False,Plasma
+CD4+ T-cells,far,COL1A1,-0.525,2.0685403150030253e-08,25,1.0,True,Activated Fibrotic FBs
+CD4+ T-cells,far,COL1A2,-0.377,7.080614550043408e-09,25,1.0,True,Activated Fibrotic FBs
+CD4+ T-cells,far,COL3A1,-0.561,7.080614550043408e-09,25,1.0,True,Activated Fibrotic FBs
+CD4+ T-cells,far,JCHAIN,0.168,0.004165900259794781,25,0.84,True,Plasma
+CD4+ T-cells,far,LUM,-0.239,1.8201001573443273e-07,25,1.0,False,Activated Fibrotic FBs
+CD4+ T-cells,far,POSTN,-0.164,4.4001806844319195e-06,25,0.96,True,Activated Fibrotic FBs
+CD4+ T-cells,near,COL1A1,0.525,2.0685732840087642e-08,25,1.0,True,Activated Fibrotic FBs
+CD4+ T-cells,near,COL1A2,0.377,7.080698962658102e-09,25,1.0,True,Activated Fibrotic FBs
+CD4+ T-cells,near,COL3A1,0.561,7.080698962658102e-09,25,1.0,True,Activated Fibrotic FBs
+CD4+ T-cells,near,JCHAIN,-0.168,0.004165934834561474,25,0.84,False,Plasma
+CD4+ T-cells,near,LUM,0.239,1.8201958060166767e-07,25,1.0,False,Activated Fibrotic FBs
+CD4+ T-cells,near,POSTN,0.164,4.400132070405142e-06,25,0.96,False,Activated Fibrotic FBs
+CD8+ T-cells,far,CCL5,0.189,0.0003947559711092999,23,0.87,False,CD8+ T-cells
+CD8+ T-cells,far,CD8A,0.183,0.005200239486901647,23,0.91,False,CD8+ T-cells
+CD8+ T-cells,far,COL1A1,-0.784,1.0199014454612408e-08,23,1.0,False,Activated Fibrotic FBs
+CD8+ T-cells,far,COL1A2,-0.587,1.0199014454612408e-08,23,1.0,False,Activated Fibrotic FBs
+CD8+ T-cells,far,COL3A1,-0.787,1.2576697087648518e-08,23,1.0,False,Activated Fibrotic FBs
+CD8+ T-cells,far,CXCR4,0.16,4.6280120321151565e-05,23,0.91,False,B cells
+CD8+ T-cells,far,FN1,-0.237,0.0002073949306515438,23,0.91,False,Inflammatory FBs
+CD8+ T-cells,far,GZMA,0.209,0.00044823719156723764,23,0.91,False,Proliferating NK/NKT
+CD8+ T-cells,far,GZMK,0.202,0.0001117920647178956,23,0.91,False,CD8+ T-cells
+CD8+ T-cells,far,JCHAIN,0.23,0.00043948930673009173,23,0.87,True,Plasma
+CD8+ T-cells,far,LUM,-0.412,1.0199014454612408e-08,23,1.0,False,Activated Fibrotic FBs
+CD8+ T-cells,far,POSTN,-0.379,1.3996257274771652e-06,23,0.96,True,Activated Fibrotic FBs
+CD8+ T-cells,far,SFRP2,-0.214,7.418507715099276e-05,23,0.96,True,Adventitial FBs
+CD8+ T-cells,near,CCL5,-0.189,0.00039476679021115395,23,0.87,False,CD8+ T-cells
+CD8+ T-cells,near,CD8A,-0.183,0.005200276114965882,23,0.91,False,CD8+ T-cells
+CD8+ T-cells,near,COL1A1,0.784,1.0198973481047443e-08,23,1.0,False,Activated Fibrotic FBs
+CD8+ T-cells,near,COL1A2,0.587,1.0198973481047443e-08,23,1.0,False,Activated Fibrotic FBs
+CD8+ T-cells,near,COL3A1,0.787,1.2576666859277667e-08,23,1.0,False,Activated Fibrotic FBs
+CD8+ T-cells,near,CXCR4,-0.16,4.628402636934408e-05,23,0.91,False,B cells
+CD8+ T-cells,near,FN1,0.237,0.00020738653756075223,23,0.91,False,Inflammatory FBs
+CD8+ T-cells,near,GZMA,-0.209,0.0004483475121093809,23,0.91,False,Proliferating NK/NKT
+CD8+ T-cells,near,GZMK,-0.202,0.00011179507503353201,23,0.91,False,CD8+ T-cells
+CD8+ T-cells,near,JCHAIN,-0.23,0.0004394865434220503,23,0.87,False,Plasma
+CD8+ T-cells,near,LUM,0.412,1.0198973481047443e-08,23,1.0,False,Activated Fibrotic FBs
+CD8+ T-cells,near,POSTN,0.379,1.3996458959947005e-06,23,0.96,False,Activated Fibrotic FBs
+CD8+ T-cells,near,SFRP2,0.214,7.418458881972611e-05,23,0.96,True,Adventitial FBs
+Capillary,far,COL1A1,-0.337,9.30149599255936e-07,28,0.93,True,Activated Fibrotic FBs
+Capillary,far,COL1A2,-0.288,1.6898503698108565e-07,28,0.96,True,Activated Fibrotic FBs
+Capillary,far,COL3A1,-0.414,7.423353745640462e-08,28,1.0,True,Activated Fibrotic FBs
+Capillary,far,LUM,-0.161,6.047154418780738e-06,28,0.96,True,Activated Fibrotic FBs
+Capillary,far,POSTN,-0.177,0.00010006356985017208,28,0.89,True,Activated Fibrotic FBs
+Capillary,near,COL1A1,0.337,9.301646631119125e-07,28,0.93,True,Activated Fibrotic FBs
+Capillary,near,COL1A2,0.288,1.6902258093785084e-07,28,0.96,True,Activated Fibrotic FBs
+Capillary,near,COL3A1,0.414,7.424177601694968e-08,28,1.0,True,Activated Fibrotic FBs
+Capillary,near,LUM,0.161,6.047009615162502e-06,28,0.96,True,Activated Fibrotic FBs
+Capillary,near,POSTN,0.177,0.00010005885868928871,28,0.89,False,Activated Fibrotic FBs
+Inflammatory FBs,far,COL1A1,-0.405,6.766838038509477e-07,21,1.0,False,Activated Fibrotic FBs
+Inflammatory FBs,far,COL1A2,-0.251,8.93213270934538e-05,21,1.0,False,Activated Fibrotic FBs
+Inflammatory FBs,far,COL3A1,-0.436,4.648242219974813e-06,21,1.0,False,Activated Fibrotic FBs
+Inflammatory FBs,far,ICAM1,0.16,0.020955553476920196,21,0.86,False,KRT5-/KRT17+
+Inflammatory FBs,far,MEG3,-0.237,0.0033209597810566174,21,0.95,False,Subpleural FBs
+Inflammatory FBs,far,POSTN,-0.246,8.423172764572967e-05,21,0.95,True,Activated Fibrotic FBs
+Inflammatory FBs,far,SFRP2,-0.294,5.8438297920643855e-05,21,0.95,True,Adventitial FBs
+Inflammatory FBs,far,SOD2,0.174,0.04704404511834746,21,0.86,False,Mesothelial
+Inflammatory FBs,near,COL1A1,0.405,6.767292171348347e-07,21,1.0,False,Activated Fibrotic FBs
+Inflammatory FBs,near,COL1A2,0.251,8.932449586709687e-05,21,1.0,False,Activated Fibrotic FBs
+Inflammatory FBs,near,COL3A1,0.436,4.648019292976315e-06,21,1.0,False,Activated Fibrotic FBs
+Inflammatory FBs,near,ICAM1,-0.16,0.020955496359602775,21,0.86,False,KRT5-/KRT17+
+Inflammatory FBs,near,MEG3,0.237,0.0033210565772070016,21,0.95,False,Subpleural FBs
+Inflammatory FBs,near,POSTN,0.246,8.423175376905957e-05,21,0.95,False,Activated Fibrotic FBs
+Inflammatory FBs,near,SFRP2,0.294,5.84397052831886e-05,21,0.95,True,Adventitial FBs
+Inflammatory FBs,near,SOD2,-0.174,0.047045038940118813,21,0.86,False,Mesothelial
+Interstitial Macrophages,far,COL1A1,-0.496,1.6370927191392324e-09,29,1.0,True,Activated Fibrotic FBs
+Interstitial Macrophages,far,COL1A2,-0.338,1.6370927191392324e-09,29,1.0,True,Activated Fibrotic FBs
+Interstitial Macrophages,far,COL3A1,-0.531,1.3435032816801036e-09,29,0.97,True,Activated Fibrotic FBs
+Interstitial Macrophages,far,HLA-DQA1,-0.199,2.9469878515209528e-06,29,0.97,False,cDCs
+Interstitial Macrophages,far,LUM,-0.205,1.008217009560924e-07,29,0.93,True,Activated Fibrotic FBs
+Interstitial Macrophages,far,LYZ,-0.257,0.00017258819746439262,29,0.86,False,Monocytes/MDMs
+Interstitial Macrophages,far,POSTN,-0.168,1.4843641317341124e-06,29,0.93,True,Activated Fibrotic FBs
+Interstitial Macrophages,near,COL1A1,0.496,1.6371136256913438e-09,29,1.0,True,Activated Fibrotic FBs
+Interstitial Macrophages,near,COL1A2,0.338,1.6371136256913438e-09,29,1.0,True,Activated Fibrotic FBs
+Interstitial Macrophages,near,COL3A1,0.531,1.3435354340320396e-09,29,0.97,True,Activated Fibrotic FBs
+Interstitial Macrophages,near,HLA-DQA1,0.199,2.946177145945863e-06,29,0.97,False,cDCs
+Interstitial Macrophages,near,LUM,0.205,1.008177063995019e-07,29,0.93,True,Activated Fibrotic FBs
+Interstitial Macrophages,near,LYZ,0.257,0.00017257517694893476,29,0.86,False,Monocytes/MDMs
+Interstitial Macrophages,near,POSTN,0.168,1.4843575135057893e-06,29,0.93,False,Activated Fibrotic FBs
+Lymphatic,far,COL1A1,-0.491,0.006581628838013741,12,1.0,True,Activated Fibrotic FBs
+Lymphatic,far,COL1A2,-0.381,0.003111120964015034,12,1.0,True,Activated Fibrotic FBs
+Lymphatic,far,COL3A1,-0.533,0.003111120964015034,12,1.0,True,Activated Fibrotic FBs
+Lymphatic,far,LUM,-0.2,0.016633675704788686,12,1.0,True,Activated Fibrotic FBs
+Lymphatic,near,COL1A1,0.491,0.006581636573900183,12,1.0,True,Activated Fibrotic FBs
+Lymphatic,near,COL1A2,0.381,0.003111149294772978,12,1.0,True,Activated Fibrotic FBs
+Lymphatic,near,COL3A1,0.533,0.003111149294772978,12,1.0,True,Activated Fibrotic FBs
+Lymphatic,near,LUM,0.2,0.01663379595820235,12,1.0,True,Activated Fibrotic FBs
+Mast,far,COL1A1,-0.679,7.276118982764052e-07,21,0.95,True,Activated Fibrotic FBs
+Mast,far,COL1A2,-0.462,5.243147624738403e-07,21,1.0,False,Activated Fibrotic FBs
+Mast,far,COL3A1,-0.689,5.243147624738403e-07,21,1.0,True,Activated Fibrotic FBs
+Mast,far,JCHAIN,0.236,0.0027971961437871194,21,1.0,True,Plasma
+Mast,far,LUM,-0.278,7.864901698478913e-07,21,1.0,False,Activated Fibrotic FBs
+Mast,far,POSTN,-0.25,4.439339524878792e-06,21,0.95,True,Activated Fibrotic FBs
+Mast,near,COL1A1,0.679,7.27609689176822e-07,21,0.95,True,Activated Fibrotic FBs
+Mast,near,COL1A2,0.462,5.243132802483836e-07,21,1.0,False,Activated Fibrotic FBs
+Mast,near,COL3A1,0.689,5.243132802483836e-07,21,1.0,True,Activated Fibrotic FBs
+Mast,near,JCHAIN,-0.236,0.002797197587521734,21,1.0,False,Plasma
+Mast,near,LUM,0.278,7.864853155501377e-07,21,1.0,False,Activated Fibrotic FBs
+Mast,near,POSTN,0.25,4.4393131874088404e-06,21,0.95,False,Activated Fibrotic FBs
+Migratory DCs,far,AIF1,-0.18,0.008564221166255541,10,1.0,False,Monocytes/MDMs
+Migratory DCs,far,CCL21,0.168,0.027335146878267803,10,1.0,True,Lymphatic
+Migratory DCs,far,CCL22,0.38,0.003136629975963404,10,1.0,False,Migratory DCs
+Migratory DCs,far,CCR7,0.54,0.0015634110288420956,10,1.0,False,Migratory DCs
+Migratory DCs,far,CD1C,-0.202,0.0017683125659570644,10,1.0,False,cDCs
+Migratory DCs,far,CD44,0.205,0.03146825996968413,10,0.9,False,Tregs
+Migratory DCs,far,COL1A1,-0.695,0.0004939464803794983,10,1.0,True,Activated Fibrotic FBs
+Migratory DCs,far,COL1A2,-0.507,0.0005799571575872702,10,1.0,False,Activated Fibrotic FBs
+Migratory DCs,far,COL3A1,-0.716,0.0016277280304400955,10,1.0,False,Activated Fibrotic FBs
+Migratory DCs,far,CST3,-0.448,0.0016277280304400955,10,1.0,False,cDCs
+Migratory DCs,far,FCER1A,-0.28,0.005597443428040006,10,1.0,False,Langerhans cells
+Migratory DCs,far,FCER1G,-0.161,0.0022197173458819016,10,1.0,False,SPP1+ Macrophages
+Migratory DCs,far,FN1,-0.254,0.009902315487960335,10,1.0,False,Inflammatory FBs
+Migratory DCs,far,HLA-DQA1,-0.265,0.03735728687044942,10,0.9,False,cDCs
+Migratory DCs,far,HLA-DRA,-0.24,0.027335146878267803,10,0.9,False,cDCs
+Migratory DCs,far,IL7R,0.53,0.00037691222381423323,10,1.0,False,CD4+ T-cells
+Migratory DCs,far,ITGAX,-0.227,0.0022197173458819016,10,1.0,False,Neutrophils
+Migratory DCs,far,LAMP3,0.629,0.0022197173458819016,10,1.0,False,AT2
+Migratory DCs,far,LUM,-0.265,0.0022197173458819016,10,1.0,False,Activated Fibrotic FBs
+Migratory DCs,far,LYZ,-0.514,0.008564221166255541,10,1.0,False,Monocytes/MDMs
+Migratory DCs,far,MRC1,-0.218,0.02013996507506633,10,1.0,False,Alveolar Macrophages
+Migratory DCs,far,MS4A7,-0.268,0.031149485181541745,10,1.0,False,Alveolar Macrophages
+Migratory DCs,far,NFKB1,0.184,0.027335146878267803,10,0.9,False,Migratory DCs
+Migratory DCs,far,POSTN,-0.361,0.0004939464803794983,10,1.0,True,Activated Fibrotic FBs
+Migratory DCs,far,SFRP2,-0.178,0.0028575362231297334,10,1.0,True,Adventitial FBs
+Migratory DCs,far,TRAC,0.162,0.021517339451905718,10,0.9,False,Tregs
+Migratory DCs,near,AIF1,0.18,0.00856416204991221,10,1.0,False,Monocytes/MDMs
+Migratory DCs,near,CCL21,-0.168,0.02733508792370898,10,1.0,False,Lymphatic
+Migratory DCs,near,CCL22,-0.38,0.0031366487992952816,10,1.0,False,Migratory DCs
+Migratory DCs,near,CCR7,-0.54,0.0015633940975711609,10,1.0,False,Migratory DCs
+Migratory DCs,near,CD1C,0.202,0.0017683183042732323,10,1.0,True,cDCs
+Migratory DCs,near,CD44,-0.205,0.03146824660900044,10,0.9,False,Tregs
+Migratory DCs,near,COL1A1,0.695,0.0004939457955736006,10,1.0,True,Activated Fibrotic FBs
+Migratory DCs,near,COL1A2,0.507,0.0005799562646456397,10,1.0,False,Activated Fibrotic FBs
+Migratory DCs,near,COL3A1,0.716,0.0016277126316188277,10,1.0,False,Activated Fibrotic FBs
+Migratory DCs,near,CST3,0.448,0.0016277126316188277,10,1.0,False,cDCs
+Migratory DCs,near,FCER1A,0.28,0.005597440258018801,10,1.0,False,Langerhans cells
+Migratory DCs,near,FCER1G,0.161,0.0022197050598011412,10,1.0,True,SPP1+ Macrophages
+Migratory DCs,near,FN1,0.254,0.009902368481602938,10,1.0,False,Inflammatory FBs
+Migratory DCs,near,HLA-DQA1,0.265,0.03735766724077959,10,0.9,False,cDCs
+Migratory DCs,near,HLA-DRA,0.24,0.02733508792370898,10,0.9,False,cDCs
+Migratory DCs,near,IL7R,-0.53,0.00037691599294752744,10,1.0,False,CD4+ T-cells
+Migratory DCs,near,ITGAX,0.227,0.0022197050598011412,10,1.0,False,Neutrophils
+Migratory DCs,near,LAMP3,-0.629,0.0022197050598011412,10,1.0,False,AT2
+Migratory DCs,near,LUM,0.265,0.0022197050598011412,10,1.0,False,Activated Fibrotic FBs
+Migratory DCs,near,LYZ,0.514,0.00856416204991221,10,1.0,False,Monocytes/MDMs
+Migratory DCs,near,MRC1,0.218,0.020139999274244536,10,1.0,True,Alveolar Macrophages
+Migratory DCs,near,MS4A7,0.268,0.03114949397118858,10,1.0,True,Alveolar Macrophages
+Migratory DCs,near,NFKB1,-0.184,0.02733508792370898,10,0.9,False,Migratory DCs
+Migratory DCs,near,POSTN,0.361,0.0004939457955736006,10,1.0,False,Activated Fibrotic FBs
+Migratory DCs,near,SFRP2,0.178,0.0028575317055684777,10,1.0,True,Adventitial FBs
+Migratory DCs,near,TRAC,-0.162,0.021517349218716546,10,0.9,False,Tregs
+Monocytes/MDMs,far,COL1A1,-0.374,2.0161987514762054e-06,22,1.0,True,Activated Fibrotic FBs
+Monocytes/MDMs,far,COL1A2,-0.311,2.828801260329046e-06,22,0.95,True,Activated Fibrotic FBs
+Monocytes/MDMs,far,COL3A1,-0.472,3.8653014180955946e-07,22,1.0,True,Activated Fibrotic FBs
+Monocytes/MDMs,far,FN1,-0.2,0.004536026259513037,22,0.82,True,Inflammatory FBs
+Monocytes/MDMs,far,HLA-DQA1,-0.162,0.03664759236106437,22,0.73,False,cDCs
+Monocytes/MDMs,far,HLA-DRA,-0.169,0.03664759236106437,22,0.73,False,cDCs
+Monocytes/MDMs,far,LUM,-0.232,3.973145586637614e-07,22,0.95,True,Activated Fibrotic FBs
+Monocytes/MDMs,far,MRC1,-0.2,9.382413883829853e-05,22,0.86,False,Alveolar Macrophages
+Monocytes/MDMs,far,S100A8,0.23,0.00551290619212272,22,0.86,False,Neutrophils
+Monocytes/MDMs,far,S100A9,0.166,0.004536026259513037,22,0.86,False,Neutrophils
+Monocytes/MDMs,far,SOD2,0.194,0.001683153438040141,22,0.91,False,Mesothelial
+Monocytes/MDMs,near,COL1A1,0.374,2.016193595496718e-06,22,1.0,True,Activated Fibrotic FBs
+Monocytes/MDMs,near,COL1A2,0.311,2.828946722493529e-06,22,0.95,True,Activated Fibrotic FBs
+Monocytes/MDMs,near,COL3A1,0.472,3.8653096154942787e-07,22,1.0,True,Activated Fibrotic FBs
+Monocytes/MDMs,near,FN1,0.2,0.004536135484325334,22,0.82,True,Inflammatory FBs
+Monocytes/MDMs,near,HLA-DQA1,0.162,0.03664774828099293,22,0.73,True,cDCs
+Monocytes/MDMs,near,HLA-DRA,0.169,0.03664774828099293,22,0.73,False,cDCs
+Monocytes/MDMs,near,LUM,0.232,3.9729432497261786e-07,22,0.95,True,Activated Fibrotic FBs
+Monocytes/MDMs,near,MRC1,0.2,9.382192649724859e-05,22,0.86,False,Alveolar Macrophages
+Monocytes/MDMs,near,S100A8,-0.23,0.005513024493976327,22,0.86,False,Neutrophils
+Monocytes/MDMs,near,S100A9,-0.166,0.004536135484325334,22,0.86,False,Neutrophils
+Monocytes/MDMs,near,SOD2,-0.194,0.0016829912344507934,22,0.91,False,Mesothelial
+Multiciliated,far,SCGB1A1,0.462,0.04599410376731031,8,1.0,False,Goblet
+Multiciliated,near,SCGB1A1,-0.462,0.0459887828220763,8,1.0,False,Goblet
+Myofibroblasts,far,CCL2,0.151,0.03703817718810625,11,1.0,False,Mesothelial
+Myofibroblasts,far,CEACAM6,-0.157,0.013523372210008358,11,0.91,False,RASC
+Myofibroblasts,far,COL1A1,-0.573,0.0002597858746114502,11,1.0,False,Activated Fibrotic FBs
+Myofibroblasts,far,COL1A2,-0.317,9.941747636025875e-05,11,1.0,False,Activated Fibrotic FBs
+Myofibroblasts,far,COL3A1,-0.395,0.0002597858746114502,11,1.0,False,Activated Fibrotic FBs
+Myofibroblasts,far,DCN,0.284,0.010724174966463487,11,0.91,False,Adventitial FBs
+Myofibroblasts,far,MEG3,0.23,0.047179116784241075,11,0.91,False,Subpleural FBs
+Myofibroblasts,far,PDGFRA,0.245,0.028348285945634086,11,0.91,False,Inflammatory FBs
+Myofibroblasts,far,POSTN,-0.635,0.0002597858746114502,11,1.0,False,Activated Fibrotic FBs
+Myofibroblasts,far,PTGDS,0.511,0.013429376966769171,11,1.0,False,Inflammatory FBs
+Myofibroblasts,far,SCGB1A1,0.428,0.0018952974778733212,11,1.0,False,Goblet
+Myofibroblasts,far,SPARCL1,0.229,0.0007973941431879067,11,1.0,False,Venous
+Myofibroblasts,near,CCL2,-0.151,0.0370382371510456,11,1.0,False,Mesothelial
+Myofibroblasts,near,CEACAM6,0.157,0.0135233210161068,11,0.91,False,RASC
+Myofibroblasts,near,COL1A1,0.573,0.0002597907981028521,11,1.0,False,Activated Fibrotic FBs
+Myofibroblasts,near,COL1A2,0.317,9.940959552281297e-05,11,1.0,False,Activated Fibrotic FBs
+Myofibroblasts,near,COL3A1,0.395,0.0002597907981028521,11,1.0,False,Activated Fibrotic FBs
+Myofibroblasts,near,DCN,-0.284,0.01072438200554371,11,0.91,False,Adventitial FBs
+Myofibroblasts,near,MEG3,-0.23,0.04717926885389986,11,0.91,False,Subpleural FBs
+Myofibroblasts,near,PDGFRA,-0.245,0.028348392412148708,11,0.91,False,Inflammatory FBs
+Myofibroblasts,near,POSTN,0.635,0.0002597907981028521,11,1.0,False,Activated Fibrotic FBs
+Myofibroblasts,near,PTGDS,-0.511,0.013429365570935983,11,1.0,False,Inflammatory FBs
+Myofibroblasts,near,SCGB1A1,-0.428,0.001895319262131757,11,1.0,False,Goblet
+Myofibroblasts,near,SPARCL1,-0.229,0.0007974123928221456,11,1.0,False,Venous
+NK/NKT,far,COL1A1,-0.502,2.5876398673131994e-05,18,1.0,True,Activated Fibrotic FBs
+NK/NKT,far,COL1A2,-0.347,2.5876398673131994e-05,18,0.94,True,Activated Fibrotic FBs
+NK/NKT,far,COL3A1,-0.492,1.357886176839371e-05,18,1.0,True,Activated Fibrotic FBs
+NK/NKT,far,LUM,-0.197,0.0004267546307463022,18,1.0,True,Activated Fibrotic FBs
+NK/NKT,near,COL1A1,0.502,2.5876038422738848e-05,18,1.0,True,Activated Fibrotic FBs
+NK/NKT,near,COL1A2,0.347,2.5876038422738848e-05,18,0.94,True,Activated Fibrotic FBs
+NK/NKT,near,COL3A1,0.492,1.3578799663005316e-05,18,1.0,True,Activated Fibrotic FBs
+NK/NKT,near,LUM,0.197,0.0004267554879566198,18,1.0,True,Activated Fibrotic FBs
+Neutrophils,far,COL1A1,-0.442,3.717529771627024e-05,20,0.95,True,Activated Fibrotic FBs
+Neutrophils,far,COL1A2,-0.434,4.293790687851951e-05,20,0.9,True,Activated Fibrotic FBs
+Neutrophils,far,COL3A1,-0.537,4.293790687851951e-05,20,0.95,True,Activated Fibrotic FBs
+Neutrophils,far,LUM,-0.244,2.6477545826252557e-05,20,0.9,True,Activated Fibrotic FBs
+Neutrophils,far,SOD2,0.221,0.03227850807862182,20,0.9,False,Mesothelial
+Neutrophils,near,COL1A1,0.442,3.717528098409597e-05,20,0.95,True,Activated Fibrotic FBs
+Neutrophils,near,COL1A2,0.434,4.29376071187716e-05,20,0.9,True,Activated Fibrotic FBs
+Neutrophils,near,COL3A1,0.537,4.29376071187716e-05,20,0.95,True,Activated Fibrotic FBs
+Neutrophils,near,LUM,0.244,2.6479053525220916e-05,20,0.9,True,Activated Fibrotic FBs
+Neutrophils,near,SOD2,-0.221,0.03226829930408529,20,0.9,False,Mesothelial
+Plasma,far,COL1A1,-0.41,8.517814435271051e-06,17,1.0,True,Activated Fibrotic FBs
+Plasma,far,COL1A2,-0.289,4.920534502059527e-06,17,1.0,True,Activated Fibrotic FBs
+Plasma,far,COL3A1,-0.451,4.36085510602217e-06,17,1.0,True,Activated Fibrotic FBs
+Plasma,far,LUM,-0.16,0.004547614589336656,17,0.94,True,Activated Fibrotic FBs
+Plasma,far,POSTN,-0.172,0.011270819195013802,17,0.94,True,Activated Fibrotic FBs
+Plasma,near,COL1A1,0.41,8.517770857968635e-06,17,1.0,True,Activated Fibrotic FBs
+Plasma,near,COL1A2,0.289,4.920898896057713e-06,17,1.0,True,Activated Fibrotic FBs
+Plasma,near,COL3A1,0.451,4.360940911947695e-06,17,1.0,True,Activated Fibrotic FBs
+Plasma,near,LUM,0.16,0.004547690722745949,17,0.94,True,Activated Fibrotic FBs
+Plasma,near,POSTN,0.172,0.011270802052615703,17,0.94,False,Activated Fibrotic FBs
+Proliferating FBs,far,ACTA2,0.662,0.00011616475878980231,18,1.0,False,SMCs/Pericytes
+Proliferating FBs,far,CCN2,0.221,0.04999054835302769,18,0.72,False,Multiciliated
+Proliferating FBs,far,COL1A1,-0.897,2.6389757573277435e-09,18,1.0,False,Activated Fibrotic FBs
+Proliferating FBs,far,COL1A2,-0.64,5.8577088108995985e-09,18,1.0,False,Activated Fibrotic FBs
+Proliferating FBs,far,COL3A1,-0.952,3.1519802190959336e-11,18,1.0,False,Activated Fibrotic FBs
+Proliferating FBs,far,CSPG4,0.157,0.0002619476708987877,18,0.94,False,SMCs/Pericytes
+Proliferating FBs,far,CTHRC1,-0.241,1.793034403624647e-06,18,1.0,False,Activated Fibrotic FBs
+Proliferating FBs,far,CTNNB1,0.158,0.0005240033658808262,18,0.94,False,Secretory
+Proliferating FBs,far,EPAS1,0.272,0.0005063241035991557,18,0.94,True,Arteriole
+Proliferating FBs,far,FN1,-0.182,0.03185941996051706,18,0.94,False,Inflammatory FBs
+Proliferating FBs,far,HIF1A,0.193,1.7418910041789567e-05,18,0.94,False,Mesothelial
+Proliferating FBs,far,LUM,-0.574,2.0834459037689695e-06,18,1.0,False,Activated Fibrotic FBs
+Proliferating FBs,far,MEG3,-0.574,3.9283794240432897e-07,18,1.0,False,Subpleural FBs
+Proliferating FBs,far,PDGFRB,0.216,2.873107177038742e-06,18,1.0,False,SMCs/Pericytes
+Proliferating FBs,far,POSTN,-0.893,5.8577088108995985e-09,18,1.0,False,Activated Fibrotic FBs
+Proliferating FBs,far,SFRP2,-0.157,0.02541800197201953,18,0.78,True,Adventitial FBs
+Proliferating FBs,far,SFRP4,-0.21,0.001319907747983378,18,0.94,True,Adventitial FBs
+Proliferating FBs,far,SOD2,0.157,0.000407841676690732,18,0.83,True,Mesothelial
+Proliferating FBs,far,SPARCL1,0.333,0.0005240033658808262,18,0.89,False,Venous
+Proliferating FBs,near,ACTA2,-0.662,0.0001161651266383983,18,1.0,False,SMCs/Pericytes
+Proliferating FBs,near,CCN2,-0.221,0.0499902936645409,18,0.72,False,Multiciliated
+Proliferating FBs,near,COL1A1,0.897,2.638941139456425e-09,18,1.0,False,Activated Fibrotic FBs
+Proliferating FBs,near,COL1A2,0.64,5.858217575371619e-09,18,1.0,False,Activated Fibrotic FBs
+Proliferating FBs,near,COL3A1,0.952,3.151785667618347e-11,18,1.0,False,Activated Fibrotic FBs
+Proliferating FBs,near,CSPG4,-0.157,0.00026194844784219114,18,0.94,False,SMCs/Pericytes
+Proliferating FBs,near,CTHRC1,0.241,1.79303999953308e-06,18,1.0,False,Activated Fibrotic FBs
+Proliferating FBs,near,CTNNB1,-0.158,0.0005240081238211501,18,0.94,False,Secretory
+Proliferating FBs,near,EPAS1,-0.272,0.0005063221010689083,18,0.94,True,Arteriole
+Proliferating FBs,near,FN1,0.182,0.031859425366589006,18,0.94,False,Inflammatory FBs
+Proliferating FBs,near,HIF1A,-0.193,1.7418820685326736e-05,18,0.94,False,Mesothelial
+Proliferating FBs,near,LUM,0.574,2.0834420512551166e-06,18,1.0,False,Activated Fibrotic FBs
+Proliferating FBs,near,MEG3,0.574,3.9281823721214343e-07,18,1.0,False,Subpleural FBs
+Proliferating FBs,near,PDGFRB,-0.216,2.8730970401277558e-06,18,1.0,False,SMCs/Pericytes
+Proliferating FBs,near,POSTN,0.893,5.858217575371619e-09,18,1.0,False,Activated Fibrotic FBs
+Proliferating FBs,near,SFRP2,0.157,0.02541796988064112,18,0.78,True,Adventitial FBs
+Proliferating FBs,near,SFRP4,0.21,0.0013199011210025542,18,0.94,False,Adventitial FBs
+Proliferating FBs,near,SOD2,-0.157,0.00040784587235085106,18,0.83,False,Mesothelial
+Proliferating FBs,near,SPARCL1,-0.333,0.0005240081238211501,18,0.89,False,Venous
+Proliferating Myeloid,far,COL3A1,-0.587,0.030071949973800385,8,1.0,True,Activated Fibrotic FBs
+Proliferating Myeloid,near,COL3A1,0.587,0.030071966063095337,8,1.0,True,Activated Fibrotic FBs
+SMCs/Pericytes,far,ACTA2,0.517,3.1717306576659476e-07,27,1.0,False,SMCs/Pericytes
+SMCs/Pericytes,far,COL1A1,-0.339,1.6415135998715325e-05,27,0.96,False,Activated Fibrotic FBs
+SMCs/Pericytes,far,COL1A2,-0.476,2.0338248365991925e-08,27,0.96,False,Activated Fibrotic FBs
+SMCs/Pericytes,far,COL3A1,-0.571,3.9129809204140114e-11,27,1.0,False,Activated Fibrotic FBs
+SMCs/Pericytes,far,DCN,-0.182,1.4857050639345004e-05,27,0.85,True,Adventitial FBs
+SMCs/Pericytes,far,LUM,-0.313,4.7220472309287953e-07,27,0.96,True,Activated Fibrotic FBs
+SMCs/Pericytes,far,MEG3,-0.368,4.7220472309287953e-07,27,0.96,True,Subpleural FBs
+SMCs/Pericytes,far,POSTN,-0.189,1.7948758873607168e-05,27,0.89,True,Activated Fibrotic FBs
+SMCs/Pericytes,far,SPARCL1,0.157,0.0011457983105681191,27,0.81,False,Venous
+SMCs/Pericytes,near,ACTA2,-0.517,3.172070820901601e-07,27,1.0,False,SMCs/Pericytes
+SMCs/Pericytes,near,COL1A1,0.339,1.642783313318772e-05,27,0.96,False,Activated Fibrotic FBs
+SMCs/Pericytes,near,COL1A2,0.476,2.0337944570811674e-08,27,0.96,False,Activated Fibrotic FBs
+SMCs/Pericytes,near,COL3A1,0.571,3.913686542192648e-11,27,1.0,False,Activated Fibrotic FBs
+SMCs/Pericytes,near,DCN,0.182,1.485730939972405e-05,27,0.85,True,Adventitial FBs
+SMCs/Pericytes,near,LUM,0.313,4.721993351976475e-07,27,0.96,True,Activated Fibrotic FBs
+SMCs/Pericytes,near,MEG3,0.368,4.721993351976475e-07,27,0.96,False,Subpleural FBs
+SMCs/Pericytes,near,POSTN,0.189,1.7948931064235128e-05,27,0.89,False,Activated Fibrotic FBs
+SMCs/Pericytes,near,SPARCL1,-0.157,0.0011459469422577767,27,0.81,False,Venous
+Transitional AT2,far,COL1A1,-0.257,0.010293322484221632,14,1.0,True,Activated Fibrotic FBs
+Transitional AT2,far,COL3A1,-0.169,0.024538341867905298,14,0.93,True,Activated Fibrotic FBs
+Transitional AT2,far,ICAM1,-0.258,0.010293322484221632,14,1.0,False,KRT5-/KRT17+
+Transitional AT2,far,KRT18,-0.181,0.03293747320518564,14,1.0,False,Mesothelial
+Transitional AT2,near,COL1A1,0.257,0.010292569812937078,14,1.0,True,Activated Fibrotic FBs
+Transitional AT2,near,COL3A1,0.169,0.024538362238273444,14,0.93,True,Activated Fibrotic FBs
+Transitional AT2,near,ICAM1,0.258,0.010292569812937078,14,1.0,False,KRT5-/KRT17+
+Transitional AT2,near,KRT18,0.181,0.03293574645267201,14,1.0,False,Mesothelial
+Tregs,far,COL1A1,-0.583,3.994434825280103e-05,13,1.0,True,Activated Fibrotic FBs
+Tregs,far,COL1A2,-0.393,0.0012594352163717288,13,1.0,True,Activated Fibrotic FBs
+Tregs,far,COL3A1,-0.617,3.994434825280103e-05,13,1.0,True,Activated Fibrotic FBs
+Tregs,far,POSTN,-0.225,0.00033728968453242375,13,1.0,True,Activated Fibrotic FBs
+Tregs,near,COL1A1,0.583,3.994376539535618e-05,13,1.0,True,Activated Fibrotic FBs
+Tregs,near,COL1A2,0.393,0.001259437724646507,13,1.0,True,Activated Fibrotic FBs
+Tregs,near,COL3A1,0.617,3.994376539535618e-05,13,1.0,True,Activated Fibrotic FBs
+Tregs,near,POSTN,0.225,0.0003372892931357915,13,1.0,False,Activated Fibrotic FBs
+Venous,far,ACKR1,0.264,1.8544403736194923e-07,26,0.92,False,Venous
+Venous,far,CD34,-0.202,2.6064624712609276e-05,26,0.88,False,Venous
+Venous,far,COL15A1,-0.262,2.000580638297611e-07,26,0.96,False,Venous
+Venous,far,COL1A1,-0.352,4.9119010153098586e-08,26,1.0,True,Activated Fibrotic FBs
+Venous,far,COL1A2,-0.262,1.9685126900710138e-07,26,1.0,True,Activated Fibrotic FBs
+Venous,far,COL3A1,-0.366,4.040707760127077e-07,26,1.0,True,Activated Fibrotic FBs
+Venous,far,KDR,-0.178,1.049767172447262e-07,26,0.96,False,Lymphatic
+Venous,far,PLVAP,-0.168,0.0006472448271198775,26,0.85,False,Venous
+Venous,far,SOD2,0.191,4.9119010153098586e-08,26,1.0,True,Mesothelial
+Venous,near,ACKR1,-0.264,1.854467461439203e-07,26,0.92,False,Venous
+Venous,near,CD34,0.202,2.606445749827729e-05,26,0.88,False,Venous
+Venous,near,COL15A1,0.262,2.0004300402957487e-07,26,0.96,False,Venous
+Venous,near,COL1A1,0.352,4.9119654814738904e-08,26,1.0,True,Activated Fibrotic FBs
+Venous,near,COL1A2,0.262,1.9685601470160594e-07,26,1.0,True,Activated Fibrotic FBs
+Venous,near,COL3A1,0.366,4.040709032905858e-07,26,1.0,True,Activated Fibrotic FBs
+Venous,near,KDR,0.178,1.0497914570051488e-07,26,0.96,False,Lymphatic
+Venous,near,PLVAP,0.168,0.0006472786755332814,26,0.85,False,Venous
+Venous,near,SOD2,-0.191,4.9119654814738904e-08,26,1.0,False,Mesothelial
+cDCs,far,COL3A1,-0.368,0.028875168958007038,11,0.91,True,Activated Fibrotic FBs
+cDCs,far,LUM,-0.189,0.019620683676718778,11,1.0,True,Activated Fibrotic FBs
+cDCs,near,COL3A1,0.368,0.02887515098402937,11,0.91,True,Activated Fibrotic FBs
+cDCs,near,LUM,0.189,0.019620666826528348,11,1.0,True,Activated Fibrotic FBs
