@@ -1,0 +1,17 @@
+group,mouse,near_cells,genes_found
+Micro 0-10,13months-disease-replicate_1,310.0,54
+Micro 0-10,13months-disease-replicate_2,188.0,35
+Micro 0-10,8months-disease-replicate_1,18.0,50
+Micro 0-10,8months-disease-replicate_2,77.0,9
+Micro 0-10,found in every mouse,,1
+Micro 0-10,found in all but one mouse,,7
+Micro 0-10,our test (zeng_niche_genes.py),,78
+Micro 0-10,overlap: every mouse AND our test,,1
+Astro 10-30,13months-disease-replicate_1,134.0,15
+Astro 10-30,13months-disease-replicate_2,78.0,16
+Astro 10-30,8months-disease-replicate_1,56.0,15
+Astro 10-30,8months-disease-replicate_2,54.0,12
+Astro 10-30,found in every mouse,,1
+Astro 10-30,found in all but one mouse,,1
+Astro 10-30,our test (zeng_niche_genes.py),,12
+Astro 10-30,overlap: every mouse AND our test,,1

@@ -8,8 +8,10 @@ Not done yet: Leiden-on-scVI, scProto.
 plaque, and we know where every plaque is from a stain, not from the genes.
 
 **What we know so far:**
-1. **Niche genes exist.** Microglia touching a plaque switch on about 80 genes. Astrocytes
-   10–30 µm away switch on a smaller set. This matches the paper.
+1. **Niche genes exist.** Microglia touching a plaque switch on a core set of attack genes
+   (Cst7, Gpnmb, Apoe, Trem2 up; P2ry12 down), about 4-fold, in every mouse. Astrocytes
+   10–30 µm away switch on Gfap and Vim. This matches the paper. Our full lists (78 and 12
+   genes) are partly inflated by brain region (4.2).
 2. **Some of it hides inside the authors' clusters.** Microglia the clustering called "normal"
    (Micro1, Micro2) still switch on attack genes when they sit at a plaque. That is the kind of
    case our task is about.
@@ -127,6 +129,93 @@ advice for single-cell data with several samples, because testing single cells g
 false hits (Squair et al. 2021, *Nat Commun*; from memory, not re-checked). The exact
 thresholds are our own simple choice. A standard alternative is DESeq2 on the same pseudobulk
 profiles, with mouse as a paired factor; with 4 mice it should give similar genes.
+
+**The numbers behind it** (`spatial/zeng_niche_examples.py`):
+
+Cells added up per mouse. The "% cortex" columns show where those cells are (see the warning below):
+
+| Mouse | Microglia near (0–10 µm) | Microglia far (>50) | % cortex, near / far | Astrocytes near (10–30) | Astrocytes far | % cortex, near / far |
+|---|---|---|---|---|---|---|
+| 13 months, rep 1 | 310 | 364 | 51 / 24 | 134 | 728 | 34 / 20 |
+| 13 months, rep 2 | 188 | 370 | 52 / 29 | 78 | 735 | 26 / 24 |
+| 8 months, rep 1 | 18 | 305 | 100 / 50 | 56 | 622 | 77 / 35 |
+| 8 months, rep 2 | 77 | 281 | 83 / 51 | 54 | 642 | 65 / 45 |
+
+One gene, step by step: **Cst7 in microglia**. CPM = counts per million, i.e. the gene's share
+of all counts in that profile.
+
+| Mouse | Cst7 counts, near / far (added up) | CPM near / far | log2 fold change | % of cells with ≥ 1 count, near / far |
+|---|---|---|---|---|
+| 13 months, rep 1 | 692 / 173 | 13,217 / 2,790 | +2.24 | 76 / 20 |
+| 13 months, rep 2 | 307 / 106 | 16,389 / 2,748 | +2.58 | 65 / 17 |
+| 8 months, rep 1 | 31 / 95 | 10,847 / 2,499 | +2.12 | 56 / 18 |
+| 8 months, rep 2 | 90 / 92 | 8,959 / 2,469 | +1.86 | 53 / 19 |
+
+So Cst7 is about 4 times higher near plaques (log2 fold change about 2) in **every** mouse.
+For the opposite direction, P2ry12 is about 3 times lower in every mouse (−1.3 to −2.2).
+Gfap in astrocytes is about 2 times higher in every mouse (+0.9 to +1.3). All numbers:
+`niche_examples/gene_numbers.csv`.
+
+![log2 fold change per mouse](../results/spatial_metacells/zeng2023_starmap_ad/niche_examples/fig_lfc_per_mouse.png)
+
+*Each dot is one mouse; the black bar is the mean. A gene counts only if all dots are on the
+same side of 0.*
+
+![counts per cell](../results/spatial_metacells/zeng2023_starmap_ad/niche_examples/fig_counts_per_cell.png)
+
+*Single cells carry only 0–4 counts of a gene. Near-plaque microglia are far more often
+Cst7-positive (70% vs 19%), but many near cells still show 0. That's why one cell is a weak
+signal, and why we add cells up.*
+
+**What about a single-cell test inside each mouse, keeping genes found in every mouse?**
+We tried it: a Wilcoxon test per mouse (near vs far cells, FDR < 0.05, ≥ 1.4-fold).
+
+| | Microglia 0–10 µm | Astrocytes 10–30 µm |
+|---|---|---|
+| Genes found per mouse | 54, 35, 50, 9 | 15, 16, 15, 12 |
+| Found in every mouse | **1** | **1** |
+| Found in all but one mouse | 7 | 1 |
+| Our test | 78 | 12 |
+
+It's not a standard method, for three reasons:
+- **The weakest mouse decides.** A gene must pass in the mouse with only 18 or 77 near cells,
+  where almost nothing can pass. So the overlap is tiny (1 gene).
+- **Each mouse's test still treats cells as independent.** Things shared by the near cells of
+  one mouse, like sitting in the same brain area, show up as "significant". Example: the mouse
+  with 18 near microglia (all in cortex) gives 50 genes, more than mice with 10 times more cells.
+- **There's no combined effect size or error rate** for "found in all mice".
+
+The standard way to use several mice is the pseudobulk one: one profile per mouse and group,
+then a test with mouse as the replicate (Squair 2021; Crowell 2020). That's what our test does,
+in a simple form.
+
+**Preprocessing: ours vs the standard pseudobulk pipeline:**
+
+| Step | Standard | Ours |
+|---|---|---|
+| Remove bad cells (QC) | yes | done by the authors before release (cells outside 3 MAD of counts removed) |
+| Add up **raw** counts per mouse and group | yes | ✓ |
+| Drop groups with too few cells | yes | ✓ (< 10 cells) |
+| Drop rarely seen genes | yes (e.g. edgeR `filterByExpr`) | ✓ similar (≥ 20 counts) |
+| Correct for profile size | DESeq2 size factors or edgeR TMM | CPM (divide by total counts): simpler |
+| Statistical test | negative-binomial model, `~ mouse + niche`, FDR | fold change + all mice agree + per-cell test: **not standard** |
+| Other differences between near and far cells | add them to the model, e.g. `~ mouse + region + niche` | **missing; see the region warning below** |
+
+So the preprocessing is close to standard. The test is a simple stand-in, and the model is
+missing the brain region. **Fix:** run DESeq2 with `~ mouse + region + niche`.
+
+**Warning: near cells sit more often in the cortex.** Near-plaque microglia are 51–100% in
+cortex, far ones only 24–51%. So part of "near vs far" is "cortex vs hippocampus". Check: the
+same test using **cortex cells only**:
+- **Microglia, 0–10 µm:** 29 genes instead of 78, and 26 of the 29 were in the 78. The core
+  attack genes all survive with the same direction in 4 of 4 mice: Cst7 (+1.6), Gpnmb (+2.3),
+  Apoe (+1.3), Trem2 (+1.1), Cd9, Ctsb, P2ry12 (−1.4). Many of the lost genes are known
+  markers of brain areas or of neurons (Bcl11b, Dlx1as, Isl1, Hpca, Car8, Nnat). So they were
+  region or spillover effects, not plaque effects.
+- **Astrocytes, 10–30 µm:** only Vim and Gfap survive, out of 12. That's partly fewer cells
+  (59–79 near astrocytes in cortex).
+- Results: `niche_genes_cortex/`. **Take-away:** trust the core genes. The full 78-gene list
+  is inflated by brain region.
 
 **Two levels of cell type:**
 - **Top level** (all microglia): "does the plaque change microglia?" Partly this just means
@@ -265,6 +354,8 @@ score itself works.
 - **"Far" isn't "healthy":** far-away microglia in diseased mice are already more activated
   than in control mice. Possible reasons: plaques above or below the slice are invisible, and
   the whole diseased brain is inflamed. So near vs far *underestimates* the effect.
+- **Brain region:** near cells are more often in cortex than far cells. Region-matched
+  testing keeps the core genes but shrinks the lists (4.2). Fix with `~ mouse + region + niche`.
 - **4 diseased mice** is little. "Same direction in all mice" is the strongest evidence possible.
 
 ### 4.6 Step 4: can PCA separate near from far cells?
@@ -370,7 +461,8 @@ every cell in `runs/spatial_metacells/zeng2023_starmap_ad/seacells/assignments.c
 | Script (`spatial/`) | What | Output folder |
 |---|---|---|
 | `../datasets/scripts/convert_zeng.py` | CSV → `.h5ad`, plaque distance and ring | `datasets/processed/zeng2023_starmap_ad/` |
-| `zeng_niche_genes.py` | 4.1 counts, 4.2 niche genes | `niche_genes/` |
+| `zeng_niche_genes.py` (+ `--shuffle`, `--region Cortex`) | 4.1 counts, 4.2 niche genes | `niche_genes/`, `niche_genes_shuffled/`, `niche_genes_cortex/` |
+| `zeng_niche_examples.py` | 4.2 numbers, plots, per-mouse single-cell test | `niche_examples/` |
 | `zeng_paper_code_sdeg.py` (+ `--shuffle`) | 4.3 authors' method | `paper_code_sdeg/`, `paper_code_sdeg_shuffled/` |
 | `zeng_batch_check.py` | 4.4 batch effect | `batch_check/` |
 | `zeng_pca_check.py` | 4.6 PCA check | `pca_check/` |
