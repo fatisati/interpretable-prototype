@@ -262,6 +262,14 @@ plasma-cell or myeloid transcripts (JCHAIN, XBP1, LYZ, HLA-DRA) that are spillov
 The spillover check passes 99% of the genes here: it cannot protect when the groups themselves
 were formed on the spilled-over expression. Not yet assessed against the literature.
 
+**Cadinu colitis, broad labels only, about 2,000 cells per group** (`cadinu2024_colitis/states_pca_2000/`):
+given only the broad label `Fibroblast`, expression groups recover the paper's
+inflammation-associated fibroblasts: 57 of 151 fibroblast states are dominated by an IAF fine
+label (up to 86% IAF 2), 10 to over 1,000 times more frequent at day 9 than in healthy mice,
+and concentrated in the neighbourhoods the paper names (ME3, MU8). This is expected, because
+the paper defined these states by expression clustering; it shows the pipeline and its
+condition and region columns work at 1.35M cells, not that anything new was found.
+
 **Schott lymph node, whole transcriptome** (`schott2024_openst_hnscc/states_pca_2000/`):
 first pass only, and not informative. The hits are antibody genes in tumor and T cells,
 collagens in macrophages, and ribosomal or mitochondrial genes: spillover and sequencing depth.

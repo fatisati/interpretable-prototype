@@ -1,0 +1,47 @@
+{
+  "params": {
+    "h5ad": "datasets/processed/cadinu2024_colitis/cadinu2024_colitis.h5ad",
+    "groups": "runs/spatial_discovery/cadinu2024_colitis/groups_pca_2000/assignments.csv",
+    "cell_type": "Tier1",
+    "sample_col": "Slice_ID",
+    "patient": "Mouse_ID",
+    "out": "results/spatial_discovery/cadinu2024_colitis/states_pca_2000",
+    "enrich": [
+      "Tier3",
+      "Leiden_neigh"
+    ],
+    "condition": "Sample_type",
+    "enrich_ignore": [
+      "",
+      "multiple",
+      "nan"
+    ],
+    "pairs": "results/spatial_discovery/cadinu2024_colitis/states_pca_2000/pairs.csv",
+    "spill": "results/spatial_discovery/cadinu2024_colitis/states_pca_2000/genes_spillover_checked.csv",
+    "k": 10,
+    "min_cells": 100,
+    "min_per_patient": 3
+  },
+  "cells": 1348582,
+  "groups": 676,
+  "states": 1166,
+  "environment": {
+    "python": "3.11.18",
+    "anndata": "0.12.19",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1"
+  },
+  "run_history": [
+    {
+      "script": "discovery/state_summary.py",
+      "command": "python discovery/state_summary.py --h5ad datasets/processed/cadinu2024_colitis/cadinu2024_colitis.h5ad --groups runs/spatial_discovery/cadinu2024_colitis/groups_pca_2000/assignments.csv --cell-type Tier1 --sample-col Slice_ID --patient Mouse_ID --condition Sample_type --enrich Tier3 Leiden_neigh --min-cells 100 --pairs results/spatial_discovery/cadinu2024_colitis/states_pca_2000/pairs.csv --spill results/spatial_discovery/cadinu2024_colitis/states_pca_2000/genes_spillover_checked.csv --out results/spatial_discovery/cadinu2024_colitis/states_pca_2000",
+      "git_commit": "826a6814d75821ab348c3e7e5d63de118d638de1",
+      "git_dirty": false,
+      "git_dirty_files": [],
+      "script_committed": true,
+      "started_at": "2026-11-28T19:29:29-05:00",
+      "finished_at": "2026-11-28T19:38:27-05:00"
+    }
+  ]
+}
