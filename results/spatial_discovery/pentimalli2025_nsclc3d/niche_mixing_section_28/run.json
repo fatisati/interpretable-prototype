@@ -17,7 +17,10 @@
     "cells_per_group": 75,
     "min_cells": 50,
     "seed": 0,
-    "shuffle_null": true
+    "shuffle_null": true,
+    "extra_groups": [
+      "scProto v0 seed 31=runs/spatial_discovery/pentimalli2025_nsclc3d/scproto_v0_seed31/assignments.csv"
+    ]
   },
   "n_cells": 58423,
   "target_groups": 778,
@@ -36,13 +39,13 @@
   "run_history": [
     {
       "script": "discovery/niche_mixing_check.py",
-      "command": "python discovery/niche_mixing_check.py --h5ad datasets/raw/pentimalli2025_nsclc3d/preprocessed_objects/preprocessed_objects/cosmx.h5ad --cell-type celltypes --niche niches_3D --sample-col section --sample section_28 --exclude-niche Excluded --truth-pairs results/spatial_discovery/pentimalli2025_nsclc3d/niches_3D/pairs.csv --shuffle-null --out results/spatial_discovery/pentimalli2025_nsclc3d/niche_mixing_section_28",
-      "git_commit": "27279e772ede0dbe8a2d7ac4a7334aefe3283def",
+      "command": "python discovery/niche_mixing_check.py --h5ad datasets/raw/pentimalli2025_nsclc3d/preprocessed_objects/preprocessed_objects/cosmx.h5ad --cell-type celltypes --niche niches_3D --sample-col section --sample section_28 --exclude-niche Excluded --truth-pairs results/spatial_discovery/pentimalli2025_nsclc3d/niches_3D/pairs.csv --shuffle-null --extra-groups 'scProto v0 seed 31=runs/spatial_discovery/pentimalli2025_nsclc3d/scproto_v0_seed31/assignments.csv' --out results/spatial_discovery/pentimalli2025_nsclc3d/niche_mixing_section_28",
+      "git_commit": "dad0e712d101b008baa0149386a16468cd1d0152",
       "git_dirty": false,
       "git_dirty_files": [],
       "script_committed": true,
-      "started_at": "2026-11-28T16:01:20-05:00",
-      "finished_at": "2026-11-28T16:02:04-05:00"
+      "started_at": "2026-11-28T20:36:31-05:00",
+      "finished_at": "2026-11-28T20:37:37-05:00"
     }
   ]
 }
