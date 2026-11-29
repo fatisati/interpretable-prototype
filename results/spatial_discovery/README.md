@@ -363,6 +363,7 @@ are nearly identical; the pretrained CVAE checkpoint is shared by the seeds.
 | Grouping | Uses position when assigning a cell | Lift, pairs that change | Lift, pairs that do not | Cell-type purity |
 |---|---|---|---|---|
 | expression PCA + Leiden | no | 1.77 | 1.28 | 0.82 |
+| SEACells on expression PCA (1 run, 778 metacells, 9 h on one core) | no | 2.10 | 1.24 | 0.83 |
 | scProto v0 at prototype initialization (3 seeds) | no | 1.66 to 1.72 | 1.21 to 1.24 | 0.80 |
 | **scProto v0 after training, BANKSY 0.8 graph (3 seeds)** | no | **2.22 to 2.33** | 1.35 to 1.45 | 0.80 |
 | scProto v0 after training, expression-only graph (arbf, 1 seed) | no | 1.86 | 1.20 | 0.84 |
@@ -379,13 +380,17 @@ Reading:
   with the expression-only graph (`arbf`, one seed) ends at 1.86, barely above its own start
   (1.69) and plain expression grouping (1.77), with slightly higher purity (0.84). This is the
   control the task file asks for (baseline 3), on one seed so far.
+- **SEACells on expression alone is close behind** (2.10 against 2.22 to 2.33). The margin is
+  about the size of the spread between scProto seeds, so on one section this is not yet a win
+  over SEACells. SEACells has not been run on the BANKSY graph yet (the task file's
+  "SEACells on the same graph" comparison), and SEACells needed 9 hours for 58k cells where
+  scProto needed 77 minutes.
 - **scVIVA is ahead on this measure** (3.35), also with an expression-only encoder. It is not a
   like-for-like comparison: scVIVA is given the cell-type labels, which also explains its
   purity of 0.94, and its groups here are Leiden on its latent space. But it is the closest
   published method and a reviewer will ask for exactly this row.
 - Still missing for a fair reading: a second seed of the expression-only control, the BANKSY
-  0.2 graph (running), SEACells (running for many hours on
-  one core), more than one section, and the planted-effect curve for scProto.
+  0.2 graph (running), SEACells on the BANKSY graph more than one section, and the planted-effect curve for scProto.
 
 ## 10. What is not done
 
