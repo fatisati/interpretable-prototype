@@ -65,9 +65,11 @@ ap.add_argument("--seed", type=int, default=2021, help="K-means seed (theirs: se
 ap.add_argument("--max-peak-um", type=int, default=30, choices=[30, 40],
                 help="all-cell SDEGs: allow clusters peaking up to 30 um (paper text) or 40 um "
                      "(their Venn code keeps 4 clusters, which may include one peaking at 30-40)")
+ap.add_argument("--dist-shift-um", type=float, default=0.0,
+                help="add this many um to every distance (tests how sensitive counts are to ring drawing)")
 args = ap.parse_args()
 H5AD = Path("datasets/processed/zeng2023_starmap_ad/zeng2023_starmap_ad.h5ad")
-tag = ("_shuffled" if args.shuffle else "") + (f"_seed{args.seed}" if args.seed != 2021 else "")       + ("_peak40" if args.max_peak_um == 40 else "")
+tag = ("_shuffled" if args.shuffle else "") + (f"_seed{args.seed}" if args.seed != 2021 else "")       + ("_peak40" if args.max_peak_um == 40 else "")       + (f"_shift{args.dist_shift_um:+g}" if args.dist_shift_um else "")
 OUT = Path("results/spatial_metacells/zeng2023_starmap_ad/paper_code_sdeg" + tag)
 OUT.mkdir(parents=True, exist_ok=True)
 IV = ["0-10", "10-20", "20-30", "30-40", ">40"]
@@ -97,7 +99,7 @@ obs = a.obs
 labels = obs["label"].astype(str).to_numpy()
 dis = obs["group"].astype(str).eq("disease").to_numpy()
 age = obs["time"].astype(str).to_numpy()
-dist = obs["plaque_dist_um"].to_numpy(dtype=float)
+dist = np.clip(obs["plaque_dist_um"].to_numpy(dtype=float) + args.dist_shift_um, 0, None)
 iv = np.where(np.isnan(dist), "", pd.cut(dist, [-0.001, 10, 20, 30, 40, np.inf], labels=IV).astype(str))
 if args.shuffle:
     rng = np.random.default_rng(0)
