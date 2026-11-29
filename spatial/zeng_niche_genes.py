@@ -108,7 +108,7 @@ def wide(level):
     out = pd.DataFrame(index=tot.index)
     for r in RINGS:
         out[r] = tot.get(r, 0).astype(int).astype(str) + " (" + mn.get(r, 0).astype(int).astype(str) + ")"
-    ctrl = obs.loc[~dis, level].value_counts()
+    ctrl = obs.loc[~dis, f"{level}_level_cell_type"].astype(str).value_counts()
     out["control mice"] = ctrl.reindex(out.index).fillna(0).astype(int)
     return out
 for lv in ["top", "sub"]:
