@@ -364,7 +364,8 @@ are nearly identical; the pretrained CVAE checkpoint is shared by the seeds.
 |---|---|---|---|---|
 | expression PCA + Leiden | no | 1.77 | 1.28 | 0.82 |
 | scProto v0 at prototype initialization (3 seeds) | no | 1.66 to 1.72 | 1.21 to 1.24 | 0.80 |
-| **scProto v0 after training (3 seeds)** | no | **2.22 to 2.33** | 1.35 to 1.45 | 0.80 |
+| **scProto v0 after training, BANKSY 0.8 graph (3 seeds)** | no | **2.22 to 2.33** | 1.35 to 1.45 | 0.80 |
+| scProto v0 after training, expression-only graph (arbf, 1 seed) | no | 1.86 | 1.20 | 0.84 |
 | scVIVA + Leiden (1 run) | no, but it is given the cell-type labels | 3.35 | 1.43 | 0.94 |
 | scVIVA, coordinates shuffled | | 1.66 | 1.10 | 0.97 |
 | BANKSY lambda 0.2 + Leiden | yes | 3.65 | 1.79 | 0.88 |
@@ -374,12 +375,16 @@ Reading:
 - **Training with the spatial graph helps, and consistently.** From the same starting point as
   plain expression grouping (about 1.7), scProto reaches 2.2 to 2.3 on all three seeds, with no
   loss of cell-type purity, while assigning cells from expression alone.
+- **The gain comes from the spatial graph, not from scProto itself.** The same recipe trained
+  with the expression-only graph (`arbf`, one seed) ends at 1.86, barely above its own start
+  (1.69) and plain expression grouping (1.77), with slightly higher purity (0.84). This is the
+  control the task file asks for (baseline 3), on one seed so far.
 - **scVIVA is ahead on this measure** (3.35), also with an expression-only encoder. It is not a
   like-for-like comparison: scVIVA is given the cell-type labels, which also explains its
   purity of 0.94, and its groups here are Leiden on its latent space. But it is the closest
   published method and a reviewer will ask for exactly this row.
-- Still missing for a fair reading: scProto trained with an expression-only graph (the control
-  that attributes the gain to the spatial graph; running), SEACells (running for many hours on
+- Still missing for a fair reading: a second seed of the expression-only control, the BANKSY
+  0.2 graph (running), SEACells (running for many hours on
   one core), more than one section, and the planted-effect curve for scProto.
 
 ## 10. What is not done
