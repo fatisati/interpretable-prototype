@@ -200,8 +200,8 @@ def smoothed(path):
 views = {"single cells": (Xc, np.arange(a.n_obs)),
          "SEACells": smoothed(RUNS / "seacells/assignments.csv"),
          "Leiden on scVI": smoothed(RUNS / "scvi/assignments.csv")}
-show = [("Astro 10-30", "Astrocytes 10–30 µm (all 7 niche genes)", 7),
-        ("Micro1 0-10", "Normal microglia (Micro1), 0–10 µm (top 10 niche genes)", 10)]
+show = [("Astro 10-30", "Astrocytes 10â€“30 Âµm (all 7 niche genes)", 7),
+        ("Micro1 0-10", "Normal microglia (Micro1), 0â€“10 Âµm (top 10 niche genes)", 10)]
 fig, axes = plt.subplots(1, 2, figsize=(13, 5.2))
 for ax, (gname, title, k) in zip(axes, show):
     _, col, val, near_rings, glist = next(g for g in SC_GROUPS if g[0] == gname)
@@ -227,10 +227,10 @@ for ax, (gname, title, k) in zip(axes, show):
     ax.axvline(0, color=MUTED, lw=1)
     ax.set_yticks(yy); ax.set_yticklabels(hits.gene.to_numpy()[order]); ax.tick_params(axis="y", length=0)
     ticks = np.arange(-2, 4).astype(float)
-    ax.set_xticks(ticks); ax.set_xticklabels([f"{2 ** t:g}×" for t in ticks]); ax.set_xlim(-2.2, 3.3)
-    ax.set_xlabel("near ÷ far  (1× = no difference)"); ax.set_title(title, loc="left"); clean(ax, "x")
+    ax.set_xticks(ticks); ax.set_xticklabels([f"{2 ** t:g}Ã—" for t in ticks]); ax.set_xlim(-2.2, 3.3)
+    ax.set_xlabel("near Ã· far  (1Ã— = no difference)"); ax.set_title(title, loc="left"); clean(ax, "x")
 axes[0].legend(loc="lower right", frameon=False)
-fig.suptitle("Averaging pulls each niche gene's near/far difference back towards 1× (= signal lost)",
+fig.suptitle("Averaging pulls each niche gene's near/far difference back towards 1Ã— (= signal lost)",
              x=0.01, ha="left", color=INK)
 fig.tight_layout(rect=(0, 0, 1, 0.94)); fig.savefig(OUT / "fig5_averaging.png", dpi=150); plt.close(fig)
 
