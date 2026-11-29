@@ -6,20 +6,25 @@ Why DESeq2 picks the niche genes: `docs/decisions/0003-niche-gene-test.md`.
 
 ## Summary
 
-Brain cells switch genes on when they sit next to an Alzheimer's plaque. We know where every
-plaque is from a stain, not from the genes, so the niche label is independent of expression.
+**The question:** cells next to an Alzheimer's plaque switch some genes on or off. Do standard
+metacell methods keep those cells apart, or average the difference away? If they average it away,
+that's the gap scProto must close.
 
-| Question | Answer | Section |
-|---|---|---|
-| Do cells change genes near plaques? | **Yes.** Microglia within 10 µm: 42 genes (Cst7, Apoe, Trem2 up; P2ry12 down). Astrocytes 10–30 µm away: 7 genes (Vim, Gfap up). Another lab's Alzheimer's mouse shows the same genes | 3 |
-| Can one cell show it? | **Weakly.** Near cells score higher on these genes, but near and far overlap a lot | 4 |
-| Does gene similarity (PCA) group near cells together? | **Mostly no.** Near cells are spread among far cells | 4 |
-| Do standard metacells keep the niche signal? | **No.** SEACells keeps 16–17% of it for astrocytes and "normal" microglia; Leiden on scVI keeps 11–33% | 5 |
-| Batch effect between mice? | **Strong** (0.72 on a 0–1 scale); scVI removes most of it (0.11) | 6 |
+**The answer key:** each cell's distance to the nearest plaque. It comes from a stain (an image),
+not from the genes, so it's an independent label to grade methods against.
 
-**So the gap scProto must close exists:** the niche genes are real, and standard metacells
-average most of them away. **Target for scProto:** keep clearly more than 29% of the astrocyte
-signal and more than 16% for "normal" microglia.
+**The steps, in order** (each needs the one before):
+
+| Step | Question | Answer | Section |
+|---|---|---|---|
+| 1 | Do cells change genes near plaques? | **Yes, in a few genes.** Microglia within 10 µm: 42 genes (Cst7, Apoe, Trem2 up; P2ry12 down). Astrocytes 10–30 µm away: 7 genes (Vim, Gfap up). Another lab's Alzheimer's mouse shows the same genes | 3 |
+| 2 | Can one cell show it, and does gene similarity (PCA) group near cells together? | **Weakly, and mostly no.** Near cells score higher on the niche genes but overlap with far cells, and they're spread among far cells in PCA | 4 |
+| 3 | Do standard metacells keep the niche signal? | **No.** SEACells keeps 16–17% of it for astrocytes and "normal" microglia; Leiden on scVI keeps 11–33% | 5 |
+| – | Do mice differ by lab run (batch effect)? | **Strongly** (0.72 on a 0–1 scale); scVI removes most of it (0.11) | 6 |
+
+**So the gap exists**, and all scores are computed within one mouse and one brain region, so
+differences between mice or regions can't fake a result. **Target for scProto:** keep clearly
+more than 29% of the astrocyte signal and more than 16% for "normal" microglia.
 
 ---
 
@@ -28,8 +33,8 @@ signal and more than 16% for "normal" microglia.
 - **Amyloid plaques:** lumps of sticky protein (amyloid-beta) between brain cells in Alzheimer's
   disease, about one cell wide (10–15 µm). The brain fails to clear the protein, so it piles up.
   Nearby cells react to it like to a splinter, so cells close to a plaque use different genes.
-- **Mice:** 8 mice: diseased ("TauPS2APP", they grow plaques) and control, 8 and 13 months
-  old, 2 per group. One thin brain slice per mouse.
+- **Mice:** 8 mice: diseased ("TauPS2APP", they grow plaques) and control, 8 and 13 months old,
+  2 per group. One thin brain slice per mouse.
 - **Data per cell:** counts of 2,766 genes plus x/y position.
 - **Stain:** a dye that binds only plaques, added to the same slice after the gene readout, so
   plaques show up in the image at known positions. Plaque distance therefore comes from the
@@ -38,10 +43,16 @@ signal and more than 16% for "normal" microglia.
 
 | Cell type | Job | What the paper reports near plaques |
 |---|---|---|
-| **Microglia** | Immune cleaners | Wrap the plaque (0–10 µm), switch to "attack" mode (DAM) |
-| **Astrocytes** | Support cells | Turn "reactive" one ring out (10–30 µm) |
+| **Microglia** | Immune cleaners | Wrap the plaque (0–10 µm), switch to "attack" mode (DAM, disease-associated microglia) |
+| **Astrocytes** | Support cells | Turn "reactive" (activated, stressed) one ring out (10–30 µm) |
 | Oligodendrocytes, OPC | Make nerve insulation | Gather 10–40 µm out; weak gene changes |
 | Neurons | Signalling | Fewer right at the plaque |
+
+![tissue map](../results/spatial_metacells/zeng2023_starmap_ad/figures/fig1_tissue_map.png)
+
+*Figure 1. What "near" and "far" mean, in one patch of brain. Grey discs are plaques; dashed rings
+are 10 and 30 µm from their edge. Microglia (left) crowd onto the plaques; astrocytes (right) sit
+further out. The paper calls this a "core–shell".*
 
 ## 2. The labels (one row = one cell)
 
@@ -59,78 +70,112 @@ signal and more than 16% for "normal" microglia.
 Both cell-type levels come from the authors clustering expression. So never give scProto the
 sub-level labels; use them only to check results.
 
-## 3. Niche genes: which genes change near plaques?
+## 3. Step 1: are there niche genes at all?
 
-**What we did.**
-1. **Defined near and far** from the stain (Figure 1):
-   - **Microglia:** near = within 10 µm of a plaque edge.
-   - **Astrocytes:** near = 10–30 µm, where the paper says they react.
-   - **Far** = more than 50 µm. The rings in between are left out, so the two groups are clearly different.
-2. **Added up counts:** in each mouse and brain region, the raw counts of all near cells of one
-   type into one profile, and all far cells into another. This adding-up is called **pseudobulk**.
-   One cell has only 0–4 counts of a gene, too few to judge; a profile of dozens of cells is clear.
-3. **Tested with DESeq2**, the standard tool for comparing such profiles, with design
-   `~ mouse + region + niche`:
-   - Near vs far is compared *within* each mouse, which cancels the batch effect.
-   - Brain region is accounted for, because near cells sit more often in the cortex.
-   - A **niche gene** must have adjusted P < 0.05 and be ≥ 1.4-fold higher or lower.
-4. **Checked for false alarms:** reran everything with distances shuffled among cells of the
-   same mouse and region. Any gene found then is noise.
+**Why first:** if near-plaque cells don't differ in their genes, there's nothing for a metacell
+method to keep, and steps 2–3 would be meaningless.
 
-![tissue map](../results/spatial_metacells/zeng2023_starmap_ad/figures/fig1_tissue_map.png)
+**What we did.** We always compare near vs far cells of the **same cell type**.
+1. **Chose near and far.** Microglia pile up at the plaque and astrocytes one ring out
+   (table below), so near = 0–10 µm for microglia and 10–30 µm for astrocytes. Far = more than
+   50 µm. The rings in between are left out, so the two groups are clearly different.
+2. **Added up counts (pseudobulk).** In each mouse and brain region, the raw counts of all near
+   cells go into one profile and all far cells into another. Why: one cell holds only 0–4
+   counts of a gene, too few to compare, while dozens of cells added up give a clear number.
+   A profile needs ≥ 10 cells, and a mouse counts only if it has both near and far.
+3. **Dropped rare genes** with too few counts to test. Only 112–550 of the 2,766 genes survive,
+   depending on the group.
+4. **Compared near vs far with DESeq2**, a standard test for counts. For each gene:
+   - It scales each profile by its size, so a profile from 300 cells doesn't look "higher"
+     than one from 20 cells.
+   - It fits `~ mouse + region + niche`. Read it as: the gene's level in a profile = a level for
+     that **mouse** (absorbs lab-run differences) + a level for that **region** (near cells sit
+     more often in the cortex) + one **niche** shift for "near", shared by all mice. That shift
+     is the reported fold change. So near is only ever compared with far from the same mouse and region.
+   - It gives a **P value:** if near and far were really the same for this gene, how likely is a
+     shift this big and this consistent across mice, by chance alone?
+5. **Called a gene a niche gene** if it is ≥ 1.4× higher or lower near **and** has adjusted
+   P < 0.05. The first means the change is big enough to matter; the second, consistent enough
+   to trust. **Adjusted:** with about 236 genes tested, plain P < 0.05 would let about 12 pass by
+   luck. The Benjamini–Hochberg adjustment tightens the rule so that, of all genes called niche
+   genes, at most about 5% are expected to be false alarms.
+6. **Checked for false alarms:** shuffled the rings among cells within each mouse and region, and
+   reran. A real signal disappears; a flawed test would still find genes.
 
-*Figure 1. What "near" and "far" mean. Grey discs are plaques; dashed rings are 10 and 30 µm
-from their edge. Microglia (left) cluster right on the plaques; astrocytes (right) sit further out.*
+**Cells available** (4 diseased mice in total; the smallest single mouse in brackets):
+
+| Cell type | 0–10 µm | 10–20 | 20–30 | 30–40 | 40–50 | >50 (far) |
+|---|---|---|---|---|---|---|
+| Microglia | **593 (18)** | 262 (48) | 138 (16) | 139 (9) | 130 (17) | 1,320 (281) |
+| Astrocytes | 48 (4) | **143 (23)** | **179 (27)** | 224 (35) | 214 (43) | 2,727 (622) |
+| Cortex neurons | 180 (7) | 530 (88) | 659 (129) | 721 (140) | 786 (183) | 5,891 (1,105) |
+
+**Example, Cst7 in microglia** (one profile per mouse, regions pooled; CPM = the gene's share of
+all counts in the profile, per million):
+
+| Mouse | Cells added up, near / far | Cst7 CPM, near / far | Near ÷ far | Cells with ≥ 1 count, near / far |
+|---|---|---|---|---|
+| 13 mo, rep 1 | 310 / 364 | 13,217 / 2,790 | 4.7× | 76% / 20% |
+| 13 mo, rep 2 | 188 / 370 | 16,389 / 2,748 | 6.0× | 65% / 17% |
+| 8 mo, rep 1 | 18 / 305 | 10,847 / 2,499 | 4.3× | 56% / 18% |
+| 8 mo, rep 2 | 77 / 281 | 8,959 / 2,469 | 3.6× | 53% / 19% |
+
+Cst7 is 4–6× higher near plaques in **every** mouse, so chance is a poor explanation: tiny P
+value, niche gene. Compare a made-up gene at 3×, 0.5×, 2× and 1× in the 4 mice. Its average is
+about 1.3×, but the mice disagree, so chance explains it easily: large P value, not a niche gene.
 
 **What we saw.**
 
 ![volcano](../results/spatial_metacells/zeng2023_starmap_ad/figures/fig2_volcano.png)
 
-*Figure 2. Each dot is one gene. Right = higher near plaques, up = stronger evidence. Coloured
-dots are niche genes; grey dots are the same test with shuffled distances.*
+*Figure 2. Each dot is one gene. Right = higher near plaques, up = stronger evidence. Coloured dots
+are niche genes; grey dots are the same test with shuffled distances, and they all stay at the bottom.*
 
-| Cells compared | Niche genes | Main genes (↑ higher near plaque, ↓ lower) |
+| Cells compared | Niche genes (genes tested) | Main genes (↑ higher near plaque, ↓ lower) |
 |---|---|---|
-| **Microglia 0–10 µm** | **42** | ↑ Cst7 (5×), Apoe, Trem2, Ctsl, Cd9, Clec7a; ↓ P2ry12 (the "calm microglia" gene) |
-| **Astrocytes 10–30 µm** | **7** | ↑ Vim (3×), Gfap (2×), Cd9, Aqp4 |
-| Inside Micro1 ("normal" microglia) | 2 | ↑ Apoe, Ctsb |
+| **Microglia 0–10 µm** | **42** (236) | ↑ Cst7 (5×), Apoe, Trem2, Ctsl, Cd9, Clec7a; ↓ P2ry12 (the "calm microglia" gene) |
+| **Astrocytes 10–30 µm** | **7** (280) | ↑ Vim (3×), Gfap (2×), Cd9, Aqp4; ↓ Mfge8, Nrgn |
+| Inside Micro1 ("normal" microglia) | 2 (112) | ↑ Apoe, Ctsb |
 | Oligodendrocytes, blood-vessel cells, neurons | 0–4 | Vim, Gfap, C1qa: probably other cells' RNA (section 7) |
 
 **What it means.**
 - **The niche genes are real:**
-  - Shuffled distances give **0** genes; the grey dots in Figure 2 all stay at the bottom.
+  - Shuffled distances give **0** genes in every group.
   - The genes match the paper and another lab's Alzheimer's mouse (section 8).
-- **This is the attack program the paper describes:** microglia turn on genes for eating debris (Cst7, Ctsl, Apoe, Trem2) and turn off their "calm" gene. Astrocytes turn on reactive genes (Gfap, Vim).
-- **A small part hides inside the authors' own clusters:** even "normal" microglia (Micro1) at a plaque switch on Apoe and Ctsb. Few cells carry this, so it's a weaker case than astrocytes.
-- **Limit:** only 112–550 of the 2,766 genes have enough counts to be tested in these small groups.
+- **It's the attack program the paper describes:** microglia turn on genes for eating debris (Cst7, Ctsl, Apoe, Trem2) and turn off their "calm" gene. Astrocytes turn on reactive genes (Gfap, Vim).
+- **The signal is small:** a few dozen genes in microglia, 7 in astrocytes.
+- **Part of it sits inside one author cluster:** even "normal" microglia (Micro1) at a plaque switch on Apoe and Ctsb. A method that only finds the authors' clusters would miss this.
 
-## 4. Can one cell show it, and does PCA group near cells together?
+## 4. Step 2: can one cell show it, and does PCA group near cells together?
 
-**What we did.**
-1. **Niche score per cell:** for each cell, the average of its up niche genes minus the average of
-   its down niche genes. Then we asked how well this score tells near from far cells. That is
-   measured by the **AUC**: the chance that a random near cell scores higher than a random far
-   cell. 0.5 = no difference, 1 = perfect split.
-2. **PCA neighbours:** with the same PCA that SEACells uses (all cells, all genes), we took each
-   near cell's 15 most similar cells of the same type, in the same mouse and brain region.
+**Why:** SEACells and most metacell methods group cells by how similar their gene profiles are, in
+PCA space. If a near cell's most similar cells are mostly far cells, metacells will mix near and
+far before any averaging happens.
+
+**What we did** (inside one mouse and one brain region, cells of one type only):
+1. **Niche score per cell** = the average expression of the up niche genes minus the down ones.
+   - **AUC** measures how well it separates near from far: the chance that a random near cell scores higher than a random far cell. 0.5 = no difference, 1 = perfect split.
+   - Somewhat optimistic, because the genes were picked using these labels.
+2. **PCA neighbours.** With the same PCA the SEACells baseline uses (all cells, all genes, 50 PCs),
+   we took each near cell's 15 most similar cells.
    - **Enrichment** = the share of those that are also near, divided by the share expected by chance.
-   - 1 = near cells are fully mixed with far cells; above about 3 = they form their own group.
+   - Example: if 20% of a mouse's astrocytes are near, a random 15 would be 20% near, so enrichment = 1 (fully mixed). If 60% of the 15 were near, enrichment would be 3 (clearly grouped).
+   - **Noise level** = the 95th percentile of enrichment after shuffling the near/far labels 200 times.
 3. **Picture:** a UMAP of the same PCA, i.e. a 2D map where cells with similar genes sit close together.
 
 **What we saw.**
 
 ![niche score](../results/spatial_metacells/zeng2023_starmap_ad/figures/fig3_niche_score.png)
 
-*Figure 3. Niche score of single cells. Near cells (blue) score higher than far cells (orange),
-but the two groups overlap.*
+*Figure 3. Near cells (blue) score higher than far cells (orange), but the two groups overlap.*
 
 ![umap](../results/spatial_metacells/zeng2023_starmap_ad/figures/fig4_umap_mixing.png)
 
 *Figure 4. One mouse, cortex only. Left: near cells (blue) are spread among far cells (orange),
-not in a corner of their own. Right: the same map coloured by niche score. High scores are
-scattered too, so the niche program is not what shapes the map.*
+not in a corner of their own. Right: high niche scores are scattered too, so the niche program is
+not what shapes the map.*
 
-| Cells compared | Near cells | Niche-score AUC | PCA enrichment | Noise level of enrichment |
+| Cells compared | Near cells | Niche-score AUC | PCA enrichment | Noise level |
 |---|---|---|---|---|
 | Microglia 0–10 µm | 589 | 0.85 | 1.37 | 1.14 |
 | Astrocytes 10–30 µm | 314 | 0.70 | 1.18 | 1.34 |
@@ -138,31 +183,45 @@ scattered too, so the niche program is not what shapes the map.*
 | Micro2 ("normal") 0–10 µm | 57 | 0.84 | 1.43 | 1.35 |
 
 **What it means.**
-- **One cell carries the signal, but weakly.** AUC is 0.70–0.85: clearly better than chance, far from a clean split.
-- **Gene similarity doesn't group near cells.** Enrichment is 1.2–1.4, about what shuffled labels give. In PCA the small niche program is drowned out by bigger differences, such as cell subtype and noise.
-- **This is exactly the task's claim:** a small niche program on top of a large shared program. Methods that group cells by overall gene similarity should therefore mix near and far cells. Section 5 tests that.
-- **Near "normal" microglia lean towards attack-mode cells** but aren't absorbed: 55–62% of their PCA neighbours are Micro3, vs about 40% for far ones.
+- **One cell carries the signal, but weakly:** AUC 0.70–0.85, clearly better than chance but far from a clean split.
+- **Gene similarity doesn't group near cells:** astrocytes and Micro1 are within noise; all microglia and Micro2 are only slightly above it. In PCA the small niche program is drowned out by bigger differences, such as cell subtype and noise.
+- **This is exactly the task's claim:** a small niche program on top of a large shared program. Methods that group by overall similarity should mix near and far cells; step 3 tests that.
+- **Near "normal" microglia lean towards attack mode but aren't absorbed:** 55–62% of near Micro2's PCA neighbours are Micro3, vs about 40% for far Micro2.
 
-## 5. Do standard metacells keep the niche signal?
+## 5. Step 3: do standard metacells keep the niche signal?
+
+**Why:** this is the actual test. A metacell replaces each cell by the average of its group. If a
+group mixes near and far cells, the near-vs-far difference is averaged away.
 
 **What we did.**
-1. **Built metacells** in each diseased mouse with the two baselines:
-   - **SEACells** (repo baseline settings): about 75 cells per metacell, 12 min.
-   - **Leiden on scVI**: one scVI model on all 8 mice, with mouse as the batch, so scVI removes
-     mouse differences (63 min on CPU). Then Leiden clustering per mouse, tuned to give the same
-     number of groups as SEACells.
-2. **Scored both the same way** (`spatial/zeng_metacell_score.py`), within one mouse and one brain region:
-   - **Signal kept:** replace each cell by its metacell's average, then redo the near-vs-far
-     comparison on the niche genes. 100% = the averaged cells still show the full difference;
-     0% = averaging erased it.
-   - **Near cells kept together:** the share of near cells whose metacell is mostly near cells of their type.
+1. **Built groups of about 75 cells** in each diseased mouse with two baselines. The same group
+   size keeps the comparison fair.
+   - **SEACells:** repo baseline settings, 109–138 metacells per mouse, 12 min.
+   - **Leiden on scVI:** one scVI model on all 8 mice, with mouse as the batch, so scVI removes
+     differences between mice (63 min on CPU). Then Leiden clustering per mouse, tuned to give
+     SEACells' group count. Group sizes vary from 6 to 212.
+2. **Scored both with the same code** (`spatial/zeng_metacell_score.py`), inside one mouse and one region:
+   - **Signal kept**, the main number. For each niche gene from step 1, compare the near ÷ far
+     difference before and after averaging, then sum over all niche genes. 100% = nothing lost,
+     0% = all lost. Example: Vim in astrocytes is 1.77× higher near in single cells, but only 1.21×
+     after SEACells averaging, so about a third of its difference is left.
+   - **Near cells kept together:** the share of near cells whose group is mostly near cells of their type.
 
 **What we saw.**
 
-![signal kept](../results/spatial_metacells/zeng2023_starmap_ad/figures/fig5_signal_kept.png)
+![averaging per gene](../results/spatial_metacells/zeng2023_starmap_ad/figures/fig5_averaging.png)
 
-*Figure 5. Left: share of the niche signal that survives averaging. Right: share of near cells
-grouped mainly with other near cells.*
+*Figure 5. One row per niche gene. Black dot = single cells; square and diamond = after averaging.
+The closer a marker moves to 1×, the more of that gene's signal is lost.*
+
+Two notes on reading Figure 5:
+- This simple calculation is noisier than DESeq2: Aqp4, Pfkp and Cd9 show almost no difference even in single cells. The astrocyte number is driven by Nrgn, Mfge8, Vim and Gfap.
+- The right panel uses the microglia niche genes, measured in Micro1 cells.
+
+![signal kept](../results/spatial_metacells/zeng2023_starmap_ad/figures/fig6_signal_kept.png)
+
+*Figure 6. Left: the share of the niche signal that survives averaging. Right: the share of near
+cells grouped mainly with other near cells.*
 
 | Cells compared | Signal kept, SEACells | Signal kept, scVI | Near cells kept together, SEACells / scVI |
 |---|---|---|---|
@@ -172,23 +231,27 @@ grouped mainly with other near cells.*
 | All microglia 0–10 µm | 32% | 55% | 62% / 59% (high by chance) |
 
 **What it means.**
-- **Both baselines average most of the niche signal away.** Example: 92–94% of near-plaque
-  astrocytes share a metacell with mostly far astrocytes. Their average then looks normal, and
-  83% (SEACells) or 71% (scVI) of the reactive signal is lost.
-- **scVI is the stronger baseline**, but it still loses most of the signal. So **scProto must beat
-  scVI**, not only SEACells.
-- **Not a batch-correction artefact:** scVI keeps attack-mode microglia distinct from control
-  cells. Only 8% of near microglia's similar cells come from control mice, vs 25% if fully mixed.
-- **Cell type is kept:** 77–84% (SEACells) and 88–92% (scVI) of a metacell's cells are one type.
-- **"All microglia" looks better only by chance:** near cells are about half of all microglia in
-  13-month mice, so a random group is often mostly near.
+- **Both baselines average most of the niche signal away.** 92–94% of near-plaque astrocytes
+  share a group with mostly far astrocytes. Their average then looks normal, and 83% (SEACells) or
+  71% (scVI) of the reactive signal is lost.
+- **The loss comes from mixing, not from averaging itself.** Groups that held only near cells
+  would keep the signal; these groups are far from that.
+- **The methods do what they're built for:** they keep cell type (77–84% of a SEACells metacell's
+  cells are one type, 88–92% for scVI). The niche is just too small a difference to drive the grouping.
+- **scVI is the stronger baseline but still loses most of it.** So **scProto must beat scVI**, not only SEACells.
+- **scVI checks passed:**
+  - **Batch effect removed:** 0.72 → 0.11.
+  - **Disease states not erased:** only 8% of near microglia's similar cells come from control mice, vs 25% if fully mixed. So scVI's weak result isn't caused by batch correction.
+- **"All microglia" looks better only by chance:** near cells are about half of all microglia in 13-month mice.
 
 ## 6. Batch effect between mice
 
-**What we did.** The 2 mice of one age and group are biologically alike but were processed in
-different lab runs. For each cell, we took its 30 most similar cells of the same type in those two
-mice and counted how many came from its own mouse. **Batch score:** 0 = the two mice mix perfectly;
-1 = all similar cells come from its own mouse.
+**Why:** the 2 mice of one age and group are biologically alike but were processed in different
+lab runs. If similar cells mostly come from the same mouse, methods would group cells by mouse.
+
+**What we did.** For each cell, we took its 30 most similar cells of the same type in those two
+mice (PCA) and counted how many came from its own mouse. **Batch score:** 0 = the two mice mix
+perfectly; 1 = all similar cells come from its own mouse.
 
 **What we saw.**
 
@@ -198,11 +261,11 @@ mice and counted how many came from its own mouse. **Batch score:** 0 = the two 
 | Astrocytes | 0.83 | 0.58 | 0.35 | 0.73 |
 | Cortex neurons | 0.92 | 0.67 | 0.73 | 0.89 |
 
-Median over all types: **0.72** in PCA, **0.11** after scVI. With mouse labels shuffled it is 0.00.
+Median over all types: **0.72** in PCA, **0.11** after scVI. Shuffled mouse labels give 0.00.
 
-**What it means.** Cells group by mouse unless a method removes it. That's good for scProto's
-story, because batch removal matters here, unlike NSCLC. It's also why every score above is
-computed within one mouse. **Limit:** lab run, individual mouse and slice position can't be told apart.
+**What it means.** It's a strong batch effect: cells group by mouse unless a method removes it.
+That's good for scProto's story (unlike NSCLC), and it's why every score above is computed
+inside one mouse. **Limit:** lab run, individual mouse and slice position can't be told apart.
 
 ## 7. Caveats
 
@@ -211,13 +274,15 @@ computed within one mouse. **Limit:** lab run, individual mouse and slice positi
   for microglia and astrocyte genes in their own type.
 - **"Far" isn't "healthy":** far microglia in diseased mice are already more activated than in
   controls; plaques above or below the slice are invisible. So near vs far *underestimates* the effect.
-- **Few cells and mice:** 4 diseased mice; near groups of 18–310 cells per mouse.
+- **Few cells and mice:** 4 diseased mice; near groups of 18–310 cells per mouse. The "inside
+  normal microglia" case rests on 2 genes.
 - **Brain region:** handled. DESeq2 has region in its model, and all scores are computed within one region.
 
 ## 8. Checks against other analyses
 
 **C-SIDE paper** (Cable 2022, *Nat Methods*): a *different* Alzheimer's mouse (J20, Slide-seq),
-with a method that corrects for other cells' RNA. Its genes vs our DESeq2:
+analysed with a method that corrects for other cells' RNA. log2FC = fold change on a log2 scale:
++1 = 2× higher near, −1 = 2× lower.
 
 | Cell type | Gene | C-SIDE log2FC | Our log2FC (adjusted P) |
 |---|---|---|---|
@@ -233,6 +298,7 @@ All 8 testable genes go the same direction, and 6 are significant. Two more (C4b
 - **How it works:** for each gene, take the ring where it is highest and test cells there against all others (Wilcoxon, cells pooled, no correction for testing many genes).
 - **Main all-cells list reproduces:** 68 genes here vs 76 in the paper, with only 5 false alarms. It mostly says "more microglia near plaques", a change in which cells are there rather than inside one type.
 - **Per-cell-type lists are mostly false alarms:** shuffled distances give as many genes (556 vs 526 for microglia).
+- **8-month gap:** their 8-month list half-reproduces because of how rings are drawn. They trace each plaque's outline; we use circles.
 
 ADR 0003 lists the other options we tried and rejected.
 
@@ -249,10 +315,7 @@ section 5. **Goal:** more than 29% signal kept for astrocytes and more than 16% 
   github.com/wanglab-broad/mAD-analysis (commit 4948a99).
 - **Data:** 72,165 cells × 2,766 genes, raw counts; 8–10k cells per mouse; 88/99/136/192 plaques
   in the 4 diseased mice; 0.3167 µm per coordinate unit. Distance = to plaque center minus plaque
-  radius. Raw CSVs have a second header row (`TYPE`).
-- **Cells per ring** (diseased mice, total over 4 mice; smallest mouse in brackets). Microglia:
-  0–10 µm 593 (18), far 1,320 (281). Astrocytes: 10–30 µm 322 (27), far 2,727 (622).
-  Full tables: `niche_genes/counts_*.csv`.
+  radius. Raw CSVs have a second header row (`TYPE`). Full cell counts: `niche_genes/counts_*.csv`.
 - **Scripts** in `spatial/`; results in `results/spatial_metacells/zeng2023_starmap_ad/<folder>/`.
   Every folder has a `summary.json` with the command, commit and package versions.
 
@@ -265,9 +328,9 @@ section 5. **Goal:** more than 29% signal kept for astrocytes and more than 16% 
 | `zeng_scvi.py` (`--skip-train`) | 5 | `scvi/` (embedding and clusters in `runs/…/scvi/`) |
 | `zeng_metacell_score.py` | 5 (shared scoring, imported) | — |
 | `zeng_batch_check.py` | 6 | `batch_check/` |
-| `zeng_figures.py` | Figures 1–5 | `figures/` |
+| `zeng_figures.py` | Figures 1–6 | `figures/` |
 | `zeng_paper_code_sdeg.py` (`--shuffle`, `--seed`, `--dist-shift-um`) | 8 | `paper_code_sdeg*/` |
-| `zeng_niche_genes.py`, `zeng_niche_examples.py` | cell counts; rejected options in ADR 0003 | `niche_genes*/`, `niche_examples/` |
+| `zeng_niche_genes.py`, `zeng_niche_examples.py` | cell counts, Cst7 example; rejected options in ADR 0003 | `niche_genes*/`, `niche_examples/` |
 | `zeng_paper_sdeg.py`, `zeng_compare_tests.py` | superseded first attempt | `paper_sdeg*/` |
 
 - **Environment** (Windows laptop, 2026-11-29): Python 3.13.11, anndata 0.13.2, pandas 3.0.5,

@@ -17,12 +17,14 @@
     {
       "script": "spatial/zeng_figures.py",
       "command": "python spatial/zeng_figures.py",
-      "git_commit": "1f4aac31bced63656615cb9d57084530f8dc89b2",
-      "git_dirty": false,
-      "git_dirty_files": [],
+      "git_commit": "035a5f5ab40b5bd5133741680772bf36717ff386",
+      "git_dirty": true,
+      "git_dirty_files": [
+        "results/spatial_metacells/zeng2023_starmap_ad/figures/fig5_signal_kept.png"
+      ],
       "script_committed": true,
-      "started_at": "2026-11-29T17:50:19+03:30",
-      "finished_at": "2026-11-29T17:51:42+03:30"
+      "started_at": "2026-11-29T18:12:01+03:30",
+      "finished_at": "2026-11-29T18:13:17+03:30"
     }
   ]
 }
