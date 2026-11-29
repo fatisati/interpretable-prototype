@@ -1,0 +1,95 @@
+group,gene,delta
+Activated Fibrotic FBs | Fibrosis,LUM,0.29
+Activated Fibrotic FBs | Fibrosis,PTGDS,0.3
+Activated Fibrotic FBs | Fibrosis,SFRP2,0.291
+Activated Fibrotic FBs | Minimally Remodeled Alveoli,LUM,-0.524
+Activated Fibrotic FBs | Minimally Remodeled Alveoli,MEG3,-0.258
+Activated Fibrotic FBs | Minimally Remodeled Alveoli,PTGDS,-0.344
+Activated Fibrotic FBs | Minimally Remodeled Alveoli,WNT5A,0.328
+Alveolar FBs | Artery,ACTA2,1.136
+Alveolar FBs | Artery,CD44,-0.3
+Alveolar FBs | Artery,COL1A2,-0.36
+Alveolar FBs | Artery,COL3A1,-0.423
+Alveolar FBs | Artery,DCN,-0.323
+Alveolar FBs | Artery,LUM,-0.703
+Alveolar FBs | Artery,PDGFRA,-0.319
+Alveolar FBs | Artery,PTGDS,-0.528
+Alveolar FBs | Fibroblastic Focus,CD44,-0.306
+Alveolar FBs | Fibroblastic Focus,COL1A2,0.268
+Alveolar FBs | Fibroblastic Focus,CTHRC1,0.315
+Alveolar FBs | Fibroblastic Focus,EPAS1,-0.254
+Alveolar FBs | Fibroblastic Focus,POSTN,0.978
+Alveolar FBs | Fibroblastic Focus,PTGDS,-0.614
+Alveolar FBs | Fibroblastic Focus,SFRP4,0.266
+Alveolar FBs | Mixed Inflammation,CCN2,-0.323
+Alveolar FBs | Mixed Inflammation,FN1,-0.278
+Alveolar FBs | Mixed Inflammation,HLA-DRA,0.333
+Alveolar FBs | Mixed Inflammation,PTGDS,0.287
+Alveolar FBs | Mixed Inflammation,SOD2,0.349
+Alveolar FBs | Muscularized Artery,ACTA2,1.238
+Alveolar FBs | Muscularized Artery,CD44,-0.277
+Alveolar FBs | Muscularized Artery,COL1A2,-0.507
+Alveolar FBs | Muscularized Artery,DCN,-0.531
+Alveolar FBs | Muscularized Artery,LUM,-0.785
+Alveolar FBs | Muscularized Artery,MEG3,-0.619
+Alveolar FBs | Muscularized Artery,PTGDS,-0.797
+Alveolar FBs | Muscularized Artery,SOD2,-0.257
+Alveolar FBs | Venule,ACTA2,0.924
+Alveolar FBs | Venule,LUM,-0.522
+Alveolar FBs | Venule,PTGDS,-0.543
+Alveolar FBs | Venule,SPARCL1,0.369
+Basal | Small Airway,EPAS1,0.325
+Basal | Small Airway,MMP7,-0.476
+Basal | Small Airway,XBP1,0.367
+CD8+ T-cells | Small Airway,AGR3,0.273
+CD8+ T-cells | Small Airway,COL1A2,-0.514
+CD8+ T-cells | Small Airway,EPCAM,0.276
+CD8+ T-cells | Small Airway,GZMK,-0.496
+CD8+ T-cells | Small Airway,ITGAE,0.341
+CD8+ T-cells | Small Airway,KLRG1,-0.305
+CD8+ T-cells | Small Airway,KRT18,0.254
+CD8+ T-cells | Small Airway,LUM,-0.512
+CD8+ T-cells | Small Airway,MGST1,0.275
+CD8+ T-cells | Small Airway,SCGB1A1,1.045
+CD8+ T-cells | Small Airway,VIM,-0.366
+CD8+ T-cells | Small Airway,XBP1,0.355
+Interstitial Macrophages | Small Airway,AXL,0.277
+Interstitial Macrophages | Small Airway,CCL18,-0.325
+Interstitial Macrophages | Small Airway,FN1,-0.336
+Interstitial Macrophages | Small Airway,HERPUD1,0.321
+Interstitial Macrophages | Small Airway,MRC1,-0.278
+Interstitial Macrophages | Small Airway,SCGB1A1,0.772
+Interstitial Macrophages | Small Airway,SCGB3A2,0.271
+NK/NKT | Mixed Inflammation,CCL5,-0.306
+NK/NKT | Mixed Inflammation,FGFBP2,-0.262
+NK/NKT | Mixed Inflammation,GNLY,-0.302
+NK/NKT | Mixed Inflammation,GZMA,-0.274
+NK/NKT | Mixed Inflammation,GZMB,-0.254
+NK/NKT | Mixed Inflammation,NKG7,-0.373
+SMCs/Pericytes | Artery,ACTA2,0.859
+SMCs/Pericytes | Artery,CD44,-0.273
+SMCs/Pericytes | Artery,COL1A2,-0.362
+SMCs/Pericytes | Artery,COL3A1,-0.255
+SMCs/Pericytes | Artery,DCN,-0.259
+SMCs/Pericytes | Artery,FN1,0.367
+SMCs/Pericytes | Artery,LUM,-0.317
+SMCs/Pericytes | Artery,MEG3,-0.467
+SMCs/Pericytes | Artery,SPARCL1,0.294
+SMCs/Pericytes | Minimally Remodeled Alveoli,ACTA2,-0.783
+SMCs/Pericytes | Minimally Remodeled Alveoli,EPAS1,0.305
+SMCs/Pericytes | Minimally Remodeled Alveoli,MEG3,0.459
+SMCs/Pericytes | Minimally Remodeled Alveoli,PDGFRB,0.318
+SMCs/Pericytes | Minimally Remodeled Alveoli,SPARCL1,-0.359
+SMCs/Pericytes | Muscularized Artery,ACTA2,0.695
+SMCs/Pericytes | Muscularized Artery,CD44,-0.416
+SMCs/Pericytes | Muscularized Artery,COL1A2,-0.534
+SMCs/Pericytes | Muscularized Artery,COL3A1,-0.445
+SMCs/Pericytes | Muscularized Artery,DCN,-0.322
+SMCs/Pericytes | Muscularized Artery,LUM,-0.319
+SMCs/Pericytes | Muscularized Artery,MEG3,-0.404
+SMCs/Pericytes | Muscularized Artery,PTGDS,-0.254
+Venous | Minimally Remodeled Alveoli,ACKR1,-0.331
+Venous | Minimally Remodeled Alveoli,EPAS1,0.265
+Venous | Minimally Remodeled Alveoli,PLVAP,-0.341
+Venous | Minimally Remodeled Alveoli,POSTN,-0.596
+Venous | Minimally Remodeled Alveoli,SPARCL1,-0.477
