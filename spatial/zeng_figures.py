@@ -5,7 +5,10 @@ fig2_volcano.png       DESeq2 niche genes (real distances) next to the same test
 fig3_niche_score.png   per-cell niche score, near vs far: cells differ but overlap a lot
 fig4_umap_mixing.png   cells laid out by expression similarity (UMAP of the baseline PCA): near cells
                        sit scattered among far cells, not in their own group
-fig5_signal_kept.png   SEACells vs Leiden-on-scVI: share of the niche signal that survives averaging
+fig5_averaging.png     gene by gene: near/far fold change in single cells vs after SEACells and Leiden-on-scVI
+                       averaging (each cell replaced by its group's mean raw counts; same maths as
+                       signal_kept in zeng_metacell_score.py). Idea taken from branch zeng-doc-clarity.
+fig6_signal_kept.png   SEACells vs Leiden-on-scVI: share of the niche signal that survives averaging
 
 Inputs: the processed .h5ad and the results of zeng_deseq2.py (+ --shuffle), zeng_seacells.py and
 zeng_scvi.py. Colours: near = blue, far = orange (validated pair); SEACells = aqua, scVI = violet.
@@ -173,7 +176,65 @@ fig.suptitle(f"Cells laid out by expression similarity (UMAP of the PCA that SEA
              x=0.01, ha="left", color=INK)
 fig.tight_layout(rect=(0, 0, 1, 0.97)); fig.savefig(OUT / "fig4_umap_mixing.png", dpi=150); plt.close(fig)
 
-# ---------- fig 5: signal kept, SEACells vs scVI ----------
+
+# ---------- fig 5: what averaging does, gene by gene (same maths as signal_kept) ----------
+import scipy.sparse as sp  # noqa: E402
+from spatial.zeng_metacell_score import GROUPS as SC_GROUPS, MIN_FAR, MIN_NEAR, _lfc  # noqa: E402
+RUNS = Path("runs/spatial_metacells/zeng2023_starmap_ad")
+Xc = sp.csr_matrix(a.X).astype(np.float64)
+gidx = {g: i for i, g in enumerate(a.var_names)}
+cell_pos = pd.Series(np.arange(a.n_obs), index=a.obs_names.astype(str))
+
+
+def smoothed(path):
+    """Each cell's row -> mean raw counts of its metacell / cluster (as zeng_metacell_score.py)."""
+    A = pd.read_csv(path, dtype={"cell_id": str})
+    pos = cell_pos[A.cell_id].to_numpy()
+    codes, _ = pd.factorize(A.metacell)
+    oh = sp.csr_matrix((np.ones(len(codes)), (codes, np.arange(len(codes)))))
+    mean = sp.diags(1 / np.asarray(oh.sum(1)).ravel()) @ oh @ Xc[pos]
+    idx = np.full(Xc.shape[0], -1); idx[pos] = np.arange(len(pos))
+    return sp.csr_matrix(mean[codes]), idx
+
+
+views = {"single cells": (Xc, np.arange(a.n_obs)),
+         "SEACells": smoothed(RUNS / "seacells/assignments.csv"),
+         "Leiden on scVI": smoothed(RUNS / "scvi/assignments.csv")}
+show = [("Astro 10-30", "Astrocytes 10–30 µm (all 7 niche genes)", 7),
+        ("Micro1 0-10", "Normal microglia (Micro1), 0–10 µm (top 10 niche genes)", 10)]
+fig, axes = plt.subplots(1, 2, figsize=(13, 5.2))
+for ax, (gname, title, k) in zip(axes, show):
+    _, col, val, near_rings, glist = next(g for g in SC_GROUPS if g[0] == gname)
+    labcol = top if col == "top_level_cell_type" else sub
+    hits = deseq[(deseq.group == glist) & deseq.hit]
+    gl = [gidx[g] for g in hits.gene]
+    per = {v: [] for v in views}; w = []
+    for m_, r_ in sorted(set(zip(lab[dis], reg[dis]))):
+        idx = np.where((lab == m_) & (reg == r_) & (labcol == val) & (np.isin(ring, near_rings) | (ring == ">50")))[0]
+        near = np.isin(ring[idx], near_rings)
+        if near.sum() < MIN_NEAR or (~near).sum() < MIN_FAR:
+            continue
+        w.append(near.sum())
+        for v, (M, S) in views.items():
+            per[v].append(_lfc(M[S[idx]][:, gl], near))
+    lf = {v: np.average(np.array(per[v]), axis=0, weights=w) for v in views}
+    order = np.argsort(-np.abs(lf["single cells"]))[:k][::-1]
+    yy = np.arange(len(order))
+    for j, gi in enumerate(order):
+        ax.plot([lf["single cells"][gi], 0], [j, j], color=GRID, lw=6, solid_capstyle="round", zorder=1)
+    for v, c, mk in (("single cells", INK, "o"), ("SEACells", SEA, "s"), ("Leiden on scVI", SCVI, "D")):
+        ax.scatter(lf[v][order], yy, color=c, marker=mk, s=55, zorder=3, label=v, edgecolor="white", lw=1)
+    ax.axvline(0, color=MUTED, lw=1)
+    ax.set_yticks(yy); ax.set_yticklabels(hits.gene.to_numpy()[order]); ax.tick_params(axis="y", length=0)
+    ticks = np.arange(-2, 4).astype(float)
+    ax.set_xticks(ticks); ax.set_xticklabels([f"{2 ** t:g}×" for t in ticks]); ax.set_xlim(-2.2, 3.3)
+    ax.set_xlabel("near ÷ far  (1× = no difference)"); ax.set_title(title, loc="left"); clean(ax, "x")
+axes[0].legend(loc="lower right", frameon=False)
+fig.suptitle("Averaging pulls each niche gene's near/far difference back towards 1× (= signal lost)",
+             x=0.01, ha="left", color=INK)
+fig.tight_layout(rect=(0, 0, 1, 0.94)); fig.savefig(OUT / "fig5_averaging.png", dpi=150); plt.close(fig)
+
+# ---------- fig 6: signal kept, SEACells vs scVI ----------
 se = pd.read_csv(R / "seacells/niche_mixing_summary.csv").set_index("group")
 sv = pd.read_csv(R / "scvi/niche_mixing_summary.csv").set_index("group")
 order = [("Astro 10-30", "Astrocytes 10â€“30 Âµm"), ("Micro1 0-10", "Micro1 ('normal') 0â€“10 Âµm"),
@@ -197,7 +258,7 @@ fig.suptitle("Standard metacells average most of the niche signal away (scored w
              x=0.01, ha="left", color=INK)
 fig.text(0.01, 0.01, "* 'Kept together' is high by chance here: near cells are about half of these cells in 13-month mice.",
          fontsize=8, color=MUTED)
-fig.tight_layout(rect=(0, 0.04, 1, 1)); fig.savefig(OUT / "fig5_signal_kept.png", dpi=150); plt.close(fig)
+fig.tight_layout(rect=(0, 0.04, 1, 1)); fig.savefig(OUT / "fig6_signal_kept.png", dpi=150); plt.close(fig)
 
 side = OUT / "summary.json"
 side.write_text(json.dumps({"mouse_for_maps": MOUSE, "plaque_centre_um": [round(float(cx), 1), round(float(cy), 1)],
