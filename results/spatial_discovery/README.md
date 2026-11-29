@@ -540,28 +540,50 @@ truth = Fatemeh's DESeq2 genes; scored within mouse and brain region; groups per
   mark whole tissue areas with their own cell subtypes; and the regional ground truth requires
   large effects (0.25 log units in every patient), which selects programs clustering can see.
 
-**A proximity niche on NSCLC: touching a tumor cell against far from any**
-(`discovery/proximity_niche.py`; near = within 2 cell spacings, far = beyond 10; ground truth
-across the 4 sections, 76 of 100 gene hits survive the spillover check; section 28;
-`pentimalli2025_nsclc3d/signal_kept_proximity_tumor_section_28/`):
+**Contact niches: touching a cell of a given type against far from any**
+(`discovery/proximity_niche.py`; near = within 2 cell spacings, far = beyond 10.) The per-cell
+spillover check is not enough for contact niches: it passes collagens "up" in T cells next to
+fibroblasts. So only genes that the neighbour type does not express more than the tested type
+are kept (`signal_kept_inputs.py --target-type`, files `*_strict`). Third cell types can still
+leak (FN1 in macrophages may come from nearby fibroblasts).
 
-| Grouping | Fibroblasts (2,843 near) | Macrophages (2,569 near) | Alveolar cells (115 near) |
-|---|---|---|---|
-| Leiden on expression | 0.73 | 0.57 | 0.73 |
-| SEACells on expression | 0.75 | 0.58 | 0.74 |
-| scProto v0, expression-only graph (2 seeds) | 0.68, 0.68 | 0.66, 0.66 | 0.76, 0.66 |
-| scProto v0, BANKSY 0.8 graph (3 seeds) | 0.78 to 0.80 | 0.72 to 0.76 | 0.51 to 0.79 |
-| scProto v0, BANKSY 0.2 graph | 0.76 | 0.76 | 0.85 |
-| scVIVA + Leiden | 0.89 | 0.74 | 0.85 |
-| BANKSY 0.2 + Leiden | 0.85 | 0.78 | 1.08 |
-| Cells sorted by niche-gene score | 0.81 | 0.75 | 0.85 |
+NSCLC, next to a tumor cell, section 28 (ground truth across the 4 sections;
+`pentimalli2025_nsclc3d/signal_kept_proximity_tumor_strict_section_28/`):
+
+| Grouping | Fibroblasts (2,843 near; 11 genes) | Macrophages (2,569 near; 7 genes) |
+|---|---|---|
+| Leiden on expression | 0.73 | 0.52 |
+| SEACells on expression | 0.75 | 0.54 |
+| scProto v0, expression-only graph (2 seeds) | 0.68, 0.68 | 0.58, 0.59 |
+| scProto v0, BANKSY 0.8 graph (3 seeds) | 0.78 to 0.80 | 0.65 to 0.70 |
+| scProto v0, BANKSY 0.2 graph | 0.76 | 0.72 |
+| scVIVA + Leiden | 0.89 | 0.75 |
+| BANKSY 0.2 + Leiden | 0.85 | 0.76 |
+| Cells sorted by niche-gene score | 0.81 | 0.68 |
 
 - **First place where scProto with a spatial graph is clearly above the expression baselines**:
-  macrophages next to tumor cells, 0.72 to 0.76 on three seeds against 0.57 to 0.58 for Leiden
-  and SEACells, level with scVIVA and BANKSY 0.2. Fibroblasts: a smaller gain (0.79 against 0.74).
-- One section, and the gene lists are short (12 fibroblast and 9 macrophage genes after the
-  spillover check: S100A6, SPP1, FN1, HLA class I up in macrophages; collagens and FN1 up,
-  PTGDS, MGP down in fibroblasts).
+  macrophages next to tumor cells, 0.65 to 0.70 on three seeds against 0.52 to 0.54 for Leiden
+  and SEACells and 0.58 for its own expression-graph control. Fibroblasts: a smaller gain
+  (0.79 against 0.74). scVIVA and BANKSY 0.2 are still a little higher.
+- Macrophage genes: FN1, VIM, OLR1, B2M up; C1QA, CD14, PTGDS down. Fibroblast genes: collagens,
+  FN1, BGN, THBS2 up; PTGDS, MGP down. Two small comparisons are not shown (alveolar cells,
+  115 near; monocytes, 266 near and 2 genes, where scProto is below Leiden: 0.44 to 0.53 against 0.61).
+- One section.
+
+Vannan, next to an activated fibrotic fibroblast, 11 cell types, two samples
+(`vannan2025_xenium/signal_kept_proximity_fb_strict_*/`; ground truth across 35 patients):
+
+| Grouping | Median over cell types, VUILD106MA | VUILD110LA | Worst cell types |
+|---|---|---|---|
+| Leiden on expression | 0.55 | 0.52 | AT1 0.02 / 0.17; venous 0.46 / 0.08; myofibroblasts 0.45 / 0.40 |
+| BANKSY 0.2 + Leiden | 0.87 | 0.76 | |
+| Cells sorted by niche-gene score | 0.86 | 0.81 | |
+
+- **Contact niches are where expression grouping loses signal**: a median of about 0.5 here and
+  0.2 to 0.4 at Zeng's plaques, against 0.7 to 0.8 for regional niches. Per-cell-type values are
+  noisy (few genes each; two are negative).
+- Yates esophagus, next to a carcinoma cell: only 6 pairs with mostly technical genes
+  (SOX2-OT, SNHG15); not usable.
 
 ## 12. What is not done
 
