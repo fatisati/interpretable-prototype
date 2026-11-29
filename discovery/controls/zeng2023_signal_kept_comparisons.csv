@@ -1,0 +1,5 @@
+name,label_col,label,near,far,genes_group
+Micro 0-10,top_level_cell_type,Micro,0-10,>50,Micro 0-10
+Micro1 0-10,sub_level_cell_type,Micro1,0-10,>50,Micro 0-10
+Micro2 0-10,sub_level_cell_type,Micro2,0-10,>50,Micro 0-10
+Astro 10-30,top_level_cell_type,Astro,10-20|20-30,>50,Astro 10-30
