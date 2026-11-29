@@ -539,6 +539,96 @@ scProto v0 seed 31,Vascular endothelium,Desmoplastic stroma,134,0.06932199028153
 scProto v0 seed 31,Vascular endothelium,Smooth muscle structures,75,0.0996803797388317,0.03609756097560975,2.761415925197365,True,False,0.0
 scProto v0 seed 31,Vascular endothelium,T cell aggregates,232,0.20113396437216072,0.1126829268292683,1.7849550950776167,True,False,0.0
 scProto v0 seed 31,Vascular endothelium,Vascular stroma,1007,0.6273541708407033,0.49073170731707316,1.278405616524296,True,True,3.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Alveolar cells,Alveolar spaces,438,0.7451746599209601,0.7211221122112211,1.0333543338949698,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Alveolar cells,T cell aggregates,57,0.09426674812294175,0.0924092409240924,1.0201008814732626,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",B cells,T cell aggregates,70,0.42264752791068577,0.3988439306358382,1.059681483022444,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Basal epithelial cells,Airways,691,0.9743394308943089,0.9426229508196722,1.033647048427006,True,True,7.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Cycling immune cells,Airways,93,0.10049435628382997,0.08622305529522024,1.1655160669005062,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Cycling immune cells,Desmoplastic stroma,212,0.2237393543334044,0.19775070290534208,1.13142128470968,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Cycling immune cells,T cell aggregates,262,0.31165451479518086,0.24461105904404873,1.2740818669979233,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Cycling immune cells,Tumor surface,149,0.23746759885515867,0.1387066541705717,1.7120130268814477,True,True,1.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Cycling immune cells,Vascular stroma,153,0.1698153879298466,0.14245548266166824,1.1920593350075415,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Cytotoxic T cells,Airways,421,0.11845336055184312,0.06988352745424292,1.6950111831347077,True,True,1.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Cytotoxic T cells,Alveolar spaces,228,0.06970480177322125,0.03777038269550749,1.8454883641280162,True,True,1.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Cytotoxic T cells,DC islands,101,0.02609775971261656,0.016638935108153077,1.5684753587282554,True,True,1.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Cytotoxic T cells,Desmoplastic stroma,1153,0.24177678341394349,0.19168053244592345,1.261352837081424,True,True,1.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Cytotoxic T cells,Macrophage islands,66,0.028275929912150936,0.010815307820299502,2.6144359811081093,True,True,1.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Cytotoxic T cells,Smooth muscle structures,210,0.045711695976014495,0.03477537437603993,1.314484654621278,True,True,1.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Cytotoxic T cells,T cell aggregates,2449,0.4686452235272083,0.40732113144758736,1.1505546541660627,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Cytotoxic T cells,Tumor core,75,0.025611736925972045,0.012312811980033278,2.080088363852594,True,True,1.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Cytotoxic T cells,Tumor surface,372,0.10342385283928324,0.06173044925124792,1.6754106618978228,True,True,1.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Cytotoxic T cells,Vascular stroma,633,0.12966460232060525,0.10515806988352745,1.2330447151057558,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Dendritic cells,Alveolar spaces,55,0.08870998085973385,0.06257242178447277,1.4177169163324133,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Dendritic cells,DC islands,161,0.21347686979855998,0.1853997682502897,1.1514408664759828,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Dendritic cells,T cell aggregates,383,0.4820720973529886,0.4426419466975666,1.0890791099885582,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Dendritic cells,Tumor surface,61,0.07264902043958023,0.06952491309385864,1.044935077322629,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Fibroblasts,Airways,762,0.14040261776962762,0.0497125685915861,2.824288137736478,True,True,8.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Fibroblasts,Alveolar spaces,435,0.05775776179960154,0.028351188920825714,2.0372253862403236,True,True,5.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Fibroblasts,DC islands,99,0.027960613139439473,0.006401881369218709,4.367561897332035,True,True,3.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Fibroblasts,Desmoplastic stroma,6150,0.47506025095371734,0.40168539325842695,1.182667477898765,True,True,2.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Fibroblasts,Macrophage islands,105,0.016757622352635494,0.00679383328978312,2.4665931055206167,True,True,1.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Fibroblasts,Smooth muscle structures,279,0.05563342927514675,0.018160438986151033,3.0634407746185124,True,True,5.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Fibroblasts,T cell aggregates,1981,0.21386242853625984,0.12934413378625556,1.6534374020369016,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Fibroblasts,Tumor core,1015,0.19031865990206587,0.06623987457538542,2.8731736151684655,True,True,4.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Fibroblasts,Tumor surface,1699,0.1864468312262256,0.11092239351972824,1.680876379511815,True,True,2.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Fibroblasts,Vascular stroma,2259,0.19900842261426568,0.14750457277240658,1.3491678181484408,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Lymphatic endothelial cells,Desmoplastic stroma,267,0.42668935718953893,0.3976083707025411,1.0731397742849682,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Lymphatic endothelial cells,T cell aggregates,138,0.250089379519636,0.20478325859491778,1.2212393788221643,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Lymphatic endothelial cells,Vascular stroma,88,0.16738873090354517,0.13004484304932734,1.2871616203962268,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Macrophages,Airways,488,0.14248836120714634,0.05186920864841836,2.7470702738683714,True,True,1.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Macrophages,Alveolar spaces,482,0.06218484929053782,0.0512301629566514,1.2138327442595835,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Macrophages,DC islands,107,0.03186163538694757,0.011289807221216317,2.8221593834721768,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Macrophages,Desmoplastic stroma,1990,0.26506939309801225,0.2118436468207477,1.2512501416778465,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Macrophages,Macrophage islands,812,0.14629227996298075,0.08637767600383428,1.6936352855393664,True,True,2.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Macrophages,Smooth muscle structures,176,0.037131491051108474,0.018638832676536373,1.9921575398791855,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Macrophages,T cell aggregates,1579,0.2507997621991365,0.16806901693471082,1.4922426915638105,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Macrophages,Tumor core,542,0.13053530371701236,0.057620619874321016,2.2654269253216803,True,True,2.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Macrophages,Tumor surface,1950,0.3024124956776133,0.20758334220896793,1.4568244853345877,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Macrophages,Vascular stroma,814,0.1134271266223092,0.08659069123442326,1.3099228682126212,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Mast cells,Airways,60,0.22664690382081687,0.15567282321899736,1.4559182465777898,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Mast cells,Desmoplastic stroma,112,0.34786641929499074,0.2928759894459103,1.1877601163315448,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Mast cells,T cell aggregates,63,0.3032323232323232,0.16358839050131926,1.853629846855653,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Mast cells,Vascular stroma,71,0.2833290892114422,0.18469656992084432,1.534024640159094,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Monocytes,Airways,91,0.08480603707144453,0.04689942678478374,1.8082531682233562,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Monocytes,Alveolar spaces,82,0.04015496441116496,0.042209484106305366,0.9513256383336488,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Monocytes,Desmoplastic stroma,544,0.3192075104133842,0.2829598749348619,1.1281016804480373,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Monocytes,Smooth muscle structures,85,0.04684121412805697,0.04377279833246483,1.0700986894254918,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Monocytes,T cell aggregates,261,0.15503589707161936,0.1354872329338197,1.1442841787709137,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Monocytes,Tumor surface,183,0.20304563851080426,0.09484106305367379,2.1409042873749087,True,True,2.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Monocytes,Vascular stroma,455,0.2575348674790413,0.2365815528921313,1.088566983903701,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Pericytes,Alveolar spaces,84,0.09126844899477062,0.05600539811066127,1.6296366434969884,True,True,1.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Pericytes,Desmoplastic stroma,105,0.11185880645636512,0.07017543859649122,1.593987992003203,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Pericytes,T cell aggregates,126,0.1418761221696332,0.08434547908232119,1.682083304443171,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Pericytes,Vascular stroma,1015,0.7135660963334288,0.6842105263157895,1.042904294641165,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Plasma cells,Airways,117,0.12171718792677519,0.07090464547677261,1.7166320642086572,True,True,2.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Plasma cells,Desmoplastic stroma,818,0.5306174294341736,0.4993887530562347,1.0625337999440734,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Plasma cells,T cell aggregates,371,0.2408240980327304,0.22616136919315402,1.0648330388690457,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Plasma cells,Vascular stroma,213,0.1578501231988595,0.1295843520782396,1.2181264224213875,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Regulatory T cells,Airways,67,0.058124621265076164,0.06005459508644222,0.9678630116714956,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Regulatory T cells,Desmoplastic stroma,252,0.2724798619760918,0.2283894449499545,1.1930492761423304,True,True,1.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Regulatory T cells,T cell aggregates,276,0.33788737272138664,0.2502274795268426,1.350320809530196,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Regulatory T cells,Tumor surface,182,0.201979230173587,0.16469517743403095,1.2263821765788514,True,True,1.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Regulatory T cells,Vascular stroma,122,0.09782484784752792,0.11010009099181074,0.8885083287969684,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Respiratory epithelium,Airways,2195,0.9834489463616012,0.9733806566104702,1.0103436304006606,True,True,11.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Smooth muscle cells,Airways,220,0.25996143562834917,0.15778097982708933,1.6476094641650625,True,True,4.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Smooth muscle cells,Alveolar spaces,55,0.04756084948776377,0.03890489913544669,1.2224899831299278,True,True,2.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Smooth muscle cells,Desmoplastic stroma,104,0.16522904725181634,0.07420749279538905,2.2265817241312726,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Smooth muscle cells,Smooth muscle structures,549,0.46422955097283125,0.39481268011527376,1.175822293339945,True,True,1.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Smooth muscle cells,Vascular stroma,201,0.22123985144638197,0.1440922190201729,1.5354045690378908,True,True,2.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Tumor cells,Alveolar spaces,183,0.029331129623217864,0.015991564888849837,1.8341625617683655,True,True,1.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Tumor cells,DC islands,129,0.024385631422004547,0.011246814866883403,2.168225556358076,True,True,1.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Tumor cells,Desmoplastic stroma,1264,0.22940849760444829,0.11097443106932607,2.0672194071545733,True,True,2.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Tumor cells,Macrophage islands,149,0.016816619759540342,0.013004129689833934,1.293175334346815,True,True,1.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Tumor cells,T cell aggregates,289,0.08045494093436739,0.025305333450487653,3.1793669540765115,True,True,3.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Tumor cells,Tumor core,4824,0.48890931468046694,0.4237764695545207,1.1536962285669488,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Tumor cells,Tumor surface,3771,0.3474011325038598,0.3312538441261752,1.0487459652589997,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Tumor cells,Vascular stroma,330,0.05369309017095778,0.028907828837536245,1.8573892377983905,True,True,1.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Vascular endothelium,Airways,151,0.09945988601452002,0.07317073170731707,1.359285108865107,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Vascular endothelium,Alveolar spaces,315,0.24873837155235543,0.15317073170731707,1.6239288588609193,True,True,3.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Vascular endothelium,Desmoplastic stroma,134,0.06123456712290109,0.06487804878048781,0.943841072195092,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Vascular endothelium,Smooth muscle structures,75,0.054215400743825234,0.03609756097560975,1.5019131287140774,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Vascular endothelium,T cell aggregates,232,0.16886720801022667,0.1126829268292683,1.4986050927314487,True,False,0.0
+"scProto v0 seed 31, at prototype init (epoch 0)",Vascular endothelium,Vascular stroma,1007,0.5925034403890052,0.49073170731707316,1.2073877264388275,True,True,3.0
 scProto v0 seed 32,Alveolar cells,Alveolar spaces,438,0.8190766462476438,0.7211221122112211,1.135836264590554,True,False,0.0
 scProto v0 seed 32,Alveolar cells,T cell aggregates,57,0.49947357208145193,0.0924092409240924,5.405017583595712,True,False,0.0
 scProto v0 seed 32,B cells,T cell aggregates,70,0.4444713478611783,0.3988439306358382,1.1143991765215049,True,False,0.0
@@ -629,6 +719,276 @@ scProto v0 seed 32,Vascular endothelium,Desmoplastic stroma,134,0.08502687713484
 scProto v0 seed 32,Vascular endothelium,Smooth muscle structures,75,0.08451058107814587,0.03609756097560975,2.3411715028405276,True,False,0.0
 scProto v0 seed 32,Vascular endothelium,T cell aggregates,232,0.1975406681745658,0.1126829268292683,1.7530665357483113,True,False,0.0
 scProto v0 seed 32,Vascular endothelium,Vascular stroma,1007,0.6264742742011932,0.49073170731707316,1.2766125865928888,True,True,3.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Alveolar cells,Alveolar spaces,438,0.7488818890979835,0.7211221122112211,1.0384952512434278,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Alveolar cells,T cell aggregates,57,0.13921140993509415,0.0924092409240924,1.5064663289404832,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",B cells,T cell aggregates,70,0.373963133640553,0.3988439306358382,0.9376177118813864,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Basal epithelial cells,Airways,691,0.9711668144327127,0.9426229508196722,1.0302813161807909,True,True,7.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Cycling immune cells,Airways,93,0.15747451184456576,0.08622305529522024,1.8263620015016486,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Cycling immune cells,Desmoplastic stroma,212,0.22689437975345914,0.19775070290534208,1.1473758445352649,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Cycling immune cells,T cell aggregates,262,0.2892193536733822,0.24461105904404873,1.182364177660915,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Cycling immune cells,Tumor surface,149,0.19336162125927733,0.1387066541705717,1.3940327694841141,True,True,1.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Cycling immune cells,Vascular stroma,153,0.19538359309994233,0.14245548266166824,1.3715414068265688,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Cytotoxic T cells,Airways,421,0.10599091317462218,0.06988352745424292,1.516679495665427,True,True,1.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Cytotoxic T cells,Alveolar spaces,228,0.06641399929761109,0.03777038269550749,1.7583618316239764,True,True,1.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Cytotoxic T cells,DC islands,101,0.034750820819298124,0.016638935108153077,2.0885243312398174,True,True,1.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Cytotoxic T cells,Desmoplastic stroma,1153,0.25060558303597474,0.19168053244592345,1.3074128073317781,True,True,1.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Cytotoxic T cells,Macrophage islands,66,0.04139521449219441,0.010815307820299502,3.8274652168936676,True,True,1.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Cytotoxic T cells,Smooth muscle structures,210,0.04620820253674509,0.03477537437603993,1.3287621877791291,True,True,1.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Cytotoxic T cells,T cell aggregates,2449,0.4644041621108841,0.40732113144758736,1.1401425711954303,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Cytotoxic T cells,Tumor core,75,0.041482566837189754,0.012312811980033278,3.369057117452843,True,True,1.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Cytotoxic T cells,Tumor surface,372,0.10415040861104671,0.06173044925124792,1.6871804737261207,True,True,1.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Cytotoxic T cells,Vascular stroma,633,0.12989677946870196,0.10515806988352745,1.2352526022261057,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Dendritic cells,Alveolar spaces,55,0.08295634546007227,0.06257242178447277,1.3257652987415254,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Dendritic cells,DC islands,161,0.21296610645029662,0.1853997682502897,1.1486859366662874,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Dendritic cells,T cell aggregates,383,0.49360714820329615,0.4426419466975666,1.1151386620404309,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Dendritic cells,Tumor surface,61,0.15102343370348187,0.06952491309385864,2.1722203881017474,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Fibroblasts,Airways,762,0.14382276101656008,0.0497125685915861,2.8930864988718814,True,True,8.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Fibroblasts,Alveolar spaces,435,0.06460413012841457,0.028351188920825714,2.2787097327321892,True,True,5.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Fibroblasts,DC islands,99,0.02949129315897748,0.006401881369218709,4.60666036405742,True,True,3.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Fibroblasts,Desmoplastic stroma,6150,0.47440807103914223,0.40168539325842695,1.1810438691603822,True,True,2.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Fibroblasts,Macrophage islands,105,0.018001289464554524,0.00679383328978312,2.649651337725006,True,True,1.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Fibroblasts,Smooth muscle structures,279,0.053507861860010206,0.018160438986151033,2.9463969401188352,True,True,5.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Fibroblasts,T cell aggregates,1981,0.21377762770755776,0.12934413378625556,1.652781780276411,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Fibroblasts,Tumor core,1015,0.1789390505491398,0.06623987457538542,2.701379670420347,True,True,4.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Fibroblasts,Tumor surface,1699,0.18363433343745952,0.11092239351972824,1.6555208340757541,True,True,2.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Fibroblasts,Vascular stroma,2259,0.192226672224613,0.14750457277240658,1.3031912747627883,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Lymphatic endothelial cells,Desmoplastic stroma,267,0.41828567760146956,0.3976083707025411,1.0520042041931696,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Lymphatic endothelial cells,T cell aggregates,138,0.21747179601715294,0.20478325859491778,1.0619608141275572,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Lymphatic endothelial cells,Vascular stroma,88,0.1456631244221001,0.13004484304932734,1.120099198142356,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Macrophages,Airways,488,0.12718656507626885,0.05186920864841836,2.452062955854391,True,True,1.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Macrophages,Alveolar spaces,482,0.06621851464326427,0.0512301629566514,1.292568885624965,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Macrophages,DC islands,107,0.01581350715144026,0.011289807221216317,1.4006888551403076,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Macrophages,Desmoplastic stroma,1990,0.26331397189513056,0.2118436468207477,1.2429637416407142,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Macrophages,Macrophage islands,812,0.141437443726474,0.08637767600383428,1.6374305291588953,True,True,2.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Macrophages,Smooth muscle structures,176,0.03732482547853007,0.018638832676536373,2.0025302081023932,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Macrophages,T cell aggregates,1579,0.2423499881497572,0.16806901693471082,1.441967071443644,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Macrophages,Tumor core,542,0.13506137685549874,0.057620619874321016,2.3439764645032857,True,True,2.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Macrophages,Tumor surface,1950,0.29976215401336986,0.20758334220896793,1.4440568825200255,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Macrophages,Vascular stroma,814,0.10852803233949897,0.08659069123442326,1.2533452590843246,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Mast cells,Airways,60,0.2542207792207792,0.15567282321899736,1.6330453444860222,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Mast cells,Desmoplastic stroma,112,0.3055924695459579,0.2928759894459103,1.0434193329542165,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Mast cells,T cell aggregates,63,0.15303030303030304,0.16358839050131926,0.9354594330400783,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Mast cells,Vascular stroma,71,0.23207547169811318,0.18469656992084432,1.2565229110512128,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Monocytes,Airways,91,0.06092622979476317,0.04689942678478374,1.299082610846117,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Monocytes,Alveolar spaces,82,0.04867744047710092,0.042209484106305366,1.1532346700686007,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Monocytes,Desmoplastic stroma,544,0.31224474459124907,0.2829598749348619,1.103494778767232,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Monocytes,Smooth muscle structures,85,0.06605691864512259,0.04377279833246483,1.509086034285598,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Monocytes,T cell aggregates,261,0.1619739901879599,0.1354872329338197,1.1954926429642119,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Monocytes,Tumor surface,183,0.19674971337456587,0.09484106305367379,2.074520329482373,True,True,2.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Monocytes,Vascular stroma,455,0.26684223188741324,0.2365815528921313,1.1279080242113348,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Pericytes,Alveolar spaces,84,0.08013250719191453,0.05600539811066127,1.4307997067279197,True,True,1.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Pericytes,Desmoplastic stroma,105,0.11652400094301983,0.07017543859649122,1.6604670134380326,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Pericytes,T cell aggregates,126,0.12000934430021157,0.08434547908232119,1.4228307860233083,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Pericytes,Vascular stroma,1015,0.7150508255526045,0.6842105263157895,1.0450742834999602,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Plasma cells,Airways,117,0.09991733043702314,0.07090464547677261,1.4091789016807748,True,True,2.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Plasma cells,Desmoplastic stroma,818,0.531042415261749,0.4993887530562347,1.0633848119562073,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Plasma cells,T cell aggregates,371,0.2395443450803924,0.22616136919315402,1.059174455544654,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Plasma cells,Vascular stroma,213,0.12969061834676612,0.1295843520782396,1.0008200547891952,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Regulatory T cells,Airways,67,0.07841835966359857,0.06005459508644222,1.3057845040953764,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Regulatory T cells,Desmoplastic stroma,252,0.26232919519036196,0.2283894449499545,1.1486047231641745,True,True,1.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Regulatory T cells,T cell aggregates,276,0.3140150328020444,0.2502274795268426,1.2549182583616247,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Regulatory T cells,Tumor surface,182,0.26686729123504854,0.16469517743403095,1.6203710114216483,True,True,1.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Regulatory T cells,Vascular stroma,122,0.09754276319493711,0.11010009099181074,0.8859462541424453,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Respiratory epithelium,Airways,2195,0.9851048982703191,0.9733806566104702,1.012044868140975,True,True,11.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Smooth muscle cells,Airways,220,0.2417340062777598,0.15778097982708933,1.532085848006989,True,True,4.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Smooth muscle cells,Alveolar spaces,55,0.030831286505662085,0.03890489913544669,0.7924782531455365,True,True,2.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Smooth muscle cells,Desmoplastic stroma,104,0.22764749615779392,0.07420749279538905,3.067715773466194,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Smooth muscle cells,Smooth muscle structures,549,0.46529941918779355,0.39481268011527376,1.1785321055340465,True,True,1.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Smooth muscle cells,Vascular stroma,201,0.19130056333292397,0.1440922190201729,1.3276259095304923,True,True,2.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Tumor cells,Alveolar spaces,183,0.04614226769736945,0.015991564888849837,2.885412904745943,True,True,1.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Tumor cells,DC islands,129,0.03511736703237148,0.011246814866883403,3.122427767151717,True,True,1.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Tumor cells,Desmoplastic stroma,1264,0.2145479764270927,0.11097443106932607,1.9333099918580696,True,True,2.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Tumor cells,Macrophage islands,149,0.014752010413844793,0.013004129689833934,1.1344096656754565,True,True,1.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Tumor cells,T cell aggregates,289,0.06480734243764313,0.025305333450487653,2.56101515375978,True,True,3.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Tumor cells,Tumor core,4824,0.4920584978863286,0.4237764695545207,1.161127465155361,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Tumor cells,Tumor surface,3771,0.34483266006123015,0.3312538441261752,1.0409921761689285,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Tumor cells,Vascular stroma,330,0.052489400416145554,0.028907828837536245,1.8157503529974242,True,True,1.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Vascular endothelium,Airways,151,0.11000780280775674,0.07317073170731707,1.5034399717060087,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Vascular endothelium,Alveolar spaces,315,0.2062105688035555,0.15317073170731707,1.3462791912334038,True,True,3.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Vascular endothelium,Desmoplastic stroma,134,0.05952727136925723,0.06487804878048781,0.9175256113306565,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Vascular endothelium,Smooth muscle structures,75,0.034970109178329725,0.03609756097560975,0.9687665380483236,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Vascular endothelium,T cell aggregates,232,0.1534991711482881,0.1126829268292683,1.362222081619007,True,False,0.0
+"scProto v0 seed 32, at prototype init (epoch 0)",Vascular endothelium,Vascular stroma,1007,0.5810004708944433,0.49073170731707316,1.1839472816437462,True,True,3.0
+scProto v0 seed 33,Alveolar cells,Alveolar spaces,438,0.7748153681789539,0.7211221122112211,1.0744579247515929,True,False,0.0
+scProto v0 seed 33,Alveolar cells,T cell aggregates,57,0.22599680740841696,0.0924092409240924,2.445608308741084,True,False,0.0
+scProto v0 seed 33,B cells,T cell aggregates,70,0.46969696969696967,0.3988439306358382,1.1776460254721124,True,False,0.0
+scProto v0 seed 33,Basal epithelial cells,Airways,691,0.9818228366615462,0.9426229508196722,1.0415859658496402,True,True,7.0
+scProto v0 seed 33,Cycling immune cells,Airways,93,0.16010740314537783,0.08622305529522024,1.8568978169143278,True,False,0.0
+scProto v0 seed 33,Cycling immune cells,Desmoplastic stroma,212,0.24688711053224072,0.19775070290534208,1.2484765257720418,True,False,0.0
+scProto v0 seed 33,Cycling immune cells,T cell aggregates,262,0.3245106986431131,0.24461105904404873,1.3266395228053705,True,False,0.0
+scProto v0 seed 33,Cycling immune cells,Tumor surface,149,0.24652174645916825,0.1387066541705717,1.7772885369725169,True,True,1.0
+scProto v0 seed 33,Cycling immune cells,Vascular stroma,153,0.1938915553811872,0.14245548266166824,1.3610676946824125,True,False,0.0
+scProto v0 seed 33,Cytotoxic T cells,Airways,421,0.15270104200769954,0.06988352745424292,2.1850791963482723,True,True,1.0
+scProto v0 seed 33,Cytotoxic T cells,Alveolar spaces,228,0.08549559585937966,0.03777038269550749,2.26356181107873,True,True,1.0
+scProto v0 seed 33,Cytotoxic T cells,DC islands,101,0.04785444000685106,0.016638935108153077,2.876051844411749,True,True,1.0
+scProto v0 seed 33,Cytotoxic T cells,Desmoplastic stroma,1153,0.2797215797446537,0.19168053244592345,1.4593113665497994,True,True,1.0
+scProto v0 seed 33,Cytotoxic T cells,Macrophage islands,66,0.044824015721099265,0.010815307820299502,4.144497453597024,True,True,1.0
+scProto v0 seed 33,Cytotoxic T cells,Smooth muscle structures,210,0.06494229251968378,0.03477537437603993,1.8674793207813374,True,True,1.0
+scProto v0 seed 33,Cytotoxic T cells,T cell aggregates,2449,0.49924047652555403,0.40732113144758736,1.2256679999667401,True,False,0.0
+scProto v0 seed 33,Cytotoxic T cells,Tumor core,75,0.05736859420826508,0.012312811980033278,4.659260151238826,True,True,1.0
+scProto v0 seed 33,Cytotoxic T cells,Tumor surface,372,0.1436711827131416,0.06173044925124792,2.327395709180542,True,True,1.0
+scProto v0 seed 33,Cytotoxic T cells,Vascular stroma,633,0.13714892822943295,0.10515806988352745,1.3042168649666013,True,False,0.0
+scProto v0 seed 33,Dendritic cells,Alveolar spaces,55,0.12208998861741949,0.06257242178447277,1.9511788921635744,True,False,0.0
+scProto v0 seed 33,Dendritic cells,DC islands,161,0.24803338120112178,0.1853997682502897,1.3378300498535505,True,False,0.0
+scProto v0 seed 33,Dendritic cells,T cell aggregates,383,0.5132634872284335,0.4426419466975666,1.159545522194079,True,False,0.0
+scProto v0 seed 33,Dendritic cells,Tumor surface,61,0.1701468157007488,0.06952491309385864,2.4472783658291033,True,False,0.0
+scProto v0 seed 33,Fibroblasts,Airways,762,0.19292733942540047,0.0497125685915861,3.8808563888620635,True,True,8.0
+scProto v0 seed 33,Fibroblasts,Alveolar spaces,435,0.08792214100679523,0.028351188920825714,3.10118003348392,True,True,5.0
+scProto v0 seed 33,Fibroblasts,DC islands,99,0.030855610139298082,0.006401881369218709,4.819772245024235,True,True,3.0
+scProto v0 seed 33,Fibroblasts,Desmoplastic stroma,6150,0.5079581864606929,0.40168539325842695,1.2645672334266203,True,True,2.0
+scProto v0 seed 33,Fibroblasts,Macrophage islands,105,0.011018587173398035,0.00679383328978312,1.6218512735613184,True,True,1.0
+scProto v0 seed 33,Fibroblasts,Smooth muscle structures,279,0.07885220581415962,0.018160438986151033,4.341976858284732,True,True,5.0
+scProto v0 seed 33,Fibroblasts,T cell aggregates,1981,0.2627215888912103,0.12934413378625556,2.031182870074064,True,False,0.0
+scProto v0 seed 33,Fibroblasts,Tumor core,1015,0.22368687136841683,0.06623987457538542,3.376921722788683,True,True,4.0
+scProto v0 seed 33,Fibroblasts,Tumor surface,1699,0.20620294640973158,0.11092239351972824,1.8589839244052835,True,True,2.0
+scProto v0 seed 33,Fibroblasts,Vascular stroma,2259,0.2142230293432851,0.14750457277240658,1.452314496539862,True,False,0.0
+scProto v0 seed 33,Lymphatic endothelial cells,Desmoplastic stroma,267,0.4489822601823789,0.3976083707025411,1.1292072633910206,True,False,0.0
+scProto v0 seed 33,Lymphatic endothelial cells,T cell aggregates,138,0.30909067023387155,0.20478325859491778,1.5093551707040882,True,False,0.0
+scProto v0 seed 33,Lymphatic endothelial cells,Vascular stroma,88,0.18078544282422548,0.13004484304932734,1.3901777155104238,True,False,0.0
+scProto v0 seed 33,Macrophages,Airways,488,0.18978639515832016,0.05186920864841836,3.6589414048079427,True,True,1.0
+scProto v0 seed 33,Macrophages,Alveolar spaces,482,0.11328991252006043,0.0512301629566514,2.2113908287959405,True,False,0.0
+scProto v0 seed 33,Macrophages,DC islands,107,0.03626945562179429,0.011289807221216317,3.212584139934213,True,False,0.0
+scProto v0 seed 33,Macrophages,Desmoplastic stroma,1990,0.290523156108728,0.2118436468207477,1.3714036765735782,True,False,0.0
+scProto v0 seed 33,Macrophages,Macrophage islands,812,0.21101159184459747,0.08637767600383428,2.4428949886916467,True,True,2.0
+scProto v0 seed 33,Macrophages,Smooth muscle structures,176,0.054014881105741125,0.018638832676536373,2.8979755354388765,True,False,0.0
+scProto v0 seed 33,Macrophages,T cell aggregates,1579,0.291510568146568,0.16806901693471082,1.734469407052045,True,False,0.0
+scProto v0 seed 33,Macrophages,Tumor core,542,0.15107947449058157,0.057620619874321016,2.6219689205029026,True,True,2.0
+scProto v0 seed 33,Macrophages,Tumor surface,1950,0.31948766703795,0.20758334220896793,1.5390814293582928,True,False,0.0
+scProto v0 seed 33,Macrophages,Vascular stroma,814,0.12872752298464088,0.08659069123442326,1.4866208035704715,True,False,0.0
+scProto v0 seed 33,Mast cells,Airways,60,0.19486713286713286,0.15567282321899736,1.251773616214294,True,False,0.0
+scProto v0 seed 33,Mast cells,Desmoplastic stroma,112,0.43472952750061183,0.2928759894459103,1.4843467650696565,True,False,0.0
+scProto v0 seed 33,Mast cells,T cell aggregates,63,0.15429864253393666,0.16358839050131926,0.9432126696832579,True,False,0.0
+scProto v0 seed 33,Mast cells,Vascular stroma,71,0.1943223443223443,0.18469656992084432,1.0521166928309784,True,False,0.0
+scProto v0 seed 33,Monocytes,Airways,91,0.08916103770754616,0.04689942678478374,1.9011114595642342,True,False,0.0
+scProto v0 seed 33,Monocytes,Alveolar spaces,82,0.09150774676715806,0.042209484106305366,2.1679427906935347,True,False,0.0
+scProto v0 seed 33,Monocytes,Desmoplastic stroma,544,0.34067018075134703,0.2829598749348619,1.2039522594140606,True,False,0.0
+scProto v0 seed 33,Monocytes,Smooth muscle structures,85,0.08634894001137026,0.04377279833246483,1.972662093831185,True,False,0.0
+scProto v0 seed 33,Monocytes,T cell aggregates,261,0.22524971683645578,0.1354872329338197,1.6625161792659948,True,False,0.0
+scProto v0 seed 33,Monocytes,Tumor surface,183,0.22502178413313867,0.09484106305367379,2.3726198008323798,True,True,2.0
+scProto v0 seed 33,Monocytes,Vascular stroma,455,0.2720697014596445,0.2365815528921313,1.150003870266647,True,False,0.0
+scProto v0 seed 33,Pericytes,Alveolar spaces,84,0.07326971965664522,0.05600539811066127,1.308261741339135,True,True,1.0
+scProto v0 seed 33,Pericytes,Desmoplastic stroma,105,0.11961719058364673,0.07017543859649122,1.704544965816966,True,False,0.0
+scProto v0 seed 33,Pericytes,T cell aggregates,126,0.16043293200957964,0.08434547908232119,1.902092841905576,True,False,0.0
+scProto v0 seed 33,Pericytes,Vascular stroma,1015,0.7216232754441247,0.6842105263157895,1.0546801718029515,True,False,0.0
+scProto v0 seed 33,Plasma cells,Airways,117,0.1406259438602878,0.07090464547677261,1.9833107254778521,True,True,2.0
+scProto v0 seed 33,Plasma cells,Desmoplastic stroma,818,0.5489817842948903,0.4993887530562347,1.0993074652465613,True,False,0.0
+scProto v0 seed 33,Plasma cells,T cell aggregates,371,0.2645223308511094,0.22616136919315402,1.1696176574930135,True,False,0.0
+scProto v0 seed 33,Plasma cells,Vascular stroma,213,0.13607226518509957,0.1295843520782396,1.0500671030321835,True,False,0.0
+scProto v0 seed 33,Regulatory T cells,Airways,67,0.09371239557680235,0.06005459508644222,1.5604533748319058,True,False,0.0
+scProto v0 seed 33,Regulatory T cells,Desmoplastic stroma,252,0.31787442045634945,0.2283894449499545,1.391808717456287,True,True,1.0
+scProto v0 seed 33,Regulatory T cells,T cell aggregates,276,0.3377678129482345,0.2502274795268426,1.349843005200399,True,False,0.0
+scProto v0 seed 33,Regulatory T cells,Tumor surface,182,0.28415839862266035,0.16469517743403095,1.7253595584878658,True,True,1.0
+scProto v0 seed 33,Regulatory T cells,Vascular stroma,122,0.16692664140750266,0.11010009099181074,1.516135362866491,True,False,0.0
+scProto v0 seed 33,Respiratory epithelium,Airways,2195,0.9886275368957755,0.9733806566104702,1.0156638414599262,True,True,11.0
+scProto v0 seed 33,Smooth muscle cells,Airways,220,0.38672524098403344,0.15778097982708933,2.4510257282458374,True,True,4.0
+scProto v0 seed 33,Smooth muscle cells,Alveolar spaces,55,0.03400420755087707,0.03890489913544669,0.8740340755669883,True,True,2.0
+scProto v0 seed 33,Smooth muscle cells,Desmoplastic stroma,104,0.21399500469903132,0.07420749279538905,2.8837385099248105,True,False,0.0
+scProto v0 seed 33,Smooth muscle cells,Smooth muscle structures,549,0.5321222448539159,0.39481268011527376,1.3477840800314513,True,True,1.0
+scProto v0 seed 33,Smooth muscle cells,Vascular stroma,201,0.2237692879234496,0.1440922190201729,1.5529588581887404,True,True,2.0
+scProto v0 seed 33,Tumor cells,Alveolar spaces,183,0.062171924673024,0.015991564888849837,3.8877949159543195,True,True,1.0
+scProto v0 seed 33,Tumor cells,DC islands,129,0.08873492051648621,0.011246814866883403,7.889782268735387,True,True,1.0
+scProto v0 seed 33,Tumor cells,Desmoplastic stroma,1264,0.2899087820049883,0.11097443106932607,2.612392595406787,True,True,2.0
+scProto v0 seed 33,Tumor cells,Macrophage islands,149,0.028954872184756127,0.013004129689833934,2.226590542802091,True,True,1.0
+scProto v0 seed 33,Tumor cells,T cell aggregates,289,0.12650480749377294,0.025305333450487653,4.999136160023021,True,True,3.0
+scProto v0 seed 33,Tumor cells,Tumor core,4824,0.5601385957554487,0.4237764695545207,1.3217784280101101,True,False,0.0
+scProto v0 seed 33,Tumor cells,Tumor surface,3771,0.3682434633885315,0.3312538441261752,1.1116654792638931,True,False,0.0
+scProto v0 seed 33,Tumor cells,Vascular stroma,330,0.07718100149662582,0.028907828837536245,2.6698996292799344,True,True,1.0
+scProto v0 seed 33,Vascular endothelium,Airways,151,0.13119091716038245,0.07317073170731707,1.7929425345252268,True,False,0.0
+scProto v0 seed 33,Vascular endothelium,Alveolar spaces,315,0.25637377050856114,0.15317073170731707,1.6737778010909246,True,True,3.0
+scProto v0 seed 33,Vascular endothelium,Desmoplastic stroma,134,0.08194031892161509,0.06487804878048781,1.2629898781151196,True,False,0.0
+scProto v0 seed 33,Vascular endothelium,Smooth muscle structures,75,0.09886376929590199,0.03609756097560975,2.7387936088729607,True,False,0.0
+scProto v0 seed 33,Vascular endothelium,T cell aggregates,232,0.20616595655036649,0.1126829268292683,1.8296113027197025,True,False,0.0
+scProto v0 seed 33,Vascular endothelium,Vascular stroma,1007,0.6389079597355062,0.49073170731707316,1.3019496197393516,True,True,3.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Alveolar cells,Alveolar spaces,438,0.7469710897762368,0.7211221122112211,1.035845492916246,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Alveolar cells,T cell aggregates,57,0.08852114180833903,0.0924092409240924,0.9579252131402403,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",B cells,T cell aggregates,70,0.4479511867442902,0.3988439306358382,1.1231239899530754,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Basal epithelial cells,Airways,691,0.9746194824961949,0.9426229508196722,1.0339441466481372,True,True,7.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Cycling immune cells,Airways,93,0.1282884154700793,0.08622305529522024,1.4878667315932024,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Cycling immune cells,Desmoplastic stroma,212,0.2515584311934057,0.19775070290534208,1.2720987966036204,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Cycling immune cells,T cell aggregates,262,0.3074253993843588,0.24461105904404873,1.2567927246862485,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Cycling immune cells,Tumor surface,149,0.1920015056665558,0.1387066541705717,1.3842270712582097,True,True,1.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Cycling immune cells,Vascular stroma,153,0.20657093851848565,0.14245548266166824,1.4500736276264747,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Cytotoxic T cells,Airways,421,0.09387302997896504,0.06988352745424292,1.3432783575561429,True,True,1.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Cytotoxic T cells,Alveolar spaces,228,0.06014393206120269,0.03777038269550749,1.5923569677877893,True,True,1.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Cytotoxic T cells,DC islands,101,0.043913441595728075,0.016638935108153077,2.6391978399032574,True,True,1.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Cytotoxic T cells,Desmoplastic stroma,1153,0.2447354169544622,0.19168053244592345,1.2767880693544424,True,True,1.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Cytotoxic T cells,Macrophage islands,66,0.035232963245345555,0.010815307820299502,3.257693986223489,True,True,1.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Cytotoxic T cells,Smooth muscle structures,210,0.0552431754868355,0.03477537437603993,1.5885716970137864,True,True,1.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Cytotoxic T cells,T cell aggregates,2449,0.4694987271559655,0.40732113144758736,1.1526500613592128,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Cytotoxic T cells,Tumor core,75,0.03672829391387221,0.012312811980033278,2.982933059761783,True,True,1.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Cytotoxic T cells,Tumor surface,372,0.11434140537410283,0.06173044925124792,1.8522691274888357,True,True,1.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Cytotoxic T cells,Vascular stroma,633,0.13157548007121356,0.10515806988352745,1.2512161949810023,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Dendritic cells,Alveolar spaces,55,0.08969918969918969,0.06257242178447277,1.4335259390814945,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Dendritic cells,DC islands,161,0.21543196098966996,0.1853997682502897,1.1619861395880322,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Dendritic cells,T cell aggregates,383,0.49004744985615745,0.4426419466975666,1.1070967257221567,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Dendritic cells,Tumor surface,61,0.21504884576980138,0.06952491309385864,3.093119231655643,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Fibroblasts,Airways,762,0.12901036973727395,0.0497125685915861,2.5951258080659523,True,True,8.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Fibroblasts,Alveolar spaces,435,0.06501573016116258,0.028351188920825714,2.293227643564693,True,True,5.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Fibroblasts,DC islands,99,0.023411085412247526,0.006401881369218709,3.656907096843726,True,True,3.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Fibroblasts,Desmoplastic stroma,6150,0.4788607986934362,0.40168539325842695,1.1921289813626803,True,True,2.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Fibroblasts,Macrophage islands,105,0.013100414518852254,0.00679383328978312,1.928280244755676,True,True,1.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Fibroblasts,Smooth muscle structures,279,0.07215863376008444,0.018160438986151033,3.973396998558894,True,True,5.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Fibroblasts,T cell aggregates,1981,0.21490393486284112,0.12934413378625556,1.6614896135759454,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Fibroblasts,Tumor core,1015,0.19548736259541982,0.06623987457538542,2.951203694882334,True,True,4.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Fibroblasts,Tumor surface,1699,0.1852847741807154,0.11092239351972824,1.6704000725314438,True,True,2.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Fibroblasts,Vascular stroma,2259,0.19859087395112893,0.14750457277240658,1.3463370675127908,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Lymphatic endothelial cells,Desmoplastic stroma,267,0.4192626033705093,0.3976083707025411,1.0544612092288372,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Lymphatic endothelial cells,T cell aggregates,138,0.23467646302865475,0.20478325859491778,1.1459748450085403,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Lymphatic endothelial cells,Vascular stroma,88,0.1403064319006348,0.13004484304932734,1.07890807978764,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Macrophages,Airways,488,0.1287693880763108,0.05186920864841836,2.4825786132412366,True,True,1.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Macrophages,Alveolar spaces,482,0.06738626849494193,0.0512301629566514,1.315363149478191,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Macrophages,DC islands,107,0.024615636334504355,0.011289807221216317,2.180341599477938,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Macrophages,Desmoplastic stroma,1990,0.2611671848796987,0.2118436468207477,1.2328299139444399,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Macrophages,Macrophage islands,812,0.14177090996521563,0.08637767600383428,1.641291089597299,True,True,2.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Macrophages,Smooth muscle structures,176,0.03422994518148943,0.018638832676536373,1.8364854589085957,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Macrophages,T cell aggregates,1579,0.2463512603821723,0.16806901693471082,1.4657743876604663,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Macrophages,Tumor core,542,0.1398110347159604,0.057620619874321016,2.426406293804348,True,True,2.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Macrophages,Tumor surface,1950,0.2945673603688322,0.20758334220896793,1.4190317837367705,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Macrophages,Vascular stroma,814,0.11033360703545239,0.08659069123442326,1.274197092811639,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Mast cells,Airways,60,0.10074540843771612,0.15567282321899736,0.6471611830151595,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Mast cells,Desmoplastic stroma,112,0.2974074171442592,0.2928759894459103,1.0154721720511193,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Mast cells,T cell aggregates,63,0.21133214611475482,0.16358839050131926,1.291852957701485,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Mast cells,Vascular stroma,71,0.3139552018862364,0.18469656992084432,1.699843164498337,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Monocytes,Airways,91,0.04736140467449579,0.04689942678478374,1.0098503952261937,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Monocytes,Alveolar spaces,82,0.04718208061230794,0.042209484106305366,1.1178075641360363,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Monocytes,Desmoplastic stroma,544,0.3084918297011219,0.2829598749348619,1.0902317149105947,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Monocytes,Smooth muscle structures,85,0.09886536662288413,0.04377279833246483,2.2586028398727933,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Monocytes,T cell aggregates,261,0.1718872844515407,0.1354872329338197,1.26866038024041,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Monocytes,Tumor surface,183,0.18072069002538657,0.09484106305367379,1.9055110118610814,True,True,2.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Monocytes,Vascular stroma,455,0.2511646825743354,0.2365815528921313,1.0616410261236775,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Pericytes,Alveolar spaces,84,0.10152793924723748,0.05600539811066127,1.8128241682458548,True,True,1.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Pericytes,Desmoplastic stroma,105,0.10751906730471106,0.07017543859649122,1.5321467090921326,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Pericytes,T cell aggregates,126,0.09596552579820064,0.08434547908232119,1.1377672738634668,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Pericytes,Vascular stroma,1015,0.7098270566973277,0.6842105263157895,1.0374395444037867,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Plasma cells,Airways,117,0.1532862749361534,0.07090464547677261,2.161865049961612,True,True,2.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Plasma cells,Desmoplastic stroma,818,0.5214173978092638,0.4993887530562347,1.044111215197008,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Plasma cells,T cell aggregates,371,0.24455037912303904,0.22616136919315402,1.0813092439061942,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Plasma cells,Vascular stroma,213,0.13811911105985022,0.1295843520782396,1.0658625740279009,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Regulatory T cells,Airways,67,0.07004104729514565,0.06005459508644222,1.1662895602631072,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Regulatory T cells,Desmoplastic stroma,252,0.2776528189967629,0.2283894449499545,1.215698996324472,True,True,1.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Regulatory T cells,T cell aggregates,276,0.30678748288824065,0.2502274795268426,1.2260343407060963,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Regulatory T cells,Tumor surface,182,0.2456408530567671,0.16469517743403095,1.491487831543575,True,True,1.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Regulatory T cells,Vascular stroma,122,0.12341600457911282,0.11010009099181074,1.120943711011942,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Respiratory epithelium,Airways,2195,0.9869890323382242,0.9733806566104702,1.013980528208914,True,True,11.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Smooth muscle cells,Airways,220,0.2689943926247397,0.15778097982708933,1.704859438187848,True,True,4.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Smooth muscle cells,Alveolar spaces,55,0.024107172430690275,0.03890489913544669,0.6196436172925573,True,True,2.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Smooth muscle cells,Desmoplastic stroma,104,0.14847043058863926,0.07420749279538905,2.0007471617187504,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Smooth muscle cells,Smooth muscle structures,549,0.473037092862123,0.39481268011527376,1.1981304468843552,True,True,1.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Smooth muscle cells,Vascular stroma,201,0.2093442488078571,0.1440922190201729,1.4528490867265282,True,True,2.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Tumor cells,Alveolar spaces,183,0.030909509116740067,0.015991564888849837,1.9328633146023007,True,True,1.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Tumor cells,DC islands,129,0.022028603291782304,0.011246814866883403,1.9586526098732375,True,True,1.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Tumor cells,Desmoplastic stroma,1264,0.21584126330122594,0.11097443106932607,1.9449639094467557,True,True,2.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Tumor cells,Macrophage islands,149,0.02236447231973479,0.013004129689833934,1.7197976991277137,True,True,1.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Tumor cells,T cell aggregates,289,0.07559808229009787,0.025305333450487653,2.9874367171652914,True,True,3.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Tumor cells,Tumor core,4824,0.4879427209279492,0.4237764695545207,1.151415323840139,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Tumor cells,Tumor surface,3771,0.3437438306417761,0.3312538441261752,1.0377051821045236,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Tumor cells,Vascular stroma,330,0.044949807208664774,0.028907828837536245,1.5549354280906194,True,True,1.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Vascular endothelium,Airways,151,0.09350497776892587,0.07317073170731707,1.277901362841987,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Vascular endothelium,Alveolar spaces,315,0.23321453670402137,0.15317073170731707,1.5225789816663815,True,True,3.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Vascular endothelium,Desmoplastic stroma,134,0.056404208699722215,0.06487804878048781,0.8693881792062447,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Vascular endothelium,Smooth muscle structures,75,0.047337876327757024,0.03609756097560975,1.311387114485161,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Vascular endothelium,T cell aggregates,232,0.14496281349527373,0.1126829268292683,1.2864665266896587,True,False,0.0
+"scProto v0 seed 33, at prototype init (epoch 0)",Vascular endothelium,Vascular stroma,1007,0.5875429019925704,0.49073170731707316,1.1972792734441047,True,True,3.0
 scVIVA,Alveolar cells,Alveolar spaces,438,0.7586310205835395,0.7211221122112211,1.0520146418160754,True,False,0.0
 scVIVA,Alveolar cells,T cell aggregates,57,0.14823718868324956,0.0924092409240924,1.604138148965165,True,False,0.0
 scVIVA,B cells,T cell aggregates,70,0.41473574387243456,0.3988439306358382,1.039844691158423,True,False,0.0
