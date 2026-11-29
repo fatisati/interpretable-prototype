@@ -435,14 +435,39 @@ Reading:
   against 5.7) and 10 epochs do not close the gap; the cohesion terms may also pull planted
   cells towards their unplanted neighbours in the graph. The BANKSY-graph run also left 10 of
   800 prototypes dead here (0 on the unplanted data).
-- One patch, one seed, one strength: the planted-effect curve for Leiden varied by 1 to 5 in
-  lift across patches, so more patches are needed before a firm conclusion. Runs at lfc 1.0
-  are in progress.
+- One patch, one seed: the planted-effect curve for Leiden varied by 1 to 5 in lift across
+  patches, so more patches are needed before a firm conclusion.
+
+Added 2026-11-29: the same patch at lfc 1.0 (about 2-fold), and the unplanted runs scored on the
+same patch as an lfc 0 baseline (`planted_scproto_lfc1.0.csv`, `planted_scproto_lfc0.csv`;
+seed 31; graphs and CVAE pretraining rebuilt from each planted file, lambdas reused from the
+unplanted runs). Lift of planted cells (share in mostly-planted groups in brackets):
+
+| Grouping | lfc 0 | lfc 1.0 | lfc 1.5 |
+|---|---|---|---|
+| expression PCA + Leiden | 1.64* | 2.67 (16%) | 5.70 (64%) |
+| BANKSY 0.2 + Leiden | 2.22* | 3.30 (25%) | 4.75 (50%) |
+| scProto v0, BANKSY 0.8 graph | 2.20 (2%) | 2.72 (15%) | 3.95 (42%) |
+| scProto v0, expression-only graph | 1.75 (0%) | 2.86 (23%) | 3.60 (32%) |
+
+\* mean over three patches from `planted_effect_section_28/summary.csv`; no lfc 0 file was
+written for this patch alone.
+
+Reading:
+- At about 2-fold, scProto is level with expression Leiden; the gap opens only at the stronger
+  program, where Leiden's lift doubles and scProto's grows much less. So scProto responds to
+  the planted program, but weakly: it under-splits a clear expression state rather than
+  missing it.
+- With the BANKSY graph, most of scProto's lift at lfc 1.0 is already there at lfc 0 (2.20, from
+  the patch being one piece of tissue); the added response to the program is smaller than
+  with the expression-only graph (+0.5 against +1.1).
+- Dead prototypes: 0 at lfc 1.0 with the BANKSY graph, so the 10 at lfc 1.5 may be seed noise.
 
 ## 11. What is not done
 
-- No scProto run, no SEACells, no scVIVA: those belong to the baseline pipeline.
-- No per-cell spillover test; no second-cohort replication of any candidate.
+- scProto, SEACells and scVIVA were run on one NSCLC section only (sections 7 to 10); not yet
+  in the pipeline on the other datasets. SEACells on the BANKSY embedding is still running.
+- No second-cohort replication of any candidate.
 - Supplementary tables and figures of the four papers were not read, so the control lists are
   lower bounds.
 - Colitis: 50 of the 990 features may be blank controls (not checked); day 35 not merged.

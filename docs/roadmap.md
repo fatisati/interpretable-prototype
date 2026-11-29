@@ -32,7 +32,8 @@ Added overnight 2026-11-28 to 29 (same README, sections 6 to 9):
   the gain over expression grouping comes from the spatial graph. SEACells on expression: 2.10.
 - **Warning sign:** on planted data (a 2.8-fold program in 20 genes, one patch) scProto
   recovers the planted cells less well than plain Leiden on expression PCA (lift 3.95 against
-  5.70). Seed-to-seed agreement of scProto groupings is also low (ARI 0.20 against 0.47 for
+  5.70). At a 2-fold program the two are level (2.7 against 2.7), so scProto under-splits a
+  clear state rather than missing it. Seed-to-seed agreement of scProto groupings is also low (ARI 0.20 against 0.47 for
   Leiden). Both need attention before Gate 2.
 
 Not started: MetaQ, the pipeline versions of SEACells and scVIVA
