@@ -1,0 +1,15 @@
+{
+  "output": "results\\spatial_metacells\\zeng2023_starmap_ad\\paper_sdeg\\compare_with_null_and_ours.csv",
+  "run_history": [
+    {
+      "script": "spatial/zeng_compare_tests.py",
+      "command": "python spatial/zeng_compare_tests.py",
+      "git_commit": "17f89a98d9181e9b257224b36a6d86db85228b05",
+      "git_dirty": false,
+      "git_dirty_files": [],
+      "script_committed": true,
+      "started_at": "2026-11-29T11:15:50+03:30",
+      "finished_at": "2026-11-29T11:15:50+03:30"
+    }
+  ]
+}

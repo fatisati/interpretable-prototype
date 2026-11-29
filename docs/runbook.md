@@ -134,6 +134,9 @@ Then convert and run the first spatial checks (results explained in `datasets/ze
 python datasets/scripts/convert_zeng.py      # ~8 min (reading the 800 MB CSV), -> datasets/processed/zeng2023_starmap_ad/
 python spatial/zeng_niche_genes.py           # ~1 min, cells per type x plaque ring + niche genes
                                              #   -> results/spatial_metacells/zeng2023_starmap_ad/niche_genes/
+python spatial/zeng_paper_sdeg.py            # ~30 s, the paper's own near-plaque test (SDEGs) -> .../paper_sdeg/
+python spatial/zeng_paper_sdeg.py --shuffle  # ~30 s, same on shuffled distances (false-alarm count) -> .../paper_sdeg_shuffled/
+python spatial/zeng_compare_tests.py         # seconds, paper's test vs shuffled vs ours -> .../paper_sdeg/compare_with_null_and_ours.csv
 ```
 
 Moffitt 2018 MERFISH hypothalamus (Dryad doi:10.5061/dryad.8t8s248, 1.03 GB): the download is

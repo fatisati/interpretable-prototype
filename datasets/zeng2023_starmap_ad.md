@@ -175,7 +175,7 @@ Source: `results/spatial_discovery/README.md` on branch `spatial-discovery`.
 Plan (`tasks/spatial_metacells.txt`): 1 paper check (above), **2 count cells, 3 find niche
 genes**, 4 can PCA separate them (not done yet: we decide how together), then SEACells.
 Code: `spatial/zeng_niche_genes.py`; command in `docs/runbook.md`. Output files:
-`results/spatial_metacells/zeng2023_starmap_ad/niche_genes/`. Ran at commit `dda2a21`.
+`results/spatial_metacells/zeng2023_starmap_ad/niche_genes/`. Ran at commit `dda2a21` (our test) and `bdd72bf` + `17f89a9` (paper-test comparison). The exact commit of each run is in its `summary.json`.
 
 ### Step 2: how many cells per cell type and ring
 
@@ -258,6 +258,55 @@ normal microglia anyway. This is exactly the kind of cell your idea is about: a 
 inside a cluster, missed by expression clustering. Caveats: only about 76 cells each, and the
 paper reads them as cells "on the way" to becoming DAM. Step 4 (PCA) will tell us whether they
 are truly mixed with far-away Micro1/2 or just sit at the edge of their cluster.
+
+### The paper's own test vs ours
+
+**How the paper finds near-plaque genes** (its Methods, "SDEGs analysis"; SDEG = spatially
+differentially expressed gene):
+1. Normalize each mouse by its median counts per cell; log2(x+1).
+2. Average each gene in 5 distance bins: 0–10, 10–20, 20–30, 30–40, >40 µm. Done separately
+   for the 8-month and the 13-month diseased mice (2 mice pooled per age).
+3. Group genes by their distance profile (K-means, 6 groups).
+4. Test each gene: cells in its highest bin vs all other cells (per-cell Wilcoxon test).
+   P < 0.05; corrected for many genes only for all cells pooled.
+5. SDEG = a gene peaking within 0–30 µm. Paper's extra rules: microglia genes must not peak
+   at 20–30 µm; astrocyte and oligodendrocyte genes must not peak at 0–10 µm.
+
+Re-implemented in `spatial/zeng_paper_sdeg.py`. Where the text is unclear, the script's
+docstring says what we chose (e.g. it says "signed-rank" test, which needs pairs that don't
+exist here, so we use the rank-sum test).
+
+**Result: as written, the paper's test is too loose for single cell types.**
+We ran it twice: once on the real distances, and once after shuffling distances among cells
+of the same mouse. With shuffled distances, every gene it finds is a false alarm.
+
+| Group (13-month mice) | Genes found, real distances | Genes found, shuffled (false alarms) | Real genes stronger than every false alarm |
+|---|---|---|---|
+| Microglia | 280 | 506 | **16**: Cst7, Apoe, Gpnmb, Ctsb, Trem2, Cd9, Ccl6, Ctsl, Cd63, Lyz2… |
+| Astrocytes | 394 | 397 | **3**: Vim, Gfap, Cd9 |
+| Oligodendrocytes | 460 | 412 | 12, mixed: Vim and Cd68 are other cells' RNA |
+| All cells pooled | 256 | 82 | 74, mostly microglia genes (C1qa, Cst7, Hexb, Trem2) |
+| 8-month mice, any cell type | 340–440 | 330–390 | 0–2 |
+
+Why it's loose: it picks each gene's highest bin and then tests whether that bin is high.
+With small bins (40–600 cells), some bin is always high by chance, so a one-sided test
+"confirms" it. The paper's real genes do come out strongly (Cst7, p ≈ 1e-76), so the paper's
+main claims hold. Only the long gene lists, with hundreds per cell type, are not trustworthy.
+
+**The two tests agree on the core genes.** The trusted microglia genes from the paper's test
+are almost all among our hits (15 of 16); the astrocyte genes too (3 of 3).
+
+**Why we keep our test as the main one:**
+- It compares mice, not cells, and requires all mice to agree. With the paper's test, the
+  false alarms are as many as the real genes.
+- It pools both ages, so small groups still have enough cells. The paper's test splits by age
+  (2 mice each) and finds nothing trustworthy at 8 months, nor inside Micro1/Micro2.
+- "All cells pooled" (the paper's main gene list) mostly says *"there are more microglia near
+  plaques"*. That is a change in cell mix, not a change inside a cell type, so it's not what
+  our task needs.
+
+Files: `paper_sdeg/sdeg.csv`, `paper_sdeg_shuffled/sdeg.csv`,
+`paper_sdeg/compare_with_null_and_ours.csv`.
 
 ### Warnings about these results
 

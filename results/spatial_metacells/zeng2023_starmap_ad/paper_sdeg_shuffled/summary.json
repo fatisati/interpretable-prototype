@@ -1,0 +1,58 @@
+{
+  "input": "datasets\\processed\\zeng2023_starmap_ad\\zeng2023_starmap_ad.h5ad",
+  "shuffled": true,
+  "k": 6,
+  "seed": 0,
+  "intervals": [
+    "0-10",
+    "10-20",
+    "20-30",
+    "30-40",
+    ">40"
+  ],
+  "sdegs_per_group_age": {
+    "Astro/13months": 397,
+    "Astro/8months": 389,
+    "Astro1/13months": 485,
+    "Astro1/8months": 388,
+    "Astro2/13months": 369,
+    "Astro2/8months": 401,
+    "Astro3/13months": 359,
+    "Micro/13months": 506,
+    "Micro/8months": 383,
+    "Micro1/13months": 470,
+    "Micro1/8months": 414,
+    "Micro2/13months": 394,
+    "Micro3/13months": 541,
+    "Micro3/8months": 352,
+    "Oligo/13months": 412,
+    "Oligo/8months": 334,
+    "all/13months": 82,
+    "all/8months": 2
+  },
+  "paper_reports_all_cells": {
+    "8months": 49,
+    "13months": 76,
+    "shared": 36
+  },
+  "environment": {
+    "python": "3.13.11",
+    "anndata": "0.13.2",
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.9.0"
+  },
+  "run_history": [
+    {
+      "script": "spatial/zeng_paper_sdeg.py",
+      "command": "python spatial/zeng_paper_sdeg.py --shuffle",
+      "git_commit": "bdd72bfd5fa2e4128f744017db32c7ae3ce95685",
+      "git_dirty": false,
+      "git_dirty_files": [],
+      "script_committed": true,
+      "started_at": "2026-11-29T11:14:29+03:30",
+      "finished_at": "2026-11-29T11:14:58+03:30"
+    }
+  ]
+}
