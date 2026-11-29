@@ -476,6 +476,29 @@ Reading:
   with the expression-only graph (+0.5 against +1.1).
 - Dead prototypes: 0 at lfc 1.0 with the BANKSY graph, so the 10 at lfc 1.5 may be seed noise.
 
+Added 2026-11-29 evening: **the initialization is not the cause; the 8-dimensional latent is**
+(trainer worktree, `notebooks/s28nsc_local/RUN_LOG.md`, "Stage 1"; same planted data, lfc 1.5,
+BANKSY 0.8 graph, seed 31).
+
+| What | Lift of planted cells | In mostly-planted groups |
+|---|---|---|
+| Leiden communities at 800 on the training graph (BANKSY 0.8 embedding; uses position) | 8.44 | 88% |
+| The same communities turned into prototypes; cells assigned by the trainer (epoch 0) | 2.78 | 12% |
+| After training from that initialization | 3.98 | 36% |
+| Default initialization, after training (earlier run) | 3.95 | 42% |
+
+- Starting every prototype from a Leiden community (no random cells) changes nothing after training.
+- scProto assigns a cell to the prototype with the highest cosine similarity in the CVAE's
+  latent of the cell's own expression, and that latent has 8 dimensions. In it the planted
+  program is weakly represented: among fibroblasts, 33% of a planted cell's 15 nearest
+  neighbours are planted, against 57% in a 50-component expression PCA and 85% in the BANKSY
+  embedding (10% by chance).
+- So the graph communities are not separable in the space where cells are assigned (adjusted
+  Rand index 0.016 between the communities and the nearest-prototype assignment), and ten
+  epochs of training recover only part of it. This also explains why scProto with an
+  expression-only graph is below plain Leiden on PCA.
+- Next test (running): the same recipe with a larger latent.
+
 ## 11. Niche signal kept, the same score on every dataset (added 2026-11-29)
 
 Script: `discovery/signal_kept.py` (it generalizes Fatemeh's `spatial/zeng_metacell_score.py`;
