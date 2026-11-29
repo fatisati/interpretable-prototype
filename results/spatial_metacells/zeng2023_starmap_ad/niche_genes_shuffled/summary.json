@@ -1,0 +1,47 @@
+{
+  "input": "datasets\\processed\\zeng2023_starmap_ad\\zeng2023_starmap_ad.h5ad",
+  "diseased_mice": [
+    "13months-disease-replicate_1",
+    "13months-disease-replicate_2",
+    "8months-disease-replicate_1",
+    "8months-disease-replicate_2"
+  ],
+  "rules": {
+    "near_rings": [
+      "0-10",
+      "10-20",
+      "20-30"
+    ],
+    "far": ">50",
+    "min_cells_per_mouse": 10,
+    "min_mice": 3,
+    "min_abs_mean_lfc": 0.5,
+    "min_counts_higher_group": 20,
+    "cell_fdr": 0.05,
+    "spillover_radius_um": 15.0,
+    "max_far_cells_for_cell_test": 5000,
+    "seed": 0
+  },
+  "pairs_tested": 55,
+  "hits_total": 11,
+  "hits_surviving_spillover": 11,
+  "environment": {
+    "python": "3.13.11",
+    "anndata": "0.13.2",
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "scipy": "1.18.0"
+  },
+  "run_history": [
+    {
+      "script": "spatial/zeng_niche_genes.py",
+      "command": "python spatial/zeng_niche_genes.py --shuffle",
+      "git_commit": "43c7c731d1d802ca499a696598c1f4079e105761",
+      "git_dirty": false,
+      "git_dirty_files": [],
+      "script_committed": true,
+      "started_at": "2026-11-29T13:43:01+03:30",
+      "finished_at": "2026-11-29T13:43:34+03:30"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+group,design,mice,regions,profiles,near_cells,far_cells,genes_tested,hits,hits_up,hits_down,hits_without_region
+Micro 0-10,~ mouse + region + niche,3,Corpus Callosum Cortex Hippocampus,13,61,1558,262,0,0,0,0
+Micro 10-30,~ mouse + region + niche,4,Corpus Callosum Cortex Hippocampus,18,256,1912,257,0,0,0,0
+Astro 10-30,~ mouse + region + niche,4,Corpus Callosum Cortex Hippocampus,18,264,2798,269,0,0,0,0
+Oligo 10-30,~ mouse + region + niche,4,Corpus Callosum Cortex Hippocampus,23,550,4522,552,0,0,0,0
+OPC 10-30,~ mouse + region + niche,4,Corpus Callosum Cortex Hippocampus,14,43,478,121,0,0,0,0
+Endo 10-30,~ mouse + region + niche,4,Corpus Callosum Cortex Hippocampus,16,183,1536,290,0,0,0,0
+CTX-Ex 10-30,~ mouse + region + niche,4,Corpus Callosum Cortex Hippocampus,13,1189,5677,1658,0,0,0,0
+Astro1 10-30,~ mouse + region + niche,4,Corpus Callosum Cortex Hippocampus,17,147,1330,97,0,0,0,0
+Astro2 10-30,~ mouse + region + niche,3,Corpus Callosum Cortex Hippocampus,12,53,669,68,0,0,0,0

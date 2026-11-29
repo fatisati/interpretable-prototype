@@ -1,0 +1,9 @@
+group,mouse,near_cells,far_cells,near_pct_cortex,far_pct_cortex
+Micro 0-10,13months-disease-replicate_1,310,364,51.0,24.0
+Micro 0-10,13months-disease-replicate_2,188,370,52.0,29.0
+Micro 0-10,8months-disease-replicate_1,18,305,100.0,50.0
+Micro 0-10,8months-disease-replicate_2,77,281,83.0,51.0
+Astro 10-30,13months-disease-replicate_1,134,728,34.0,20.0
+Astro 10-30,13months-disease-replicate_2,78,735,26.0,24.0
+Astro 10-30,8months-disease-replicate_1,56,622,77.0,35.0
+Astro 10-30,8months-disease-replicate_2,54,642,65.0,45.0

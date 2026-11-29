@@ -1,0 +1,100 @@
+{
+  "settings": {
+    "n_pcs": 50,
+    "k": 15,
+    "cells_per_metacell": 75,
+    "per": "mouse",
+    "scoring_strata": "mouse x region_merged",
+    "genes": "results\\spatial_metacells\\zeng2023_starmap_ad\\deseq2\\genes.csv"
+  },
+  "score_only": true,
+  "metacells_per_mouse": {
+    "13months-disease-replicate_1": 138,
+    "13months-disease-replicate_2": 128,
+    "8months-disease-replicate_1": 109,
+    "8months-disease-replicate_2": 109
+  },
+  "cell_type_purity_per_mouse": {
+    "13months-disease-replicate_1": 0.841,
+    "13months-disease-replicate_2": 0.823,
+    "8months-disease-replicate_1": 0.823,
+    "8months-disease-replicate_2": 0.768
+  },
+  "groups": [
+    {
+      "group": "Micro 0-10",
+      "strata": 8.0,
+      "mice": 4.0,
+      "near_cells": 589.0,
+      "enrichment": 1.27,
+      "max_possible": 3.0,
+      "near_in_near_majority": 0.62,
+      "signal_kept": 0.32
+    },
+    {
+      "group": "Micro1 0-10",
+      "strata": 6.0,
+      "mice": 4.0,
+      "near_cells": 78.0,
+      "enrichment": 1.19,
+      "max_possible": 8.98,
+      "near_in_near_majority": 0.26,
+      "signal_kept": 0.16
+    },
+    {
+      "group": "Micro2 0-10",
+      "strata": 4.0,
+      "mice": 3.0,
+      "near_cells": 57.0,
+      "enrichment": 1.32,
+      "max_possible": 4.29,
+      "near_in_near_majority": 0.4,
+      "signal_kept": 0.16
+    },
+    {
+      "group": "Micro3 0-10",
+      "strata": 6.0,
+      "mice": 4.0,
+      "near_cells": 403.0,
+      "enrichment": 1.01,
+      "max_possible": 1.54,
+      "near_in_near_majority": 0.9,
+      "signal_kept": 0.14
+    },
+    {
+      "group": "Astro 10-30",
+      "strata": 9.0,
+      "mice": 4.0,
+      "near_cells": 314.0,
+      "enrichment": 1.17,
+      "max_possible": 9.62,
+      "near_in_near_majority": 0.08,
+      "signal_kept": 0.17
+    }
+  ],
+  "environment": {
+    "python": "3.13.11",
+    "SEACells": "0.3.3",
+    "anndata": "0.13.2",
+    "scanpy": "1.12.4",
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "scikit-learn": "1.9.0"
+  },
+  "run_history": [
+    {
+      "script": "spatial/zeng_seacells.py",
+      "command": "python spatial/zeng_seacells.py --score-only",
+      "git_commit": "b16b6d37d4f91e4e933f174d63d04d7f008b081a",
+      "git_dirty": true,
+      "git_dirty_files": [
+        "results/spatial_metacells/zeng2023_starmap_ad/pca_check/enrichment_summary.csv",
+        "results/spatial_metacells/zeng2023_starmap_ad/pca_check/micro12_neighbours_micro3.csv",
+        "results/spatial_metacells/zeng2023_starmap_ad/pca_check/summary.json"
+      ],
+      "script_committed": true,
+      "started_at": "2026-11-29T14:13:03+03:30",
+      "finished_at": "2026-11-29T14:13:04+03:30"
+    }
+  ]
+}

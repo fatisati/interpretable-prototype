@@ -1,6 +1,9 @@
 """Zeng 2023 STARmap PLUS, TauPS2APP Alzheimer's model: CSV files -> one .h5ad.
 
-Run from the repo root (after datasets/scripts/download_spatial_tier1.sh):
+Copied from Mahmoud's branch `spatial-discovery` (2026-11-29); one change: the string-column
+check below also works on pandas 3 (string columns are no longer `object`).
+
+Run from the repo root (after the download in docs/runbook.md):
     python datasets/scripts/convert_zeng.py
 
 Output: datasets/processed/zeng2023_starmap_ad/zeng2023_starmap_ad.h5ad (+ .json sidecar)
@@ -87,7 +90,7 @@ obs["plaque_dist_um"] = obs["plaque_dist"] * UM_PER_UNIT
 ring = pd.cut(obs["plaque_dist_um"], bins=bins, labels=names).astype(object)
 obs["plaque_ring"] = ring.where(obs["plaque_dist"].notna(), "").astype(str)
 for c in obs.columns:
-    if obs[c].dtype == object:
+    if pd.api.types.is_object_dtype(obs[c]) or pd.api.types.is_string_dtype(obs[c]):
         obs[c] = obs[c].astype("category")
 
 a = ad.AnnData(X=X, obs=obs, var=pd.DataFrame(index=expr.index.astype(str)))

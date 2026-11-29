@@ -1,0 +1,16 @@
+mouse,subtype,where,cells,micro3_share_of_neighbours
+13months-disease-replicate_1,Micro1,near 0-10,37,0.449
+13months-disease-replicate_1,Micro1,far >50,222,0.385
+13months-disease-replicate_1,Micro2,near 0-10,29,0.618
+13months-disease-replicate_1,Micro2,far >50,67,0.417
+13months-disease-replicate_2,Micro1,near 0-10,18,0.478
+13months-disease-replicate_2,Micro1,far >50,206,0.373
+13months-disease-replicate_2,Micro2,near 0-10,37,0.553
+13months-disease-replicate_2,Micro2,far >50,97,0.391
+8months-disease-replicate_1,Micro1,near 0-10,5,0.333
+8months-disease-replicate_1,Micro1,far >50,189,0.301
+8months-disease-replicate_1,Micro2,far >50,51,0.319
+8months-disease-replicate_2,Micro1,near 0-10,21,0.33
+8months-disease-replicate_2,Micro1,far >50,168,0.281
+8months-disease-replicate_2,Micro2,near 0-10,10,0.433
+8months-disease-replicate_2,Micro2,far >50,65,0.325

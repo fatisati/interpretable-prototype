@@ -1,0 +1,9 @@
+age,space,disease_cells,n,control_share,expected
+13months,pca,near 0-10,498,0.037,0.25
+13months,pca,far >50,734,0.276,0.25
+13months,scvi,near 0-10,498,0.077,0.25
+13months,scvi,far >50,734,0.296,0.25
+8months,pca,near 0-10,95,0.058,0.388
+8months,pca,far >50,586,0.304,0.388
+8months,scvi,near 0-10,95,0.158,0.388
+8months,scvi,far >50,586,0.383,0.388

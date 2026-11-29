@@ -1,0 +1,42 @@
+{
+  "shuffled": true,
+  "rules": {
+    "min_cells_per_profile": 10,
+    "padj": 0.05,
+    "min_abs_log2fc": 0.5,
+    "design": "~ mouse + region + niche",
+    "region_column": "region_merged"
+  },
+  "hits_per_group": {
+    "Micro 0-10": 0,
+    "Micro 10-30": 0,
+    "Astro 10-30": 0,
+    "Oligo 10-30": 0,
+    "OPC 10-30": 0,
+    "Endo 10-30": 0,
+    "CTX-Ex 10-30": 0,
+    "Astro1 10-30": 0,
+    "Astro2 10-30": 0
+  },
+  "environment": {
+    "python": "3.13.11",
+    "pydeseq2": "0.7.0",
+    "formulaic": "1.2.2",
+    "anndata": "0.13.2",
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "scipy": "1.18.0"
+  },
+  "run_history": [
+    {
+      "script": "spatial/zeng_deseq2.py",
+      "command": "python spatial/zeng_deseq2.py --shuffle",
+      "git_commit": "e82cb447e45288f3701ad158d316d6f7256dcadd",
+      "git_dirty": false,
+      "git_dirty_files": [],
+      "script_committed": true,
+      "started_at": "2026-11-29T14:05:53+03:30",
+      "finished_at": "2026-11-29T14:06:08+03:30"
+    }
+  ]
+}

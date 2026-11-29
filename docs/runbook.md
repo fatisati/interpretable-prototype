@@ -139,13 +139,60 @@ python discovery/niche_ground_truth.py --h5ad $H --cell-type Cell_type --niche n
   --rule combined-samples --min-patients 3 --min-delta 0.1 --out $R/cellcharter_niche_combined
 ```
 
-Vannan Seurat object -> `.h5ad` (R step needs only `SeuratObject`; details and environment in
-[`datasets/lung_fibrosis.md`](../datasets/lung_fibrosis.md)):
+Vannan 2025 Xenium, convert the R `.rds` to `.h5ad` (scripts from Mahmoud's `spatial-discovery`
+branch). Needs R with SeuratObject; one-time setup in its own conda env (~10–15 min):
 
 ```
-Rscript datasets/scripts/convert_vannan_step1.R     # ~1 min, writes datasets/processed/vannan2025_xenium/from_rds/
-python datasets/scripts/convert_vannan_step2.py     # ~1 min, writes vannan2025_xenium.h5ad + .json
+conda create -y -n r-convert -c conda-forge r-base r-seuratobject r-matrix
+mkdir -p datasets/raw/vannan2025_xenium/HE_annotations
+tar -xzf datasets/raw/vannan2025_xenium/GSE250346_HE_annotations.tar.gz -C datasets/raw/vannan2025_xenium/HE_annotations
+conda run -n r-convert Rscript datasets/scripts/convert_vannan_step1.R   # ~10 min, ~6–8 GB RAM -> datasets/processed/vannan2025_xenium/from_rds/
+# Windows: if this fails with "Rcpp.dll ... procedure could not be found", another program's DLLs on
+# PATH clash. Run with a clean PATH instead (Git Bash):
+#   E=~/miniconda3/envs/r-convert; PATH="$E/Library/bin:$E/Library/mingw-w64/bin:$E/lib/R/bin/x64:$E:/c/WINDOWS/system32:/c/WINDOWS" \
+#     "$E/lib/R/bin/x64/Rscript.exe" datasets/scripts/convert_vannan_step1.R
+python datasets/scripts/convert_vannan_step2.py                         # ~3 min -> vannan2025_xenium.h5ad + .json
 ```
+
+Zeng 2023 STARmap PLUS Alzheimer's mouse (Zenodo 7332091, ~820 MB, 14 files; spatial pick 1 in
+`docs/dataset-options.md`). Live progress (percent, speed, time left) with aria2c:
+
+```
+aria2c -i datasets/scripts/zeng2023_aria2.txt -d datasets/raw/zeng2023_starmap_ad -c -j 3 -x 4
+```
+
+`-c` resumes, `-j 3` = 3 files at once, `-x 4` = 4 connections per file. Skipped on purpose:
+`expression_matrix_normalized.csv` (870 MB, not needed; we normalize ourselves) and the image zips (14.8 GB).
+
+Then convert and run the first spatial checks (results explained in `datasets/zeng2023_starmap_ad.md`):
+
+```
+python datasets/scripts/convert_zeng.py      # ~8 min (reading the 800 MB CSV), -> datasets/processed/zeng2023_starmap_ad/
+python spatial/zeng_niche_genes.py           # ~1 min, cells per type x plaque ring + niche genes
+python spatial/zeng_niche_genes.py --shuffle # ~1 min, same with rings shuffled within each mouse (false-alarm count) -> .../niche_genes_shuffled/
+python spatial/zeng_niche_genes.py --region Cortex  # ~30 s, cortex cells only (near and far from the same region) -> .../niche_genes_cortex/
+python spatial/zeng_niche_examples.py        # ~30 s, numbers behind the first test, per-mouse single-cell alternative -> .../niche_examples/
+python spatial/zeng_deseq2.py                # ~1 min, standard test: pseudobulk + DESeq2 (~ mouse + region + niche) -> .../deseq2/  (needs pip install pydeseq2==0.7.0)
+python spatial/zeng_deseq2.py --shuffle      # ~1 min, same on shuffled rings (false alarms) -> .../deseq2_shuffled/
+                                             #   -> results/spatial_metacells/zeng2023_starmap_ad/niche_genes/
+python spatial/zeng_paper_sdeg.py            # ~30 s, the paper's own near-plaque test (SDEGs) -> .../paper_sdeg/
+python spatial/zeng_paper_sdeg.py --shuffle  # ~30 s, same on shuffled distances (false-alarm count) -> .../paper_sdeg_shuffled/
+python spatial/zeng_compare_tests.py         # seconds, paper's test vs shuffled vs ours -> .../paper_sdeg/compare_with_null_and_ours.csv
+python spatial/zeng_paper_code_sdeg.py       # ~30 s, SDEGs exactly as the authors' code computes them -> .../paper_code_sdeg/
+python spatial/zeng_paper_code_sdeg.py --shuffle   # ~30 s, same on shuffled distances -> .../paper_code_sdeg_shuffled/
+# why counts differ from the paper (each ~15 s; options: --seed N, --max-peak-um 40, --dist-shift-um=-5): see datasets/zeng2023_starmap_ad.md 4.3
+python spatial/zeng_batch_check.py           # ~1 min, batch effect between replicate mice -> .../batch_check/
+python spatial/zeng_pca_check.py             # ~1 min, step 4: does PCA separate near from far cells -> .../pca_check/
+python spatial/zeng_seacells.py              # ~12 min, SEACells per diseased mouse + near/far mixing scores -> .../seacells/
+python spatial/zeng_seacells.py --score-only # seconds, re-score saved metacells (within mouse x region, DESeq2 genes) -> .../seacells/
+python spatial/zeng_figures.py               # ~3 min, the 6 figures of datasets/zeng2023_starmap_ad.md -> .../figures/
+python spatial/zeng_scvi.py                  # ~65 min CPU (100 epochs), one scVI on all mice (batch = mouse) + Leiden per diseased mouse at SEACells' cluster count; same scores + batch/disease-pull checks -> .../scvi/
+python spatial/zeng_scvi.py --skip-train     # ~2 min, reuse saved scVI latent, redo Leiden + scoring -> .../scvi/
+```
+(The three `zeng_paper_sdeg` / `zeng_compare_tests` lines are the earlier attempt from the Methods
+text; `zeng_paper_code_sdeg.py` replaces them.)
+(Mac Studio: the step-1 script also runs with the system R and `SeuratObject` only; details in [`datasets/lung_fibrosis.md`](../datasets/lung_fibrosis.md). The Zeng files are also fetched by `download_spatial_tier1.sh` above.)
+
 
 Moffitt 2018 MERFISH hypothalamus (Dryad doi:10.5061/dryad.8t8s248, 1.03 GB): the download is
 **manual**, because Dryad blocks scripted downloads (it returns 401 or 403). Open

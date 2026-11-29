@@ -1,0 +1,20 @@
+group,age,sdegs_real,sdegs_shuffled,beat_shuffled,genes_beat_shuffled,our_hits,overlap_with_our_hits
+Astro,13months,394,397,3,Vim Gfap Cd9,12,3
+Astro,8months,344,389,2,Svop Rem2,12,0
+Astro1,13months,359,485,1,Dlg5,2,0
+Astro1,8months,387,388,0,,2,0
+Astro2,13months,413,369,5,Bhlhe22 Mgat4c Vwa1 Ppp1r17 Aspg,2,0
+Astro3,13months,338,359,0,,1,0
+Astro3,8months,411,0,0,,1,0
+Micro,13months,280,506,16,Cst7 Apoe Gpnmb Ctsb Trem2 Cd9 Ccl6 Gfap Ctsl Cd63 Lyz2 Ftl1 Clec7a Fam20c Ccl3 Cd68,85,15
+Micro,8months,372,383,0,,85,0
+Micro1,13months,415,470,0,,9,0
+Micro1,8months,482,414,0,,9,0
+Micro2,13months,333,394,1,Cst7,11,1
+Micro2,8months,365,0,0,,11,0
+Micro3,13months,272,541,1,Apoe,2,1
+Micro3,8months,400,352,0,,2,0
+Oligo,13months,460,412,12,Vim Kpna4 Nrcam Ngdn Tap1 Cd68 Wnt2 Tsc2 Ppfibp2 Actc1 Sipa1l1 Ntng1,27,3
+Oligo,8months,443,334,0,,27,0
+all,13months,256,82,74,C1qa Cst7 Hexb Trem2 Ctss Fcrls Cd68 Clec7a Ctsd Ly86 Lyz2 Cd9 Ccl6 Apoe Ccl3 Ctsb Itgb5 Ctsl Cst3 Cd63 Gpnmb Serpine2 Ftl1 Gfap Grn Tgfbr2 C1qb Selplg Gpr34 C1qc Baiap2l2 Blnk Axl Lyn Hif1a Cd74 Tmem176b Cd83 Vim Cx3cr1 Irf8 Csf1r Tns3 Myo9a Kcnj2 Mertk Tgfbr1 Sparc Itgax P2ry12 Ifi27l2a Kctd12 H2-aa Gpr84 Tyrobp Fxyd1 Runx1 Csf3r Pabpc1 Emp3 Siglech Fam20c Olfml3 Samsn1 Ank Sall3 Tnnt1 Tmsb4x Bcl11b Tpt1 Ly6e Lum Aqp4 Catsperd,0,0
+all,8months,105,2,23,Hexb C1qa Cst7 Ctss Trem2 Cd68 Ctsb Clec7a Gfap Lyz2 Cd9 Itgb5 Ly86 Tox Tshz2 Ctsd Nap1l5 Grn Nrep Aldoc Cxcl14 Myo9a Ftl1,0,0
