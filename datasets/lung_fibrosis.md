@@ -3,7 +3,8 @@
 Candidate for the rare-state task. The rare state is **aberrant basaloid cells**: they appear
 only in fibrotic (IPF) lungs, and there are about 483 of them in total, roughly 14 per IPF lung.
 Two scRNA-seq labs (Adams, Habermann) give a real batch effect. Vannan is spatial (Xenium) and
-has no basaloid labels of its own; they must be transferred from the other two.
+has its own basaloid label (`final_CT` = `KRT5-/KRT17+`; correction 2026-11-29). Vannan's own
+doc, with labels and the spatial-task fit: [`vannan2025_xenium.md`](vannan2025_xenium.md).
 
 **Sources and citations required:**
 - Adams et al. 2020, *Science Advances*, GEO GSE136831 (Kaminski lab, Yale). 312,928 cells, 78 lungs
