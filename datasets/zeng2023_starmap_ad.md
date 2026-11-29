@@ -261,52 +261,58 @@ are truly mixed with far-away Micro1/2 or just sit at the edge of their cluster.
 
 ### The paper's own test vs ours
 
-**How the paper finds near-plaque genes** (its Methods, "SDEGs analysis"; SDEG = spatially
-differentially expressed gene):
-1. Normalize each mouse by its median counts per cell; log2(x+1).
-2. Average each gene in 5 distance bins: 0–10, 10–20, 20–30, 30–40, >40 µm. Done separately
-   for the 8-month and the 13-month diseased mice (2 mice pooled per age).
-3. Group genes by their distance profile (K-means, 6 groups).
-4. Test each gene: cells in its highest bin vs all other cells (per-cell Wilcoxon test).
-   P < 0.05; corrected for many genes only for all cells pooled.
-5. SDEG = a gene peaking within 0–30 µm. Paper's extra rules: microglia genes must not peak
-   at 20–30 µm; astrocyte and oligodendrocyte genes must not peak at 0–10 µm.
+**First try, from the paper's Methods text:** this did not reproduce their gene lists. It found
+too many genes (256 vs their 76 for all cells at 13 months). The reason: the Methods text
+leaves out or misdescribes steps that their code does. So we read the authors' code.
 
-Re-implemented in `spatial/zeng_paper_sdeg.py`. Where the text is unclear, the script's
-docstring says what we chose (e.g. it says "signed-rank" test, which needs pairs that don't
-exist here, so we use the rank-sum test).
+**Their code:** github.com/wanglab-broad/mAD-analysis (commit 4948a99), file
+`R/AD_DataProcess_rerun.Rmd`. Re-implemented step by step in `spatial/zeng_paper_code_sdeg.py`;
+its docstring lists each step. The earlier text-based version (`spatial/zeng_paper_sdeg.py`)
+is kept only as a record. SDEG = "spatially differentially expressed gene", their word for a
+gene that is higher near plaques.
 
-**Result: as written, the paper's test is too loose for single cell types.**
-We ran it twice: once on the real distances, and once after shuffling distances among cells
-of the same mouse. With shuffled distances, every gene it finds is a false alarm.
+What the code does differently from the Methods text:
 
-| Group (13-month mice) | Genes found, real distances | Genes found, shuffled (false alarms) | Real genes stronger than every false alarm |
-|---|---|---|---|
-| Microglia | 280 | 506 | **16**: Cst7, Apoe, Gpnmb, Ctsb, Trem2, Cd9, Ccl6, Ctsl, Cd63, Lyz2… |
-| Astrocytes | 394 | 397 | **3**: Vim, Gfap, Cd9 |
-| Oligodendrocytes | 460 | 412 | 12, mixed: Vim and Cd68 are other cells' RNA |
-| All cells pooled | 256 | 82 | 74, mostly microglia genes (C1qa, Cst7, Hexb, Trem2) |
-| 8-month mice, any cell type | 340–440 | 330–390 | 0–2 |
+| Step | Methods text says | Code does |
+|---|---|---|
+| Genes tested (all cells) | all | only genes detected in > 5% of cells of a mouse |
+| Grouping genes by distance profile | per age | both ages together; a group's peak is looked for only within 0–40 µm |
+| Correction for testing many genes | "adjusted P" | Holm, a stricter kind than the one we used first |
+| Cell types | same as all cells | **no grouping**: each gene's own peak bin; all 4 diseased mice pooled; raw counts; P < 0.05 with **no correction** |
+| Genes shown in their figures | not stated | stricter: P < 0.01, and genes common in other cell types removed (an ambient-RNA filter) |
 
-Why it's loose: it picks each gene's highest bin and then tests whether that bin is high.
-With small bins (40–600 cells), some bin is always high by chance, so a one-sided test
-"confirms" it. The paper's real genes do come out strongly (Cst7, p ≈ 1e-76), so the paper's
-main claims hold. Only the long gene lists, with hundreds per cell type, are not trustworthy.
+**Result: their main gene list now reproduces, and it is real.**
+As before, we ran everything twice: on real distances, and on distances shuffled among cells
+of the same mouse. On shuffled distances, every gene found is a false alarm.
 
-**The two tests agree on the core genes.** The trusted microglia genes from the paper's test
-are almost all among our hits (15 of 16); the astrocyte genes too (3 of 3).
+| List | Paper reports | We get, real distances | False alarms (shuffled) | What the list means |
+|---|---|---|---|---|
+| All cells, 13 months | 76 | **68** | 5 | Reproduced. Mostly microglia genes (C1qa, Cst7, Hexb, Trem2, Apoe) |
+| All cells, 8 months | 49 | 24 | 0 | Real, but half as many. Likely because our rings are drawn slightly differently, and 8-month mice have few plaques |
+| Shared by both ages | 36 | 20 | 0 | |
+| Cell types, full list (their Supplementary Table 4) | not given in text | 430–530 per type | 390–560 | **Noise**: as many false alarms as real genes |
+| Microglia, figure genes | — | 38 | 7 | Mostly real. Contains 9 of the paper's 11 named genes (Cst7, Apoe, Trem2, Ctsb, Cd9…) |
+| Astrocytes, figure genes | — | 20 | 10 | About half noise. Contains Vim, Clu |
+| Oligodendrocytes, figure genes | — | 42 | 11 | Mixed. Has the paper's C4b, Klk6, Cd9, but also Gfap, Vim, Snap25: other cells' RNA |
 
-**Why we keep our test as the main one:**
-- It compares mice, not cells, and requires all mice to agree. With the paper's test, the
-  false alarms are as many as the real genes.
-- It pools both ages, so small groups still have enough cells. The paper's test splits by age
-  (2 mice each) and finds nothing trustworthy at 8 months, nor inside Micro1/Micro2.
-- "All cells pooled" (the paper's main gene list) mostly says *"there are more microglia near
-  plaques"*. That is a change in cell mix, not a change inside a cell type, so it's not what
-  our task needs.
+What this tells us:
+- **The paper's main claims hold.** Their key genes come out with their own method and with ours.
+- **Their all-cells list mostly says "there are more microglia near plaques".** That is a
+  change in which cells are there, not a change inside one cell type. Our task needs the second.
+- **Their per-cell-type lists are too loose to use as ground truth.** Why: each gene's highest
+  bin is picked first and then tested for being high, with no correction for testing about
+  2,700 genes. With small bins, some bin is always high by chance. Only their figure subsets
+  are mostly real, and only for microglia.
+- **Both methods agree on the core genes.** 20 of our 85 microglia hits are in their microglia
+  figure list, including all the main ones. Ours finds more because it pools both ages and
+  needs only all mice to agree.
 
-Files: `paper_sdeg/sdeg.csv`, `paper_sdeg_shuffled/sdeg.csv`,
-`paper_sdeg/compare_with_null_and_ours.csv`.
+**Decision: keep our test (pseudobulk, all mice agree) as the ground truth**, and use the
+authors' code-faithful lists as a cross-check.
+
+Files: `paper_code_sdeg/` (`sdeg_all_cells.csv`, `sdeg_cell_types.csv` with a
+`figure_subset` column, `summary.json`) and `paper_code_sdeg_shuffled/`. The earlier
+text-based attempt is in `paper_sdeg/` and `paper_sdeg_shuffled/`.
 
 ### Warnings about these results
 

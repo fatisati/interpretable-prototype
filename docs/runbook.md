@@ -137,7 +137,11 @@ python spatial/zeng_niche_genes.py           # ~1 min, cells per type x plaque r
 python spatial/zeng_paper_sdeg.py            # ~30 s, the paper's own near-plaque test (SDEGs) -> .../paper_sdeg/
 python spatial/zeng_paper_sdeg.py --shuffle  # ~30 s, same on shuffled distances (false-alarm count) -> .../paper_sdeg_shuffled/
 python spatial/zeng_compare_tests.py         # seconds, paper's test vs shuffled vs ours -> .../paper_sdeg/compare_with_null_and_ours.csv
+python spatial/zeng_paper_code_sdeg.py       # ~30 s, SDEGs exactly as the authors' code computes them -> .../paper_code_sdeg/
+python spatial/zeng_paper_code_sdeg.py --shuffle   # ~30 s, same on shuffled distances -> .../paper_code_sdeg_shuffled/
 ```
+(The three `zeng_paper_sdeg` / `zeng_compare_tests` lines are the earlier attempt from the Methods
+text; `zeng_paper_code_sdeg.py` replaces them.)
 
 Moffitt 2018 MERFISH hypothalamus (Dryad doi:10.5061/dryad.8t8s248, 1.03 GB): the download is
 **manual**, because Dryad blocks scripted downloads (it returns 401 or 403). Open
