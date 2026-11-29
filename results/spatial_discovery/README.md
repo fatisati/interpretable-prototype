@@ -476,7 +476,94 @@ Reading:
   with the expression-only graph (+0.5 against +1.1).
 - Dead prototypes: 0 at lfc 1.0 with the BANKSY graph, so the 10 at lfc 1.5 may be seed noise.
 
-## 11. What is not done
+## 11. Niche signal kept, the same score on every dataset (added 2026-11-29)
+
+Script: `discovery/signal_kept.py` (it generalizes Fatemeh's `spatial/zeng_metacell_score.py`;
+commands in `docs/runbook.md` section 11). Each cell is replaced by the mean of its group, and
+the near-vs-far difference on the ground-truth niche genes is compared with the one from single
+cells: 1 = all kept, 0 = all lost. Reference rows: random groups within cell type (floor, 0.01
+to 0.05 everywhere), groups made with the niche label (ceiling, about 1), and cells sorted by
+their niche-gene score (an optimistic ceiling for any method that assigns from expression).
+
+**Regional niches: plain expression grouping already keeps most of the signal.** Mean over
+comparisons (cell type x niche); one sample each.
+
+| Sample (comparisons) | Leiden on expression | BANKSY 0.2 + Leiden | Expression-only ceiling |
+|---|---|---|---|
+| NSCLC section 28, paper's 3D niches (15) | 0.81 | 0.99 | 0.87 |
+| Vannan VUILD106MA, pathologist regions (9) | 0.72 | 0.85 | 0.86 |
+| Vannan VUILD110LA (12) | 0.73 | 0.87 | 0.83 |
+| Yates esophagus P4 / P13 / P12, authors' neighbourhoods (15 / 18 / 11) | 0.65 / 0.80 / 0.75 | 0.88 / 0.93 / 0.84 | 0.75 / 0.97 / 0.90 |
+
+NSCLC section 28, all methods (`pentimalli2025_nsclc3d/signal_kept_section_28/`):
+
+| Grouping | Signal kept | Same, averaging within cell type only | Cell-type purity |
+|---|---|---|---|
+| scProto v0, expression-only graph (2 seeds) | 0.71, 0.72 | 0.62, 0.62 | 0.82 |
+| Leiden on expression | 0.81 | 0.71 | 0.82 |
+| scProto v0, BANKSY 0.8 graph (3 seeds) | 0.81 to 0.84 | 0.69 to 0.71 | 0.78 |
+| SEACells on expression | 0.84 | 0.74 | 0.83 |
+| scProto v0, BANKSY 0.2 graph | 0.86 | 0.75 | 0.84 |
+| scVIVA + Leiden | 0.92 | 0.81 | 0.93 |
+| BANKSY 0.2 + Leiden | 0.99 | 0.85 | 0.89 |
+| BANKSY 0.8 + Leiden / SEACells on BANKSY 0.8 | 1.26 / 1.19 | 0.92 / 0.88 | 0.55 / 0.54 |
+
+- Values above 1 mean the group mean adds signal from other cell types in the group (purity
+  0.54): that is contamination, not preservation. Read the within-cell-type column there.
+- **scProto with an expression-only graph keeps less than plain Leiden** (0.71 against 0.81).
+  The spatial graph brings it back to Leiden's level, not above.
+- On these labels there is little for any method to gain: 0.81 against a ceiling of 0.87.
+
+**Zeng, plaque distance: here the signal is lost** (`zeng2023_starmap_ad/signal_kept/`; ground
+truth = Fatemeh's DESeq2 genes; scored within mouse and brain region; groups per mouse):
+
+| Grouping | Astrocytes 10-30 um | All microglia 0-10 um | Micro1 | Micro2 | Purity |
+|---|---|---|---|---|---|
+| Random groups within cell type | 0.04 | 0.01 | 0.03 | 0.04 | 1.00 |
+| SEACells on expression (rerun on the Mac) | 0.20 | 0.33 | 0.10 | 0.22 | 0.81 |
+| Leiden on expression | 0.25 | 0.40 | 0.13 | 0.25 | 0.80 |
+| Space chooses 200 genes, expression assigns (`make_groups.py --method spatial-genes`) | 0.30 | 0.35 | 0.14 | 0.22 | 0.76 |
+| BANKSY 0.2 + Leiden | 0.42 | 0.56 | 0.28 | 0.50 | 0.87 |
+| BANKSY 0.8 + Leiden | 0.51 | 0.30 | 0.23 | 0.23 | 0.59 |
+| Cells sorted by niche-gene score | 0.86 | 0.85 | 0.35 | 0.44 | 1.00 |
+| Groups by the plaque-ring label | 0.95 | 1.00 | 0.71 | 0.75 | 1.00 |
+
+- SEACells rerun with the PR's own script on the Mac gives 0.13 (its normalization) where the
+  PR reports 0.17 for astrocytes, and 0.08 against 0.16 for Micro1. So differences of 0.05 to
+  0.10 between methods are within what a rerun changes.
+- A simple way to "learn from space which genes matter" (genes with spatial autocorrelation
+  inside coarse expression clusters; Gfap, Vim, Cst7 and Apoe are in its top 25) does not help:
+  0.30 against 0.25, with lower purity. Knowing the genes is not enough at 175 counts per cell.
+- Why Zeng differs from the other datasets is not settled. It is not effect size as measured
+  here (no relation between signal kept and mean fold change across 57 comparisons). Candidates:
+  the plaque label marks a few cells scattered among unaffected ones, where the regional labels
+  mark whole tissue areas with their own cell subtypes; and the regional ground truth requires
+  large effects (0.25 log units in every patient), which selects programs clustering can see.
+
+**A proximity niche on NSCLC: touching a tumor cell against far from any**
+(`discovery/proximity_niche.py`; near = within 2 cell spacings, far = beyond 10; ground truth
+across the 4 sections, 76 of 100 gene hits survive the spillover check; section 28;
+`pentimalli2025_nsclc3d/signal_kept_proximity_tumor_section_28/`):
+
+| Grouping | Fibroblasts (2,843 near) | Macrophages (2,569 near) | Alveolar cells (115 near) |
+|---|---|---|---|
+| Leiden on expression | 0.73 | 0.57 | 0.73 |
+| SEACells on expression | 0.75 | 0.58 | 0.74 |
+| scProto v0, expression-only graph (2 seeds) | 0.68, 0.68 | 0.66, 0.66 | 0.76, 0.66 |
+| scProto v0, BANKSY 0.8 graph (3 seeds) | 0.78 to 0.80 | 0.72 to 0.76 | 0.51 to 0.79 |
+| scProto v0, BANKSY 0.2 graph | 0.76 | 0.76 | 0.85 |
+| scVIVA + Leiden | 0.89 | 0.74 | 0.85 |
+| BANKSY 0.2 + Leiden | 0.85 | 0.78 | 1.08 |
+| Cells sorted by niche-gene score | 0.81 | 0.75 | 0.85 |
+
+- **First place where scProto with a spatial graph is clearly above the expression baselines**:
+  macrophages next to tumor cells, 0.72 to 0.76 on three seeds against 0.57 to 0.58 for Leiden
+  and SEACells, level with scVIVA and BANKSY 0.2. Fibroblasts: a smaller gain (0.79 against 0.74).
+- One section, and the gene lists are short (12 fibroblast and 9 macrophage genes after the
+  spillover check: S100A6, SPP1, FN1, HLA class I up in macrophages; collagens and FN1 up,
+  PTGDS, MGP down in fibroblasts).
+
+## 12. What is not done
 
 - scProto, SEACells and scVIVA were run on one NSCLC section only (sections 7 to 10); not yet
   in the pipeline on the other datasets.
