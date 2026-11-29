@@ -989,6 +989,186 @@ scProto v0 seed 33,Vascular endothelium,Vascular stroma,1007,0.6389079597355062,
 "scProto v0 seed 33, at prototype init (epoch 0)",Vascular endothelium,Smooth muscle structures,75,0.047337876327757024,0.03609756097560975,1.311387114485161,True,False,0.0
 "scProto v0 seed 33, at prototype init (epoch 0)",Vascular endothelium,T cell aggregates,232,0.14496281349527373,0.1126829268292683,1.2864665266896587,True,False,0.0
 "scProto v0 seed 33, at prototype init (epoch 0)",Vascular endothelium,Vascular stroma,1007,0.5875429019925704,0.49073170731707316,1.1972792734441047,True,True,3.0
+"scProto v0, expression-only graph (arbf), seed 31",Alveolar cells,Alveolar spaces,438,0.7398922851809977,0.7211221122112211,1.026029118580514,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Alveolar cells,T cell aggregates,57,0.092500555669261,0.0924092409240924,1.0009881559923601,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",B cells,T cell aggregates,70,0.43926762892280136,0.3988439306358382,1.1013521710673135,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Basal epithelial cells,Airways,691,0.9745983718752251,0.9426229508196722,1.0339217510328476,True,True,7.0
+"scProto v0, expression-only graph (arbf), seed 31",Cycling immune cells,Airways,93,0.08708709591062533,0.08622305529522024,1.0100209927895352,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Cycling immune cells,Desmoplastic stroma,212,0.23185917508436696,0.19775070290534208,1.1724821792181022,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Cycling immune cells,T cell aggregates,262,0.2628523603948994,0.24461105904404873,1.0745726764036692,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Cycling immune cells,Tumor surface,149,0.2232748807623054,0.1387066541705717,1.6096912011714855,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31",Cycling immune cells,Vascular stroma,153,0.18806297379110168,0.14245548266166824,1.320152585757273,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Cytotoxic T cells,Airways,421,0.12027623887718544,0.06988352745424292,1.7210957039330586,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31",Cytotoxic T cells,Alveolar spaces,228,0.07543940610045814,0.03777038269550749,1.9973164346420855,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31",Cytotoxic T cells,DC islands,101,0.027769133548637536,0.016638935108153077,1.668924926273116,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31",Cytotoxic T cells,Desmoplastic stroma,1153,0.24534245081651862,0.19168053244592345,1.279954973443817,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31",Cytotoxic T cells,Macrophage islands,66,0.04750168418182517,0.010815307820299502,4.392078798965681,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31",Cytotoxic T cells,Smooth muscle structures,210,0.04714853782656976,0.03477537437603993,1.3558024513764797,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31",Cytotoxic T cells,T cell aggregates,2449,0.4708602254964446,0.40732113144758736,1.1559926287719084,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Cytotoxic T cells,Tumor core,75,0.0505765527863148,0.012312811980033278,4.1076362465642156,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31",Cytotoxic T cells,Tumor surface,372,0.11124496408108503,0.06173044925124792,1.8021084477825364,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31",Cytotoxic T cells,Vascular stroma,633,0.12237276516787698,0.10515806988352745,1.1637030358527543,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Dendritic cells,Alveolar spaces,55,0.10458660509896195,0.06257242178447277,1.6714488926000772,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Dendritic cells,DC islands,161,0.24197901275512482,0.1853997682502897,1.3051743000479543,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Dendritic cells,T cell aggregates,383,0.4562725693236669,0.4426419466975666,1.030793788812368,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Dendritic cells,Tumor surface,61,0.180126912126511,0.06952491309385864,2.59082541941965,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Fibroblasts,Airways,762,0.12354448610442291,0.0497125685915861,2.4851760752779315,True,True,8.0
+"scProto v0, expression-only graph (arbf), seed 31",Fibroblasts,Alveolar spaces,435,0.08664594315169769,0.028351188920825714,3.056166123885226,True,True,5.0
+"scProto v0, expression-only graph (arbf), seed 31",Fibroblasts,DC islands,99,0.019159666991346462,0.006401881369218709,2.992818186770731,True,True,3.0
+"scProto v0, expression-only graph (arbf), seed 31",Fibroblasts,Desmoplastic stroma,6150,0.4809224864733391,0.40168539325842695,1.1972615747168442,True,True,2.0
+"scProto v0, expression-only graph (arbf), seed 31",Fibroblasts,Macrophage islands,105,0.0129523421303527,0.00679383328978312,1.9064851281869146,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31",Fibroblasts,Smooth muscle structures,279,0.06253364271050248,0.018160438986151033,3.4433992899725605,True,True,5.0
+"scProto v0, expression-only graph (arbf), seed 31",Fibroblasts,T cell aggregates,1981,0.2210698790089,0.12934413378625556,1.7091604585193136,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Fibroblasts,Tumor core,1015,0.19120000364062686,0.06623987457538542,2.886478950424769,True,True,4.0
+"scProto v0, expression-only graph (arbf), seed 31",Fibroblasts,Tumor surface,1699,0.1922993086895372,0.11092239351972824,1.7336382905885959,True,True,2.0
+"scProto v0, expression-only graph (arbf), seed 31",Fibroblasts,Vascular stroma,2259,0.20311204339555913,0.14750457277240658,1.376988113507183,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Lymphatic endothelial cells,Desmoplastic stroma,267,0.4305315305571761,0.3976083707025411,1.0828029847471834,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Lymphatic endothelial cells,T cell aggregates,138,0.23825339402605486,0.20478325859491778,1.1634417562294213,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Lymphatic endothelial cells,Vascular stroma,88,0.13421364055110557,0.13004484304932734,1.0320566152722948,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Macrophages,Airways,488,0.1403148325530068,0.05186920864841836,2.705166248131788,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31",Macrophages,Alveolar spaces,482,0.07030236008415985,0.0512301629566514,1.3722845297924675,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Macrophages,DC islands,107,0.020245604010066302,0.011289807221216317,1.793263925004835,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Macrophages,Desmoplastic stroma,1990,0.2650068499586928,0.2118436468207477,1.2509549091313055,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Macrophages,Macrophage islands,812,0.16038000622183807,0.08637767600383428,1.856729813091045,True,True,2.0
+"scProto v0, expression-only graph (arbf), seed 31",Macrophages,Smooth muscle structures,176,0.04840316615101739,0.018638832676536373,2.5968990113822987,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Macrophages,T cell aggregates,1579,0.24852777269513637,0.16806901693471082,1.4787244979940657,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Macrophages,Tumor core,542,0.1455387207707189,0.057620619874321016,2.5258097029875777,True,True,2.0
+"scProto v0, expression-only graph (arbf), seed 31",Macrophages,Tumor surface,1950,0.30121597474174056,0.20758334220896793,1.451060434504978,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Macrophages,Vascular stroma,814,0.1128788573377297,0.08659069123442326,1.3035911335103865,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Mast cells,Airways,60,0.17185462876184526,0.15567282321899736,1.103947530521006,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Mast cells,Desmoplastic stroma,112,0.3347384497899962,0.2928759894459103,1.1429357880216986,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Mast cells,T cell aggregates,63,0.20068562511413252,0.16358839050131926,1.2267718051331649,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Mast cells,Vascular stroma,71,0.22442408043782616,0.18469656992084432,1.2150960926562302,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Monocytes,Airways,91,0.05822159870717264,0.04689942678478374,1.2414138657673812,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Monocytes,Alveolar spaces,82,0.06896237385194798,0.042209484106305366,1.6338122891591134,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Monocytes,Desmoplastic stroma,544,0.3169989687014489,0.2829598749348619,1.120296539480811,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Monocytes,Smooth muscle structures,85,0.07615729508277085,0.04377279833246483,1.7398315388552053,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Monocytes,T cell aggregates,261,0.14497565224732967,0.1354872329338197,1.070031833317791,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Monocytes,Tumor surface,183,0.21804523195439748,0.09484106305367379,2.299059341321367,True,True,2.0
+"scProto v0, expression-only graph (arbf), seed 31",Monocytes,Vascular stroma,455,0.24618959897820158,0.2365815528921313,1.0406119833461869,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Pericytes,Alveolar spaces,84,0.1151715722065246,0.05600539811066127,2.056436988073126,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31",Pericytes,Desmoplastic stroma,105,0.056858679270741855,0.07017543859649122,0.8102361796080715,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Pericytes,T cell aggregates,126,0.10136221444019791,0.08434547908232119,1.2017504144029865,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Pericytes,Vascular stroma,1015,0.7137041527081742,0.6842105263157895,1.043106069342716,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Plasma cells,Airways,117,0.11015964316904535,0.07090464547677261,1.5536308295220536,True,True,2.0
+"scProto v0, expression-only graph (arbf), seed 31",Plasma cells,Desmoplastic stroma,818,0.5222207883716613,0.4993887530562347,1.0457199630061664,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Plasma cells,T cell aggregates,371,0.2215925556209772,0.22616136919315402,0.9797984351241047,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Plasma cells,Vascular stroma,213,0.14343493569873278,0.1295843520782396,1.1068846924675795,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Regulatory T cells,Airways,67,0.10461340946635064,0.06005459508644222,1.7419717727805963,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Regulatory T cells,Desmoplastic stroma,252,0.2887750096767125,0.2283894449499545,1.2643973531263228,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31",Regulatory T cells,T cell aggregates,276,0.3125639714464388,0.2502274795268426,1.24911928952595,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Regulatory T cells,Tumor surface,182,0.26410180748678647,0.16469517743403095,1.6035794830275045,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31",Regulatory T cells,Vascular stroma,122,0.11019224255068125,0.11010009099181074,1.000836979861146,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Respiratory epithelium,Airways,2195,0.9866680214685718,0.9733806566104702,1.0136507385552238,True,True,11.0
+"scProto v0, expression-only graph (arbf), seed 31",Smooth muscle cells,Airways,220,0.24541780117576703,0.15778097982708933,1.555433370008971,True,True,4.0
+"scProto v0, expression-only graph (arbf), seed 31",Smooth muscle cells,Alveolar spaces,55,0.05936880538625048,0.03890489913544669,1.5259981828910307,True,True,2.0
+"scProto v0, expression-only graph (arbf), seed 31",Smooth muscle cells,Desmoplastic stroma,104,0.17762617193273533,0.07420749279538905,2.3936420062391908,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Smooth muscle cells,Smooth muscle structures,549,0.4780730207719807,0.39481268011527376,1.2108856803494694,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31",Smooth muscle cells,Vascular stroma,201,0.22796162758537156,0.1440922190201729,1.5820536954424786,True,True,2.0
+"scProto v0, expression-only graph (arbf), seed 31",Tumor cells,Alveolar spaces,183,0.05015507740659577,0.015991564888849837,3.136345802002563,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31",Tumor cells,DC islands,129,0.03567034886699804,0.011246814866883403,3.1715956285570677,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31",Tumor cells,Desmoplastic stroma,1264,0.2511690616073713,0.11097443106932607,2.2633056929164628,True,True,2.0
+"scProto v0, expression-only graph (arbf), seed 31",Tumor cells,Macrophage islands,149,0.031716636964713045,0.013004129689833934,2.4389665222662105,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31",Tumor cells,T cell aggregates,289,0.06889346942717318,0.025305333450487653,2.722488109550896,True,True,3.0
+"scProto v0, expression-only graph (arbf), seed 31",Tumor cells,Tumor core,4824,0.5178142323372756,0.4237764695545207,1.2219041630169052,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Tumor cells,Tumor surface,3771,0.34986711376892804,0.3312538441261752,1.0561903506111856,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Tumor cells,Vascular stroma,330,0.057121404046121864,0.028907828837536245,1.9759838889024708,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31",Vascular endothelium,Airways,151,0.10393115644660454,0.07317073170731707,1.420392471436929,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Vascular endothelium,Alveolar spaces,315,0.22817287403833192,0.15317073170731707,1.4896636680846511,True,True,3.0
+"scProto v0, expression-only graph (arbf), seed 31",Vascular endothelium,Desmoplastic stroma,134,0.0754790473410035,0.06487804878048781,1.163398849992911,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Vascular endothelium,Smooth muscle structures,75,0.06745417467121156,0.03609756097560975,1.868662946972753,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Vascular endothelium,T cell aggregates,232,0.18950874113156876,0.1126829268292683,1.68178752952258,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31",Vascular endothelium,Vascular stroma,1007,0.6078640618030154,0.49073170731707316,1.2386891915469003,True,True,3.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Alveolar cells,Alveolar spaces,438,0.7381121248307534,0.7211221122112211,1.023560520932349,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Alveolar cells,T cell aggregates,57,0.09254804952028045,0.0924092409240924,1.0015021073087493,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",B cells,T cell aggregates,70,0.4375386518243661,0.3988439306358382,1.0970171995016713,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Basal epithelial cells,Airways,691,0.9751395230847285,0.9426229508196722,1.0344958418811903,True,True,7.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Cycling immune cells,Airways,93,0.20037347391662236,0.08622305529522024,2.323896702924305,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Cycling immune cells,Desmoplastic stroma,212,0.2204037301277779,0.19775070290534208,1.114553459935256,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Cycling immune cells,T cell aggregates,262,0.3228417756201449,0.24461105904404873,1.3198167608685616,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Cycling immune cells,Tumor surface,149,0.23225938957150394,0.1387066541705717,1.6744646531945586,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Cycling immune cells,Vascular stroma,153,0.14506071067701207,0.14245548266166824,1.0182880150813938,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Cytotoxic T cells,Airways,421,0.09544793174243629,0.06988352745424292,1.3658144518381956,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Cytotoxic T cells,Alveolar spaces,228,0.06916148183071517,0.03777038269550749,1.8311035497911814,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Cytotoxic T cells,DC islands,101,0.024817757081296844,0.016638935108153077,1.4915472005859405,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Cytotoxic T cells,Desmoplastic stroma,1153,0.23709410873854045,0.19168053244592345,1.236923258262698,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Cytotoxic T cells,Macrophage islands,66,0.07236491816291585,0.010815307820299502,6.690971663986526,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Cytotoxic T cells,Smooth muscle structures,210,0.04799122887005269,0.03477537437603993,1.3800348588948168,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Cytotoxic T cells,T cell aggregates,2449,0.4646161243073114,0.40732113144758736,1.1406629522413978,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Cytotoxic T cells,Tumor core,75,0.03322426697725212,0.012312811980033278,2.698349250449801,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Cytotoxic T cells,Tumor surface,372,0.10205466452388921,0.06173044925124792,1.6532305492953483,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Cytotoxic T cells,Vascular stroma,633,0.13247143181891363,0.10515806988352745,1.2597362424551755,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Dendritic cells,Alveolar spaces,55,0.10488871879420898,0.06257242178447277,1.6762771170259696,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Dendritic cells,DC islands,161,0.2133061396089166,0.1853997682502897,1.1505199905155938,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Dendritic cells,T cell aggregates,383,0.4862174568452172,0.4426419466975666,1.0984441498885404,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Dendritic cells,Tumor surface,61,0.08168078779534861,0.06952491309385864,1.1748419977897642,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Fibroblasts,Airways,762,0.13882239155223322,0.0497125685915861,2.7925008802648965,True,True,8.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Fibroblasts,Alveolar spaces,435,0.06773548843862842,0.028351188920825714,2.3891586567247094,True,True,5.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Fibroblasts,DC islands,99,0.026931197188023726,0.006401881369218709,4.206762924023135,True,True,3.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Fibroblasts,Desmoplastic stroma,6150,0.47767621715403713,0.40168539325842695,1.1891799531946659,True,True,2.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Fibroblasts,Macrophage islands,105,0.0160588488889123,0.00679383328978312,2.3637390268410523,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Fibroblasts,Smooth muscle structures,279,0.05822915541442198,0.018160438986151033,3.2063737808775956,True,True,5.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Fibroblasts,T cell aggregates,1981,0.20832725812497388,0.12934413378625556,1.6106432663520707,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Fibroblasts,Tumor core,1015,0.18262320645400928,0.06623987457538542,2.7569980713983964,True,True,4.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Fibroblasts,Tumor surface,1699,0.18762031448540073,0.11092239351972824,1.6914556973748613,True,True,2.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Fibroblasts,Vascular stroma,2259,0.19540818996479245,0.14750457277240658,1.3247602178835443,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Lymphatic endothelial cells,Desmoplastic stroma,267,0.46005982775450244,0.3976083707025411,1.15706776228482,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Lymphatic endothelial cells,T cell aggregates,138,0.2558312637069616,0.20478325859491778,1.2492782147442139,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Lymphatic endothelial cells,Vascular stroma,88,0.16604339293982756,0.13004484304932734,1.276816435364881,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Macrophages,Airways,488,0.13893015407296364,0.05186920864841836,2.678470670618184,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Macrophages,Alveolar spaces,482,0.059978606048096635,0.0512301629566514,1.170767426581246,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Macrophages,DC islands,107,0.03126425381174918,0.011289807221216317,2.7692460286652176,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Macrophages,Desmoplastic stroma,1990,0.2657306431461507,0.2118436468207477,1.254371547762297,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Macrophages,Macrophage islands,812,0.14661667548128401,0.08637767600383428,1.6973908336544705,True,True,2.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Macrophages,Smooth muscle structures,176,0.040220115023775094,0.018638832676536373,2.1578666283327106,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Macrophages,T cell aggregates,1579,0.24978762159387305,0.16806901693471082,1.4862205191032156,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Macrophages,Tumor core,542,0.13145240107394882,0.057620619874321016,2.2813430567159063,True,True,2.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Macrophages,Tumor surface,1950,0.30051682626280857,0.20758334220896793,1.4476923970146278,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Macrophages,Vascular stroma,814,0.11136429884428406,0.08659069123442326,1.286100125275502,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Mast cells,Airways,60,0.13385780885780887,0.15567282321899736,0.8598662636798231,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Mast cells,Desmoplastic stroma,112,0.3243102888672509,0.2928759894459103,1.107329725051244,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Mast cells,T cell aggregates,63,0.23333333333333334,0.16358839050131926,1.4263440860215053,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Mast cells,Vascular stroma,71,0.23035060177917321,0.18469656992084432,1.247183972490095,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Monocytes,Airways,91,0.06704498570297317,0.04689942678478374,1.4295480840445056,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Monocytes,Alveolar spaces,82,0.04604715870446489,0.042209484106305366,1.0909197228872607,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Monocytes,Desmoplastic stroma,544,0.32656020766639654,0.2829598749348619,1.154086627093582,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Monocytes,Smooth muscle structures,85,0.0793655104731424,0.04377279833246483,1.8131239833090507,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Monocytes,T cell aggregates,261,0.15790540123519606,0.1354872329338197,1.1654633268090047,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Monocytes,Tumor surface,183,0.1818204330753167,0.09484106305367379,1.9171066542391908,True,True,2.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Monocytes,Vascular stroma,455,0.26622888118116544,0.2365815528921313,1.1253154691336047,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Pericytes,Alveolar spaces,84,0.06283811726192909,0.05600539811066127,1.1220010817129988,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Pericytes,Desmoplastic stroma,105,0.09014870094784712,0.07017543859649122,1.2846189885068215,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Pericytes,T cell aggregates,126,0.13027495206001083,0.08434547908232119,1.5445398316234884,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Pericytes,Vascular stroma,1015,0.7057744379259567,0.6842105263157895,1.0315164861994752,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Plasma cells,Airways,117,0.12569109196193676,0.07090464547677261,1.7726778142217978,True,True,2.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Plasma cells,Desmoplastic stroma,818,0.5363235065710906,0.4993887530562347,1.0739599225829919,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Plasma cells,T cell aggregates,371,0.25696690331834904,0.22616136919315402,1.136210415753565,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Plasma cells,Vascular stroma,213,0.14469846455240873,0.1295843520782396,1.1166353207912298,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Regulatory T cells,Airways,67,0.08820737305916125,0.06005459508644222,1.4687864089699731,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Regulatory T cells,Desmoplastic stroma,252,0.3161958164401533,0.2283894449499545,1.3844589731782013,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Regulatory T cells,T cell aggregates,276,0.31408074833473065,0.2502274795268426,1.2551808815267962,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Regulatory T cells,Tumor surface,182,0.23703017823290934,0.16469517743403095,1.439205336342361,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Regulatory T cells,Vascular stroma,122,0.12104353137213661,0.11010009099181074,1.0993953799832903,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Respiratory epithelium,Airways,2195,0.9843567596031144,0.9733806566104702,1.011276269893081,True,True,11.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Smooth muscle cells,Airways,220,0.2631783163152194,0.15778097982708933,1.6679977308014817,True,True,4.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Smooth muscle cells,Alveolar spaces,55,0.03632893072570069,0.03890489913544669,0.933788071245788,True,True,2.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Smooth muscle cells,Desmoplastic stroma,104,0.17418150896757942,0.07420749279538905,2.347222664533983,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Smooth muscle cells,Smooth muscle structures,549,0.4717661001361843,0.39481268011527376,1.1949112171332552,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Smooth muscle cells,Vascular stroma,201,0.19458233762579571,0.1440922190201729,1.3504014231230221,True,True,2.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Tumor cells,Alveolar spaces,183,0.03437282543009601,0.015991564888849837,2.149434759450125,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Tumor cells,DC islands,129,0.02574686744974145,0.011246814866883403,2.2892585816055266,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Tumor cells,Desmoplastic stroma,1264,0.22643396529342016,0.11097443106932607,2.040415644500724,True,True,2.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Tumor cells,Macrophage islands,149,0.016865343466002665,0.013004129689833934,1.296922121530921,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Tumor cells,T cell aggregates,289,0.07103908322250267,0.025305333450487653,2.807277104705913,True,True,3.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Tumor cells,Tumor core,4824,0.4889684286958952,0.4237764695545207,1.1538357219547963,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Tumor cells,Tumor surface,3771,0.3470427595591896,0.3312538441261752,1.0476640972262963,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Tumor cells,Vascular stroma,330,0.052772674311621116,0.028907828837536245,1.8255495633451668,True,True,1.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Vascular endothelium,Airways,151,0.09940082813070436,0.07317073170731707,1.3584779844529598,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Vascular endothelium,Alveolar spaces,315,0.2383312884005515,0.15317073170731707,1.5559845261819447,True,True,3.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Vascular endothelium,Desmoplastic stroma,134,0.055073935110009166,0.06487804878048781,0.8488839622219457,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Vascular endothelium,Smooth muscle structures,75,0.06372512831885942,0.03609756097560975,1.7653582845089435,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Vascular endothelium,T cell aggregates,232,0.1585994384499693,0.1126829268292683,1.407484194036524,True,False,0.0
+"scProto v0, expression-only graph (arbf), seed 31, at prototype init",Vascular endothelium,Vascular stroma,1007,0.5976538534209701,0.49073170731707316,1.2178831009075435,True,True,3.0
 scVIVA,Alveolar cells,Alveolar spaces,438,0.7586310205835395,0.7211221122112211,1.0520146418160754,True,False,0.0
 scVIVA,Alveolar cells,T cell aggregates,57,0.14823718868324956,0.0924092409240924,1.604138148965165,True,False,0.0
 scVIVA,B cells,T cell aggregates,70,0.41473574387243456,0.3988439306358382,1.039844691158423,True,False,0.0
