@@ -28,7 +28,14 @@ Added overnight 2026-11-28 to 29 (same README, sections 6 to 9):
 - Label-free state pipeline (`make_groups.py`, `state_summary.py`), run on four datasets.
 - Tier 2: Sun 2025 aging brain and Schott 2024 lymph node downloaded, converted, first screens.
 
-Not started: scProto on the planted data, MetaQ, the pipeline versions of SEACells and scVIVA
+- Controls: the same recipe with an expression-only graph ends at 1.8 to 1.9 (two seeds), so
+  the gain over expression grouping comes from the spatial graph. SEACells on expression: 2.10.
+- **Warning sign:** on planted data (a 2.8-fold program in 20 genes, one patch) scProto
+  recovers the planted cells less well than plain Leiden on expression PCA (lift 3.95 against
+  5.70). Seed-to-seed agreement of scProto groupings is also low (ARI 0.20 against 0.47 for
+  Leiden). Both need attention before Gate 2.
+
+Not started: MetaQ, the pipeline versions of SEACells and scVIVA
 (only one-sample stand-alone runs exist).
 
 ## Goal and dates
