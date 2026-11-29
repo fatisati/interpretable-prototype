@@ -31,8 +31,11 @@ change cells inside the authors' own clusters?).
 
 Run from the repo root (input made by datasets/scripts/convert_zeng.py):
     python spatial/zeng_paper_sdeg.py
-Output: results/spatial_metacells/zeng2023_starmap_ad/paper_sdeg/
+    python spatial/zeng_paper_sdeg.py --shuffle   # null: distances shuffled among cells of the same
+                                                  # mouse, so any SDEG found is a false alarm
+Output: results/spatial_metacells/zeng2023_starmap_ad/paper_sdeg/ (or paper_sdeg_shuffled/)
 """
+import argparse
 import json
 import sys
 import time
@@ -52,7 +55,10 @@ from evaluation.run_record import record_run  # noqa: E402
 import tracking  # noqa: E402  live progress page: python evaluation/dashboard.py
 
 H5AD = Path("datasets/processed/zeng2023_starmap_ad/zeng2023_starmap_ad.h5ad")
-OUT = Path("results/spatial_metacells/zeng2023_starmap_ad/paper_sdeg")
+ap = argparse.ArgumentParser()
+ap.add_argument("--shuffle", action="store_true")
+args = ap.parse_args()
+OUT = Path("results/spatial_metacells/zeng2023_starmap_ad/paper_sdeg" + ("_shuffled" if args.shuffle else ""))
 OUT.mkdir(parents=True, exist_ok=True)
 
 INTERVALS = ["0-10", "10-20", "20-30", "30-40", ">40"]
@@ -70,7 +76,7 @@ t0 = time.time()
 def log(msg):
     print(f"[{time.time() - t0:6.0f}s] {msg}")
 
-tracking.start(OUT, kind="analysis", params=dict(k=K, seed=SEED), stages=["load", "sdeg"])
+tracking.start(OUT, kind="analysis", params=dict(k=K, seed=SEED, shuffle=args.shuffle), stages=["load", "sdeg"])
 log("loading")
 a = ad.read_h5ad(H5AD)
 X = sp.csr_matrix(a.X).astype(np.float64)
@@ -92,6 +98,11 @@ interval = pd.cut(dist, [-0.001, 10, 20, 30, 40, np.inf], labels=INTERVALS).asty
 interval = np.where(np.isnan(dist), "", interval).astype(str)
 age = obs["time"].astype(str).to_numpy()
 dis = obs["group"].astype(str).eq("disease").to_numpy()
+if args.shuffle:
+    rng = np.random.default_rng(SEED)
+    for lab in np.unique(labels[dis]):
+        i = np.where(labels == lab)[0]
+        interval[i] = rng.permutation(interval[i])
 
 tracking.stage("sdeg")
 rows, counts = [], []
@@ -150,7 +161,7 @@ n = res.groupby(["group", "age"]).size().unstack(fill_value=0) if len(res) else 
 n.to_csv(OUT / "sdeg_counts.csv")
 
 summary = {
-    "input": str(H5AD), "k": K, "seed": SEED, "intervals": INTERVALS,
+    "input": str(H5AD), "shuffled": args.shuffle, "k": K, "seed": SEED, "intervals": INTERVALS,
     "sdegs_per_group_age": {f"{g}/{ag}": int(v) for (g, ag), v in res.groupby(["group", "age"]).size().items()} if len(res) else {},
     "paper_reports_all_cells": {"8months": 49, "13months": 76, "shared": 36},
     "environment": {"python": sys.version.split()[0],
