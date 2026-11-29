@@ -1,0 +1,5 @@
+method,lift,recall_majority,groups,planted_cells
+"scProto v0, BANKSY 0.8 graph",3.947,0.422,790,1531
+"scProto v0, BANKSY 0.8 graph, at prototype init",2.652,0.133,800,1531
+"scProto v0, expression-only graph",3.604,0.319,800,1531
+"scProto v0, expression-only graph, at prototype init",2.632,0.116,800,1531

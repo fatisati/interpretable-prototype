@@ -408,7 +408,38 @@ Reading:
   than one scVIVA and SEACells run, and the planted-effect curve for scProto (planted copies of
   this section are saved in `runs/spatial_discovery/pentimalli2025_nsclc3d/planted_section_28/`).
 
-## 10. What is not done
+## 10. scProto on planted data (known answer)
+
+The same planted copy of NSCLC section 28 as in section 8 (20 genes raised about 2.8-fold, lfc
+1.5, in 1,531 fibroblasts in one tissue patch; seed 0 of the patch), given to scProto v0 with a
+graph built from the planted data. One run each, seed 31, K = 800. Scores
+(`pentimalli2025_nsclc3d/planted_scproto_lfc1.5.csv`; reference rows from
+`runs/.../planted_section_28/reference_groupings/curve.csv`, same patch):
+
+| Grouping | Lift of planted cells | Planted cells in groups that are mostly planted |
+|---|---|---|
+| expression PCA + Leiden | 5.70 | 64% |
+| BANKSY 0.2 + Leiden | 4.75 | 50% |
+| BANKSY 0.2, coordinates shuffled | 2.68 | 20% |
+| scProto v0, BANKSY 0.8 graph | 3.95 | 42% |
+| scProto v0, expression-only graph | 3.60 | 32% |
+| scProto v0 at prototype initialization (either graph) | 2.63 to 2.65 | 12 to 13% |
+
+Reading:
+- **scProto recovers the planted state less well than plain Leiden on expression PCA.** Training
+  improves a lot on its own starting point, and the spatial graph helps a little over the
+  expression graph, but both end below a simple expression grouping. This is the most
+  important negative result so far: on a program large enough to see, scProto loses signal
+  that plain clustering keeps.
+- A likely reason, to be tested: the prototype initialization starts far below Leiden (2.6
+  against 5.7) and 10 epochs do not close the gap; the cohesion terms may also pull planted
+  cells towards their unplanted neighbours in the graph. The BANKSY-graph run also left 10 of
+  800 prototypes dead here (0 on the unplanted data).
+- One patch, one seed, one strength: the planted-effect curve for Leiden varied by 1 to 5 in
+  lift across patches, so more patches are needed before a firm conclusion. Runs at lfc 1.0
+  are in progress.
+
+## 11. What is not done
 
 - No scProto run, no SEACells, no scVIVA: those belong to the baseline pipeline.
 - No per-cell spillover test; no second-cohort replication of any candidate.
