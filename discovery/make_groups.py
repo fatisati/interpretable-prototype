@@ -60,6 +60,7 @@ p.add_argument("--samples", nargs="*", default=None, help="restrict to these sam
 p.add_argument("--cells-per-group", type=int, default=75)
 p.add_argument("--n-pcs", type=int, default=30)
 p.add_argument("--seed", type=int, default=0)
+p.add_argument("--scale", action="store_true", help="pca method: z-score every gene (clipped at 10) before PCA")
 p.add_argument("--top-genes", type=int, default=200)
 p.add_argument("--n-pcs-spatial", type=int, default=10)
 p.add_argument("--alpha", type=float, default=1.0)
@@ -93,6 +94,10 @@ gene_scores = None
 extra_edges = None
 if args.method == "pca":
     M = a.X
+    if args.scale:
+        _b = a.copy()
+        sc.pp.scale(_b, max_value=10)
+        M = np.asarray(_b.X, dtype=np.float32)
 elif args.method == "same-type-spatial":
     M = a.X
     b0 = ad.AnnData(X=a.X.copy())
