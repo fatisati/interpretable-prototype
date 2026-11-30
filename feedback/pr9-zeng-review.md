@@ -119,3 +119,37 @@ What follows:
 - Decision-record number 0003 is used by this PR and by open PR #6.
 - Environments differ (Windows, Python 3.13, pandas 3 here; Mac, Python 3.11, pandas 2.3 there).
   The cell counts per type and ring match, so the data agree.
+
+## 5. Addendum, 2026-11-30: half of the Zeng gap is the PCA preprocessing
+
+Found while adding baselines (`results/spatial_discovery/README.md`, section 11). The baseline
+PCA (`evaluation/common.compute_pca`: normalize, log1p, PCA) does not scale genes. With every
+gene z-scored before the PCA (clipped at 10), the same expression-only methods keep about
+twice as much of the plaque signal, at higher cell-type purity. All four diseased mice,
+groups of about 75 cells per mouse, scored with `discovery/signal_kept.py`
+(whole-cell normalization; the PR's SEACells rerun on the Mac for comparison):
+
+| Grouping | Astrocytes 10-30 um | All microglia 0-10 um | Micro1 | Micro2 | Purity |
+|---|---|---|---|---|---|
+| SEACells, PCA as in the PR | 0.20 | 0.33 | 0.10 | 0.22 | 0.81 |
+| SEACells, genes z-scored | 0.38 | 0.67 | 0.22 | 0.53 | 0.89 |
+| Leiden on PCA, unscaled | 0.25 | 0.40 | 0.13 | 0.25 | 0.80 |
+| Leiden on PCA, genes z-scored | 0.36 | 0.64 | 0.26 | 0.49 | 0.90 |
+| Leiden on scVI (PR script, Mac rerun) | 0.40 | 0.53 | 0.11 | 0.44 | 0.90 |
+| BANKSY pipeline at spatial weight 0 (it z-scores genes) | 0.34 | 0.66 | 0.28 | 0.52 | 0.89 |
+| BANKSY 0.2 + Leiden | 0.42 | 0.56 | 0.28 | 0.50 | 0.87 |
+| Cells sorted by niche-gene score (optimistic ceiling) | 0.86 | 0.85 | 0.35 | 0.44 | 1.00 |
+
+What this changes:
+- "Standard metacells keep 16 to 17% of the signal" holds only for the unscaled PCA. A
+  standard alternative (scaled genes) keeps 36 to 67% for the top-level types. The gap to
+  the ceiling remains for astrocytes (0.38 against 0.86), not for microglia (0.67 against 0.85).
+- On this dataset the spatial information adds nothing beyond that: BANKSY at spatial weight 0
+  equals BANKSY at 0.05 to 0.2. So Zeng does not currently show that space helps.
+- The scProto target should be the scaled baselines: more than about 0.4 for astrocytes at
+  purity near 0.9. The best scProto run so far (latent 32, BANKSY 0.2 graph, seed 31) is at
+  0.39 / 0.53 / 0.26 / 0.46 with purity 0.81: level, not ahead.
+- scProto's own input is log-normalized and unscaled with an MSE reconstruction, so it is
+  probably dominated by highly expressed genes in the same way. A scaled-input run is being tested.
+- Suggested for the repo baseline: add gene scaling as an option to `compute_pca` and report
+  both, so the comparison does not depend on this choice.
