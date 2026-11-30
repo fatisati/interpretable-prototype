@@ -23,7 +23,7 @@
       "scVIVA coordinates shuffled=runs/spatial_discovery/pentimalli2025_nsclc3d/scviva_section_28_shuffled/assignments.csv",
       "BANKSY 0.2 + Leiden=runs/spatial_discovery/pentimalli2025_nsclc3d/ref75_banksy0.2_section_28/assignments.csv",
       "BANKSY 0.8 + Leiden=runs/spatial_discovery/pentimalli2025_nsclc3d/ref75_banksy0.8_section_28/assignments.csv",
-      "SEACells on BANKSY 0.8=runs/spatial_discovery/pentimalli2025_nsclc3d/seacells_banksy08_section_28/assignments.csv"
+      "scProto latent 32 BANKSY 0.8 graph seed 31=runs/spatial_discovery/pentimalli2025_nsclc3d/scproto_v0_latent32_seed31/assignments.csv"
     ],
     "keep": "section=section_28",
     "cells_per_group": 75,
@@ -62,13 +62,18 @@
   "run_history": [
     {
       "script": "discovery/signal_kept.py",
-      "command": "python discovery/signal_kept.py --h5ad datasets/raw/pentimalli2025_nsclc3d/preprocessed_objects/preprocessed_objects/cosmx.h5ad --keep section=section_28 --comparisons results/spatial_discovery/pentimalli2025_nsclc3d/proximity_tumor/signal_kept_comparisons_strict.csv --genes results/spatial_discovery/pentimalli2025_nsclc3d/proximity_tumor/signal_kept_genes_strict.csv --niche tumor_proximity --niche-csv runs/spatial_discovery/pentimalli2025_nsclc3d/proximity_tumor.csv --strata section --sample-col section --purity-col celltypes --min-near 30 --min-far 30 --groups 'Leiden on expression PCA=runs/spatial_discovery/pentimalli2025_nsclc3d/ref75_pca_section_28/assignments.csv' 'SEACells on expression=runs/spatial_discovery/pentimalli2025_nsclc3d/seacells_section_28/assignments.csv' 'scProto v0 expression-only graph seed 31=runs/spatial_discovery/pentimalli2025_nsclc3d/scproto_v0_arbf_seed31/assignments.csv' 'scProto v0 expression-only graph seed 32=runs/spatial_discovery/pentimalli2025_nsclc3d/scproto_v0_arbf_seed32/assignments.csv' 'scProto v0 BANKSY 0.2 graph seed 31=runs/spatial_discovery/pentimalli2025_nsclc3d/scproto_v0_bk02_seed31/assignments.csv' 'scProto v0 BANKSY 0.8 graph seed 31=runs/spatial_discovery/pentimalli2025_nsclc3d/scproto_v0_seed31/assignments.csv' 'scProto v0 BANKSY 0.8 graph seed 32=runs/spatial_discovery/pentimalli2025_nsclc3d/scproto_v0_seed32/assignments.csv' 'scProto v0 BANKSY 0.8 graph seed 33=runs/spatial_discovery/pentimalli2025_nsclc3d/scproto_v0_seed33/assignments.csv' 'scVIVA + Leiden=runs/spatial_discovery/pentimalli2025_nsclc3d/scviva_section_28/assignments.csv' 'scVIVA coordinates shuffled=runs/spatial_discovery/pentimalli2025_nsclc3d/scviva_section_28_shuffled/assignments.csv' 'BANKSY 0.2 + Leiden=runs/spatial_discovery/pentimalli2025_nsclc3d/ref75_banksy0.2_section_28/assignments.csv' 'BANKSY 0.8 + Leiden=runs/spatial_discovery/pentimalli2025_nsclc3d/ref75_banksy0.8_section_28/assignments.csv' 'SEACells on BANKSY 0.8=runs/spatial_discovery/pentimalli2025_nsclc3d/seacells_banksy08_section_28/assignments.csv' --out results/spatial_discovery/pentimalli2025_nsclc3d/signal_kept_proximity_tumor_strict_section_28",
-      "git_commit": "8fd60e197325d72adb0f956d3271af6939874f97",
-      "git_dirty": false,
-      "git_dirty_files": [],
+      "command": "python discovery/signal_kept.py --h5ad datasets/raw/pentimalli2025_nsclc3d/preprocessed_objects/preprocessed_objects/cosmx.h5ad --keep section=section_28 --comparisons results/spatial_discovery/pentimalli2025_nsclc3d/proximity_tumor/signal_kept_comparisons_strict.csv --genes results/spatial_discovery/pentimalli2025_nsclc3d/proximity_tumor/signal_kept_genes_strict.csv --niche tumor_proximity --niche-csv runs/spatial_discovery/pentimalli2025_nsclc3d/proximity_tumor.csv --strata section --sample-col section --purity-col celltypes --min-near 30 --min-far 30 --groups 'Leiden on expression PCA=runs/spatial_discovery/pentimalli2025_nsclc3d/ref75_pca_section_28/assignments.csv' 'SEACells on expression=runs/spatial_discovery/pentimalli2025_nsclc3d/seacells_section_28/assignments.csv' 'scProto v0 expression-only graph seed 31=runs/spatial_discovery/pentimalli2025_nsclc3d/scproto_v0_arbf_seed31/assignments.csv' 'scProto v0 expression-only graph seed 32=runs/spatial_discovery/pentimalli2025_nsclc3d/scproto_v0_arbf_seed32/assignments.csv' 'scProto v0 BANKSY 0.2 graph seed 31=runs/spatial_discovery/pentimalli2025_nsclc3d/scproto_v0_bk02_seed31/assignments.csv' 'scProto v0 BANKSY 0.8 graph seed 31=runs/spatial_discovery/pentimalli2025_nsclc3d/scproto_v0_seed31/assignments.csv' 'scProto v0 BANKSY 0.8 graph seed 32=runs/spatial_discovery/pentimalli2025_nsclc3d/scproto_v0_seed32/assignments.csv' 'scProto v0 BANKSY 0.8 graph seed 33=runs/spatial_discovery/pentimalli2025_nsclc3d/scproto_v0_seed33/assignments.csv' 'scVIVA + Leiden=runs/spatial_discovery/pentimalli2025_nsclc3d/scviva_section_28/assignments.csv' 'scVIVA coordinates shuffled=runs/spatial_discovery/pentimalli2025_nsclc3d/scviva_section_28_shuffled/assignments.csv' 'BANKSY 0.2 + Leiden=runs/spatial_discovery/pentimalli2025_nsclc3d/ref75_banksy0.2_section_28/assignments.csv' 'BANKSY 0.8 + Leiden=runs/spatial_discovery/pentimalli2025_nsclc3d/ref75_banksy0.8_section_28/assignments.csv' 'scProto latent 32 BANKSY 0.8 graph seed 31=runs/spatial_discovery/pentimalli2025_nsclc3d/scproto_v0_latent32_seed31/assignments.csv' --out results/spatial_discovery/pentimalli2025_nsclc3d/signal_kept_proximity_tumor_strict_section_28",
+      "git_commit": "60a1bdfa328b0c3eda5fba2246a71708b973f117",
+      "git_dirty": true,
+      "git_dirty_files": [
+        "results/spatial_discovery/pentimalli2025_nsclc3d/signal_kept_section_28/by_stratum.csv",
+        "results/spatial_discovery/pentimalli2025_nsclc3d/signal_kept_section_28/methods.csv",
+        "results/spatial_discovery/pentimalli2025_nsclc3d/signal_kept_section_28/run.json",
+        "results/spatial_discovery/pentimalli2025_nsclc3d/signal_kept_section_28/summary.csv"
+      ],
       "script_committed": true,
-      "started_at": "2026-11-29T16:35:58-05:00",
-      "finished_at": "2026-11-29T16:36:05-05:00"
+      "started_at": "2026-11-29T21:05:53-05:00",
+      "finished_at": "2026-11-29T21:05:59-05:00"
     }
   ]
 }

@@ -47,3 +47,6 @@ BANKSY 0.2 + Leiden,Tumor cells | near,1.0,905.0,2.344,3.515,0.674,0.881,0.88,0.
 BANKSY 0.8 + Leiden,Fibroblasts | near,1.0,4896.0,1.122,1.166,0.979,0.927,0.918,0.842,1.457,0.93,0.93
 BANKSY 0.8 + Leiden,Macrophages | near,1.0,3211.0,1.117,1.152,0.973,0.638,0.973,0.635,0.811,0.64,0.64
 BANKSY 0.8 + Leiden,Tumor cells | near,1.0,905.0,2.712,3.515,0.817,0.892,0.796,0.798,0.396,0.89,0.89
+scProto latent 32 BANKSY 0.8 graph seed 31,Fibroblasts | near,1.0,4896.0,1.048,1.166,0.972,0.802,0.789,0.812,1.457,0.8,0.8
+scProto latent 32 BANKSY 0.8 graph seed 31,Macrophages | near,1.0,3211.0,1.042,1.152,0.957,0.731,0.803,0.702,0.811,0.73,0.73
+scProto latent 32 BANKSY 0.8 graph seed 31,Tumor cells | near,1.0,905.0,1.863,3.515,0.556,0.676,0.667,0.622,0.396,0.68,0.68

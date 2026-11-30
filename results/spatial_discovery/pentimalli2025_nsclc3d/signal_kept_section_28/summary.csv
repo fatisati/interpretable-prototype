@@ -254,3 +254,18 @@ SEACells on BANKSY 0.8,Tumor cells | Airways,1.0,44.0,91.419,255.86,0.545,1.186,
 SEACells on BANKSY 0.8,Tumor cells | T cell aggregates,1.0,289.0,14.046,38.201,0.374,0.975,0.725,1.158,0.728,0.97,0.97
 SEACells on BANKSY 0.8,Vascular endothelium | Alveolar spaces,1.0,315.0,5.127,6.21,0.87,1.858,0.855,0.827,0.61,1.86,1.86
 SEACells on BANKSY 0.8,Vascular endothelium | Vascular stroma,1.0,1007.0,1.648,1.938,0.89,1.477,0.986,1.649,0.912,1.48,1.48
+scProto latent 32 BANKSY 0.8 graph seed 31,Basal epithelial cells | Airways,1.0,691.0,1.029,1.051,0.993,1.103,0.973,1.074,1.335,1.1,1.1
+scProto latent 32 BANKSY 0.8 graph seed 31,Fibroblasts | Airways,1.0,762.0,4.246,19.426,0.13,0.634,0.596,0.63,1.065,0.63,0.63
+scProto latent 32 BANKSY 0.8 graph seed 31,Fibroblasts | Alveolar spaces,1.0,435.0,4.788,34.062,0.048,0.65,0.624,0.612,0.627,0.65,0.65
+scProto latent 32 BANKSY 0.8 graph seed 31,Fibroblasts | DC islands,1.0,99.0,5.859,150.847,0.01,0.77,0.788,0.8,1.207,0.77,0.77
+scProto latent 32 BANKSY 0.8 graph seed 31,Fibroblasts | Smooth muscle structures,1.0,279.0,9.172,53.176,0.104,0.575,0.575,0.561,1.067,0.58,0.58
+scProto latent 32 BANKSY 0.8 graph seed 31,Fibroblasts | Tumor core,1.0,1015.0,3.515,14.579,0.121,0.705,0.702,0.705,1.722,0.71,0.71
+scProto latent 32 BANKSY 0.8 graph seed 31,Respiratory epithelium | Airways,1.0,2195.0,1.015,1.022,0.996,1.127,0.724,0.787,1.557,1.13,1.13
+scProto latent 32 BANKSY 0.8 graph seed 31,Smooth muscle cells | Airways,1.0,220.0,3.066,5.571,0.855,0.859,0.767,0.862,1.602,0.86,0.86
+scProto latent 32 BANKSY 0.8 graph seed 31,Smooth muscle cells | Desmoplastic stroma,1.0,104.0,4.04,11.845,0.5,1.059,0.892,0.08,1.122,1.06,1.06
+scProto latent 32 BANKSY 0.8 graph seed 31,Smooth muscle cells | T cell aggregates,1.0,42.0,0.331,29.756,0.31,1.045,0.681,1.025,1.469,1.05,1.05
+scProto latent 32 BANKSY 0.8 graph seed 31,Smooth muscle cells | Tumor surface,1.0,33.0,5.636,38.125,0.394,1.217,0.978,1.217,1.826,1.22,1.22
+scProto latent 32 BANKSY 0.8 graph seed 31,Tumor cells | Airways,1.0,44.0,23.444,255.86,0.159,0.687,0.719,0.334,0.529,0.69,0.69
+scProto latent 32 BANKSY 0.8 graph seed 31,Tumor cells | T cell aggregates,1.0,289.0,4.797,38.201,0.042,0.722,0.72,0.362,0.728,0.72,0.72
+scProto latent 32 BANKSY 0.8 graph seed 31,Vascular endothelium | Alveolar spaces,1.0,315.0,2.616,6.21,0.47,0.841,0.616,0.55,0.61,0.84,0.84
+scProto latent 32 BANKSY 0.8 graph seed 31,Vascular endothelium | Vascular stroma,1.0,1007.0,1.306,1.938,0.855,0.857,0.799,0.85,0.912,0.86,0.86
