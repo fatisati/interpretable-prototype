@@ -708,7 +708,7 @@ therefore built in. The labels that are independent of it are the Vannan patholo
 | 8-d, all prototypes from Leiden communities | 3.98 / 36% | | |
 | 32-d latent, BANKSY 0.8 graph | 4.94 / 50% | 0.86 / 0.73 / 0.78 | 0.38 / 0.49 / 0.73 |
 | 32-d latent, BANKSY 0.2 graph | | 0.82 / 0.75 / 0.84 | 0.39 / 0.53 / 0.81; seed 32: 0.39 / 0.51 / 0.82 |
-| 32-d, BANKSY 0.2 graph, gene-scaled input | | 0.85 / 0.75 / 0.85 | 0.32 / 0.56 / 0.84 |
+| 32-d, BANKSY 0.2 graph, gene-scaled input | 4.23 / 44% | 0.85 / 0.75 / 0.85 | 0.32 / 0.56 / 0.84 |
 | 32-d, expression-only graph, gene-scaled input | | | 0.26 / 0.56 / 0.84 |
 | For comparison: Leiden on scaled PCA | 4.38 / 45% (unscaled PCA: 5.70 / 64%) | 0.85 / 0.73 / 0.90 | 0.36 / 0.64 / 0.90 |
 | For comparison: BANKSY 0.1 + Leiden | 4.85 / 46% | 0.97 / 0.85 / 0.90 | 0.41 / 0.62 / 0.90 |
@@ -735,6 +735,8 @@ therefore built in. The labels that are independent of it are the Vannan patholo
 - Two simple ideas tested as plain Leiden groupings, both negative on Zeng: letting space
   choose genes (0.30) and adding spatial edges between cells of the same coarse cluster
   (0.14; on NSCLC it helps: 0.89 / 0.75).
+- scProto on a Vannan sample (123,000 cells) was not run: the trainer measured 0.28 s per step
+  and 10,263 steps per epoch there, about 8 hours for 10 epochs on this machine.
 - SEACells timing: with the repo baseline's sparse kernel it takes 1 to 2 minutes for a mouse
   of 9,000 cells, but on 58,000 cells it had finished about 10 iterations after 2 hours and
   was stopped. scProto takes 75 minutes there.
