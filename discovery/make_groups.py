@@ -17,6 +17,12 @@ Methods (--method):
                PCA (--n-pcs-spatial components), which is scaled to --alpha times the total
                variance of the expression PCA and appended to it; (4) Leiden on that.
                A simple stand-in for "learn from space which genes matter, assign from expression".
+  same-type-spatial  Leiden on the expression kNN graph PLUS edges between a cell and its
+               --spatial-k nearest spatial neighbours that fall in the same coarse expression
+               cluster (Leiden resolution 1, no labels), weighted --alpha against 1 for
+               expression edges. Uses coordinates to assign cells, like BANKSY, but never links
+               cells of different coarse clusters. Shows what a "same type and spatially close"
+               graph can give at best.
 
 Run from the repo root:
     python discovery/make_groups.py --h5ad <file> --sample-col <col> --method pca --out <folder>
@@ -47,7 +53,7 @@ from evaluation.run_record import record_run  # noqa: E402
 p = argparse.ArgumentParser()
 p.add_argument("--h5ad", required=True)
 p.add_argument("--sample-col", required=True)
-p.add_argument("--method", choices=["pca", "banksy", "spatial-genes"], required=True)
+p.add_argument("--method", choices=["pca", "banksy", "spatial-genes", "same-type-spatial"], required=True)
 p.add_argument("--lam", type=float, default=0.2)
 p.add_argument("--out", required=True)
 p.add_argument("--samples", nargs="*", default=None, help="restrict to these samples")
@@ -84,8 +90,30 @@ def dense(X):
 
 
 gene_scores = None
+extra_edges = None
 if args.method == "pca":
     M = a.X
+elif args.method == "same-type-spatial":
+    M = a.X
+    b0 = ad.AnnData(X=a.X.copy())
+    sc.pp.pca(b0, n_comps=args.n_pcs, random_state=args.seed)
+    P0 = b0.obsm["X_pca"]
+    i0 = NearestNeighbors(n_neighbors=16).fit(P0).kneighbors(P0, return_distance=False)[:, 1:]
+    A0 = sp.csr_matrix((np.ones(i0.size, np.float32), (np.repeat(np.arange(a.n_obs), 15), i0.ravel())), shape=(a.n_obs, a.n_obs))
+    sc.tl.leiden(b0, resolution=1.0, flavor="igraph", n_iterations=2, directed=False, random_state=args.seed,
+                 adjacency=sp.csr_matrix(A0.maximum(A0.T)))
+    coarse = b0.obs["leiden"].astype(str).values
+    xy = np.asarray(a.obsm["spatial"], dtype=float)[:, :2]
+    rows, cols = [], []
+    for key_, idx in pd.Series(np.arange(a.n_obs)).groupby(pd.Series(sm + "|" + coarse).values).groups.items():
+        idx = np.asarray(idx)
+        if len(idx) < 2:
+            continue
+        kk = min(args.spatial_k, len(idx) - 1)
+        nb = NearestNeighbors(n_neighbors=kk + 1).fit(xy[idx]).kneighbors(return_distance=False)[:, 1:]
+        rows.append(np.repeat(idx, kk)); cols.append(idx[nb.ravel()])
+    extra_edges = sp.csr_matrix((np.full(sum(map(len, rows)), args.alpha, np.float32),
+                                 (np.concatenate(rows), np.concatenate(cols))), shape=(a.n_obs, a.n_obs))
 elif args.method == "spatial-genes":
     b0 = ad.AnnData(X=a.X.copy())
     sc.pp.pca(b0, n_comps=args.n_pcs, random_state=args.seed)
@@ -156,6 +184,9 @@ else:                                   # approximate neighbours for large data
 n = b.n_obs
 A = sp.csr_matrix((np.ones(idx.size, np.float32), (np.repeat(np.arange(n), idx.shape[1]), idx.ravel())), shape=(n, n))
 A = sp.csr_matrix(A.maximum(A.T))
+if extra_edges is not None:
+    A = sp.csr_matrix(A + extra_edges.maximum(extra_edges.T))
+    b.obsp["connectivities"] = A
 lo, hi, best = 0.1, 5000.0, None
 for _ in range(20):
     r = float(np.sqrt(lo * hi))
