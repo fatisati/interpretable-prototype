@@ -71,6 +71,10 @@ scProto latent 32 BANKSY 0.2 graph seed 31,Alveolar cells | near,1.0,115.0,1.285
 scProto latent 32 BANKSY 0.2 graph seed 31,Fibroblasts | near,1.0,2843.0,1.246,1.501,0.915,0.822,0.821,0.828,0.951,0.82,0.82
 scProto latent 32 BANKSY 0.2 graph seed 31,Macrophages | near,1.0,2569.0,1.106,1.299,0.915,0.671,0.666,0.667,1.167,0.67,0.67
 scProto latent 32 BANKSY 0.2 graph seed 31,Monocytes | near,1.0,266.0,1.255,1.875,0.662,0.409,0.412,0.409,1.53,0.41,0.41
+scProto latent 32 BANKSY 0.2 graph seed 32,Alveolar cells | near,1.0,115.0,1.311,1.789,0.765,1.033,0.946,1.116,1.639,1.03,1.03
+scProto latent 32 BANKSY 0.2 graph seed 32,Fibroblasts | near,1.0,2843.0,1.244,1.501,0.891,0.805,0.803,0.813,0.951,0.8,0.8
+scProto latent 32 BANKSY 0.2 graph seed 32,Macrophages | near,1.0,2569.0,1.111,1.299,0.919,0.714,0.72,0.709,1.167,0.71,0.71
+scProto latent 32 BANKSY 0.2 graph seed 32,Monocytes | near,1.0,266.0,1.26,1.875,0.684,0.429,0.391,0.429,1.53,0.43,0.43
 scProto scaled input latent 32 BANKSY 0.2 graph seed 31,Alveolar cells | near,1.0,115.0,1.347,1.789,0.817,1.009,0.925,1.094,1.639,1.01,1.01
 scProto scaled input latent 32 BANKSY 0.2 graph seed 31,Fibroblasts | near,1.0,2843.0,1.24,1.501,0.914,0.778,0.776,0.801,0.951,0.78,0.78
 scProto scaled input latent 32 BANKSY 0.2 graph seed 31,Macrophages | near,1.0,2569.0,1.102,1.299,0.928,0.688,0.705,0.684,1.167,0.69,0.69

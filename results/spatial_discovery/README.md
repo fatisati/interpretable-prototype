@@ -707,7 +707,7 @@ therefore built in. The labels that are independent of it are the Vannan patholo
 | 8-d, BANKSY 0.2 graph | | 0.86 / 0.73 / 0.84 | |
 | 8-d, all prototypes from Leiden communities | 3.98 / 36% | | |
 | 32-d latent, BANKSY 0.8 graph | 4.94 / 50% | 0.86 / 0.73 / 0.78 | 0.38 / 0.49 / 0.73 |
-| 32-d latent, BANKSY 0.2 graph | | 0.82 / 0.75 / 0.84 | 0.39 / 0.53 / 0.81; seed 32: 0.39 / 0.51 / 0.82 |
+| 32-d latent, BANKSY 0.2 graph | | 0.82 / 0.75 / 0.84; seed 32: 0.84 / 0.76 / 0.85 | 0.39 / 0.53 / 0.81; seed 32: 0.39 / 0.51 / 0.82 |
 | 32-d, BANKSY 0.2 graph, gene-scaled input | 4.23 / 44% | 0.85 / 0.75 / 0.85 | 0.32 / 0.56 / 0.84 |
 | 32-d, expression-only graph, gene-scaled input | | | 0.26 / 0.56 / 0.84 |
 | For comparison: Leiden on scaled PCA | 4.38 / 45% (unscaled PCA: 5.70 / 64%) | 0.85 / 0.73 / 0.90 | 0.36 / 0.64 / 0.90 |
@@ -730,6 +730,14 @@ therefore built in. The labels that are independent of it are the Vannan patholo
 - With the heavy BANKSY 0.8 graph and the 8-d latent, scProto on Zeng is below every
   expression grouping: cohesion with neighbours of other cell types cannot be satisfied by an
   encoder that sees only the cell's own expression, and costs purity.
+- Seed agreement of the 32-d, BANKSY 0.2 configuration on NSCLC (seeds 31 and 32): adjusted Rand
+  index 0.26, against 0.20 for the 8-d runs and 0.47 for Leiden. Still low. Every 32-d run on
+  NSCLC loses 34 to 60 of 800 prototypes (4 to 7.5%).
+- On the two 8-month Zeng mice the 8-d model with the BANKSY 0.8 graph fails the health rule
+  (largest group 9.9% and 13.8% of cells); all other arms pass.
+- The gene-scaled arm differs from the others in two ways, not one: the input is z-scored, and
+  the decoder's final ReLU is replaced by the identity on the model instance (it could not
+  otherwise output negative values). The spatial graphs were reused from the unscaled data.
 - Gene-scaled input to the CVAE does not help on Zeng (0.32 against 0.39 for astrocytes) and
   changes little on NSCLC (0.85 / 0.75 against 0.82 / 0.75).
 - Two simple ideas tested as plain Leiden groupings, both negative on Zeng: letting space
