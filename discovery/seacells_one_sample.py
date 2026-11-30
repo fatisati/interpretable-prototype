@@ -40,6 +40,7 @@ p.add_argument("--n-waypoint-eigs", type=int, default=10)
 p.add_argument("--min-iter", type=int, default=10)
 p.add_argument("--max-iter", type=int, default=50)
 p.add_argument("--seed", type=int, default=0)
+p.add_argument("--scale", action="store_true", help="z-score every gene (clipped at 10) before the expression PCA")
 p.add_argument("--fast", action="store_true",
                help="the repo baseline's settings (baselines/seacells_baseline.py): kernel built sparse by "
                     "evaluation/affinity.build_affinity_graph (k=15, union) and handed to SEACells, convergence 1e-3. "
@@ -56,7 +57,13 @@ a.obs_names_make_unique()
 sc.pp.normalize_total(a, target_sum=100)
 sc.pp.log1p(a)
 if args.banksy_lam is None:
-    sc.pp.pca(a, n_comps=50, random_state=args.seed)
+    if args.scale:
+        _b = a.copy()
+        sc.pp.scale(_b, max_value=10)
+        sc.pp.pca(_b, n_comps=50, random_state=args.seed)
+        a.obsm["X_pca"] = _b.obsm["X_pca"]
+    else:
+        sc.pp.pca(a, n_comps=50, random_state=args.seed)
 else:                          # same BANKSY settings as discovery/niche_mixing_check.py
     from banksy.embed_banksy import generate_banksy_matrix
     from banksy.initialize_banksy import initialize_banksy
