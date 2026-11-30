@@ -1,0 +1,164 @@
+{
+  "params": {
+    "h5ad": "datasets/processed/cadinu2024_colitis/cadinu2024_colitis.h5ad",
+    "comparisons": "results/spatial_discovery/cadinu2024_colitis/Tier3_by_neighbourhood/signal_kept_comparisons.csv",
+    "genes": "results/spatial_discovery/cadinu2024_colitis/Tier3_by_neighbourhood/signal_kept_genes.csv",
+    "niche": "Leiden_neigh",
+    "niche_csv": null,
+    "strata": [
+      "Slice_ID"
+    ],
+    "sample_col": "Slice_ID",
+    "purity_col": "Tier3",
+    "groups": [
+      "Leiden on expression PCA=runs/spatial_discovery/cadinu2024_colitis/ref75_pca_092421_D3_m1_1_slice_3/assignments.csv",
+      "Leiden on expression PCA (genes z-scored)=runs/spatial_discovery/cadinu2024_colitis/ref75_pcascaled_092421_D3_m1_1_slice_3/assignments.csv",
+      "BANKSY 0 + Leiden=runs/spatial_discovery/cadinu2024_colitis/ref75_banksy0_092421_D3_m1_1_slice_3/assignments.csv",
+      "BANKSY 0.1 + Leiden=runs/spatial_discovery/cadinu2024_colitis/ref75_banksy0.1_092421_D3_m1_1_slice_3/assignments.csv",
+      "BANKSY 0.2 + Leiden=runs/spatial_discovery/cadinu2024_colitis/ref75_banksy0.2_092421_D3_m1_1_slice_3/assignments.csv"
+    ],
+    "keep": [
+      "Slice_ID=092421_D3_m1_1_slice_3"
+    ],
+    "cells_per_group": 75,
+    "min_near": 30,
+    "min_far": 30,
+    "seed": 0,
+    "no_references": false,
+    "out": "results/spatial_discovery/cadinu2024_colitis/signal_kept_092421_D3_m1_1_slice_3"
+  },
+  "n_cells": 31469,
+  "comparisons": [
+    {
+      "name": "Arterial EC | MES1",
+      "genes": 3
+    },
+    {
+      "name": "Arterial EC | MU2",
+      "genes": 4
+    },
+    {
+      "name": "Capillarial EC | ME2",
+      "genes": 3
+    },
+    {
+      "name": "Capillarial EC | SM1",
+      "genes": 3
+    },
+    {
+      "name": "Fibro 1 | ME2",
+      "genes": 3
+    },
+    {
+      "name": "Fibro 1 | MES1",
+      "genes": 3
+    },
+    {
+      "name": "Fibro 2 | SM1",
+      "genes": 3
+    },
+    {
+      "name": "Fibro 7 | MU1",
+      "genes": 3
+    },
+    {
+      "name": "Fibro 7 | MU2",
+      "genes": 5
+    },
+    {
+      "name": "Lymphatic EC | MES1",
+      "genes": 7
+    },
+    {
+      "name": "Macrophage (Itgax+) | FOL1",
+      "genes": 7
+    },
+    {
+      "name": "Macrophage (Mrc1+) | ME2",
+      "genes": 6
+    },
+    {
+      "name": "Neuron (Nos1+) | ME2",
+      "genes": 10
+    },
+    {
+      "name": "Pericyte 1 | MES1",
+      "genes": 5
+    },
+    {
+      "name": "Pericyte 2 | MES1",
+      "genes": 3
+    },
+    {
+      "name": "SMC 1 | FOL1",
+      "genes": 3
+    },
+    {
+      "name": "SMC 1 | ME1",
+      "genes": 3
+    },
+    {
+      "name": "SMC 1 | MES1",
+      "genes": 4
+    },
+    {
+      "name": "SMC 1 | MU1",
+      "genes": 4
+    },
+    {
+      "name": "SMC 1 | MU2",
+      "genes": 6
+    },
+    {
+      "name": "SMC 1 | MU3",
+      "genes": 7
+    },
+    {
+      "name": "SMC 1 | MU4",
+      "genes": 6
+    },
+    {
+      "name": "SMC 2 | ME2",
+      "genes": 3
+    },
+    {
+      "name": "SMC 2 | MES1",
+      "genes": 5
+    },
+    {
+      "name": "SMC 2 | MU1",
+      "genes": 5
+    },
+    {
+      "name": "SMC 2 | MU2",
+      "genes": 6
+    },
+    {
+      "name": "Venous EC | MES1",
+      "genes": 5
+    },
+    {
+      "name": "cDC1 | MES1",
+      "genes": 7
+    }
+  ],
+  "environment": {
+    "python": "3.11.18",
+    "anndata": "0.12.19",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1"
+  },
+  "run_history": [
+    {
+      "script": "discovery/signal_kept.py",
+      "command": "python discovery/signal_kept.py --h5ad datasets/processed/cadinu2024_colitis/cadinu2024_colitis.h5ad --keep Slice_ID=092421_D3_m1_1_slice_3 --comparisons results/spatial_discovery/cadinu2024_colitis/Tier3_by_neighbourhood/signal_kept_comparisons.csv --genes results/spatial_discovery/cadinu2024_colitis/Tier3_by_neighbourhood/signal_kept_genes.csv --niche Leiden_neigh --strata Slice_ID --sample-col Slice_ID --purity-col Tier3 --min-near 30 --min-far 30 --groups 'Leiden on expression PCA=runs/spatial_discovery/cadinu2024_colitis/ref75_pca_092421_D3_m1_1_slice_3/assignments.csv' 'Leiden on expression PCA (genes z-scored)=runs/spatial_discovery/cadinu2024_colitis/ref75_pcascaled_092421_D3_m1_1_slice_3/assignments.csv' 'BANKSY 0 + Leiden=runs/spatial_discovery/cadinu2024_colitis/ref75_banksy0_092421_D3_m1_1_slice_3/assignments.csv' 'BANKSY 0.1 + Leiden=runs/spatial_discovery/cadinu2024_colitis/ref75_banksy0.1_092421_D3_m1_1_slice_3/assignments.csv' 'BANKSY 0.2 + Leiden=runs/spatial_discovery/cadinu2024_colitis/ref75_banksy0.2_092421_D3_m1_1_slice_3/assignments.csv' --out results/spatial_discovery/cadinu2024_colitis/signal_kept_092421_D3_m1_1_slice_3",
+      "git_commit": "cd021cdeabad1934a7f37f4e95d5e89e3c002c60",
+      "git_dirty": false,
+      "git_dirty_files": [],
+      "script_committed": true,
+      "started_at": "2026-11-30T05:23:30-05:00",
+      "finished_at": "2026-11-30T05:23:37-05:00"
+    }
+  ]
+}

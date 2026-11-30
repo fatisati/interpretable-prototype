@@ -1,0 +1,109 @@
+method,comparison,strata,near_cells,enrichment,max_possible,near_in_near_majority,signal_kept,signal_kept_same_type,signal_kept_list_norm,mean_abs_log2fc_cells,signal_kept_min_stratum,signal_kept_max_stratum
+reference: random groups (cell types mixed; floor),Fibro 7 | MU1,1.0,46.0,1.524,18.289,0.174,0.091,0.484,0.096,1.368,0.09,0.09
+reference: random groups (cell types mixed; floor),Neuron (Nos1+) | ME2,1.0,58.0,1.012,3.035,0.724,0.085,0.75,-0.067,2.488,0.09,0.09
+reference: random groups (cell types mixed; floor),Pericyte 2 | MES1,1.0,32.0,1.126,4.129,0.781,0.173,1.049,0.463,0.682,0.17,0.17
+reference: random groups (cell types mixed; floor),SMC 1 | ME1,1.0,5394.0,0.997,1.592,0.891,0.042,0.021,-0.256,0.59,0.04,0.04
+reference: random groups (cell types mixed; floor),SMC 1 | MES1,1.0,42.0,1.118,209.439,0.0,0.002,-0.017,0.042,1.503,0.0,0.0
+reference: random groups (cell types mixed; floor),SMC 1 | MU1,1.0,444.0,1.057,19.384,0.0,0.016,-0.0,0.093,0.932,0.02,0.02
+reference: random groups (cell types mixed; floor),SMC 1 | MU2,1.0,137.0,0.781,63.14,0.0,0.026,0.02,0.034,2.145,0.03,0.03
+reference: random groups (cell types mixed; floor),SMC 1 | MU3,1.0,127.0,0.842,68.151,0.0,0.022,0.032,0.002,2.231,0.02,0.02
+reference: random groups (cell types mixed; floor),SMC 2 | ME2,1.0,2061.0,0.989,1.686,0.766,0.065,0.072,0.046,0.674,0.06,0.06
+reference: random groups (cell types mixed; floor),SMC 2 | MES1,1.0,31.0,2.801,115.767,0.0,0.078,0.261,-0.035,0.547,0.08,0.08
+reference: random groups (cell types mixed; floor),SMC 2 | MU1,1.0,100.0,1.069,35.081,0.0,0.031,0.051,0.035,1.801,0.03,0.03
+reference: random groups (cell types mixed; floor),SMC 2 | MU2,1.0,41.0,1.059,86.825,0.0,-0.001,0.031,0.04,1.473,-0.0,-0.0
+reference: random groups within cell type (floor),Fibro 7 | MU1,1.0,46.0,0.929,18.289,0.0,0.01,0.01,0.005,1.368,0.01,0.01
+reference: random groups within cell type (floor),Neuron (Nos1+) | ME2,1.0,58.0,0.98,3.035,0.0,0.016,0.016,0.022,2.488,0.02,0.02
+reference: random groups within cell type (floor),Pericyte 2 | MES1,1.0,32.0,0.975,4.129,0.0,0.023,0.023,0.032,0.682,0.02,0.02
+reference: random groups within cell type (floor),SMC 1 | ME1,1.0,5394.0,0.998,1.592,1.0,-0.0,-0.0,-0.098,0.59,-0.0,-0.0
+reference: random groups within cell type (floor),SMC 1 | MES1,1.0,42.0,0.953,209.439,0.0,-0.026,-0.026,0.011,1.503,-0.03,-0.03
+reference: random groups within cell type (floor),SMC 1 | MU1,1.0,444.0,1.029,19.384,0.0,-0.007,-0.007,0.042,0.932,-0.01,-0.01
+reference: random groups within cell type (floor),SMC 1 | MU2,1.0,137.0,0.908,63.14,0.0,0.005,0.005,0.003,2.145,0.01,0.01
+reference: random groups within cell type (floor),SMC 1 | MU3,1.0,127.0,1.187,68.151,0.0,0.01,0.01,0.005,2.231,0.01,0.01
+reference: random groups within cell type (floor),SMC 2 | ME2,1.0,2061.0,0.998,1.686,0.983,0.006,0.006,0.006,0.674,0.01,0.01
+reference: random groups within cell type (floor),SMC 2 | MES1,1.0,31.0,1.225,115.767,0.0,0.019,0.019,0.01,0.547,0.02,0.02
+reference: random groups within cell type (floor),SMC 2 | MU1,1.0,100.0,1.018,35.081,0.0,0.002,0.002,0.008,1.801,0.0,0.0
+reference: random groups within cell type (floor),SMC 2 | MU2,1.0,41.0,1.397,86.825,0.0,0.006,0.006,0.008,1.473,0.01,0.01
+reference: groups by the niche label (ceiling),Fibro 7 | MU1,1.0,46.0,18.289,18.289,1.0,1.0,1.0,1.0,1.368,1.0,1.0
+reference: groups by the niche label (ceiling),Neuron (Nos1+) | ME2,1.0,58.0,3.035,3.035,1.0,1.0,1.0,1.0,2.488,1.0,1.0
+reference: groups by the niche label (ceiling),Pericyte 2 | MES1,1.0,32.0,4.129,4.129,1.0,1.0,1.0,1.0,0.682,1.0,1.0
+reference: groups by the niche label (ceiling),SMC 1 | ME1,1.0,5394.0,1.592,1.592,1.0,1.0,1.0,1.0,0.59,1.0,1.0
+reference: groups by the niche label (ceiling),SMC 1 | MES1,1.0,42.0,209.439,209.439,1.0,1.0,1.0,1.0,1.503,1.0,1.0
+reference: groups by the niche label (ceiling),SMC 1 | MU1,1.0,444.0,19.384,19.384,1.0,1.0,1.0,1.0,0.932,1.0,1.0
+reference: groups by the niche label (ceiling),SMC 1 | MU2,1.0,137.0,63.14,63.14,1.0,1.0,1.0,1.0,2.145,1.0,1.0
+reference: groups by the niche label (ceiling),SMC 1 | MU3,1.0,127.0,68.151,68.151,1.0,1.0,1.0,1.0,2.231,1.0,1.0
+reference: groups by the niche label (ceiling),SMC 2 | ME2,1.0,2061.0,1.686,1.686,1.0,1.0,1.0,1.0,0.674,1.0,1.0
+reference: groups by the niche label (ceiling),SMC 2 | MES1,1.0,31.0,115.767,115.767,1.0,1.0,1.0,1.0,0.547,1.0,1.0
+reference: groups by the niche label (ceiling),SMC 2 | MU1,1.0,100.0,35.081,35.081,1.0,1.0,1.0,1.0,1.801,1.0,1.0
+reference: groups by the niche label (ceiling),SMC 2 | MU2,1.0,41.0,86.825,86.825,1.0,1.0,1.0,1.0,1.473,1.0,1.0
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Fibro 7 | MU1,1.0,46.0,1.678,18.289,0.0,0.842,0.842,0.364,1.368,0.84,0.84
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Neuron (Nos1+) | ME2,1.0,58.0,1.728,3.035,0.828,0.556,0.556,0.354,2.488,0.56,0.56
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Pericyte 2 | MES1,1.0,32.0,1.228,4.129,0.0,0.64,0.64,0.026,0.682,0.64,0.64
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),SMC 1 | ME1,1.0,5394.0,1.087,1.592,0.844,0.907,0.907,0.52,0.59,0.91,0.91
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),SMC 1 | MES1,1.0,42.0,2.077,209.439,0.0,0.763,0.763,0.366,1.503,0.76,0.76
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),SMC 1 | MU1,1.0,444.0,2.145,19.384,0.0,0.861,0.861,-0.148,0.932,0.86,0.86
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),SMC 1 | MU2,1.0,137.0,3.592,63.14,0.0,0.948,0.948,0.697,2.145,0.95,0.95
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),SMC 1 | MU3,1.0,127.0,4.37,68.151,0.0,0.976,0.976,0.447,2.231,0.98,0.98
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),SMC 2 | ME2,1.0,2061.0,1.15,1.686,0.782,0.827,0.827,0.069,0.674,0.83,0.83
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),SMC 2 | MES1,1.0,31.0,2.283,115.767,0.0,0.666,0.666,0.609,0.547,0.67,0.67
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),SMC 2 | MU1,1.0,100.0,4.674,35.081,0.0,1.064,1.064,0.393,1.801,1.06,1.06
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),SMC 2 | MU2,1.0,41.0,4.955,86.825,0.0,1.02,1.02,0.564,1.473,1.02,1.02
+Leiden on expression PCA,Fibro 7 | MU1,1.0,46.0,3.636,18.289,0.13,0.742,0.392,0.354,1.368,0.74,0.74
+Leiden on expression PCA,Neuron (Nos1+) | ME2,1.0,58.0,1.626,3.035,0.655,0.525,0.775,0.225,2.488,0.53,0.53
+Leiden on expression PCA,Pericyte 2 | MES1,1.0,32.0,1.225,4.129,0.312,0.522,0.551,-0.58,0.682,0.52,0.52
+Leiden on expression PCA,SMC 1 | ME1,1.0,5394.0,1.158,1.592,0.869,0.843,0.699,-0.517,0.59,0.84,0.84
+Leiden on expression PCA,SMC 1 | MES1,1.0,42.0,3.786,209.439,0.0,0.551,0.5,0.256,1.503,0.55,0.55
+Leiden on expression PCA,SMC 1 | MU1,1.0,444.0,2.747,19.384,0.068,0.884,0.746,0.292,0.932,0.88,0.88
+Leiden on expression PCA,SMC 1 | MU2,1.0,137.0,9.783,63.14,0.088,1.043,0.829,1.121,2.145,1.04,1.04
+Leiden on expression PCA,SMC 1 | MU3,1.0,127.0,8.137,68.151,0.134,0.958,0.788,0.822,2.231,0.96,0.96
+Leiden on expression PCA,SMC 2 | ME2,1.0,2061.0,1.244,1.686,0.794,0.84,0.711,0.963,0.674,0.84,0.84
+Leiden on expression PCA,SMC 2 | MES1,1.0,31.0,2.846,115.767,0.0,0.313,0.356,0.419,0.547,0.31,0.31
+Leiden on expression PCA,SMC 2 | MU1,1.0,100.0,7.955,35.081,0.37,0.857,0.728,1.199,1.801,0.86,0.86
+Leiden on expression PCA,SMC 2 | MU2,1.0,41.0,21.472,86.825,0.317,1.232,0.891,0.784,1.473,1.23,1.23
+Leiden on expression PCA (genes z-scored),Fibro 7 | MU1,1.0,46.0,5.536,18.289,0.348,1.054,0.649,0.59,1.368,1.05,1.05
+Leiden on expression PCA (genes z-scored),Neuron (Nos1+) | ME2,1.0,58.0,2.195,3.035,0.862,0.816,0.934,0.487,2.488,0.82,0.82
+Leiden on expression PCA (genes z-scored),Pericyte 2 | MES1,1.0,32.0,1.388,4.129,0.062,0.641,0.505,-0.169,0.682,0.64,0.64
+Leiden on expression PCA (genes z-scored),SMC 1 | ME1,1.0,5394.0,1.2,1.592,0.889,0.867,0.754,0.9,0.59,0.87,0.87
+Leiden on expression PCA (genes z-scored),SMC 1 | MES1,1.0,42.0,14.784,209.439,0.0,0.824,0.691,0.506,1.503,0.82,0.82
+Leiden on expression PCA (genes z-scored),SMC 1 | MU1,1.0,444.0,3.889,19.384,0.124,0.847,0.71,0.323,0.932,0.85,0.85
+Leiden on expression PCA (genes z-scored),SMC 1 | MU2,1.0,137.0,13.422,63.14,0.168,0.99,0.793,1.063,2.145,0.99,0.99
+Leiden on expression PCA (genes z-scored),SMC 1 | MU3,1.0,127.0,10.11,68.151,0.079,0.867,0.675,0.671,2.231,0.87,0.87
+Leiden on expression PCA (genes z-scored),SMC 2 | ME2,1.0,2061.0,1.178,1.686,0.84,0.751,0.543,0.698,0.674,0.75,0.75
+Leiden on expression PCA (genes z-scored),SMC 2 | MES1,1.0,31.0,4.075,115.767,0.032,0.196,0.287,0.372,0.547,0.2,0.2
+Leiden on expression PCA (genes z-scored),SMC 2 | MU1,1.0,100.0,10.259,35.081,0.3,0.933,0.785,1.047,1.801,0.93,0.93
+Leiden on expression PCA (genes z-scored),SMC 2 | MU2,1.0,41.0,7.282,86.825,0.317,1.085,0.841,0.439,1.473,1.09,1.09
+BANKSY 0 + Leiden,Fibro 7 | MU1,1.0,46.0,4.432,18.289,0.283,0.796,0.48,0.239,1.368,0.8,0.8
+BANKSY 0 + Leiden,Neuron (Nos1+) | ME2,1.0,58.0,2.1,3.035,0.793,0.792,0.79,0.325,2.488,0.79,0.79
+BANKSY 0 + Leiden,Pericyte 2 | MES1,1.0,32.0,1.24,4.129,0.0,0.614,0.442,-0.293,0.682,0.61,0.61
+BANKSY 0 + Leiden,SMC 1 | ME1,1.0,5394.0,1.198,1.592,0.887,0.867,0.75,0.868,0.59,0.87,0.87
+BANKSY 0 + Leiden,SMC 1 | MES1,1.0,42.0,7.383,209.439,0.0,0.563,0.476,0.319,1.503,0.56,0.56
+BANKSY 0 + Leiden,SMC 1 | MU1,1.0,444.0,3.684,19.384,0.101,0.857,0.73,0.432,0.932,0.86,0.86
+BANKSY 0 + Leiden,SMC 1 | MU2,1.0,137.0,10.487,63.14,0.146,0.9,0.729,0.965,2.145,0.9,0.9
+BANKSY 0 + Leiden,SMC 1 | MU3,1.0,127.0,11.759,68.151,0.126,0.901,0.719,0.69,2.231,0.9,0.9
+BANKSY 0 + Leiden,SMC 2 | ME2,1.0,2061.0,1.147,1.686,0.818,0.674,0.484,0.549,0.674,0.67,0.67
+BANKSY 0 + Leiden,SMC 2 | MES1,1.0,31.0,2.605,115.767,0.0,0.235,0.369,0.257,0.547,0.23,0.23
+BANKSY 0 + Leiden,SMC 2 | MU1,1.0,100.0,8.132,35.081,0.3,0.818,0.694,0.753,1.801,0.82,0.82
+BANKSY 0 + Leiden,SMC 2 | MU2,1.0,41.0,18.967,86.825,0.244,1.048,0.798,0.575,1.473,1.05,1.05
+BANKSY 0.1 + Leiden,Fibro 7 | MU1,1.0,46.0,8.566,18.289,0.674,1.304,0.763,0.825,1.368,1.3,1.3
+BANKSY 0.1 + Leiden,Neuron (Nos1+) | ME2,1.0,58.0,2.637,3.035,0.914,0.998,0.97,0.45,2.488,1.0,1.0
+BANKSY 0.1 + Leiden,Pericyte 2 | MES1,1.0,32.0,1.506,4.129,0.0,0.646,0.315,0.638,0.682,0.65,0.65
+BANKSY 0.1 + Leiden,SMC 1 | ME1,1.0,5394.0,1.29,1.592,0.939,1.034,0.877,1.21,0.59,1.03,1.03
+BANKSY 0.1 + Leiden,SMC 1 | MES1,1.0,42.0,23.676,209.439,0.0,0.998,0.845,0.593,1.503,1.0,1.0
+BANKSY 0.1 + Leiden,SMC 1 | MU1,1.0,444.0,6.288,19.384,0.3,1.123,0.935,0.519,0.932,1.12,1.12
+BANKSY 0.1 + Leiden,SMC 1 | MU2,1.0,137.0,19.601,63.14,0.255,1.086,0.827,1.289,2.145,1.09,1.09
+BANKSY 0.1 + Leiden,SMC 1 | MU3,1.0,127.0,22.958,68.151,0.378,1.102,0.825,0.908,2.231,1.1,1.1
+BANKSY 0.1 + Leiden,SMC 2 | ME2,1.0,2061.0,1.235,1.686,0.84,0.847,0.609,0.882,0.674,0.85,0.85
+BANKSY 0.1 + Leiden,SMC 2 | MES1,1.0,31.0,6.198,115.767,0.0,0.289,0.397,0.544,0.547,0.29,0.29
+BANKSY 0.1 + Leiden,SMC 2 | MU1,1.0,100.0,19.436,35.081,0.67,1.091,0.923,1.279,1.801,1.09,1.09
+BANKSY 0.1 + Leiden,SMC 2 | MU2,1.0,41.0,18.162,86.825,0.415,1.394,0.998,0.78,1.473,1.39,1.39
+BANKSY 0.2 + Leiden,Fibro 7 | MU1,1.0,46.0,9.833,18.289,0.696,1.309,0.794,0.905,1.368,1.31,1.31
+BANKSY 0.2 + Leiden,Neuron (Nos1+) | ME2,1.0,58.0,2.613,3.035,0.948,0.997,1.015,0.411,2.488,1.0,1.0
+BANKSY 0.2 + Leiden,Pericyte 2 | MES1,1.0,32.0,1.878,4.129,0.406,1.01,0.637,0.634,0.682,1.01,1.01
+BANKSY 0.2 + Leiden,SMC 1 | ME1,1.0,5394.0,1.353,1.592,0.953,1.11,0.918,1.102,0.59,1.11,1.11
+BANKSY 0.2 + Leiden,SMC 1 | MES1,1.0,42.0,63.026,209.439,0.048,1.452,1.26,0.921,1.503,1.45,1.45
+BANKSY 0.2 + Leiden,SMC 1 | MU1,1.0,444.0,9.383,19.384,0.601,1.265,1.02,0.699,0.932,1.27,1.27
+BANKSY 0.2 + Leiden,SMC 1 | MU2,1.0,137.0,23.831,63.14,0.423,1.224,0.943,1.417,2.145,1.22,1.22
+BANKSY 0.2 + Leiden,SMC 1 | MU3,1.0,127.0,31.316,68.151,0.543,1.274,0.95,1.18,2.231,1.27,1.27
+BANKSY 0.2 + Leiden,SMC 2 | ME2,1.0,2061.0,1.349,1.686,0.845,1.077,0.76,1.371,0.674,1.08,1.08
+BANKSY 0.2 + Leiden,SMC 2 | MES1,1.0,31.0,33.989,115.767,0.0,0.883,0.724,1.269,0.547,0.88,0.88
+BANKSY 0.2 + Leiden,SMC 2 | MU1,1.0,100.0,22.527,35.081,0.77,1.219,0.924,1.697,1.801,1.22,1.22
+BANKSY 0.2 + Leiden,SMC 2 | MU2,1.0,41.0,31.807,86.825,0.512,1.517,1.004,0.912,1.473,1.52,1.52

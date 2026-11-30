@@ -673,6 +673,17 @@ regional score (-0.05). So neither preprocessing is the fair baseline everywhere
 and compare a method with the better one. Against the better one, space still adds about
 +0.07 to +0.09 here, and the spread between samples is as large as that gain.
 
+Cadinu colitis, fine cell types by the authors' neighbourhoods, one slice per condition
+(healthy, day 3, day 9, day 21; 2 to 17 comparisons each; `cadinu2024_colitis/signal_kept_*/`),
+mean over the four slices: Leiden unscaled 0.52, Leiden with genes z-scored 0.65, BANKSY weight
+0 0.57, BANKSY 0.1 0.80, BANKSY 0.2 0.98; purity 0.62 to 0.65 for all (72 fine labels).
+
+**A caution on "space helps".** The colitis neighbourhoods, the NSCLC 3D niches and the Yates
+neighbourhoods were defined by the authors from the composition of each cell's surroundings,
+which is close to what BANKSY feeds into the grouping. Part of BANKSY's gain on those labels is
+therefore built in. The labels that are independent of it are the Vannan pathologist regions
+(gain +0.09), the contact niches (+0.07 to +0.12) and the Zeng plaque distance (no gain).
+
 - **On Zeng, space adds nothing once genes are scaled**: BANKSY at weight 0 equals weights 0.05
   to 0.2, and equals Leiden on scaled PCA and Leiden on scVI (0.40 / 0.53). The earlier
   reading "BANKSY 0.2 doubles what expression keeps" (section 11) compared against an unscaled

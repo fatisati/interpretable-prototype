@@ -1,0 +1,19 @@
+method,comparison,strata,near_cells,enrichment,max_possible,near_in_near_majority,signal_kept,signal_kept_same_type,signal_kept_list_norm,mean_abs_log2fc_cells,signal_kept_min_stratum,signal_kept_max_stratum
+reference: random groups (cell types mixed; floor),Macrophage (Itgax+) | FOL1,1.0,62.0,0.0,5.328,0.581,-0.012,0.543,0.016,0.953,-0.01,-0.01
+reference: random groups (cell types mixed; floor),SMC 2 | ME2,1.0,30.0,0.0,28.828,0.3,0.561,1.217,0.631,0.246,0.56,0.56
+reference: random groups within cell type (floor),Macrophage (Itgax+) | FOL1,1.0,62.0,1.033,5.328,0.0,-0.013,-0.013,-0.006,0.953,-0.01,-0.01
+reference: random groups within cell type (floor),SMC 2 | ME2,1.0,30.0,1.149,28.828,0.0,0.073,0.073,0.122,0.246,0.07,0.07
+reference: groups by the niche label (ceiling),Macrophage (Itgax+) | FOL1,1.0,62.0,5.328,5.328,1.0,1.0,1.0,1.0,0.953,1.0,1.0
+reference: groups by the niche label (ceiling),SMC 2 | ME2,1.0,30.0,28.828,28.828,1.0,1.0,1.0,1.0,0.246,1.0,1.0
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Macrophage (Itgax+) | FOL1,1.0,62.0,1.341,5.328,0.0,0.544,0.544,0.372,0.953,0.54,0.54
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),SMC 2 | ME2,1.0,30.0,1.358,28.828,0.0,1.455,1.455,1.266,0.246,1.46,1.46
+Leiden on expression PCA,Macrophage (Itgax+) | FOL1,1.0,62.0,1.182,5.328,0.274,0.153,0.306,0.141,0.953,0.15,0.15
+Leiden on expression PCA,SMC 2 | ME2,1.0,30.0,1.303,28.828,0.033,0.368,0.124,0.461,0.246,0.37,0.37
+Leiden on expression PCA (genes z-scored),Macrophage (Itgax+) | FOL1,1.0,62.0,1.752,5.328,0.355,0.428,0.472,0.453,0.953,0.43,0.43
+Leiden on expression PCA (genes z-scored),SMC 2 | ME2,1.0,30.0,1.485,28.828,0.0,0.899,0.348,0.646,0.246,0.9,0.9
+BANKSY 0 + Leiden,Macrophage (Itgax+) | FOL1,1.0,62.0,1.618,5.328,0.274,0.359,0.434,0.286,0.953,0.36,0.36
+BANKSY 0 + Leiden,SMC 2 | ME2,1.0,30.0,1.361,28.828,0.0,0.518,0.216,0.476,0.246,0.52,0.52
+BANKSY 0.1 + Leiden,Macrophage (Itgax+) | FOL1,1.0,62.0,3.677,5.328,0.79,0.804,0.85,0.736,0.953,0.8,0.8
+BANKSY 0.1 + Leiden,SMC 2 | ME2,1.0,30.0,1.603,28.828,0.0,0.646,0.384,0.507,0.246,0.65,0.65
+BANKSY 0.2 + Leiden,Macrophage (Itgax+) | FOL1,1.0,62.0,4.455,5.328,0.887,1.131,0.93,0.93,0.953,1.13,1.13
+BANKSY 0.2 + Leiden,SMC 2 | ME2,1.0,30.0,1.497,28.828,0.0,0.689,0.303,0.565,0.246,0.69,0.69

@@ -30,8 +30,11 @@ Findings:
    expression baselines everywhere, most on sparse data (Zeng microglia 0.40 to 0.64, SEACells
    0.33 to 0.67). It is not uniform (on Vannan scaling helps contact niches and lowers the
    regional score), so every comparison reports both and uses the better one.
-2. **Space helps on NSCLC and Vannan, not on Zeng.** With coordinates, BANKSY at a small weight
-   adds about 0.12 on NSCLC and Vannan at no cost in purity. On Zeng, BANKSY at weight 0 equals
+2. **Space helps on NSCLC, Vannan and colitis, not on Zeng.** With coordinates, BANKSY at a small
+   weight adds about 0.1 at no cost in purity (replicated on 6 NSCLC sections, 6 Vannan samples,
+   4 colitis slices). Part of that is built in where the niche labels were themselves made from
+   neighbourhood composition (NSCLC 3D niches, colitis); on labels independent of it the gain is
+   +0.07 to +0.12 (pathologist regions, contact niches). On Zeng, BANKSY at weight 0 equals
    BANKSY at 0.2.
 3. **A method that assigns from expression alone can capture most of that gain**: scVIVA does on
    NSCLC and Vannan. It fails on Zeng (below every expression grouping), and it is given

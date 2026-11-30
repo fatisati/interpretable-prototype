@@ -1,0 +1,154 @@
+method,comparison,strata,near_cells,enrichment,max_possible,near_in_near_majority,signal_kept,signal_kept_same_type,signal_kept_list_norm,mean_abs_log2fc_cells,signal_kept_min_stratum,signal_kept_max_stratum
+reference: random groups (cell types mixed; floor),Arterial EC | MES1,1.0,97.0,1.068,3.844,0.598,0.48,0.661,0.074,1.162,0.48,0.48
+reference: random groups (cell types mixed; floor),Arterial EC | MU2,1.0,32.0,0.0,11.903,0.281,0.026,0.363,-0.185,1.6,0.03,0.03
+reference: random groups (cell types mixed; floor),Fibro 1 | ME2,1.0,32.0,2.946,4.419,0.906,0.052,0.968,0.032,1.051,0.05,0.05
+reference: random groups (cell types mixed; floor),Fibro 1 | MES1,1.0,69.0,0.806,2.015,0.913,0.047,0.937,-0.012,0.717,0.05,0.05
+reference: random groups (cell types mixed; floor),Fibro 2 | SM1,1.0,33.0,1.992,21.344,0.303,-0.095,0.539,-0.246,1.21,-0.09,-0.09
+reference: random groups (cell types mixed; floor),Lymphatic EC | MES1,1.0,109.0,0.845,4.704,0.532,0.118,0.547,0.08,1.103,0.12,0.12
+reference: random groups (cell types mixed; floor),Macrophage (Mrc1+) | ME2,1.0,47.0,0.76,13.674,0.277,0.144,0.54,0.136,1.841,0.14,0.14
+reference: random groups (cell types mixed; floor),Pericyte 1 | MES1,1.0,89.0,0.778,5.386,0.461,0.039,0.621,0.112,2.189,0.04,0.04
+reference: random groups (cell types mixed; floor),Pericyte 2 | MES1,1.0,171.0,0.896,1.771,0.784,0.118,0.561,0.02,1.404,0.12,0.12
+reference: random groups (cell types mixed; floor),SMC 1 | ME1,1.0,3307.0,1.005,1.883,0.65,0.067,0.081,0.055,0.431,0.07,0.07
+reference: random groups (cell types mixed; floor),SMC 1 | MES1,1.0,105.0,1.079,59.846,0.0,0.021,0.017,0.012,1.553,0.02,0.02
+reference: random groups (cell types mixed; floor),SMC 1 | MU2,1.0,227.0,1.023,27.54,0.0,0.021,0.038,0.031,1.741,0.02,0.02
+reference: random groups (cell types mixed; floor),SMC 1 | MU4,1.0,164.0,0.924,38.184,0.0,0.023,0.036,0.005,1.52,0.02,0.02
+reference: random groups (cell types mixed; floor),SMC 2 | ME2,1.0,1952.0,0.998,1.29,0.955,0.079,0.077,0.084,0.684,0.08,0.08
+reference: random groups (cell types mixed; floor),SMC 2 | MES1,1.0,35.0,2.367,74.029,0.0,-0.047,0.123,-0.078,0.836,-0.05,-0.05
+reference: random groups (cell types mixed; floor),Venous EC | MES1,1.0,132.0,1.2,2.527,0.72,0.102,0.499,0.093,1.213,0.1,0.1
+reference: random groups (cell types mixed; floor),cDC1 | MES1,1.0,55.0,0.904,4.296,0.727,0.339,0.836,0.462,1.062,0.34,0.34
+reference: random groups within cell type (floor),Arterial EC | MES1,1.0,97.0,0.99,3.844,0.0,-0.017,-0.017,0.003,1.162,-0.02,-0.02
+reference: random groups within cell type (floor),Arterial EC | MU2,1.0,32.0,1.05,11.903,0.0,0.022,0.022,0.001,1.6,0.02,0.02
+reference: random groups within cell type (floor),Fibro 1 | ME2,1.0,32.0,0.991,4.419,0.0,0.023,0.023,0.011,1.051,0.02,0.02
+reference: random groups within cell type (floor),Fibro 1 | MES1,1.0,69.0,0.998,2.015,0.536,0.006,0.006,0.0,0.717,0.01,0.01
+reference: random groups within cell type (floor),Fibro 2 | SM1,1.0,33.0,1.19,21.344,0.0,-0.006,-0.006,-0.046,1.21,-0.01,-0.01
+reference: random groups within cell type (floor),Lymphatic EC | MES1,1.0,109.0,0.981,4.704,0.0,0.007,0.007,0.002,1.103,0.01,0.01
+reference: random groups within cell type (floor),Macrophage (Mrc1+) | ME2,1.0,47.0,1.053,13.674,0.0,0.041,0.041,0.042,1.841,0.04,0.04
+reference: random groups within cell type (floor),Pericyte 1 | MES1,1.0,89.0,0.968,5.386,0.0,0.017,0.017,0.058,2.189,0.02,0.02
+reference: random groups within cell type (floor),Pericyte 2 | MES1,1.0,171.0,1.002,1.771,0.778,0.004,0.004,-0.015,1.404,0.0,0.0
+reference: random groups within cell type (floor),SMC 1 | ME1,1.0,3307.0,1.002,1.883,0.716,0.009,0.009,0.007,0.431,0.01,0.01
+reference: random groups within cell type (floor),SMC 1 | MES1,1.0,105.0,0.878,59.846,0.0,-0.021,-0.021,-0.033,1.553,-0.02,-0.02
+reference: random groups within cell type (floor),SMC 1 | MU2,1.0,227.0,1.033,27.54,0.0,0.015,0.015,0.011,1.741,0.01,0.01
+reference: random groups within cell type (floor),SMC 1 | MU4,1.0,164.0,1.013,38.184,0.0,0.006,0.006,0.005,1.52,0.01,0.01
+reference: random groups within cell type (floor),SMC 2 | ME2,1.0,1952.0,1.0,1.29,1.0,0.002,0.002,0.0,0.684,0.0,0.0
+reference: random groups within cell type (floor),SMC 2 | MES1,1.0,35.0,1.043,74.029,0.0,0.013,0.013,0.049,0.836,0.01,0.01
+reference: random groups within cell type (floor),Venous EC | MES1,1.0,132.0,1.008,2.527,0.0,0.041,0.041,0.042,1.213,0.04,0.04
+reference: random groups within cell type (floor),cDC1 | MES1,1.0,55.0,1.02,4.296,0.0,0.024,0.024,0.019,1.062,0.02,0.02
+reference: groups by the niche label (ceiling),Arterial EC | MES1,1.0,97.0,3.844,3.844,1.0,1.0,1.0,1.0,1.162,1.0,1.0
+reference: groups by the niche label (ceiling),Arterial EC | MU2,1.0,32.0,11.903,11.903,1.0,1.0,1.0,1.0,1.6,1.0,1.0
+reference: groups by the niche label (ceiling),Fibro 1 | ME2,1.0,32.0,4.419,4.419,1.0,1.0,1.0,1.0,1.051,1.0,1.0
+reference: groups by the niche label (ceiling),Fibro 1 | MES1,1.0,69.0,2.015,2.015,1.0,1.0,1.0,1.0,0.717,1.0,1.0
+reference: groups by the niche label (ceiling),Fibro 2 | SM1,1.0,33.0,21.344,21.344,1.0,1.0,1.0,1.0,1.21,1.0,1.0
+reference: groups by the niche label (ceiling),Lymphatic EC | MES1,1.0,109.0,4.704,4.704,1.0,1.0,1.0,1.0,1.103,1.0,1.0
+reference: groups by the niche label (ceiling),Macrophage (Mrc1+) | ME2,1.0,47.0,13.674,13.674,1.0,1.0,1.0,1.0,1.841,1.0,1.0
+reference: groups by the niche label (ceiling),Pericyte 1 | MES1,1.0,89.0,5.386,5.386,1.0,1.0,1.0,1.0,2.189,1.0,1.0
+reference: groups by the niche label (ceiling),Pericyte 2 | MES1,1.0,171.0,1.771,1.771,1.0,1.0,1.0,1.0,1.404,1.0,1.0
+reference: groups by the niche label (ceiling),SMC 1 | ME1,1.0,3307.0,1.883,1.883,1.0,1.0,1.0,1.0,0.431,1.0,1.0
+reference: groups by the niche label (ceiling),SMC 1 | MES1,1.0,105.0,59.846,59.846,1.0,1.0,1.0,1.0,1.553,1.0,1.0
+reference: groups by the niche label (ceiling),SMC 1 | MU2,1.0,227.0,27.54,27.54,1.0,1.0,1.0,1.0,1.741,1.0,1.0
+reference: groups by the niche label (ceiling),SMC 1 | MU4,1.0,164.0,38.184,38.184,1.0,1.0,1.0,1.0,1.52,1.0,1.0
+reference: groups by the niche label (ceiling),SMC 2 | ME2,1.0,1952.0,1.29,1.29,1.0,1.0,1.0,1.0,0.684,1.0,1.0
+reference: groups by the niche label (ceiling),SMC 2 | MES1,1.0,35.0,74.029,74.029,1.0,1.0,1.0,1.0,0.836,1.0,1.0
+reference: groups by the niche label (ceiling),Venous EC | MES1,1.0,132.0,2.527,2.527,1.0,1.0,1.0,1.0,1.213,1.0,1.0
+reference: groups by the niche label (ceiling),cDC1 | MES1,1.0,55.0,4.296,4.296,1.0,1.0,1.0,1.0,1.062,1.0,1.0
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Arterial EC | MES1,1.0,97.0,1.694,3.844,0.515,0.796,0.796,-0.463,1.162,0.8,0.8
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Arterial EC | MU2,1.0,32.0,1.834,11.903,0.0,0.683,0.683,0.328,1.6,0.68,0.68
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Fibro 1 | ME2,1.0,32.0,1.076,4.419,0.0,0.35,0.35,0.421,1.051,0.35,0.35
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Fibro 1 | MES1,1.0,69.0,1.055,2.015,0.623,0.725,0.725,0.04,0.717,0.73,0.73
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Fibro 2 | SM1,1.0,33.0,1.173,21.344,0.0,0.709,0.709,0.129,1.21,0.71,0.71
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Lymphatic EC | MES1,1.0,109.0,1.877,4.704,0.422,0.758,0.758,0.712,1.103,0.76,0.76
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Macrophage (Mrc1+) | ME2,1.0,47.0,4.216,13.674,0.0,0.767,0.767,0.793,1.841,0.77,0.77
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Pericyte 1 | MES1,1.0,89.0,2.073,5.386,0.539,0.705,0.705,0.298,2.189,0.7,0.7
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Pericyte 2 | MES1,1.0,171.0,1.301,1.771,0.76,0.78,0.78,0.892,1.404,0.78,0.78
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),SMC 1 | ME1,1.0,3307.0,1.117,1.883,0.823,0.929,0.929,0.1,0.431,0.93,0.93
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),SMC 1 | MES1,1.0,105.0,1.926,59.846,0.0,0.778,0.778,0.973,1.553,0.78,0.78
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),SMC 1 | MU2,1.0,227.0,3.925,27.54,0.0,0.898,0.898,-0.034,1.741,0.9,0.9
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),SMC 1 | MU4,1.0,164.0,4.493,38.184,0.0,0.906,0.906,-0.2,1.52,0.91,0.91
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),SMC 2 | ME2,1.0,1952.0,1.045,1.29,0.959,0.693,0.693,0.125,0.684,0.69,0.69
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),SMC 2 | MES1,1.0,35.0,2.955,74.029,0.0,0.988,0.988,1.135,0.836,0.99,0.99
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Venous EC | MES1,1.0,132.0,1.134,2.527,0.394,0.445,0.445,0.429,1.213,0.45,0.45
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),cDC1 | MES1,1.0,55.0,1.773,4.296,0.745,0.865,0.865,0.964,1.062,0.87,0.87
+Leiden on expression PCA,Arterial EC | MES1,1.0,97.0,1.162,3.844,0.031,0.305,0.247,-0.515,1.162,0.31,0.31
+Leiden on expression PCA,Arterial EC | MU2,1.0,32.0,1.421,11.903,0.094,0.485,0.295,-0.164,1.6,0.48,0.48
+Leiden on expression PCA,Fibro 1 | ME2,1.0,32.0,0.805,4.419,0.344,0.148,0.416,0.215,1.051,0.15,0.15
+Leiden on expression PCA,Fibro 1 | MES1,1.0,69.0,1.16,2.015,0.696,0.735,0.657,0.74,0.717,0.74,0.74
+Leiden on expression PCA,Fibro 2 | SM1,1.0,33.0,1.776,21.344,0.061,0.046,0.152,0.089,1.21,0.05,0.05
+Leiden on expression PCA,Lymphatic EC | MES1,1.0,109.0,1.297,4.704,0.009,0.137,0.159,0.154,1.103,0.14,0.14
+Leiden on expression PCA,Macrophage (Mrc1+) | ME2,1.0,47.0,2.35,13.674,0.0,0.175,0.296,0.187,1.841,0.17,0.17
+Leiden on expression PCA,Pericyte 1 | MES1,1.0,89.0,2.537,5.386,0.438,0.754,0.82,0.719,2.189,0.75,0.75
+Leiden on expression PCA,Pericyte 2 | MES1,1.0,171.0,1.225,1.771,0.842,0.533,0.395,0.435,1.404,0.53,0.53
+Leiden on expression PCA,SMC 1 | ME1,1.0,3307.0,1.145,1.883,0.846,0.822,0.59,0.265,0.431,0.82,0.82
+Leiden on expression PCA,SMC 1 | MES1,1.0,105.0,3.659,59.846,0.01,0.59,0.456,0.613,1.553,0.59,0.59
+Leiden on expression PCA,SMC 1 | MU2,1.0,227.0,6.515,27.54,0.22,0.831,0.619,0.535,1.741,0.83,0.83
+Leiden on expression PCA,SMC 1 | MU4,1.0,164.0,3.641,38.184,0.11,0.909,0.699,0.502,1.52,0.91,0.91
+Leiden on expression PCA,SMC 2 | ME2,1.0,1952.0,1.106,1.29,0.948,0.634,0.53,0.79,0.684,0.63,0.63
+Leiden on expression PCA,SMC 2 | MES1,1.0,35.0,5.57,74.029,0.114,0.597,0.49,0.566,0.836,0.6,0.6
+Leiden on expression PCA,Venous EC | MES1,1.0,132.0,1.134,2.527,0.295,0.038,0.089,0.008,1.213,0.04,0.04
+Leiden on expression PCA,cDC1 | MES1,1.0,55.0,1.388,4.296,0.036,0.352,0.449,0.188,1.062,0.35,0.35
+Leiden on expression PCA (genes z-scored),Arterial EC | MES1,1.0,97.0,1.481,3.844,0.072,0.444,0.399,-1.15,1.162,0.44,0.44
+Leiden on expression PCA (genes z-scored),Arterial EC | MU2,1.0,32.0,2.357,11.903,0.219,0.46,0.468,0.132,1.6,0.46,0.46
+Leiden on expression PCA (genes z-scored),Fibro 1 | ME2,1.0,32.0,1.077,4.419,0.156,0.248,0.505,0.173,1.051,0.25,0.25
+Leiden on expression PCA (genes z-scored),Fibro 1 | MES1,1.0,69.0,1.07,2.015,0.87,0.361,0.119,0.063,0.717,0.36,0.36
+Leiden on expression PCA (genes z-scored),Fibro 2 | SM1,1.0,33.0,1.186,21.344,0.212,0.569,0.571,0.074,1.21,0.57,0.57
+Leiden on expression PCA (genes z-scored),Lymphatic EC | MES1,1.0,109.0,1.892,4.704,0.679,0.576,0.545,0.579,1.103,0.58,0.58
+Leiden on expression PCA (genes z-scored),Macrophage (Mrc1+) | ME2,1.0,47.0,3.02,13.674,0.021,0.413,0.458,0.348,1.841,0.41,0.41
+Leiden on expression PCA (genes z-scored),Pericyte 1 | MES1,1.0,89.0,2.239,5.386,0.337,0.468,0.78,0.765,2.189,0.47,0.47
+Leiden on expression PCA (genes z-scored),Pericyte 2 | MES1,1.0,171.0,1.286,1.771,0.912,0.512,0.358,0.441,1.404,0.51,0.51
+Leiden on expression PCA (genes z-scored),SMC 1 | ME1,1.0,3307.0,1.259,1.883,0.804,0.985,0.748,0.46,0.431,0.98,0.98
+Leiden on expression PCA (genes z-scored),SMC 1 | MES1,1.0,105.0,14.708,59.846,0.124,0.937,0.74,1.256,1.553,0.94,0.94
+Leiden on expression PCA (genes z-scored),SMC 1 | MU2,1.0,227.0,7.225,27.54,0.238,0.9,0.724,0.762,1.741,0.9,0.9
+Leiden on expression PCA (genes z-scored),SMC 1 | MU4,1.0,164.0,7.178,38.184,0.134,0.859,0.705,0.41,1.52,0.86,0.86
+Leiden on expression PCA (genes z-scored),SMC 2 | ME2,1.0,1952.0,1.135,1.29,0.948,0.806,0.511,1.118,0.684,0.81,0.81
+Leiden on expression PCA (genes z-scored),SMC 2 | MES1,1.0,35.0,13.489,74.029,0.2,0.524,0.435,0.249,0.836,0.52,0.52
+Leiden on expression PCA (genes z-scored),Venous EC | MES1,1.0,132.0,1.093,2.527,0.008,-0.009,-0.031,-0.041,1.213,-0.01,-0.01
+Leiden on expression PCA (genes z-scored),cDC1 | MES1,1.0,55.0,1.345,4.296,0.0,0.41,0.446,0.505,1.062,0.41,0.41
+BANKSY 0 + Leiden,Arterial EC | MES1,1.0,97.0,1.469,3.844,0.0,0.416,0.354,-1.016,1.162,0.42,0.42
+BANKSY 0 + Leiden,Arterial EC | MU2,1.0,32.0,1.774,11.903,0.094,0.499,0.432,0.092,1.6,0.5,0.5
+BANKSY 0 + Leiden,Fibro 1 | ME2,1.0,32.0,1.092,4.419,0.094,0.265,0.435,0.182,1.051,0.26,0.26
+BANKSY 0 + Leiden,Fibro 1 | MES1,1.0,69.0,1.152,2.015,0.826,0.277,0.353,-0.062,0.717,0.28,0.28
+BANKSY 0 + Leiden,Fibro 2 | SM1,1.0,33.0,1.739,21.344,0.212,0.536,0.518,-0.156,1.21,0.54,0.54
+BANKSY 0 + Leiden,Lymphatic EC | MES1,1.0,109.0,2.002,4.704,0.661,0.558,0.537,0.54,1.103,0.56,0.56
+BANKSY 0 + Leiden,Macrophage (Mrc1+) | ME2,1.0,47.0,2.838,13.674,0.043,0.428,0.459,0.385,1.841,0.43,0.43
+BANKSY 0 + Leiden,Pericyte 1 | MES1,1.0,89.0,2.344,5.386,0.404,0.518,0.803,0.734,2.189,0.52,0.52
+BANKSY 0 + Leiden,Pericyte 2 | MES1,1.0,171.0,1.245,1.771,0.936,0.361,0.241,0.324,1.404,0.36,0.36
+BANKSY 0 + Leiden,SMC 1 | ME1,1.0,3307.0,1.227,1.883,0.855,0.978,0.746,0.42,0.431,0.98,0.98
+BANKSY 0 + Leiden,SMC 1 | MES1,1.0,105.0,9.973,59.846,0.029,0.854,0.608,1.127,1.553,0.85,0.85
+BANKSY 0 + Leiden,SMC 1 | MU2,1.0,227.0,7.307,27.54,0.282,0.894,0.734,0.717,1.741,0.89,0.89
+BANKSY 0 + Leiden,SMC 1 | MU4,1.0,164.0,6.853,38.184,0.152,0.863,0.693,0.565,1.52,0.86,0.86
+BANKSY 0 + Leiden,SMC 2 | ME2,1.0,1952.0,1.126,1.29,0.947,0.712,0.46,0.963,0.684,0.71,0.71
+BANKSY 0 + Leiden,SMC 2 | MES1,1.0,35.0,8.072,74.029,0.114,0.524,0.524,0.305,0.836,0.52,0.52
+BANKSY 0 + Leiden,Venous EC | MES1,1.0,132.0,1.109,2.527,0.023,0.002,-0.011,-0.029,1.213,0.0,0.0
+BANKSY 0 + Leiden,cDC1 | MES1,1.0,55.0,1.513,4.296,0.036,0.381,0.404,0.241,1.062,0.38,0.38
+BANKSY 0.1 + Leiden,Arterial EC | MES1,1.0,97.0,1.517,3.844,0.0,0.466,0.387,-0.919,1.162,0.47,0.47
+BANKSY 0.1 + Leiden,Arterial EC | MU2,1.0,32.0,2.038,11.903,0.094,0.565,0.509,0.05,1.6,0.56,0.56
+BANKSY 0.1 + Leiden,Fibro 1 | ME2,1.0,32.0,1.885,4.419,0.406,0.455,0.623,0.529,1.051,0.46,0.46
+BANKSY 0.1 + Leiden,Fibro 1 | MES1,1.0,69.0,1.426,2.015,0.768,0.756,0.851,-0.119,0.717,0.76,0.76
+BANKSY 0.1 + Leiden,Fibro 2 | SM1,1.0,33.0,2.322,21.344,0.394,0.675,0.529,-0.311,1.21,0.67,0.67
+BANKSY 0.1 + Leiden,Lymphatic EC | MES1,1.0,109.0,2.172,4.704,0.771,0.63,0.597,0.624,1.103,0.63,0.63
+BANKSY 0.1 + Leiden,Macrophage (Mrc1+) | ME2,1.0,47.0,4.211,13.674,0.043,0.524,0.554,0.464,1.841,0.52,0.52
+BANKSY 0.1 + Leiden,Pericyte 1 | MES1,1.0,89.0,2.608,5.386,0.461,0.607,0.726,0.514,2.189,0.61,0.61
+BANKSY 0.1 + Leiden,Pericyte 2 | MES1,1.0,171.0,1.35,1.771,0.959,0.524,0.351,0.485,1.404,0.52,0.52
+BANKSY 0.1 + Leiden,SMC 1 | ME1,1.0,3307.0,1.41,1.883,0.883,1.194,0.89,0.734,0.431,1.19,1.19
+BANKSY 0.1 + Leiden,SMC 1 | MES1,1.0,105.0,21.339,59.846,0.305,1.219,0.895,1.705,1.553,1.22,1.22
+BANKSY 0.1 + Leiden,SMC 1 | MU2,1.0,227.0,11.073,27.54,0.48,1.203,0.965,1.473,1.741,1.2,1.2
+BANKSY 0.1 + Leiden,SMC 1 | MU4,1.0,164.0,8.914,38.184,0.207,1.087,0.877,0.827,1.52,1.09,1.09
+BANKSY 0.1 + Leiden,SMC 2 | ME2,1.0,1952.0,1.183,1.29,0.961,0.975,0.667,1.313,0.684,0.98,0.98
+BANKSY 0.1 + Leiden,SMC 2 | MES1,1.0,35.0,20.538,74.029,0.457,0.82,0.689,0.48,0.836,0.82,0.82
+BANKSY 0.1 + Leiden,Venous EC | MES1,1.0,132.0,1.209,2.527,0.061,-0.002,-0.028,-0.05,1.213,-0.0,-0.0
+BANKSY 0.1 + Leiden,cDC1 | MES1,1.0,55.0,2.144,4.296,0.782,0.858,0.865,0.826,1.062,0.86,0.86
+BANKSY 0.2 + Leiden,Arterial EC | MES1,1.0,97.0,2.517,3.844,0.959,0.824,0.743,-0.327,1.162,0.82,0.82
+BANKSY 0.2 + Leiden,Arterial EC | MU2,1.0,32.0,3.406,11.903,0.406,0.748,0.645,-0.204,1.6,0.75,0.75
+BANKSY 0.2 + Leiden,Fibro 1 | ME2,1.0,32.0,2.222,4.419,0.625,0.655,0.945,0.767,1.051,0.65,0.65
+BANKSY 0.2 + Leiden,Fibro 1 | MES1,1.0,69.0,1.703,2.015,0.855,0.972,1.097,-0.106,0.717,0.97,0.97
+BANKSY 0.2 + Leiden,Fibro 2 | SM1,1.0,33.0,3.715,21.344,0.515,0.792,0.7,-0.185,1.21,0.79,0.79
+BANKSY 0.2 + Leiden,Lymphatic EC | MES1,1.0,109.0,2.528,4.704,0.826,0.682,0.641,0.709,1.103,0.68,0.68
+BANKSY 0.2 + Leiden,Macrophage (Mrc1+) | ME2,1.0,47.0,4.722,13.674,0.043,0.359,0.521,0.324,1.841,0.36,0.36
+BANKSY 0.2 + Leiden,Pericyte 1 | MES1,1.0,89.0,4.186,5.386,0.888,0.697,0.796,0.625,2.189,0.7,0.7
+BANKSY 0.2 + Leiden,Pericyte 2 | MES1,1.0,171.0,1.536,1.771,1.0,0.741,0.56,0.441,1.404,0.74,0.74
+BANKSY 0.2 + Leiden,SMC 1 | ME1,1.0,3307.0,1.535,1.883,0.898,1.295,0.942,0.811,0.431,1.29,1.29
+BANKSY 0.2 + Leiden,SMC 1 | MES1,1.0,105.0,38.45,59.846,0.79,1.321,0.918,1.712,1.553,1.32,1.32
+BANKSY 0.2 + Leiden,SMC 1 | MU2,1.0,227.0,14.097,27.54,0.608,1.349,1.097,1.565,1.741,1.35,1.35
+BANKSY 0.2 + Leiden,SMC 1 | MU4,1.0,164.0,10.763,38.184,0.262,1.215,0.912,1.02,1.52,1.22,1.22
+BANKSY 0.2 + Leiden,SMC 2 | ME2,1.0,1952.0,1.224,1.29,0.979,1.304,0.82,1.784,0.684,1.3,1.3
+BANKSY 0.2 + Leiden,SMC 2 | MES1,1.0,35.0,29.227,74.029,0.486,1.128,0.828,0.812,0.836,1.13,1.13
+BANKSY 0.2 + Leiden,Venous EC | MES1,1.0,132.0,1.9,2.527,0.97,0.434,0.366,0.393,1.213,0.43,0.43
+BANKSY 0.2 + Leiden,cDC1 | MES1,1.0,55.0,2.265,4.296,0.836,0.866,0.874,0.801,1.062,0.87,0.87
