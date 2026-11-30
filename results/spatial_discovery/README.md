@@ -584,7 +584,7 @@ NSCLC, next to a tumor cell, section 28 (ground truth across the 4 sections;
 | BANKSY 0.2 + Leiden | 0.85 | 0.76 |
 | Cells sorted by niche-gene score | 0.81 | 0.68 |
 
-- **First place where scProto with a spatial graph is clearly above the expression baselines**:
+- **scProto with a spatial graph is above the unscaled expression baselines here** (see section 12: against a scaled baseline the gain disappears):
   macrophages next to tumor cells, 0.65 to 0.70 on three seeds against 0.52 to 0.54 for Leiden
   and SEACells and 0.58 for its own expression-graph control. Fibroblasts: a smaller gain
   (0.79 against 0.74). scVIVA and BANKSY 0.2 are still a little higher.
@@ -608,7 +608,7 @@ cells; next to a fibroblast: macrophages, tumor cells; folders `signal_kept_prox
 
 scProto with the spatial graph is above the three expression-only groupings in 5 of 7
 comparisons and level in 2 (next to a fibroblast). The gain is modest (about +0.07), and
-scVIVA and BANKSY 0.2 keep more.
+scVIVA and BANKSY 0.2 keep more. Leiden on gene-scaled PCA, added later, reaches 0.73 (section 12).
 
 Vannan, next to an activated fibrotic fibroblast, 11 cell types, two samples
 (`vannan2025_xenium/signal_kept_proximity_fb_strict_*/`; ground truth across 35 patients):
@@ -625,7 +625,72 @@ Vannan, next to an activated fibrotic fibroblast, 11 cell types, two samples
 - Yates esophagus, next to a carcinoma cell: only 6 pairs with mostly technical genes
   (SOX2-OT, SNHG15); not usable.
 
-## 12. What is not done
+## 12. Fair baselines, and what scProto adds after that (2026-11-30)
+
+**Scaling genes before the PCA changes the expression baselines a lot.** `make_groups.py --method pca`
+and the repo's `compute_pca` use log-normalized expression without scaling, so highly expressed
+genes dominate. With every gene z-scored (`--scale`; the BANKSY pipeline does the same, so
+"BANKSY at spatial weight 0" is another scaled expression baseline):
+
+| Sample | Measure | Leiden, unscaled | Leiden, genes z-scored | BANKSY weight 0 | BANKSY 0.05 | BANKSY 0.2 |
+|---|---|---|---|---|---|---|
+| Zeng, 4 mice | astrocytes / microglia | 0.25 / 0.40 | 0.36 / 0.64 | 0.34 / 0.66 | 0.38 / 0.65 | 0.42 / 0.56 |
+| Zeng | purity | 0.80 | 0.90 | 0.89 | 0.90 | 0.87 |
+| NSCLC section 28 | regional / contact | 0.81 / 0.68 | 0.85 / 0.73 | 0.82 / 0.72 | 0.90 / 0.80 | 0.99 / 0.86 |
+| NSCLC | purity | 0.82 | 0.90 | 0.90 | 0.90 | 0.89 |
+| Vannan VUILD110LA | regional / contact (mean) | 0.73 / 0.47 | 0.74 / 0.65 | | | 0.87 / 0.71 |
+| Vannan VUILD106MA | regional / contact (mean) | 0.72 / 0.54 | 0.70 / 0.68 | | | 0.85 / 0.72 |
+
+SEACells on Zeng: 0.20 / 0.33 unscaled, 0.38 / 0.67 with genes z-scored (purity 0.81, 0.89).
+
+- **On Zeng, space adds nothing once genes are scaled**: BANKSY at weight 0 equals weights 0.05
+  to 0.2, and equals Leiden on scaled PCA and Leiden on scVI (0.40 / 0.53). The earlier
+  reading "BANKSY 0.2 doubles what expression keeps" (section 11) compared against an unscaled
+  baseline and is withdrawn for Zeng. What remains on Zeng is the distance to the ceiling
+  for astrocytes (about 0.4 against 0.86), which no method here closes.
+- **On NSCLC and Vannan space does add**: from weight 0 to 0.1 the NSCLC contact score goes
+  from 0.72 to 0.85 and the regional one from 0.82 to 0.97, with no loss of purity. Vannan:
+  0.74 to 0.87 regional, 0.65 to 0.71 contact.
+- scVIVA: 0.92 / 0.81 on NSCLC (purity 0.93), 0.84 / 0.62 and 0.84 / 0.72 on the two Vannan
+  samples, but 0.14 / 0.18 on Zeng, where it does worse than any expression grouping.
+
+**scProto configurations tried overnight** (trainer worktree, `RUN_LOG.md`; all one seed unless said):
+
+| Configuration | Planted 2.8-fold: lift / own groups | NSCLC regional / contact / purity | Zeng astrocytes / microglia / purity |
+|---|---|---|---|
+| v0: 8-d latent, expression-only graph | 3.60 / 32% | 0.71 / 0.67 / 0.82 (2 seeds) | 0.31 / 0.42 / 0.84 |
+| v0: 8-d latent, BANKSY 0.8 graph | 3.95 / 42% | 0.83 / 0.75 / 0.78 (3 seeds) | 0.22 / 0.26 / 0.78 |
+| 8-d, BANKSY 0.2 graph | | 0.86 / 0.73 / 0.84 | |
+| 8-d, all prototypes from Leiden communities | 3.98 / 36% | | |
+| 32-d latent, BANKSY 0.8 graph | 4.94 / 50% | 0.86 / 0.73 / 0.78 | 0.38 / 0.49 / 0.73 |
+| 32-d latent, BANKSY 0.2 graph | | 0.82 / 0.75 / 0.84 | 0.39 / 0.53 / 0.81; seed 32: 0.39 / 0.51 / 0.82 |
+| 32-d, BANKSY 0.2 graph, gene-scaled input | | | 0.32 / 0.56 / 0.84 |
+| 32-d, expression-only graph, gene-scaled input | | | 0.26 / 0.56 / 0.84 |
+| For comparison: Leiden on scaled PCA | 5.70 / 64% (unscaled PCA) | 0.85 / 0.73 / 0.90 | 0.36 / 0.64 / 0.90 |
+| For comparison: BANKSY 0.1 + Leiden | | 0.97 / 0.85 / 0.90 | 0.41 / 0.62 / 0.90 |
+
+- **Against the fair expression baseline scProto has no advantage yet.** NSCLC contact niches:
+  0.73 to 0.76 for the scProto runs with a spatial graph against 0.73 for Leiden on scaled
+  PCA, at lower purity (0.78 to 0.84 against 0.90). The "+0.07 over expression groupings" in
+  section 11 was against the unscaled baselines.
+- **The spatial graph does help scProto relative to its own expression-graph control**
+  (NSCLC contact 0.75 against 0.67; Zeng astrocytes with scaled input 0.32 against 0.26), so
+  the mechanism works; it starts from a weaker expression model than plain scaled PCA.
+- **Model capacity matters.** The CVAE is 960 genes to one hidden layer of 31 units to an 8-d
+  latent (scPoli defaults). A 32-d latent raises the planted score from 3.95 to 4.94 and
+  rescues Zeng with a spatial graph (0.22 to 0.38), but 5.6% of prototypes die on NSCLC.
+- With the heavy BANKSY 0.8 graph and the 8-d latent, scProto on Zeng is below every
+  expression grouping: cohesion with neighbours of other cell types cannot be satisfied by an
+  encoder that sees only the cell's own expression, and costs purity.
+- Gene-scaled input to the CVAE does not help on Zeng (0.32 against 0.39 for astrocytes).
+- Two simple ideas tested as plain Leiden groupings, both negative on Zeng: letting space
+  choose genes (0.30) and adding spatial edges between cells of the same coarse cluster
+  (0.14; on NSCLC it helps: 0.89 / 0.75).
+- SEACells timing: with the repo baseline's sparse kernel it takes 1 to 2 minutes for a mouse
+  of 9,000 cells, but on 58,000 cells it had finished about 10 iterations after 2 hours and
+  was stopped. scProto takes 75 minutes there.
+
+## 13. What is not done
 
 - scProto, SEACells and scVIVA were run on one NSCLC section only (sections 7 to 10); not yet
   in the pipeline on the other datasets.
