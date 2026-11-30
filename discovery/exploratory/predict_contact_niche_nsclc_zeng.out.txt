@@ -1,0 +1,20 @@
+NSCLC Macrophages next to Tumor cells: all genes        held-out AUC mean 0.90 range 0.88-0.92 folds 6
+NSCLC Macrophages next to Tumor cells: without 603 genes higher in neighbour held-out AUC mean 0.87 range 0.84-0.88 folds 6
+NSCLC Fibroblasts next to Tumor cells: all genes        held-out AUC mean 0.90 range 0.87-0.92 folds 6
+NSCLC Fibroblasts next to Tumor cells: without 689 genes higher in neighbour held-out AUC mean 0.88 range 0.86-0.91 folds 6
+NSCLC Cytotoxic T cells next to Tumor cells: all genes  held-out AUC mean 0.79 range 0.77-0.82 folds 6
+NSCLC Cytotoxic T cells next to Tumor cells: without 413 genes higher in neighbour held-out AUC mean 0.74 range 0.69-0.77 folds 6
+NSCLC Macrophages next to Cytotoxic T cells: all genes  held-out AUC mean 0.83 range 0.81-0.85 folds 6
+NSCLC Macrophages next to Cytotoxic T cells: without 676 genes higher in neighbour held-out AUC mean 0.82 range 0.79-0.85 folds 6
+NSCLC Fibroblasts next to Cytotoxic T cells: all genes  held-out AUC mean 0.83 range 0.78-0.86 folds 6
+NSCLC Fibroblasts next to Cytotoxic T cells: without 685 genes higher in neighbour held-out AUC mean 0.80 range 0.75-0.84 folds 6
+NSCLC Tumor cells next to Cytotoxic T cells: all genes  held-out AUC mean 0.85 range 0.84-0.86 folds 6
+NSCLC Tumor cells next to Cytotoxic T cells: without 547 genes higher in neighbour held-out AUC mean 0.85 range 0.84-0.86 folds 6
+NSCLC Macrophages next to Fibroblasts: all genes        held-out AUC mean 0.93 range 0.92-0.94 folds 6
+NSCLC Macrophages next to Fibroblasts: without 395 genes higher in neighbour held-out AUC mean 0.87 range 0.85-0.89 folds 6
+NSCLC Tumor cells next to Fibroblasts: all genes        held-out AUC mean 0.93 range 0.92-0.93 folds 6
+NSCLC Tumor cells next to Fibroblasts: without 271 genes higher in neighbour held-out AUC mean 0.92 range 0.91-0.93 folds 6
+NSCLC Cytotoxic T cells next to Fibroblasts: all genes  held-out AUC mean 0.85 range 0.82-0.88 folds 2
+NSCLC Cytotoxic T cells next to Fibroblasts: without 275 genes higher in neighbour held-out AUC mean 0.77 range 0.73-0.80 folds 2
+Zeng astrocytes 10-30 um vs >50, leave one mouse out    held-out AUC mean 0.63 range 0.61-0.67 folds 4
+Zeng microglia 0-10 um vs >50, leave one mouse out      held-out AUC mean 0.78 range 0.74-0.81 folds 3
