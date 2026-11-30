@@ -83,6 +83,14 @@ Leiden on expression PCA (genes z-scored),Alveolar cells | near,1.0,115.0,1.248,
 Leiden on expression PCA (genes z-scored),Fibroblasts | near,1.0,2843.0,1.213,1.501,0.891,0.73,0.724,0.749,0.951,0.73,0.73
 Leiden on expression PCA (genes z-scored),Macrophages | near,1.0,2569.0,1.09,1.299,0.934,0.624,0.631,0.621,1.167,0.62,0.62
 Leiden on expression PCA (genes z-scored),Monocytes | near,1.0,266.0,1.254,1.875,0.759,0.397,0.396,0.397,1.53,0.4,0.4
+scVIVA with unsupervised labels + Leiden,Alveolar cells | near,1.0,115.0,1.38,1.789,0.817,1.04,0.941,1.053,1.639,1.04,1.04
+scVIVA with unsupervised labels + Leiden,Fibroblasts | near,1.0,2843.0,1.296,1.501,0.927,0.896,0.895,0.889,0.951,0.9,0.9
+scVIVA with unsupervised labels + Leiden,Macrophages | near,1.0,2569.0,1.144,1.299,0.926,0.725,0.749,0.721,1.167,0.73,0.73
+scVIVA with unsupervised labels + Leiden,Monocytes | near,1.0,266.0,1.384,1.875,0.752,0.64,0.595,0.64,1.53,0.64,0.64
+Leiden on scVI (one sample),Alveolar cells | near,1.0,115.0,1.317,1.789,0.722,0.799,0.77,0.802,1.639,0.8,0.8
+Leiden on scVI (one sample),Fibroblasts | near,1.0,2843.0,1.221,1.501,0.907,0.693,0.705,0.679,0.951,0.69,0.69
+Leiden on scVI (one sample),Macrophages | near,1.0,2569.0,1.096,1.299,0.914,0.655,0.689,0.65,1.167,0.66,0.66
+Leiden on scVI (one sample),Monocytes | near,1.0,266.0,1.23,1.875,0.673,0.444,0.443,0.444,1.53,0.44,0.44
 BANKSY 0 + Leiden,Alveolar cells | near,1.0,115.0,1.195,1.789,0.87,0.835,0.841,0.931,1.639,0.84,0.84
 BANKSY 0 + Leiden,Fibroblasts | near,1.0,2843.0,1.211,1.501,0.889,0.721,0.72,0.74,0.951,0.72,0.72
 BANKSY 0 + Leiden,Macrophages | near,1.0,2569.0,1.09,1.299,0.944,0.595,0.615,0.591,1.167,0.59,0.59

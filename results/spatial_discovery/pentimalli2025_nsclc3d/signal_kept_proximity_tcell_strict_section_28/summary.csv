@@ -62,6 +62,12 @@ Same-type spatial edges (alpha 1) + Leiden,Tumor cells | near,1.0,905.0,2.618,3.
 Leiden on expression PCA (genes z-scored),Fibroblasts | near,1.0,4896.0,1.041,1.166,0.963,0.761,0.762,0.752,1.457,0.76,0.76
 Leiden on expression PCA (genes z-scored),Macrophages | near,1.0,3211.0,1.033,1.152,0.971,0.661,0.663,0.679,0.811,0.66,0.66
 Leiden on expression PCA (genes z-scored),Tumor cells | near,1.0,905.0,1.778,3.515,0.505,0.742,0.735,0.687,0.396,0.74,0.74
+scVIVA with unsupervised labels + Leiden,Fibroblasts | near,1.0,4896.0,1.063,1.166,0.958,0.895,0.897,0.888,1.457,0.9,0.9
+scVIVA with unsupervised labels + Leiden,Macrophages | near,1.0,3211.0,1.055,1.152,0.963,0.865,0.882,0.861,0.811,0.87,0.87
+scVIVA with unsupervised labels + Leiden,Tumor cells | near,1.0,905.0,2.13,3.515,0.634,0.772,0.767,0.782,0.396,0.77,0.77
+Leiden on scVI (one sample),Fibroblasts | near,1.0,4896.0,1.043,1.166,0.967,0.712,0.716,0.701,1.457,0.71,0.71
+Leiden on scVI (one sample),Macrophages | near,1.0,3211.0,1.035,1.152,0.967,0.618,0.644,0.629,0.811,0.62,0.62
+Leiden on scVI (one sample),Tumor cells | near,1.0,905.0,1.817,3.515,0.565,0.75,0.733,0.716,0.396,0.75,0.75
 BANKSY 0 + Leiden,Fibroblasts | near,1.0,4896.0,1.042,1.166,0.96,0.779,0.781,0.775,1.457,0.78,0.78
 BANKSY 0 + Leiden,Macrophages | near,1.0,3211.0,1.034,1.152,0.97,0.679,0.679,0.693,0.811,0.68,0.68
 BANKSY 0 + Leiden,Tumor cells | near,1.0,905.0,1.743,3.515,0.518,0.714,0.709,0.643,0.396,0.71,0.71
