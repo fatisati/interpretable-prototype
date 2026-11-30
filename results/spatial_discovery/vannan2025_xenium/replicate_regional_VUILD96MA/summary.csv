@@ -1,0 +1,19 @@
+method,comparison,strata,near_cells,enrichment,max_possible,near_in_near_majority,signal_kept,signal_kept_same_type,signal_kept_list_norm,mean_abs_log2fc_cells,signal_kept_min_stratum,signal_kept_max_stratum
+reference: random groups (cell types mixed; floor),Activated Fibrotic FBs | Fibrosis,1.0,1087.0,1.003,1.297,0.875,0.057,0.253,0.055,0.965,0.06,0.06
+reference: random groups (cell types mixed; floor),Alveolar FBs | Mixed Inflammation,1.0,165.0,1.201,15.36,0.097,0.006,0.082,0.001,0.402,0.01,0.01
+reference: random groups within cell type (floor),Activated Fibrotic FBs | Fibrosis,1.0,1087.0,1.001,1.297,1.0,0.022,0.022,0.023,0.965,0.02,0.02
+reference: random groups within cell type (floor),Alveolar FBs | Mixed Inflammation,1.0,165.0,0.964,15.36,0.0,0.004,0.004,0.0,0.402,0.0,0.0
+reference: groups by the niche label (ceiling),Activated Fibrotic FBs | Fibrosis,1.0,1087.0,1.297,1.297,1.0,1.0,1.0,1.0,0.965,1.0,1.0
+reference: groups by the niche label (ceiling),Alveolar FBs | Mixed Inflammation,1.0,165.0,15.36,15.36,1.0,1.0,1.0,1.0,0.402,1.0,1.0
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Activated Fibrotic FBs | Fibrosis,1.0,1087.0,1.085,1.297,0.933,0.927,0.927,0.65,0.965,0.93,0.93
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Alveolar FBs | Mixed Inflammation,1.0,165.0,1.512,15.36,0.0,0.962,0.962,0.964,0.402,0.96,0.96
+Leiden on expression PCA,Activated Fibrotic FBs | Fibrosis,1.0,1087.0,1.116,1.297,0.954,0.635,0.606,0.285,0.965,0.64,0.64
+Leiden on expression PCA,Alveolar FBs | Mixed Inflammation,1.0,165.0,2.731,15.36,0.085,0.756,0.637,0.754,0.402,0.76,0.76
+Leiden on expression PCA (genes z-scored),Activated Fibrotic FBs | Fibrosis,1.0,1087.0,1.147,1.297,0.954,0.824,0.791,0.604,0.965,0.82,0.82
+Leiden on expression PCA (genes z-scored),Alveolar FBs | Mixed Inflammation,1.0,165.0,4.541,15.36,0.224,0.717,0.622,0.719,0.402,0.72,0.72
+BANKSY 0 + Leiden,Activated Fibrotic FBs | Fibrosis,1.0,1087.0,1.143,1.297,0.946,0.815,0.762,0.597,0.965,0.81,0.81
+BANKSY 0 + Leiden,Alveolar FBs | Mixed Inflammation,1.0,165.0,4.384,15.36,0.261,0.62,0.554,0.62,0.402,0.62,0.62
+BANKSY 0.1 + Leiden,Activated Fibrotic FBs | Fibrosis,1.0,1087.0,1.175,1.297,0.974,0.885,0.849,0.669,0.965,0.89,0.89
+BANKSY 0.1 + Leiden,Alveolar FBs | Mixed Inflammation,1.0,165.0,5.726,15.36,0.461,0.824,0.713,0.819,0.402,0.82,0.82
+BANKSY 0.2 + Leiden,Activated Fibrotic FBs | Fibrosis,1.0,1087.0,1.194,1.297,0.971,0.868,0.833,0.722,0.965,0.87,0.87
+BANKSY 0.2 + Leiden,Alveolar FBs | Mixed Inflammation,1.0,165.0,7.801,15.36,0.576,0.912,0.732,0.888,0.402,0.91,0.91

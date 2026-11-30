@@ -1,0 +1,82 @@
+method,comparison,strata,near_cells,enrichment,max_possible,near_in_near_majority,signal_kept,signal_kept_same_type,signal_kept_list_norm,mean_abs_log2fc_cells,signal_kept_min_stratum,signal_kept_max_stratum
+reference: random groups (cell types mixed; floor),AT2 | near,1.0,175.0,0.875,1.54,0.909,0.071,0.421,0.071,0.445,0.07,0.07
+reference: random groups (cell types mixed; floor),Alveolar FBs | near,1.0,1277.0,0.984,2.389,0.483,0.019,0.073,-0.045,0.696,0.02,0.02
+reference: random groups (cell types mixed; floor),B cells | near,1.0,341.0,0.828,10.876,0.035,0.019,0.057,0.031,1.733,0.02,0.02
+reference: random groups (cell types mixed; floor),Basal | near,1.0,104.0,0.809,3.641,0.75,0.108,0.581,0.117,1.575,0.11,0.11
+reference: random groups (cell types mixed; floor),CD8+ T-cells | near,1.0,675.0,1.054,2.546,0.556,0.047,0.11,-0.046,0.607,0.05,0.05
+reference: random groups (cell types mixed; floor),Migratory DCs | near,1.0,66.0,0.497,2.985,0.848,0.093,0.645,0.09,1.09,0.09,0.09
+reference: random groups (cell types mixed; floor),Monocytes/MDMs | near,1.0,105.0,0.753,2.635,0.905,0.116,0.621,0.116,0.972,0.12,0.12
+reference: random groups (cell types mixed; floor),Proliferating FBs | near,1.0,84.0,0.713,1.783,0.929,0.047,0.778,0.018,1.186,0.05,0.05
+reference: random groups (cell types mixed; floor),Venous | near,1.0,239.0,0.945,5.277,0.439,0.178,0.367,0.164,0.399,0.18,0.18
+reference: random groups within cell type (floor),AT2 | near,1.0,175.0,0.991,1.54,0.949,-0.016,-0.016,-0.016,0.445,-0.02,-0.02
+reference: random groups within cell type (floor),Alveolar FBs | near,1.0,1277.0,1.003,2.389,0.234,0.01,0.01,-0.011,0.696,0.01,0.01
+reference: random groups within cell type (floor),B cells | near,1.0,341.0,0.961,10.876,0.0,0.008,0.008,0.011,1.733,0.01,0.01
+reference: random groups within cell type (floor),Basal | near,1.0,104.0,0.953,3.641,0.0,-0.003,-0.003,-0.003,1.575,-0.0,-0.0
+reference: random groups within cell type (floor),CD8+ T-cells | near,1.0,675.0,1.002,2.546,0.15,0.017,0.017,0.015,0.607,0.02,0.02
+reference: random groups within cell type (floor),Migratory DCs | near,1.0,66.0,0.948,2.985,0.0,-0.003,-0.003,-0.003,1.09,-0.0,-0.0
+reference: random groups within cell type (floor),Monocytes/MDMs | near,1.0,105.0,0.975,2.635,0.0,0.038,0.038,0.036,0.972,0.04,0.04
+reference: random groups within cell type (floor),Proliferating FBs | near,1.0,84.0,0.998,1.783,0.821,0.026,0.026,-0.029,1.186,0.03,0.03
+reference: random groups within cell type (floor),Venous | near,1.0,239.0,0.989,5.277,0.0,0.019,0.019,0.019,0.399,0.02,0.02
+reference: groups by the niche label (ceiling),AT2 | near,1.0,175.0,1.54,1.54,1.0,1.0,1.0,1.0,0.445,1.0,1.0
+reference: groups by the niche label (ceiling),Alveolar FBs | near,1.0,1277.0,2.389,2.389,1.0,1.0,1.0,1.0,0.696,1.0,1.0
+reference: groups by the niche label (ceiling),B cells | near,1.0,341.0,10.876,10.876,1.0,1.0,1.0,1.0,1.733,1.0,1.0
+reference: groups by the niche label (ceiling),Basal | near,1.0,104.0,3.641,3.641,1.0,1.0,1.0,1.0,1.575,1.0,1.0
+reference: groups by the niche label (ceiling),CD8+ T-cells | near,1.0,675.0,2.546,2.546,1.0,1.0,1.0,1.0,0.607,1.0,1.0
+reference: groups by the niche label (ceiling),Migratory DCs | near,1.0,66.0,2.985,2.985,1.0,1.0,1.0,1.0,1.09,1.0,1.0
+reference: groups by the niche label (ceiling),Monocytes/MDMs | near,1.0,105.0,2.635,2.635,1.0,1.0,1.0,1.0,0.972,1.0,1.0
+reference: groups by the niche label (ceiling),Proliferating FBs | near,1.0,84.0,1.783,1.783,1.0,1.0,1.0,1.0,1.186,1.0,1.0
+reference: groups by the niche label (ceiling),Venous | near,1.0,239.0,5.277,5.277,1.0,1.0,1.0,1.0,0.399,1.0,1.0
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),AT2 | near,1.0,175.0,1.025,1.54,0.771,0.818,0.818,0.818,0.445,0.82,0.82
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Alveolar FBs | near,1.0,1277.0,1.19,2.389,0.502,0.836,0.836,0.662,0.696,0.84,0.84
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),B cells | near,1.0,341.0,1.642,10.876,0.0,0.587,0.587,0.312,1.733,0.59,0.59
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Basal | near,1.0,104.0,1.966,3.641,0.452,0.855,0.855,0.849,1.575,0.86,0.86
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),CD8+ T-cells | near,1.0,675.0,1.166,2.546,0.484,0.977,0.977,-0.381,0.607,0.98,0.98
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Migratory DCs | near,1.0,66.0,1.381,2.985,0.561,0.899,0.899,0.935,1.09,0.9,0.9
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Monocytes/MDMs | near,1.0,105.0,1.136,2.635,0.524,0.691,0.691,0.676,0.972,0.69,0.69
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Proliferating FBs | near,1.0,84.0,1.269,1.783,0.821,0.964,0.964,0.809,1.186,0.96,0.96
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Venous | near,1.0,239.0,1.139,5.277,0.0,1.052,1.052,0.949,0.399,1.05,1.05
+Leiden on expression PCA,AT2 | near,1.0,175.0,1.263,1.54,0.92,0.606,0.563,0.606,0.445,0.61,0.61
+Leiden on expression PCA,Alveolar FBs | near,1.0,1277.0,1.588,2.389,0.715,0.983,0.861,0.486,0.696,0.98,0.98
+Leiden on expression PCA,B cells | near,1.0,341.0,3.951,10.876,0.37,0.533,0.523,0.467,1.733,0.53,0.53
+Leiden on expression PCA,Basal | near,1.0,104.0,1.973,3.641,0.51,0.491,0.638,0.548,1.575,0.49,0.49
+Leiden on expression PCA,CD8+ T-cells | near,1.0,675.0,1.717,2.546,0.71,0.984,1.039,0.158,0.607,0.98,0.98
+Leiden on expression PCA,Migratory DCs | near,1.0,66.0,1.68,2.985,0.667,0.795,0.912,0.795,1.09,0.8,0.8
+Leiden on expression PCA,Monocytes/MDMs | near,1.0,105.0,1.577,2.635,0.657,0.667,0.646,0.665,0.972,0.67,0.67
+Leiden on expression PCA,Proliferating FBs | near,1.0,84.0,1.48,1.783,0.929,1.088,0.956,0.913,1.186,1.09,1.09
+Leiden on expression PCA,Venous | near,1.0,239.0,1.669,5.277,0.347,0.32,0.451,0.435,0.399,0.32,0.32
+Leiden on expression PCA (genes z-scored),AT2 | near,1.0,175.0,1.166,1.54,0.891,0.802,0.788,0.802,0.445,0.8,0.8
+Leiden on expression PCA (genes z-scored),Alveolar FBs | near,1.0,1277.0,1.557,2.389,0.705,0.76,0.679,-0.155,0.696,0.76,0.76
+Leiden on expression PCA (genes z-scored),B cells | near,1.0,341.0,3.655,10.876,0.243,0.71,0.722,0.753,1.733,0.71,0.71
+Leiden on expression PCA (genes z-scored),Basal | near,1.0,104.0,2.04,3.641,0.49,0.694,0.674,0.671,1.575,0.69,0.69
+Leiden on expression PCA (genes z-scored),CD8+ T-cells | near,1.0,675.0,1.494,2.546,0.631,0.83,0.94,0.109,0.607,0.83,0.83
+Leiden on expression PCA (genes z-scored),Migratory DCs | near,1.0,66.0,1.544,2.985,0.515,0.851,0.909,0.839,1.09,0.85,0.85
+Leiden on expression PCA (genes z-scored),Monocytes/MDMs | near,1.0,105.0,1.388,2.635,0.619,0.822,0.853,0.82,0.972,0.82,0.82
+Leiden on expression PCA (genes z-scored),Proliferating FBs | near,1.0,84.0,1.409,1.783,0.869,0.981,1.013,0.813,1.186,0.98,0.98
+Leiden on expression PCA (genes z-scored),Venous | near,1.0,239.0,1.352,5.277,0.151,0.578,0.645,0.528,0.399,0.58,0.58
+BANKSY 0 + Leiden,AT2 | near,1.0,175.0,1.105,1.54,0.954,0.731,0.678,0.731,0.445,0.73,0.73
+BANKSY 0 + Leiden,Alveolar FBs | near,1.0,1277.0,1.522,2.389,0.649,0.73,0.631,0.019,0.696,0.73,0.73
+BANKSY 0 + Leiden,B cells | near,1.0,341.0,3.667,10.876,0.27,0.689,0.688,0.731,1.733,0.69,0.69
+BANKSY 0 + Leiden,Basal | near,1.0,104.0,2.004,3.641,0.452,0.659,0.656,0.648,1.575,0.66,0.66
+BANKSY 0 + Leiden,CD8+ T-cells | near,1.0,675.0,1.489,2.546,0.591,0.865,0.935,0.021,0.607,0.87,0.87
+BANKSY 0 + Leiden,Migratory DCs | near,1.0,66.0,1.434,2.985,0.561,0.869,0.859,0.853,1.09,0.87,0.87
+BANKSY 0 + Leiden,Monocytes/MDMs | near,1.0,105.0,1.344,2.635,0.6,0.701,0.73,0.695,0.972,0.7,0.7
+BANKSY 0 + Leiden,Proliferating FBs | near,1.0,84.0,1.377,1.783,0.857,0.914,0.938,0.959,1.186,0.91,0.91
+BANKSY 0 + Leiden,Venous | near,1.0,239.0,1.423,5.277,0.105,0.327,0.346,0.333,0.399,0.33,0.33
+BANKSY 0.1 + Leiden,AT2 | near,1.0,175.0,1.202,1.54,0.943,1.046,0.996,1.046,0.445,1.05,1.05
+BANKSY 0.1 + Leiden,Alveolar FBs | near,1.0,1277.0,1.673,2.389,0.731,0.848,0.759,-0.012,0.696,0.85,0.85
+BANKSY 0.1 + Leiden,B cells | near,1.0,341.0,4.463,10.876,0.331,0.777,0.777,0.821,1.733,0.78,0.78
+BANKSY 0.1 + Leiden,Basal | near,1.0,104.0,2.148,3.641,0.644,0.816,0.78,0.8,1.575,0.82,0.82
+BANKSY 0.1 + Leiden,CD8+ T-cells | near,1.0,675.0,1.645,2.546,0.671,0.913,0.97,0.209,0.607,0.91,0.91
+BANKSY 0.1 + Leiden,Migratory DCs | near,1.0,66.0,1.611,2.985,0.576,0.975,0.944,0.978,1.09,0.98,0.98
+BANKSY 0.1 + Leiden,Monocytes/MDMs | near,1.0,105.0,1.564,2.635,0.638,0.836,0.884,0.83,0.972,0.84,0.84
+BANKSY 0.1 + Leiden,Proliferating FBs | near,1.0,84.0,1.443,1.783,0.881,0.954,1.013,0.964,1.186,0.95,0.95
+BANKSY 0.1 + Leiden,Venous | near,1.0,239.0,1.786,5.277,0.276,0.395,0.408,0.389,0.399,0.39,0.39
+BANKSY 0.2 + Leiden,AT2 | near,1.0,175.0,1.33,1.54,0.909,1.194,1.147,1.194,0.445,1.19,1.19
+BANKSY 0.2 + Leiden,Alveolar FBs | near,1.0,1277.0,1.746,2.389,0.743,0.92,0.815,-0.021,0.696,0.92,0.92
+BANKSY 0.2 + Leiden,B cells | near,1.0,341.0,5.464,10.876,0.548,0.93,0.947,0.962,1.733,0.93,0.93
+BANKSY 0.2 + Leiden,Basal | near,1.0,104.0,2.353,3.641,0.615,0.864,0.84,0.833,1.575,0.86,0.86
+BANKSY 0.2 + Leiden,CD8+ T-cells | near,1.0,675.0,1.715,2.546,0.69,0.884,0.955,0.148,0.607,0.88,0.88
+BANKSY 0.2 + Leiden,Migratory DCs | near,1.0,66.0,1.521,2.985,0.606,0.939,0.893,0.932,1.09,0.94,0.94
+BANKSY 0.2 + Leiden,Monocytes/MDMs | near,1.0,105.0,1.869,2.635,0.848,0.926,0.997,0.924,0.972,0.93,0.93
+BANKSY 0.2 + Leiden,Proliferating FBs | near,1.0,84.0,1.456,1.783,0.821,0.955,0.968,0.972,1.186,0.95,0.95
+BANKSY 0.2 + Leiden,Venous | near,1.0,239.0,2.053,5.277,0.36,0.37,0.44,0.398,0.399,0.37,0.37

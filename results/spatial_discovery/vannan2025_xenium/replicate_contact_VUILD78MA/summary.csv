@@ -1,0 +1,37 @@
+method,comparison,strata,near_cells,enrichment,max_possible,near_in_near_majority,signal_kept,signal_kept_same_type,signal_kept_list_norm,mean_abs_log2fc_cells,signal_kept_min_stratum,signal_kept_max_stratum
+reference: random groups (cell types mixed; floor),AT2 | near,1.0,100.0,1.696,9.525,0.31,-0.027,0.13,0.007,0.453,-0.03,-0.03
+reference: random groups (cell types mixed; floor),Alveolar FBs | near,1.0,231.0,0.798,11.13,0.026,0.049,0.12,0.101,0.475,0.05,0.05
+reference: random groups (cell types mixed; floor),Basal | near,1.0,101.0,0.499,24.94,0.0,0.066,0.092,0.059,0.855,0.07,0.07
+reference: random groups (cell types mixed; floor),Venous | near,1.0,84.0,0.717,15.952,0.048,0.187,0.279,0.188,0.637,0.19,0.19
+reference: random groups within cell type (floor),AT2 | near,1.0,100.0,1.177,9.525,0.0,0.018,0.018,0.06,0.453,0.02,0.02
+reference: random groups within cell type (floor),Alveolar FBs | near,1.0,231.0,0.973,11.13,0.0,0.007,0.007,0.012,0.475,0.01,0.01
+reference: random groups within cell type (floor),Basal | near,1.0,101.0,0.856,24.94,0.0,0.023,0.023,0.018,0.855,0.02,0.02
+reference: random groups within cell type (floor),Venous | near,1.0,84.0,1.112,15.952,0.0,0.056,0.056,0.059,0.637,0.06,0.06
+reference: groups by the niche label (ceiling),AT2 | near,1.0,100.0,9.525,9.525,1.0,1.0,1.0,1.0,0.453,1.0,1.0
+reference: groups by the niche label (ceiling),Alveolar FBs | near,1.0,231.0,11.13,11.13,1.0,1.0,1.0,1.0,0.475,1.0,1.0
+reference: groups by the niche label (ceiling),Basal | near,1.0,101.0,24.94,24.94,1.0,1.0,1.0,1.0,0.855,1.0,1.0
+reference: groups by the niche label (ceiling),Venous | near,1.0,84.0,15.952,15.952,1.0,1.0,1.0,1.0,0.637,1.0,1.0
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),AT2 | near,1.0,100.0,1.101,9.525,0.0,0.897,0.897,0.556,0.453,0.9,0.9
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Alveolar FBs | near,1.0,231.0,1.174,11.13,0.0,0.72,0.72,0.175,0.475,0.72,0.72
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Basal | near,1.0,101.0,1.331,24.94,0.0,0.818,0.818,0.714,0.855,0.82,0.82
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Venous | near,1.0,84.0,1.581,15.952,0.0,1.068,1.068,1.072,0.637,1.07,1.07
+Leiden on expression PCA,AT2 | near,1.0,100.0,1.448,9.525,0.06,0.336,0.433,0.283,0.453,0.34,0.34
+Leiden on expression PCA,Alveolar FBs | near,1.0,231.0,2.875,11.13,0.165,0.974,0.898,0.726,0.475,0.97,0.97
+Leiden on expression PCA,Basal | near,1.0,101.0,1.954,24.94,0.03,0.575,0.541,0.602,0.855,0.57,0.57
+Leiden on expression PCA,Venous | near,1.0,84.0,1.425,15.952,0.024,0.399,0.444,0.476,0.637,0.4,0.4
+Leiden on expression PCA (genes z-scored),AT2 | near,1.0,100.0,1.363,9.525,0.01,0.712,0.738,0.585,0.453,0.71,0.71
+Leiden on expression PCA (genes z-scored),Alveolar FBs | near,1.0,231.0,2.637,11.13,0.147,0.927,0.776,0.661,0.475,0.93,0.93
+Leiden on expression PCA (genes z-scored),Basal | near,1.0,101.0,1.38,24.94,0.03,0.69,0.698,0.677,0.855,0.69,0.69
+Leiden on expression PCA (genes z-scored),Venous | near,1.0,84.0,1.362,15.952,0.012,0.591,0.619,0.6,0.637,0.59,0.59
+BANKSY 0 + Leiden,AT2 | near,1.0,100.0,1.654,9.525,0.11,0.516,0.617,0.454,0.453,0.52,0.52
+BANKSY 0 + Leiden,Alveolar FBs | near,1.0,231.0,2.743,11.13,0.169,0.914,0.762,0.723,0.475,0.91,0.91
+BANKSY 0 + Leiden,Basal | near,1.0,101.0,1.45,24.94,0.01,0.683,0.675,0.661,0.855,0.68,0.68
+BANKSY 0 + Leiden,Venous | near,1.0,84.0,1.184,15.952,0.036,0.626,0.662,0.642,0.637,0.63,0.63
+BANKSY 0.1 + Leiden,AT2 | near,1.0,100.0,1.675,9.525,0.11,0.688,0.748,0.519,0.453,0.69,0.69
+BANKSY 0.1 + Leiden,Alveolar FBs | near,1.0,231.0,2.986,11.13,0.156,0.975,0.841,0.838,0.475,0.98,0.98
+BANKSY 0.1 + Leiden,Basal | near,1.0,101.0,1.555,24.94,0.03,0.687,0.688,0.692,0.855,0.69,0.69
+BANKSY 0.1 + Leiden,Venous | near,1.0,84.0,1.327,15.952,0.012,0.713,0.726,0.726,0.637,0.71,0.71
+BANKSY 0.2 + Leiden,AT2 | near,1.0,100.0,2.239,9.525,0.18,0.913,1.003,0.751,0.453,0.91,0.91
+BANKSY 0.2 + Leiden,Alveolar FBs | near,1.0,231.0,3.368,11.13,0.277,1.046,0.878,0.792,0.475,1.05,1.05
+BANKSY 0.2 + Leiden,Basal | near,1.0,101.0,1.919,24.94,0.03,0.678,0.656,0.664,0.855,0.68,0.68
+BANKSY 0.2 + Leiden,Venous | near,1.0,84.0,2.162,15.952,0.024,0.801,0.814,0.791,0.637,0.8,0.8

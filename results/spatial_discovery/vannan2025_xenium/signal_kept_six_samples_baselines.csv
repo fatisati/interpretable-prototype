@@ -1,0 +1,61 @@
+sample,kind,method,mean,median,n,purity
+VUILD110LA,regional,Leiden on expression PCA,0.732,0.75,12,0.644
+VUILD110LA,regional,Leiden on expression PCA (genes z-scored),0.74,0.754,12,0.731
+VUILD110LA,regional,BANKSY 0 + Leiden,0.752,0.734,12,0.735
+VUILD110LA,regional,BANKSY 0.1 + Leiden,0.831,0.816,12,0.731
+VUILD110LA,regional,BANKSY 0.2 + Leiden,0.867,0.874,12,0.72
+VUILD110LA,contact,Leiden on expression PCA,0.469,0.519,11,0.644
+VUILD110LA,contact,Leiden on expression PCA (genes z-scored),0.647,0.635,11,0.731
+VUILD110LA,contact,BANKSY 0 + Leiden,0.61,0.648,11,0.735
+VUILD110LA,contact,BANKSY 0.1 + Leiden,0.685,0.766,11,0.731
+VUILD110LA,contact,BANKSY 0.2 + Leiden,0.714,0.76,11,0.72
+VUILD106MA,regional,Leiden on expression PCA,0.717,0.794,9,0.663
+VUILD106MA,regional,Leiden on expression PCA (genes z-scored),0.697,0.654,9,0.765
+VUILD106MA,regional,BANKSY 0 + Leiden,0.661,0.641,9,0.768
+VUILD106MA,regional,BANKSY 0.1 + Leiden,0.791,0.768,9,0.768
+VUILD106MA,regional,BANKSY 0.2 + Leiden,0.848,0.86,9,0.758
+VUILD106MA,contact,Leiden on expression PCA,0.542,0.553,11,0.663
+VUILD106MA,contact,Leiden on expression PCA (genes z-scored),0.679,0.727,11,0.765
+VUILD106MA,contact,BANKSY 0 + Leiden,0.649,0.717,11,0.768
+VUILD106MA,contact,BANKSY 0.1 + Leiden,0.701,0.791,11,0.768
+VUILD106MA,contact,BANKSY 0.2 + Leiden,0.721,0.866,11,0.758
+VUILD115MA,regional,Leiden on expression PCA,0.554,0.663,7,0.619
+VUILD115MA,regional,Leiden on expression PCA (genes z-scored),0.515,0.398,7,0.728
+VUILD115MA,regional,BANKSY 0 + Leiden,0.453,0.388,7,0.74
+VUILD115MA,regional,BANKSY 0.1 + Leiden,0.541,0.576,7,0.738
+VUILD115MA,regional,BANKSY 0.2 + Leiden,0.613,0.708,7,0.729
+VUILD115MA,contact,Leiden on expression PCA,0.593,0.481,10,0.619
+VUILD115MA,contact,Leiden on expression PCA (genes z-scored),0.732,0.772,10,0.728
+VUILD115MA,contact,BANKSY 0 + Leiden,0.717,0.758,10,0.74
+VUILD115MA,contact,BANKSY 0.1 + Leiden,0.783,0.822,10,0.738
+VUILD115MA,contact,BANKSY 0.2 + Leiden,0.809,0.846,10,0.729
+VUILD96MA,regional,Leiden on expression PCA,0.696,0.696,2,0.754
+VUILD96MA,regional,Leiden on expression PCA (genes z-scored),0.77,0.77,2,0.813
+VUILD96MA,regional,BANKSY 0 + Leiden,0.718,0.718,2,0.823
+VUILD96MA,regional,BANKSY 0.1 + Leiden,0.854,0.854,2,0.816
+VUILD96MA,regional,BANKSY 0.2 + Leiden,0.89,0.89,2,0.804
+VUILD96MA,contact,Leiden on expression PCA,0.497,0.312,7,0.754
+VUILD96MA,contact,Leiden on expression PCA (genes z-scored),0.661,0.605,7,0.813
+VUILD96MA,contact,BANKSY 0 + Leiden,0.567,0.475,7,0.823
+VUILD96MA,contact,BANKSY 0.1 + Leiden,0.601,0.593,7,0.816
+VUILD96MA,contact,BANKSY 0.2 + Leiden,0.604,0.657,7,0.804
+VUILD107MA,regional,Leiden on expression PCA,0.854,0.765,5,0.724
+VUILD107MA,regional,Leiden on expression PCA (genes z-scored),0.66,0.691,5,0.794
+VUILD107MA,regional,BANKSY 0 + Leiden,0.582,0.484,5,0.785
+VUILD107MA,regional,BANKSY 0.1 + Leiden,0.702,0.686,5,0.79
+VUILD107MA,regional,BANKSY 0.2 + Leiden,0.808,0.802,5,0.779
+VUILD107MA,contact,Leiden on expression PCA,0.719,0.667,9,0.724
+VUILD107MA,contact,Leiden on expression PCA (genes z-scored),0.781,0.802,9,0.794
+VUILD107MA,contact,BANKSY 0 + Leiden,0.721,0.73,9,0.785
+VUILD107MA,contact,BANKSY 0.1 + Leiden,0.84,0.848,9,0.79
+VUILD107MA,contact,BANKSY 0.2 + Leiden,0.887,0.926,9,0.779
+VUILD78MA,regional,Leiden on expression PCA,0.602,0.602,2,0.673
+VUILD78MA,regional,Leiden on expression PCA (genes z-scored),0.457,0.457,2,0.748
+VUILD78MA,regional,BANKSY 0 + Leiden,0.436,0.436,2,0.764
+VUILD78MA,regional,BANKSY 0.1 + Leiden,0.524,0.524,2,0.758
+VUILD78MA,regional,BANKSY 0.2 + Leiden,0.682,0.682,2,0.75
+VUILD78MA,contact,Leiden on expression PCA,0.571,0.487,4,0.673
+VUILD78MA,contact,Leiden on expression PCA (genes z-scored),0.73,0.701,4,0.748
+VUILD78MA,contact,BANKSY 0 + Leiden,0.685,0.655,4,0.764
+VUILD78MA,contact,BANKSY 0.1 + Leiden,0.766,0.7,4,0.758
+VUILD78MA,contact,BANKSY 0.2 + Leiden,0.86,0.857,4,0.75

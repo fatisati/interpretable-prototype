@@ -28,7 +28,8 @@ What the numbers say (one seed and one sample per dataset unless stated):
 Findings:
 1. **Preprocessing was hiding half of the "gap".** Scaling genes before the PCA lifts the
    expression baselines everywhere, most on sparse data (Zeng microglia 0.40 to 0.64, SEACells
-   0.33 to 0.67). Every comparison must use the scaled baseline.
+   0.33 to 0.67). It is not uniform (on Vannan scaling helps contact niches and lowers the
+   regional score), so every comparison reports both and uses the better one.
 2. **Space helps on NSCLC and Vannan, not on Zeng.** With coordinates, BANKSY at a small weight
    adds about 0.12 on NSCLC and Vannan at no cost in purity. On Zeng, BANKSY at weight 0 equals
    BANKSY at 0.2.
@@ -86,7 +87,8 @@ before anything else is run.
 
 - Every method writes `assignments.csv` (`cell_id`, `group`); `signal_kept.py` reads only that.
 - Always report: floor, both ceilings, cell-type purity, number of groups.
-- Expression baselines use gene-scaled input (Leiden and SEACells on scaled PCA; Leiden on scVI).
+- Expression baselines are run with and without gene scaling (Leiden and SEACells), plus Leiden
+  on scVI; a method is compared with the best of them.
 - Differences under 0.05 to 0.10 are within what a rerun or a seed changes; claims need seeds
   and several samples.
 - Ground truth: pseudobulk + DESeq2 where samples allow (decision record 0003), the paired
