@@ -1,0 +1,35 @@
+cell_type,niche,cells_in_niche_all_patients,patients_tested,cells_in,cells_out,tested,genes_changed,genes_changed_not_flagged,up_not_flagged,down_not_flagged,top_genes_not_flagged
+Tumor cells,near,14527,6,14527,1231,True,17.0,17.0,8.0,9.0,"EPCAM(-0.31), HLA.B(+0.28), CLDN4(-0.24), HLA.DQA1(+0.24), CDH1(-0.23), AREG(-0.23), COL3A1(+0.22), CEACAM6(-0.22)"
+Macrophages,near,26807,6,26807,1233,True,15.0,15.0,5.0,10.0,"COL1A1(+0.48), CD68(-0.37), COL3A1(+0.29), VIM(-0.27), LYZ(-0.25), GLUL(-0.23), SERPINA1(-0.22), GPNMB(-0.22)"
+Tumor cells,far,1231,6,1231,14527,True,17.0,14.0,9.0,5.0,"EPCAM(+0.31), HLA.B(-0.28), CLDN4(+0.24), HLA.DQA1(-0.24), CDH1(+0.23), AREG(+0.23), CEACAM6(+0.22), ANXA1(+0.20)"
+Macrophages,far,1233,6,1233,26807,True,15.0,8.0,8.0,0.0,"CD68(+0.37), VIM(+0.27), LYZ(+0.25), GLUL(+0.23), GPNMB(+0.22), B2M(+0.20), MARCO(+0.18), OLR1(+0.15)"
+Basal epithelial cells,far,145,5,145,1423,True,1.0,1.0,1.0,0.0,SCGB3A1(+0.50)
+Basal epithelial cells,near,1537,5,1423,145,True,1.0,1.0,0.0,1.0,SCGB3A1(-0.50)
+Respiratory epithelium,far,1852,6,1852,1015,True,0.0,0.0,0.0,0.0,
+Respiratory epithelium,near,1015,6,1015,1852,True,0.0,0.0,0.0,0.0,
+Alveolar cells,far,5,0,0,0,False,,,,,
+Alveolar cells,near,1615,0,0,0,False,,,,,
+B cells,near,749,0,0,0,False,,,,,
+Cycling immune cells,far,60,0,0,0,False,,,,,
+Cycling immune cells,near,3693,0,0,0,False,,,,,
+Cytotoxic T cells,far,140,2,79,7592,False,,,,,
+Cytotoxic T cells,near,23672,2,7592,79,False,,,,,
+Dendritic cells,far,43,1,21,350,False,,,,,
+Dendritic cells,near,2357,1,350,21,False,,,,,
+Fibroblasts,nan,89550,0,0,0,False,,,,,
+Lymphatic endothelial cells,far,1,0,0,0,False,,,,,
+Lymphatic endothelial cells,near,2613,0,0,0,False,,,,,
+Mast cells,far,1,0,0,0,False,,,,,
+Mast cells,near,1726,0,0,0,False,,,,,
+Monocytes,far,90,1,31,1222,False,,,,,
+Monocytes,near,7280,1,1222,31,False,,,,,
+Pericytes,far,1,0,0,0,False,,,,,
+Pericytes,near,5857,0,0,0,False,,,,,
+Plasma cells,far,1,0,0,0,False,,,,,
+Plasma cells,near,7438,0,0,0,False,,,,,
+Regulatory T cells,far,62,1,24,664,False,,,,,
+Regulatory T cells,near,3902,1,664,24,False,,,,,
+Smooth muscle cells,far,22,0,0,0,False,,,,,
+Smooth muscle cells,near,3922,0,0,0,False,,,,,
+Vascular endothelium,far,9,0,0,0,False,,,,,
+Vascular endothelium,near,6855,0,0,0,False,,,,,

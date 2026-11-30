@@ -1,0 +1,45 @@
+cell_type,niche,gene,delta,fdr,patients,frac_patients_same_direction,spillover_flag,top_expressing_type
+Fibroblasts,far,CD74,-0.233,,6,1.0,False,Macrophages
+Fibroblasts,far,FN1,0.421,,6,1.0,False,Fibroblasts
+Fibroblasts,far,IGFBP5,0.18,,6,1.0,False,Smooth muscle cells
+Fibroblasts,far,PTGDS,-0.312,,6,1.0,False,Fibroblasts
+Fibroblasts,far,TAGLN,0.155,,6,1.0,False,Smooth muscle cells
+Fibroblasts,near,CD74,0.233,,6,1.0,True,Macrophages
+Fibroblasts,near,FN1,-0.421,,6,1.0,False,Fibroblasts
+Fibroblasts,near,IGFBP5,-0.18,,6,1.0,False,Smooth muscle cells
+Fibroblasts,near,PTGDS,0.312,,6,1.0,False,Fibroblasts
+Fibroblasts,near,TAGLN,-0.155,,6,1.0,False,Smooth muscle cells
+Macrophages,far,CD68,0.234,,6,1.0,False,Macrophages
+Macrophages,far,COL1A1,-0.162,,6,1.0,True,Fibroblasts
+Macrophages,far,FN1,0.177,,6,1.0,False,Fibroblasts
+Macrophages,far,HLA.DPA1,-0.159,,6,1.0,False,Macrophages
+Macrophages,far,HLA.DQB1,-0.178,,6,1.0,False,Macrophages
+Macrophages,far,S100A6,0.243,,6,1.0,True,Tumor cells
+Macrophages,far,SPP1,0.39,,6,1.0,False,Macrophages
+Macrophages,far,VIM,0.183,,6,1.0,False,Lymphatic endothelial cells
+Macrophages,near,CD68,-0.234,,6,1.0,False,Macrophages
+Macrophages,near,COL1A1,0.162,,6,1.0,True,Fibroblasts
+Macrophages,near,FN1,-0.177,,6,1.0,False,Fibroblasts
+Macrophages,near,HLA.DPA1,0.159,,6,1.0,False,Macrophages
+Macrophages,near,HLA.DQB1,0.178,,6,1.0,False,Macrophages
+Macrophages,near,S100A6,-0.243,,6,1.0,True,Tumor cells
+Macrophages,near,SPP1,-0.39,,6,1.0,False,Macrophages
+Macrophages,near,VIM,-0.183,,6,1.0,False,Lymphatic endothelial cells
+Tumor cells,far,CLDN4,0.239,,6,1.0,False,Tumor cells
+Tumor cells,far,EPCAM,0.229,,6,1.0,False,Tumor cells
+Tumor cells,far,HLA.B,-0.2,,6,1.0,False,Tumor cells
+Tumor cells,far,HLA.DQA1,-0.152,,6,1.0,False,Macrophages
+Tumor cells,far,HSP90AB1,0.168,,6,1.0,False,Tumor cells
+Tumor cells,far,HSPB1,0.154,,6,1.0,False,Tumor cells
+Tumor cells,far,MALAT1,0.298,,6,1.0,False,B cells
+Tumor cells,far,MZT2A,0.178,,6,1.0,False,B cells
+Tumor cells,far,VEGFA,0.188,,6,1.0,False,Tumor cells
+Tumor cells,near,CLDN4,-0.239,,6,1.0,False,Tumor cells
+Tumor cells,near,EPCAM,-0.229,,6,1.0,False,Tumor cells
+Tumor cells,near,HLA.B,0.2,,6,1.0,False,Tumor cells
+Tumor cells,near,HLA.DQA1,0.152,,6,1.0,False,Macrophages
+Tumor cells,near,HSP90AB1,-0.168,,6,1.0,False,Tumor cells
+Tumor cells,near,HSPB1,-0.154,,6,1.0,False,Tumor cells
+Tumor cells,near,MALAT1,-0.298,,6,1.0,False,B cells
+Tumor cells,near,MZT2A,-0.178,,6,1.0,False,B cells
+Tumor cells,near,VEGFA,-0.188,,6,1.0,False,Tumor cells

@@ -1,0 +1,36 @@
+cell_type,niche,cells_in_niche_all_patients,patients_tested,cells_in,cells_out,tested,genes_changed,genes_changed_not_flagged,up_not_flagged,down_not_flagged,top_genes_not_flagged
+Tumor cells,far,10137,6,10137,5579,True,9.0,9.0,7.0,2.0,"MALAT1(+0.30), CLDN4(+0.24), EPCAM(+0.23), HLA.B(-0.20), VEGFA(+0.19), MZT2A(+0.18), HSP90AB1(+0.17), HSPB1(+0.15)"
+Tumor cells,near,5579,6,5579,10137,True,9.0,9.0,2.0,7.0,"MALAT1(-0.30), CLDN4(-0.24), EPCAM(-0.23), HLA.B(+0.20), VEGFA(-0.19), MZT2A(-0.18), HSP90AB1(-0.17), HSPB1(-0.15)"
+Macrophages,far,2397,6,2397,17907,True,8.0,6.0,4.0,2.0,"SPP1(+0.39), CD68(+0.23), VIM(+0.18), HLA.DQB1(-0.18), FN1(+0.18), HLA.DPA1(-0.16)"
+Macrophages,near,17907,6,17907,2397,True,8.0,6.0,2.0,4.0,"SPP1(-0.39), CD68(-0.23), VIM(-0.18), HLA.DQB1(+0.18), FN1(-0.18), HLA.DPA1(+0.16)"
+Fibroblasts,far,3582,6,3582,27816,True,5.0,5.0,3.0,2.0,"FN1(+0.42), PTGDS(-0.31), CD74(-0.23), IGFBP5(+0.18), TAGLN(+0.15)"
+Fibroblasts,near,27816,6,27816,3582,True,5.0,4.0,1.0,3.0,"FN1(-0.42), PTGDS(+0.31), IGFBP5(-0.18), TAGLN(-0.15)"
+Basal epithelial cells,far,336,5,320,767,True,0.0,0.0,0.0,0.0,
+Basal epithelial cells,near,908,5,767,320,True,0.0,0.0,0.0,0.0,
+Cycling immune cells,far,186,6,186,2714,True,0.0,0.0,0.0,0.0,
+Cycling immune cells,near,2714,6,2714,186,True,0.0,0.0,0.0,0.0,
+Monocytes,far,339,6,339,3793,True,0.0,0.0,0.0,0.0,
+Monocytes,near,3793,6,3793,339,True,0.0,0.0,0.0,0.0,
+Pericytes,far,206,4,173,1628,True,0.0,0.0,0.0,0.0,
+Pericytes,near,2347,4,1628,173,True,0.0,0.0,0.0,0.0,
+Respiratory epithelium,far,2033,6,2033,1145,True,0.0,0.0,0.0,0.0,
+Respiratory epithelium,near,1145,6,1145,2033,True,0.0,0.0,0.0,0.0,
+Smooth muscle cells,far,666,6,666,1955,True,0.0,0.0,0.0,0.0,
+Smooth muscle cells,near,1955,6,1955,666,True,0.0,0.0,0.0,0.0,
+Vascular endothelium,far,252,6,252,3435,True,0.0,0.0,0.0,0.0,
+Vascular endothelium,near,3435,6,3435,252,True,0.0,0.0,0.0,0.0,
+Alveolar cells,far,48,0,0,0,False,,,,,
+Alveolar cells,near,1177,0,0,0,False,,,,,
+B cells,far,2,0,0,0,False,,,,,
+B cells,near,817,0,0,0,False,,,,,
+Cytotoxic T cells,nan,34913,0,0,0,False,,,,,
+Dendritic cells,far,27,0,0,0,False,,,,,
+Dendritic cells,near,2873,0,0,0,False,,,,,
+Lymphatic endothelial cells,far,53,1,22,200,False,,,,,
+Lymphatic endothelial cells,near,1377,1,200,22,False,,,,,
+Mast cells,far,47,0,0,0,False,,,,,
+Mast cells,near,857,0,0,0,False,,,,,
+Plasma cells,far,117,2,51,1225,False,,,,,
+Plasma cells,near,3594,2,1225,51,False,,,,,
+Regulatory T cells,far,118,2,61,995,False,,,,,
+Regulatory T cells,near,2897,2,995,61,False,,,,,

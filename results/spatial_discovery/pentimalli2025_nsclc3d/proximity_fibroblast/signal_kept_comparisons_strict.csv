@@ -1,0 +1,3 @@
+name,label_col,label,near,far,genes_group
+Macrophages | near,celltypes,Macrophages,near,far,Macrophages | near
+Tumor cells | near,celltypes,Tumor cells,near,far,Tumor cells | near

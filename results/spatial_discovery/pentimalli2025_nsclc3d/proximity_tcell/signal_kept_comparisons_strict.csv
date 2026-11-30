@@ -1,0 +1,4 @@
+name,label_col,label,near,far,genes_group
+Fibroblasts | near,celltypes,Fibroblasts,near,far,Fibroblasts | near
+Macrophages | near,celltypes,Macrophages,near,far,Macrophages | near
+Tumor cells | near,celltypes,Tumor cells,near,far,Tumor cells | near

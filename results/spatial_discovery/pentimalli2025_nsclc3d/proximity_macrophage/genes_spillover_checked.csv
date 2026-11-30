@@ -1,0 +1,7 @@
+cell_type,niche,gene,delta,patients_checked,delta_same_patients,delta_adjusted,retained,frac_patients_adjusted_same_direction,survives,composition_flag
+Fibroblasts,far,CD74,-0.369,6,-0.369,-0.264,0.71,1.0,True,True
+Fibroblasts,far,HLA.DQB1,-0.165,6,-0.165,-0.129,0.78,1.0,True,True
+Fibroblasts,far,HLA.DRA,-0.154,6,-0.154,-0.094,0.61,1.0,True,True
+Fibroblasts,near,CD74,0.369,6,0.369,0.264,0.71,1.0,True,False
+Fibroblasts,near,HLA.DQB1,0.165,6,0.165,0.129,0.78,1.0,True,False
+Fibroblasts,near,HLA.DRA,0.154,6,0.154,0.094,0.61,1.0,True,False

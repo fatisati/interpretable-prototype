@@ -1,0 +1,23 @@
+group,gene,delta
+Macrophages | near,B2M,-0.201
+Macrophages | near,CD68,-0.368
+Macrophages | near,GLUL,-0.228
+Macrophages | near,GPNMB,-0.215
+Macrophages | near,LYZ,-0.252
+Macrophages | near,MARCO,-0.184
+Macrophages | near,OLR1,-0.15
+Macrophages | near,SERPINA1,-0.224
+Macrophages | near,VIM,-0.269
+Tumor cells | near,ANXA1,-0.203
+Tumor cells | near,AREG,-0.23
+Tumor cells | near,CAV1,0.153
+Tumor cells | near,CDH1,-0.232
+Tumor cells | near,CEACAM6,-0.22
+Tumor cells | near,CLDN4,-0.242
+Tumor cells | near,EPCAM,-0.311
+Tumor cells | near,FN1,-0.167
+Tumor cells | near,HLA.B,0.284
+Tumor cells | near,HLA.C,0.162
+Tumor cells | near,HLA.DQA1,0.24
+Tumor cells | near,HSP90AA1,-0.152
+Tumor cells | near,MET,-0.166

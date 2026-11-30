@@ -1,0 +1,67 @@
+cell_type,niche,gene,delta,patients_checked,delta_same_patients,delta_adjusted,retained,frac_patients_adjusted_same_direction,survives,composition_flag
+Basal epithelial cells,far,SCGB3A1,0.501,5,0.501,0.233,0.47,1.0,False,False
+Basal epithelial cells,near,SCGB3A1,-0.501,5,-0.501,-0.233,0.47,1.0,False,False
+Macrophages,far,B2M,0.201,6,0.201,0.136,0.68,1.0,True,False
+Macrophages,far,BGN,-0.208,6,-0.208,-0.123,0.59,1.0,True,True
+Macrophages,far,CD68,0.368,6,0.368,0.3,0.81,1.0,True,False
+Macrophages,far,COL1A1,-0.477,6,-0.477,-0.248,0.52,1.0,True,True
+Macrophages,far,COL1A2,-0.214,6,-0.214,-0.098,0.46,1.0,False,True
+Macrophages,far,COL3A1,-0.288,6,-0.288,-0.112,0.39,1.0,False,True
+Macrophages,far,GLUL,0.228,6,0.228,0.21,0.92,1.0,True,False
+Macrophages,far,GPNMB,0.215,6,0.215,0.193,0.9,1.0,True,False
+Macrophages,far,LYZ,0.252,6,0.252,0.217,0.86,1.0,True,False
+Macrophages,far,MARCO,0.184,6,0.184,0.17,0.92,1.0,True,False
+Macrophages,far,OLR1,0.15,6,0.15,0.142,0.94,1.0,True,False
+Macrophages,far,S100A6,0.171,6,0.171,0.055,0.32,0.83,False,True
+Macrophages,far,SERPINA1,0.224,6,0.224,0.172,0.77,1.0,True,True
+Macrophages,far,TIMP1,-0.157,6,-0.157,-0.076,0.48,1.0,False,True
+Macrophages,far,VIM,0.269,6,0.269,0.284,1.06,1.0,True,False
+Macrophages,near,B2M,-0.201,6,-0.201,-0.136,0.68,1.0,True,False
+Macrophages,near,BGN,0.208,6,0.208,0.123,0.59,1.0,True,False
+Macrophages,near,CD68,-0.368,6,-0.368,-0.3,0.81,1.0,True,False
+Macrophages,near,COL1A1,0.477,6,0.477,0.248,0.52,1.0,True,False
+Macrophages,near,COL1A2,0.214,6,0.214,0.098,0.46,1.0,False,False
+Macrophages,near,COL3A1,0.288,6,0.288,0.112,0.39,1.0,False,False
+Macrophages,near,GLUL,-0.228,6,-0.228,-0.21,0.92,1.0,True,False
+Macrophages,near,GPNMB,-0.215,6,-0.215,-0.193,0.9,1.0,True,False
+Macrophages,near,LYZ,-0.252,6,-0.252,-0.217,0.86,1.0,True,False
+Macrophages,near,MARCO,-0.184,6,-0.184,-0.17,0.92,1.0,True,False
+Macrophages,near,OLR1,-0.15,6,-0.15,-0.142,0.94,1.0,True,False
+Macrophages,near,S100A6,-0.171,6,-0.171,-0.055,0.32,0.83,False,False
+Macrophages,near,SERPINA1,-0.224,6,-0.224,-0.172,0.77,1.0,True,False
+Macrophages,near,TIMP1,0.157,6,0.157,0.076,0.48,1.0,False,False
+Macrophages,near,VIM,-0.269,6,-0.269,-0.284,1.06,1.0,True,False
+Tumor cells,far,ANXA1,0.203,6,0.203,0.201,0.99,1.0,True,False
+Tumor cells,far,AREG,0.23,6,0.23,0.228,0.99,1.0,True,False
+Tumor cells,far,BGN,-0.16,6,-0.16,-0.109,0.68,1.0,True,True
+Tumor cells,far,CAV1,-0.153,6,-0.153,-0.131,0.86,1.0,True,False
+Tumor cells,far,CDH1,0.232,6,0.232,0.223,0.96,1.0,True,False
+Tumor cells,far,CEACAM6,0.22,6,0.22,0.216,0.98,1.0,True,False
+Tumor cells,far,CLDN4,0.242,6,0.242,0.226,0.93,1.0,True,False
+Tumor cells,far,COL1A2,-0.163,6,-0.163,-0.092,0.56,1.0,True,True
+Tumor cells,far,COL3A1,-0.222,6,-0.222,-0.113,0.51,1.0,True,True
+Tumor cells,far,EPCAM,0.311,6,0.311,0.296,0.95,1.0,True,False
+Tumor cells,far,FN1,0.167,6,0.167,0.211,1.26,1.0,True,False
+Tumor cells,far,HLA.B,-0.284,6,-0.284,-0.29,1.02,1.0,True,False
+Tumor cells,far,HLA.C,-0.162,6,-0.162,-0.167,1.03,1.0,True,False
+Tumor cells,far,HLA.DQA1,-0.24,6,-0.24,-0.315,1.31,1.0,True,False
+Tumor cells,far,HSP90AA1,0.152,6,0.152,0.143,0.94,1.0,True,False
+Tumor cells,far,JUNB,-0.183,6,-0.183,-0.135,0.74,1.0,True,False
+Tumor cells,far,MET,0.166,6,0.166,0.16,0.96,1.0,True,False
+Tumor cells,near,ANXA1,-0.203,6,-0.203,-0.201,0.99,1.0,True,False
+Tumor cells,near,AREG,-0.23,6,-0.23,-0.228,0.99,1.0,True,False
+Tumor cells,near,BGN,0.16,6,0.16,0.109,0.68,1.0,True,False
+Tumor cells,near,CAV1,0.153,6,0.153,0.131,0.86,1.0,True,False
+Tumor cells,near,CDH1,-0.232,6,-0.232,-0.223,0.96,1.0,True,False
+Tumor cells,near,CEACAM6,-0.22,6,-0.22,-0.216,0.98,1.0,True,False
+Tumor cells,near,CLDN4,-0.242,6,-0.242,-0.226,0.93,1.0,True,False
+Tumor cells,near,COL1A2,0.163,6,0.163,0.092,0.56,1.0,True,False
+Tumor cells,near,COL3A1,0.222,6,0.222,0.113,0.51,1.0,True,False
+Tumor cells,near,EPCAM,-0.311,6,-0.311,-0.296,0.95,1.0,True,False
+Tumor cells,near,FN1,-0.167,6,-0.167,-0.211,1.26,1.0,True,False
+Tumor cells,near,HLA.B,0.284,6,0.284,0.29,1.02,1.0,True,False
+Tumor cells,near,HLA.C,0.162,6,0.162,0.167,1.03,1.0,True,False
+Tumor cells,near,HLA.DQA1,0.24,6,0.24,0.315,1.31,1.0,True,False
+Tumor cells,near,HSP90AA1,-0.152,6,-0.152,-0.143,0.94,1.0,True,False
+Tumor cells,near,JUNB,0.183,6,0.183,0.135,0.74,1.0,True,False
+Tumor cells,near,MET,-0.166,6,-0.166,-0.16,0.96,1.0,True,False

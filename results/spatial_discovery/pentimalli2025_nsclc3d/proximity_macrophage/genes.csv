@@ -1,0 +1,7 @@
+cell_type,niche,gene,delta,fdr,patients,frac_patients_same_direction,spillover_flag,top_expressing_type
+Fibroblasts,far,CD74,-0.369,,6,1.0,True,Macrophages
+Fibroblasts,far,HLA.DQB1,-0.165,,6,1.0,True,Macrophages
+Fibroblasts,far,HLA.DRA,-0.154,,6,1.0,True,Macrophages
+Fibroblasts,near,CD74,0.369,,6,1.0,False,Macrophages
+Fibroblasts,near,HLA.DQB1,0.165,,6,1.0,False,Macrophages
+Fibroblasts,near,HLA.DRA,0.154,,6,1.0,False,Macrophages

@@ -1,0 +1,20 @@
+group,gene,delta
+Fibroblasts | near,FN1,-0.421
+Fibroblasts | near,IGFBP5,-0.18
+Fibroblasts | near,PTGDS,0.312
+Fibroblasts | near,TAGLN,-0.155
+Macrophages | near,CD68,-0.234
+Macrophages | near,FN1,-0.177
+Macrophages | near,HLA.DPA1,0.159
+Macrophages | near,HLA.DQB1,0.178
+Macrophages | near,SPP1,-0.39
+Macrophages | near,VIM,-0.183
+Tumor cells | near,CLDN4,-0.239
+Tumor cells | near,EPCAM,-0.229
+Tumor cells | near,HLA.B,0.2
+Tumor cells | near,HLA.DQA1,0.152
+Tumor cells | near,HSP90AB1,-0.168
+Tumor cells | near,HSPB1,-0.154
+Tumor cells | near,MALAT1,-0.298
+Tumor cells | near,MZT2A,-0.178
+Tumor cells | near,VEGFA,-0.188

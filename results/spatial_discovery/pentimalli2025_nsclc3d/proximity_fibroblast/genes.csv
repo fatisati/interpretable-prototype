@@ -1,0 +1,67 @@
+cell_type,niche,gene,delta,fdr,patients,frac_patients_same_direction,spillover_flag,top_expressing_type
+Basal epithelial cells,far,SCGB3A1,0.501,,5,1.0,False,Respiratory epithelium
+Basal epithelial cells,near,SCGB3A1,-0.501,,5,1.0,False,Respiratory epithelium
+Macrophages,far,B2M,0.201,,6,1.0,False,Dendritic cells
+Macrophages,far,BGN,-0.208,,6,1.0,True,Pericytes
+Macrophages,far,CD68,0.368,,6,1.0,False,Monocytes
+Macrophages,far,COL1A1,-0.477,,6,1.0,True,Fibroblasts
+Macrophages,far,COL1A2,-0.214,,6,1.0,True,Fibroblasts
+Macrophages,far,COL3A1,-0.288,,6,1.0,True,Fibroblasts
+Macrophages,far,GLUL,0.228,,6,1.0,False,Monocytes
+Macrophages,far,GPNMB,0.215,,6,1.0,False,Macrophages
+Macrophages,far,LYZ,0.252,,6,1.0,False,Monocytes
+Macrophages,far,MARCO,0.184,,6,1.0,False,Monocytes
+Macrophages,far,OLR1,0.15,,6,1.0,False,Macrophages
+Macrophages,far,S100A6,0.171,,6,1.0,True,Tumor cells
+Macrophages,far,SERPINA1,0.224,,6,1.0,True,Alveolar cells
+Macrophages,far,TIMP1,-0.157,,6,1.0,True,Pericytes
+Macrophages,far,VIM,0.269,,6,1.0,False,Lymphatic endothelial cells
+Macrophages,near,B2M,-0.201,,6,1.0,False,Dendritic cells
+Macrophages,near,BGN,0.208,,6,1.0,False,Pericytes
+Macrophages,near,CD68,-0.368,,6,1.0,False,Monocytes
+Macrophages,near,COL1A1,0.477,,6,1.0,False,Fibroblasts
+Macrophages,near,COL1A2,0.214,,6,1.0,False,Fibroblasts
+Macrophages,near,COL3A1,0.288,,6,1.0,False,Fibroblasts
+Macrophages,near,GLUL,-0.228,,6,1.0,False,Monocytes
+Macrophages,near,GPNMB,-0.215,,6,1.0,False,Macrophages
+Macrophages,near,LYZ,-0.252,,6,1.0,False,Monocytes
+Macrophages,near,MARCO,-0.184,,6,1.0,False,Monocytes
+Macrophages,near,OLR1,-0.15,,6,1.0,False,Macrophages
+Macrophages,near,S100A6,-0.171,,6,1.0,False,Tumor cells
+Macrophages,near,SERPINA1,-0.224,,6,1.0,False,Alveolar cells
+Macrophages,near,TIMP1,0.157,,6,1.0,False,Pericytes
+Macrophages,near,VIM,-0.269,,6,1.0,False,Lymphatic endothelial cells
+Tumor cells,far,ANXA1,0.203,,6,1.0,False,Tumor cells
+Tumor cells,far,AREG,0.23,,6,1.0,False,Tumor cells
+Tumor cells,far,BGN,-0.16,,6,1.0,True,Pericytes
+Tumor cells,far,CAV1,-0.153,,6,1.0,False,Alveolar cells
+Tumor cells,far,CDH1,0.232,,6,1.0,False,Respiratory epithelium
+Tumor cells,far,CEACAM6,0.22,,6,1.0,False,Respiratory epithelium
+Tumor cells,far,CLDN4,0.242,,6,1.0,False,Tumor cells
+Tumor cells,far,COL1A2,-0.163,,6,1.0,True,Fibroblasts
+Tumor cells,far,COL3A1,-0.222,,6,1.0,True,Fibroblasts
+Tumor cells,far,EPCAM,0.311,,6,1.0,False,Tumor cells
+Tumor cells,far,FN1,0.167,,6,1.0,False,Fibroblasts
+Tumor cells,far,HLA.B,-0.284,,6,1.0,False,Tumor cells
+Tumor cells,far,HLA.C,-0.162,,6,1.0,False,Tumor cells
+Tumor cells,far,HLA.DQA1,-0.24,,6,1.0,False,Macrophages
+Tumor cells,far,HSP90AA1,0.152,,6,1.0,False,Respiratory epithelium
+Tumor cells,far,JUNB,-0.183,,6,1.0,False,Fibroblasts
+Tumor cells,far,MET,0.166,,6,1.0,False,Tumor cells
+Tumor cells,near,ANXA1,-0.203,,6,1.0,False,Tumor cells
+Tumor cells,near,AREG,-0.23,,6,1.0,False,Tumor cells
+Tumor cells,near,BGN,0.16,,6,1.0,False,Pericytes
+Tumor cells,near,CAV1,0.153,,6,1.0,False,Alveolar cells
+Tumor cells,near,CDH1,-0.232,,6,1.0,False,Respiratory epithelium
+Tumor cells,near,CEACAM6,-0.22,,6,1.0,False,Respiratory epithelium
+Tumor cells,near,CLDN4,-0.242,,6,1.0,False,Tumor cells
+Tumor cells,near,COL1A2,0.163,,6,1.0,False,Fibroblasts
+Tumor cells,near,COL3A1,0.222,,6,1.0,False,Fibroblasts
+Tumor cells,near,EPCAM,-0.311,,6,1.0,False,Tumor cells
+Tumor cells,near,FN1,-0.167,,6,1.0,False,Fibroblasts
+Tumor cells,near,HLA.B,0.284,,6,1.0,False,Tumor cells
+Tumor cells,near,HLA.C,0.162,,6,1.0,False,Tumor cells
+Tumor cells,near,HLA.DQA1,0.24,,6,1.0,False,Macrophages
+Tumor cells,near,HSP90AA1,-0.152,,6,1.0,False,Respiratory epithelium
+Tumor cells,near,JUNB,0.183,,6,1.0,False,Fibroblasts
+Tumor cells,near,MET,-0.166,,6,1.0,False,Tumor cells
