@@ -43,6 +43,9 @@ p.add_argument("--sample-col", required=True)
 p.add_argument("--sample", required=True)
 p.add_argument("--out", required=True)
 p.add_argument("--shuffle-coords", action="store_true")
+p.add_argument("--labels-from-leiden", type=float, default=None,
+               help="do not use --cell-type: give scVIVA unsupervised labels instead (Leiden at this resolution on a "
+                    "15-NN graph of the 30-PC PCA of gene-scaled log-normalized expression)")
 p.add_argument("--k-nn", type=int, default=20)
 p.add_argument("--scvi-epochs", type=int, default=100)
 p.add_argument("--scviva-epochs", type=int, default=200)
@@ -59,6 +62,18 @@ a = a[(a.obs[args.sample_col].astype(str) == args.sample).values].copy()
 a.obs_names_make_unique()
 a.layers["counts"] = sp.csr_matrix(a.X).astype(np.float32)
 a.obs["cell_type"] = a.obs[args.cell_type].astype(str).astype("category")
+if args.labels_from_leiden is not None:
+    _b = a.copy()
+    sc.pp.normalize_total(_b, target_sum=100)
+    sc.pp.log1p(_b)
+    sc.pp.scale(_b, max_value=10)
+    sc.pp.pca(_b, n_comps=30, random_state=args.seed)
+    _i = NearestNeighbors(n_neighbors=16).fit(_b.obsm["X_pca"]).kneighbors(_b.obsm["X_pca"], return_distance=False)[:, 1:]
+    _A = sp.csr_matrix((np.ones(_i.size, np.float32), (np.repeat(np.arange(_b.n_obs), 15), _i.ravel())), shape=(_b.n_obs, _b.n_obs))
+    sc.tl.leiden(_b, resolution=args.labels_from_leiden, flavor="igraph", n_iterations=2, directed=False,
+                 random_state=args.seed, adjacency=sp.csr_matrix(_A.maximum(_A.T)))
+    a.obs["cell_type"] = ("c" + _b.obs["leiden"].astype(str)).astype("category").values
+    print("unsupervised labels:", a.obs["cell_type"].nunique(), flush=True)
 a.obs["sample_for_scviva"] = args.sample      # scVIVA needs a sample column even for one sample
 xy = np.asarray(a.obsm["spatial"], dtype=np.float64)[:, :2]
 if args.shuffle_coords:
