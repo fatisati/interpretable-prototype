@@ -44,6 +44,24 @@ Leiden on expression PCA,CD8+ T-cells | Small Airway,1.0,50.0,20.03,85.02,0.08,0
 Leiden on expression PCA,Interstitial Macrophages | Small Airway,1.0,104.0,10.214,45.204,0.096,0.732,0.79,0.75,2.507,0.73,0.73
 Leiden on expression PCA,SMCs/Pericytes | Artery,1.0,143.0,1.729,78.711,0.0,0.794,0.786,0.767,0.936,0.79,0.79
 Leiden on expression PCA,SMCs/Pericytes | Muscularized Artery,1.0,4442.0,1.66,2.517,0.824,0.634,0.643,0.614,2.194,0.63,0.63
+Leiden on scVI (one sample),Activated Fibrotic FBs | Fibrosis,1.0,2854.0,1.004,1.108,0.997,0.782,0.777,1.016,0.741,0.78,0.78
+Leiden on scVI (one sample),Alveolar FBs | Artery,1.0,41.0,1.684,368.2,0.0,0.381,0.363,0.491,0.877,0.38,0.38
+Leiden on scVI (one sample),Alveolar FBs | Muscularized Artery,1.0,333.0,22.279,44.361,0.547,0.852,0.845,0.871,1.726,0.85,0.85
+Leiden on scVI (one sample),Alveolar FBs | Venule,1.0,60.0,8.162,249.627,0.033,0.761,0.824,0.761,1.116,0.76,0.76
+Leiden on scVI (one sample),Basal | Small Airway,1.0,482.0,1.632,2.516,0.664,0.707,0.727,0.667,1.145,0.71,0.71
+Leiden on scVI (one sample),CD8+ T-cells | Small Airway,1.0,50.0,24.91,85.02,0.54,0.808,0.851,0.816,2.886,0.81,0.81
+Leiden on scVI (one sample),Interstitial Macrophages | Small Airway,1.0,104.0,12.437,45.204,0.26,0.775,0.78,0.783,2.507,0.77,0.77
+Leiden on scVI (one sample),SMCs/Pericytes | Artery,1.0,143.0,2.368,78.711,0.007,0.719,0.726,0.706,0.936,0.72,0.72
+Leiden on scVI (one sample),SMCs/Pericytes | Muscularized Artery,1.0,4442.0,2.023,2.517,0.863,0.81,0.799,0.796,2.194,0.81,0.81
+scVIVA + Leiden,Activated Fibrotic FBs | Fibrosis,1.0,2854.0,1.009,1.108,0.996,0.954,0.937,1.148,0.741,0.95,0.95
+scVIVA + Leiden,Alveolar FBs | Artery,1.0,41.0,8.906,368.2,0.024,0.55,0.55,0.67,0.877,0.55,0.55
+scVIVA + Leiden,Alveolar FBs | Muscularized Artery,1.0,333.0,25.465,44.361,0.631,0.941,0.882,0.966,1.726,0.94,0.94
+scVIVA + Leiden,Alveolar FBs | Venule,1.0,60.0,4.904,249.627,0.0,0.736,0.708,0.736,1.116,0.74,0.74
+scVIVA + Leiden,Basal | Small Airway,1.0,482.0,1.796,2.516,0.753,0.841,0.853,0.811,1.145,0.84,0.84
+scVIVA + Leiden,CD8+ T-cells | Small Airway,1.0,50.0,26.167,85.02,0.04,0.848,0.873,0.855,2.886,0.85,0.85
+scVIVA + Leiden,Interstitial Macrophages | Small Airway,1.0,104.0,17.266,45.204,0.413,0.863,0.912,0.866,2.507,0.86,0.86
+scVIVA + Leiden,SMCs/Pericytes | Artery,1.0,143.0,3.365,78.711,0.0,0.88,0.881,0.845,0.936,0.88,0.88
+scVIVA + Leiden,SMCs/Pericytes | Muscularized Artery,1.0,4442.0,2.169,2.517,0.889,0.926,0.915,0.923,2.194,0.93,0.93
 BANKSY 0.2 + Leiden,Activated Fibrotic FBs | Fibrosis,1.0,2854.0,1.027,1.108,0.98,1.005,1.032,1.167,0.741,1.01,1.01
 BANKSY 0.2 + Leiden,Alveolar FBs | Artery,1.0,41.0,8.13,368.2,0.0,0.605,0.671,0.679,0.877,0.6,0.6
 BANKSY 0.2 + Leiden,Alveolar FBs | Muscularized Artery,1.0,333.0,29.024,44.361,0.661,0.998,0.96,1.049,1.726,1.0,1.0

@@ -12,6 +12,8 @@
     "purity_col": "final_CT",
     "groups": [
       "Leiden on expression PCA=runs/spatial_discovery/vannan2025_xenium/ref75_pca0_VUILD106MA/assignments.csv",
+      "Leiden on scVI (one sample)=runs/spatial_discovery/vannan2025_xenium/scviva_VUILD106MA/assignments_scvi.csv",
+      "scVIVA + Leiden=runs/spatial_discovery/vannan2025_xenium/scviva_VUILD106MA/assignments.csv",
       "BANKSY 0.2 + Leiden=runs/spatial_discovery/vannan2025_xenium/ref75_banksy0.2_VUILD106MA/assignments.csv",
       "BANKSY 0.8 + Leiden=runs/spatial_discovery/vannan2025_xenium/ref75_banksy0.8_VUILD106MA/assignments.csv"
     ],
@@ -80,13 +82,18 @@
   "run_history": [
     {
       "script": "discovery/signal_kept.py",
-      "command": "python discovery/signal_kept.py --h5ad datasets/processed/vannan2025_xenium/vannan2025_xenium.h5ad --keep sample=VUILD106MA --comparisons results/spatial_discovery/vannan2025_xenium/proximity_activated_fb/signal_kept_comparisons_strict.csv --genes results/spatial_discovery/vannan2025_xenium/proximity_activated_fb/signal_kept_genes_strict.csv --niche fb_proximity --niche-csv runs/spatial_discovery/vannan2025_xenium/proximity_activated_fb.csv --strata sample --sample-col sample --purity-col final_CT --min-near 30 --min-far 30 --groups 'Leiden on expression PCA=runs/spatial_discovery/vannan2025_xenium/ref75_pca0_VUILD106MA/assignments.csv' 'BANKSY 0.2 + Leiden=runs/spatial_discovery/vannan2025_xenium/ref75_banksy0.2_VUILD106MA/assignments.csv' 'BANKSY 0.8 + Leiden=runs/spatial_discovery/vannan2025_xenium/ref75_banksy0.8_VUILD106MA/assignments.csv' --out results/spatial_discovery/vannan2025_xenium/signal_kept_proximity_fb_strict_VUILD106MA",
-      "git_commit": "d0406395848a34653cb10d6a4fbb03f728691ebd",
-      "git_dirty": false,
-      "git_dirty_files": [],
+      "command": "python discovery/signal_kept.py --h5ad datasets/processed/vannan2025_xenium/vannan2025_xenium.h5ad --keep sample=VUILD106MA --comparisons results/spatial_discovery/vannan2025_xenium/proximity_activated_fb/signal_kept_comparisons_strict.csv --genes results/spatial_discovery/vannan2025_xenium/proximity_activated_fb/signal_kept_genes_strict.csv --niche fb_proximity --niche-csv runs/spatial_discovery/vannan2025_xenium/proximity_activated_fb.csv --strata sample --sample-col sample --purity-col final_CT --min-near 30 --min-far 30 --groups 'Leiden on expression PCA=runs/spatial_discovery/vannan2025_xenium/ref75_pca0_VUILD106MA/assignments.csv' 'Leiden on scVI (one sample)=runs/spatial_discovery/vannan2025_xenium/scviva_VUILD106MA/assignments_scvi.csv' 'scVIVA + Leiden=runs/spatial_discovery/vannan2025_xenium/scviva_VUILD106MA/assignments.csv' 'BANKSY 0.2 + Leiden=runs/spatial_discovery/vannan2025_xenium/ref75_banksy0.2_VUILD106MA/assignments.csv' 'BANKSY 0.8 + Leiden=runs/spatial_discovery/vannan2025_xenium/ref75_banksy0.8_VUILD106MA/assignments.csv' --out results/spatial_discovery/vannan2025_xenium/signal_kept_proximity_fb_strict_VUILD106MA",
+      "git_commit": "1622b9a0132bdd58e3f7299f818162ae52c85ff7",
+      "git_dirty": true,
+      "git_dirty_files": [
+        "results/spatial_discovery/vannan2025_xenium/signal_kept_VUILD106MA/by_stratum.csv",
+        "results/spatial_discovery/vannan2025_xenium/signal_kept_VUILD106MA/methods.csv",
+        "results/spatial_discovery/vannan2025_xenium/signal_kept_VUILD106MA/run.json",
+        "results/spatial_discovery/vannan2025_xenium/signal_kept_VUILD106MA/summary.csv"
+      ],
       "script_committed": true,
-      "started_at": "2026-11-29T16:36:25-05:00",
-      "finished_at": "2026-11-29T16:36:40-05:00"
+      "started_at": "2026-11-29T19:04:01-05:00",
+      "finished_at": "2026-11-29T19:04:15-05:00"
     }
   ]
 }

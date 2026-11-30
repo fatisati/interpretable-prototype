@@ -54,6 +54,28 @@ Leiden on expression PCA,Monocytes/MDMs | near,1.0,310.0,1.647,2.994,0.552,0.818
 Leiden on expression PCA,Myofibroblasts | near,1.0,91.0,1.229,1.389,0.945,0.454,0.556,0.481,0.816,0.45,0.45
 Leiden on expression PCA,Proliferating FBs | near,1.0,131.0,1.991,2.154,0.962,0.846,0.948,0.655,1.686,0.85,0.85
 Leiden on expression PCA,Venous | near,1.0,931.0,1.57,4.887,0.292,0.457,0.519,0.481,0.647,0.46,0.46
+Leiden on scVI (one sample),AT1 | near,1.0,92.0,1.117,1.418,0.761,0.596,0.557,0.662,1.413,0.6,0.6
+Leiden on scVI (one sample),AT2 | near,1.0,405.0,1.507,2.275,0.704,0.772,0.722,0.77,1.892,0.77,0.77
+Leiden on scVI (one sample),Alveolar FBs | near,1.0,3044.0,1.774,2.73,0.681,0.949,0.836,0.945,0.67,0.95,0.95
+Leiden on scVI (one sample),B cells | near,1.0,252.0,1.407,2.661,0.607,-0.013,-0.254,-0.352,0.422,-0.01,-0.01
+Leiden on scVI (one sample),Basal | near,1.0,330.0,1.125,1.486,0.858,0.626,0.633,0.612,1.289,0.63,0.63
+Leiden on scVI (one sample),CD8+ T-cells | near,1.0,1019.0,1.346,1.941,0.771,0.91,0.975,0.265,0.545,0.91,0.91
+Leiden on scVI (one sample),Migratory DCs | near,1.0,232.0,1.369,1.714,0.81,0.967,0.93,0.928,1.419,0.97,0.97
+Leiden on scVI (one sample),Monocytes/MDMs | near,1.0,310.0,1.688,2.994,0.568,0.777,0.778,0.765,1.214,0.78,0.78
+Leiden on scVI (one sample),Myofibroblasts | near,1.0,91.0,1.06,1.389,0.912,0.696,0.548,0.825,0.816,0.7,0.7
+Leiden on scVI (one sample),Proliferating FBs | near,1.0,131.0,1.911,2.154,0.947,0.836,0.937,0.571,1.686,0.84,0.84
+Leiden on scVI (one sample),Venous | near,1.0,931.0,1.828,4.887,0.349,0.832,0.87,0.808,0.647,0.83,0.83
+scVIVA + Leiden,AT1 | near,1.0,92.0,1.135,1.418,0.957,0.581,0.624,0.61,1.413,0.58,0.58
+scVIVA + Leiden,AT2 | near,1.0,405.0,1.653,2.275,0.785,0.935,0.882,0.902,1.892,0.93,0.93
+scVIVA + Leiden,Alveolar FBs | near,1.0,3044.0,1.869,2.73,0.724,0.91,0.889,0.924,0.67,0.91,0.91
+scVIVA + Leiden,B cells | near,1.0,252.0,1.377,2.661,0.504,-0.119,-0.194,-0.859,0.422,-0.12,-0.12
+scVIVA + Leiden,Basal | near,1.0,330.0,1.161,1.486,0.87,0.792,0.802,0.762,1.289,0.79,0.79
+scVIVA + Leiden,CD8+ T-cells | near,1.0,1019.0,1.424,1.941,0.763,0.907,0.996,0.485,0.545,0.91,0.91
+scVIVA + Leiden,Migratory DCs | near,1.0,232.0,1.418,1.714,0.841,0.923,0.889,0.895,1.419,0.92,0.92
+scVIVA + Leiden,Monocytes/MDMs | near,1.0,310.0,1.867,2.994,0.69,0.815,0.856,0.81,1.214,0.81,0.81
+scVIVA + Leiden,Myofibroblasts | near,1.0,91.0,1.068,1.389,0.923,0.398,0.645,0.641,0.816,0.4,0.4
+scVIVA + Leiden,Proliferating FBs | near,1.0,131.0,1.79,2.154,0.84,0.921,0.942,0.746,1.686,0.92,0.92
+scVIVA + Leiden,Venous | near,1.0,931.0,2.265,4.887,0.452,0.902,0.976,0.902,0.647,0.9,0.9
 BANKSY 0.2 + Leiden,AT1 | near,1.0,92.0,1.134,1.418,0.804,0.619,0.609,0.71,1.413,0.62,0.62
 BANKSY 0.2 + Leiden,AT2 | near,1.0,405.0,1.687,2.275,0.854,0.896,0.891,0.889,1.892,0.9,0.9
 BANKSY 0.2 + Leiden,Alveolar FBs | near,1.0,3044.0,2.005,2.73,0.779,0.917,0.789,0.862,0.67,0.92,0.92
