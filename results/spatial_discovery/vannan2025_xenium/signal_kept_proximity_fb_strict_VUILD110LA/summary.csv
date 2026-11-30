@@ -98,3 +98,14 @@ BANKSY 0.8 + Leiden,Monocytes/MDMs | near,1.0,100.0,3.359,6.323,0.77,0.044,0.564
 BANKSY 0.8 + Leiden,Myofibroblasts | near,1.0,39.0,2.301,3.579,0.795,-0.041,0.565,0.033,0.514,-0.04,-0.04
 BANKSY 0.8 + Leiden,Proliferating FBs | near,1.0,93.0,2.174,2.609,0.925,0.601,0.835,0.131,0.608,0.6,0.6
 BANKSY 0.8 + Leiden,Venous | near,1.0,132.0,3.643,6.71,0.75,0.512,0.821,0.243,0.429,0.51,0.51
+Leiden on expression PCA (genes z-scored),AT1 | near,1.0,75.0,1.373,4.324,0.267,0.538,0.536,0.515,0.664,0.54,0.54
+Leiden on expression PCA (genes z-scored),AT2 | near,1.0,295.0,1.621,9.738,0.095,0.676,0.684,0.675,0.754,0.68,0.68
+Leiden on expression PCA (genes z-scored),Alveolar FBs | near,1.0,1295.0,1.58,2.909,0.562,0.851,0.804,0.496,0.511,0.85,0.85
+Leiden on expression PCA (genes z-scored),B cells | near,1.0,148.0,4.376,17.98,0.291,0.635,0.655,0.549,1.391,0.63,0.63
+Leiden on expression PCA (genes z-scored),Basal | near,1.0,211.0,1.932,6.538,0.175,0.833,0.849,0.765,0.826,0.83,0.83
+Leiden on expression PCA (genes z-scored),CD8+ T-cells | near,1.0,321.0,1.972,3.997,0.526,0.834,0.922,0.404,0.871,0.83,0.83
+Leiden on expression PCA (genes z-scored),Migratory DCs | near,1.0,33.0,1.608,8.188,0.303,0.532,0.763,0.537,0.609,0.53,0.53
+Leiden on expression PCA (genes z-scored),Monocytes/MDMs | near,1.0,100.0,1.106,6.323,0.18,0.272,0.23,0.287,0.271,0.27,0.27
+Leiden on expression PCA (genes z-scored),Myofibroblasts | near,1.0,39.0,1.559,3.579,0.641,0.502,0.655,0.449,0.514,0.5,0.5
+Leiden on expression PCA (genes z-scored),Proliferating FBs | near,1.0,93.0,1.514,2.609,0.581,0.919,0.76,0.066,0.608,0.92,0.92
+Leiden on expression PCA (genes z-scored),Venous | near,1.0,132.0,1.223,6.71,0.235,0.524,0.604,0.374,0.429,0.52,0.52

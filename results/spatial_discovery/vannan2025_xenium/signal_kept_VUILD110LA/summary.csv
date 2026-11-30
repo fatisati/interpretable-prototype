@@ -107,3 +107,15 @@ BANKSY 0.8 + Leiden,NK/NKT | Mixed Inflammation,1.0,84.0,17.075,39.41,0.583,1.06
 BANKSY 0.8 + Leiden,SMCs/Pericytes | Artery,1.0,345.0,12.634,16.142,0.884,0.632,0.864,0.736,1.614,0.63,0.63
 BANKSY 0.8 + Leiden,SMCs/Pericytes | Minimally Remodeled Alveoli,1.0,2296.0,2.038,2.42,0.872,0.886,0.928,0.907,0.599,0.89,0.89
 BANKSY 0.8 + Leiden,Venous | Minimally Remodeled Alveoli,1.0,341.0,3.358,4.415,0.859,1.09,0.793,1.289,1.534,1.09,1.09
+Leiden on expression PCA (genes z-scored),Activated Fibrotic FBs | Fibrosis,1.0,332.0,1.477,4.32,0.265,0.771,0.885,0.43,0.413,0.77,0.77
+Leiden on expression PCA (genes z-scored),Activated Fibrotic FBs | Minimally Remodeled Alveoli,1.0,641.0,1.49,2.234,0.705,0.866,0.892,0.877,0.999,0.87,0.87
+Leiden on expression PCA (genes z-scored),Alveolar FBs | Artery,1.0,217.0,6.864,31.713,0.097,0.778,0.755,0.793,1.159,0.78,0.78
+Leiden on expression PCA (genes z-scored),Alveolar FBs | Mixed Inflammation,1.0,162.0,3.676,42.547,0.037,0.535,0.514,0.507,0.945,0.54,0.54
+Leiden on expression PCA (genes z-scored),Alveolar FBs | Venule,1.0,99.0,4.086,69.898,0.0,0.697,0.714,0.697,1.147,0.7,0.7
+Leiden on expression PCA (genes z-scored),Basal | Small Airway,1.0,780.0,3.116,3.608,0.945,0.726,0.726,0.749,2.012,0.73,0.73
+Leiden on expression PCA (genes z-scored),CD8+ T-cells | Small Airway,1.0,66.0,12.601,31.0,0.636,0.851,0.883,0.863,2.733,0.85,0.85
+Leiden on expression PCA (genes z-scored),Interstitial Macrophages | Small Airway,1.0,112.0,12.553,54.685,0.259,0.534,0.563,0.526,2.21,0.53,0.53
+Leiden on expression PCA (genes z-scored),NK/NKT | Mixed Inflammation,1.0,84.0,5.255,39.41,0.226,0.802,0.827,0.723,1.459,0.8,0.8
+Leiden on expression PCA (genes z-scored),SMCs/Pericytes | Artery,1.0,345.0,4.124,16.142,0.006,0.604,0.603,0.617,1.614,0.6,0.6
+Leiden on expression PCA (genes z-scored),SMCs/Pericytes | Minimally Remodeled Alveoli,1.0,2296.0,1.341,2.42,0.585,0.737,0.75,0.733,0.599,0.74,0.74
+Leiden on expression PCA (genes z-scored),Venous | Minimally Remodeled Alveoli,1.0,341.0,2.092,4.415,0.522,0.974,0.847,0.948,1.534,0.97,0.97

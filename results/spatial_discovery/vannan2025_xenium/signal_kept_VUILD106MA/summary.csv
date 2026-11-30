@@ -80,3 +80,12 @@ BANKSY 0.8 + Leiden,CD8+ T-cells | Small Airway,1.0,50.0,56.68,85.02,0.84,0.944,
 BANKSY 0.8 + Leiden,Interstitial Macrophages | Small Airway,1.0,104.0,33.903,45.204,0.856,0.796,0.923,0.787,2.507,0.8,0.8
 BANKSY 0.8 + Leiden,SMCs/Pericytes | Artery,1.0,143.0,17.759,78.711,0.049,0.72,0.759,0.747,0.936,0.72,0.72
 BANKSY 0.8 + Leiden,SMCs/Pericytes | Muscularized Artery,1.0,4442.0,2.429,2.517,0.991,0.959,0.977,1.058,2.194,0.96,0.96
+Leiden on expression PCA (genes z-scored),Activated Fibrotic FBs | Fibrosis,1.0,2854.0,1.007,1.108,0.998,0.916,0.933,1.191,0.741,0.92,0.92
+Leiden on expression PCA (genes z-scored),Alveolar FBs | Artery,1.0,41.0,1.534,368.2,0.024,0.548,0.602,0.604,0.877,0.55,0.55
+Leiden on expression PCA (genes z-scored),Alveolar FBs | Muscularized Artery,1.0,333.0,18.485,44.361,0.429,0.821,0.793,0.848,1.726,0.82,0.82
+Leiden on expression PCA (genes z-scored),Alveolar FBs | Venule,1.0,60.0,2.393,249.627,0.017,0.633,0.665,0.633,1.116,0.63,0.63
+Leiden on expression PCA (genes z-scored),Basal | Small Airway,1.0,482.0,1.568,2.516,0.716,0.654,0.694,0.645,1.145,0.65,0.65
+Leiden on expression PCA (genes z-scored),CD8+ T-cells | Small Airway,1.0,50.0,20.015,85.02,0.04,0.804,0.81,0.817,2.886,0.8,0.8
+Leiden on expression PCA (genes z-scored),Interstitial Macrophages | Small Airway,1.0,104.0,9.251,45.204,0.231,0.679,0.706,0.691,2.507,0.68,0.68
+Leiden on expression PCA (genes z-scored),SMCs/Pericytes | Artery,1.0,143.0,2.055,78.711,0.007,0.589,0.615,0.578,0.936,0.59,0.59
+Leiden on expression PCA (genes z-scored),SMCs/Pericytes | Muscularized Artery,1.0,4442.0,1.837,2.517,0.844,0.628,0.623,0.629,2.194,0.63,0.63
