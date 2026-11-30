@@ -50,6 +50,21 @@ BANKSY 0.8 + Leiden,Tumor cells | near,1.0,905.0,2.712,3.515,0.817,0.892,0.796,0
 scProto latent 32 BANKSY 0.8 graph seed 31,Fibroblasts | near,1.0,4896.0,1.048,1.166,0.972,0.802,0.789,0.812,1.457,0.8,0.8
 scProto latent 32 BANKSY 0.8 graph seed 31,Macrophages | near,1.0,3211.0,1.042,1.152,0.957,0.731,0.803,0.702,0.811,0.73,0.73
 scProto latent 32 BANKSY 0.8 graph seed 31,Tumor cells | near,1.0,905.0,1.863,3.515,0.556,0.676,0.667,0.622,0.396,0.68,0.68
+scProto latent 32 BANKSY 0.2 graph seed 31,Fibroblasts | near,1.0,4896.0,1.055,1.166,0.951,0.851,0.849,0.854,1.457,0.85,0.85
+scProto latent 32 BANKSY 0.2 graph seed 31,Macrophages | near,1.0,3211.0,1.041,1.152,0.964,0.715,0.737,0.706,0.811,0.71,0.71
+scProto latent 32 BANKSY 0.2 graph seed 31,Tumor cells | near,1.0,905.0,1.795,3.515,0.488,0.686,0.682,0.606,0.396,0.69,0.69
 Same-type spatial edges (alpha 1) + Leiden,Fibroblasts | near,1.0,4896.0,1.109,1.166,0.967,0.823,0.836,0.797,1.457,0.82,0.82
 Same-type spatial edges (alpha 1) + Leiden,Macrophages | near,1.0,3211.0,1.091,1.152,0.974,0.859,0.867,0.85,0.811,0.86,0.86
 Same-type spatial edges (alpha 1) + Leiden,Tumor cells | near,1.0,905.0,2.618,3.515,0.773,0.699,0.693,0.723,0.396,0.7,0.7
+BANKSY 0.05 + Leiden,Fibroblasts | near,1.0,4896.0,1.054,1.166,0.959,0.842,0.844,0.833,1.457,0.84,0.84
+BANKSY 0.05 + Leiden,Macrophages | near,1.0,3211.0,1.04,1.152,0.963,0.692,0.699,0.709,0.811,0.69,0.69
+BANKSY 0.05 + Leiden,Tumor cells | near,1.0,905.0,2.005,3.515,0.59,0.871,0.867,0.805,0.396,0.87,0.87
+BANKSY 0.1 + Leiden,Fibroblasts | near,1.0,4896.0,1.075,1.166,0.965,0.926,0.927,0.92,1.457,0.93,0.93
+BANKSY 0.1 + Leiden,Macrophages | near,1.0,3211.0,1.058,1.152,0.956,0.808,0.809,0.814,0.811,0.81,0.81
+BANKSY 0.1 + Leiden,Tumor cells | near,1.0,905.0,2.262,3.515,0.72,0.87,0.868,0.822,0.396,0.87,0.87
+BANKSY 0.3 + Leiden,Fibroblasts | near,1.0,4896.0,1.103,1.166,0.969,0.898,0.91,0.902,1.457,0.9,0.9
+BANKSY 0.3 + Leiden,Macrophages | near,1.0,3211.0,1.086,1.152,0.981,0.908,0.922,0.919,0.811,0.91,0.91
+BANKSY 0.3 + Leiden,Tumor cells | near,1.0,905.0,2.473,3.515,0.734,0.9,0.888,0.838,0.396,0.9,0.9
+BANKSY 0.5 + Leiden,Fibroblasts | near,1.0,4896.0,1.112,1.166,0.976,0.917,0.922,0.898,1.457,0.92,0.92
+BANKSY 0.5 + Leiden,Macrophages | near,1.0,3211.0,1.101,1.152,0.97,0.825,0.898,0.819,0.811,0.83,0.83
+BANKSY 0.5 + Leiden,Tumor cells | near,1.0,905.0,2.665,3.515,0.803,0.867,0.831,0.835,0.396,0.87,0.87

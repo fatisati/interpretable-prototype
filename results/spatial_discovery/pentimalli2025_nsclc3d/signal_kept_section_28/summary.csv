@@ -269,6 +269,21 @@ scProto latent 32 BANKSY 0.8 graph seed 31,Tumor cells | Airways,1.0,44.0,23.444
 scProto latent 32 BANKSY 0.8 graph seed 31,Tumor cells | T cell aggregates,1.0,289.0,4.797,38.201,0.042,0.722,0.72,0.362,0.728,0.72,0.72
 scProto latent 32 BANKSY 0.8 graph seed 31,Vascular endothelium | Alveolar spaces,1.0,315.0,2.616,6.21,0.47,0.841,0.616,0.55,0.61,0.84,0.84
 scProto latent 32 BANKSY 0.8 graph seed 31,Vascular endothelium | Vascular stroma,1.0,1007.0,1.306,1.938,0.855,0.857,0.799,0.85,0.912,0.86,0.86
+scProto latent 32 BANKSY 0.2 graph seed 31,Basal epithelial cells | Airways,1.0,691.0,1.038,1.051,0.993,1.392,0.961,1.321,1.335,1.39,1.39
+scProto latent 32 BANKSY 0.2 graph seed 31,Fibroblasts | Airways,1.0,762.0,4.945,19.426,0.126,0.682,0.661,0.684,1.065,0.68,0.68
+scProto latent 32 BANKSY 0.2 graph seed 31,Fibroblasts | Alveolar spaces,1.0,435.0,4.446,34.062,0.011,0.613,0.588,0.6,0.627,0.61,0.61
+scProto latent 32 BANKSY 0.2 graph seed 31,Fibroblasts | DC islands,1.0,99.0,8.07,150.847,0.0,0.864,0.877,0.869,1.207,0.86,0.86
+scProto latent 32 BANKSY 0.2 graph seed 31,Fibroblasts | Smooth muscle structures,1.0,279.0,5.188,53.176,0.014,0.572,0.573,0.559,1.067,0.57,0.57
+scProto latent 32 BANKSY 0.2 graph seed 31,Fibroblasts | Tumor core,1.0,1015.0,4.278,14.579,0.138,0.805,0.805,0.805,1.722,0.81,0.81
+scProto latent 32 BANKSY 0.2 graph seed 31,Respiratory epithelium | Airways,1.0,2195.0,1.017,1.022,0.997,1.278,0.893,0.998,1.557,1.28,1.28
+scProto latent 32 BANKSY 0.2 graph seed 31,Smooth muscle cells | Airways,1.0,220.0,2.245,5.571,0.65,0.691,0.62,0.692,1.602,0.69,0.69
+scProto latent 32 BANKSY 0.2 graph seed 31,Smooth muscle cells | Desmoplastic stroma,1.0,104.0,2.758,11.845,0.346,0.849,0.726,0.595,1.122,0.85,0.85
+scProto latent 32 BANKSY 0.2 graph seed 31,Smooth muscle cells | T cell aggregates,1.0,42.0,3.692,29.756,0.167,0.822,0.663,0.865,1.469,0.82,0.82
+scProto latent 32 BANKSY 0.2 graph seed 31,Smooth muscle cells | Tumor surface,1.0,33.0,7.293,38.125,0.212,1.068,0.83,1.068,1.826,1.07,1.07
+scProto latent 32 BANKSY 0.2 graph seed 31,Tumor cells | Airways,1.0,44.0,26.978,255.86,0.25,0.708,0.716,0.412,0.529,0.71,0.71
+scProto latent 32 BANKSY 0.2 graph seed 31,Tumor cells | T cell aggregates,1.0,289.0,3.633,38.201,0.052,0.528,0.534,0.325,0.728,0.53,0.53
+scProto latent 32 BANKSY 0.2 graph seed 31,Vascular endothelium | Alveolar spaces,1.0,315.0,2.275,6.21,0.337,0.617,0.521,0.697,0.61,0.62,0.62
+scProto latent 32 BANKSY 0.2 graph seed 31,Vascular endothelium | Vascular stroma,1.0,1007.0,1.299,1.938,0.856,0.777,0.759,0.749,0.912,0.78,0.78
 Same-type spatial edges (alpha 1) + Leiden,Basal epithelial cells | Airways,1.0,691.0,1.037,1.051,0.994,1.487,0.919,1.454,1.335,1.49,1.49
 Same-type spatial edges (alpha 1) + Leiden,Fibroblasts | Airways,1.0,762.0,9.561,19.426,0.513,0.829,0.815,0.728,1.065,0.83,0.83
 Same-type spatial edges (alpha 1) + Leiden,Fibroblasts | Alveolar spaces,1.0,435.0,18.272,34.062,0.568,1.049,1.049,1.04,0.627,1.05,1.05
@@ -284,3 +299,63 @@ Same-type spatial edges (alpha 1) + Leiden,Tumor cells | Airways,1.0,44.0,31.783
 Same-type spatial edges (alpha 1) + Leiden,Tumor cells | T cell aggregates,1.0,289.0,9.866,38.201,0.083,0.593,0.601,0.734,0.728,0.59,0.59
 Same-type spatial edges (alpha 1) + Leiden,Vascular endothelium | Alveolar spaces,1.0,315.0,4.676,6.21,0.759,0.625,0.871,0.307,0.61,0.62,0.62
 Same-type spatial edges (alpha 1) + Leiden,Vascular endothelium | Vascular stroma,1.0,1007.0,1.557,1.938,0.869,0.873,0.908,0.927,0.912,0.87,0.87
+BANKSY 0.05 + Leiden,Basal epithelial cells | Airways,1.0,691.0,1.043,1.051,0.993,1.583,1.008,1.474,1.335,1.58,1.58
+BANKSY 0.05 + Leiden,Fibroblasts | Airways,1.0,762.0,4.237,19.426,0.052,0.661,0.654,0.661,1.065,0.66,0.66
+BANKSY 0.05 + Leiden,Fibroblasts | Alveolar spaces,1.0,435.0,3.516,34.062,0.011,0.616,0.605,0.604,0.627,0.62,0.62
+BANKSY 0.05 + Leiden,Fibroblasts | DC islands,1.0,99.0,5.605,150.847,0.01,0.953,0.954,1.015,1.207,0.95,0.95
+BANKSY 0.05 + Leiden,Fibroblasts | Smooth muscle structures,1.0,279.0,5.431,53.176,0.007,0.611,0.604,0.604,1.067,0.61,0.61
+BANKSY 0.05 + Leiden,Fibroblasts | Tumor core,1.0,1015.0,3.817,14.579,0.104,0.732,0.732,0.732,1.722,0.73,0.73
+BANKSY 0.05 + Leiden,Respiratory epithelium | Airways,1.0,2195.0,1.02,1.022,0.999,1.343,0.905,1.12,1.557,1.34,1.34
+BANKSY 0.05 + Leiden,Smooth muscle cells | Airways,1.0,220.0,2.238,5.571,0.623,0.721,0.658,0.715,1.602,0.72,0.72
+BANKSY 0.05 + Leiden,Smooth muscle cells | Desmoplastic stroma,1.0,104.0,2.746,11.845,0.25,1.094,0.687,-0.219,1.122,1.09,1.09
+BANKSY 0.05 + Leiden,Smooth muscle cells | T cell aggregates,1.0,42.0,2.444,29.756,0.214,1.082,0.925,1.086,1.469,1.08,1.08
+BANKSY 0.05 + Leiden,Smooth muscle cells | Tumor surface,1.0,33.0,11.844,38.125,0.394,1.149,0.982,1.149,1.826,1.15,1.15
+BANKSY 0.05 + Leiden,Tumor cells | Airways,1.0,44.0,34.659,255.86,0.205,0.638,0.661,0.322,0.529,0.64,0.64
+BANKSY 0.05 + Leiden,Tumor cells | T cell aggregates,1.0,289.0,5.545,38.201,0.038,0.796,0.795,0.485,0.728,0.8,0.8
+BANKSY 0.05 + Leiden,Vascular endothelium | Alveolar spaces,1.0,315.0,2.176,6.21,0.311,0.685,0.67,0.965,0.61,0.69,0.69
+BANKSY 0.05 + Leiden,Vascular endothelium | Vascular stroma,1.0,1007.0,1.284,1.938,0.797,0.835,0.827,0.794,0.912,0.83,0.83
+BANKSY 0.1 + Leiden,Basal epithelial cells | Airways,1.0,691.0,1.042,1.051,0.996,1.685,1.021,1.628,1.335,1.69,1.69
+BANKSY 0.1 + Leiden,Fibroblasts | Airways,1.0,762.0,6.098,19.426,0.196,0.738,0.732,0.727,1.065,0.74,0.74
+BANKSY 0.1 + Leiden,Fibroblasts | Alveolar spaces,1.0,435.0,5.399,34.062,0.143,0.703,0.703,0.682,0.627,0.7,0.7
+BANKSY 0.1 + Leiden,Fibroblasts | DC islands,1.0,99.0,6.469,150.847,0.0,1.03,1.019,1.1,1.207,1.03,1.03
+BANKSY 0.1 + Leiden,Fibroblasts | Smooth muscle structures,1.0,279.0,7.77,53.176,0.133,0.63,0.633,0.625,1.067,0.63,0.63
+BANKSY 0.1 + Leiden,Fibroblasts | Tumor core,1.0,1015.0,5.53,14.579,0.332,0.837,0.837,0.837,1.722,0.84,0.84
+BANKSY 0.1 + Leiden,Respiratory epithelium | Airways,1.0,2195.0,1.021,1.022,1.0,1.441,0.988,1.178,1.557,1.44,1.44
+BANKSY 0.1 + Leiden,Smooth muscle cells | Airways,1.0,220.0,2.309,5.571,0.527,0.769,0.676,0.768,1.602,0.77,0.77
+BANKSY 0.1 + Leiden,Smooth muscle cells | Desmoplastic stroma,1.0,104.0,4.814,11.845,0.51,1.089,0.777,0.222,1.122,1.09,1.09
+BANKSY 0.1 + Leiden,Smooth muscle cells | T cell aggregates,1.0,42.0,3.378,29.756,0.238,1.19,0.947,1.172,1.469,1.19,1.19
+BANKSY 0.1 + Leiden,Smooth muscle cells | Tumor surface,1.0,33.0,6.772,38.125,0.424,1.44,1.127,1.44,1.826,1.44,1.44
+BANKSY 0.1 + Leiden,Tumor cells | Airways,1.0,44.0,70.035,255.86,0.341,0.573,0.585,0.42,0.529,0.57,0.57
+BANKSY 0.1 + Leiden,Tumor cells | T cell aggregates,1.0,289.0,5.473,38.201,0.028,0.723,0.728,0.416,0.728,0.72,0.72
+BANKSY 0.1 + Leiden,Vascular endothelium | Alveolar spaces,1.0,315.0,2.213,6.21,0.375,0.747,0.73,1.054,0.61,0.75,0.75
+BANKSY 0.1 + Leiden,Vascular endothelium | Vascular stroma,1.0,1007.0,1.305,1.938,0.8,0.894,0.892,0.836,0.912,0.89,0.89
+BANKSY 0.3 + Leiden,Basal epithelial cells | Airways,1.0,691.0,1.049,1.051,0.999,1.746,0.999,1.719,1.335,1.75,1.75
+BANKSY 0.3 + Leiden,Fibroblasts | Airways,1.0,762.0,9.166,19.426,0.507,0.789,0.792,0.771,1.065,0.79,0.79
+BANKSY 0.3 + Leiden,Fibroblasts | Alveolar spaces,1.0,435.0,14.321,34.062,0.441,0.769,0.768,0.755,0.627,0.77,0.77
+BANKSY 0.3 + Leiden,Fibroblasts | DC islands,1.0,99.0,23.121,150.847,0.051,1.154,1.146,1.152,1.207,1.15,1.15
+BANKSY 0.3 + Leiden,Fibroblasts | Smooth muscle structures,1.0,279.0,18.754,53.176,0.391,0.808,0.813,0.801,1.067,0.81,0.81
+BANKSY 0.3 + Leiden,Fibroblasts | Tumor core,1.0,1015.0,7.271,14.579,0.541,0.871,0.874,0.871,1.722,0.87,0.87
+BANKSY 0.3 + Leiden,Respiratory epithelium | Airways,1.0,2195.0,1.022,1.022,1.0,1.453,1.01,1.278,1.557,1.45,1.45
+BANKSY 0.3 + Leiden,Smooth muscle cells | Airways,1.0,220.0,3.229,5.571,0.759,0.936,0.819,0.943,1.602,0.94,0.94
+BANKSY 0.3 + Leiden,Smooth muscle cells | Desmoplastic stroma,1.0,104.0,5.654,11.845,0.606,1.074,0.885,0.025,1.122,1.07,1.07
+BANKSY 0.3 + Leiden,Smooth muscle cells | T cell aggregates,1.0,42.0,6.532,29.756,0.452,1.468,0.952,1.507,1.469,1.47,1.47
+BANKSY 0.3 + Leiden,Smooth muscle cells | Tumor surface,1.0,33.0,11.119,38.125,0.485,1.642,1.005,1.642,1.826,1.64,1.64
+BANKSY 0.3 + Leiden,Tumor cells | Airways,1.0,44.0,93.564,255.86,0.432,0.62,0.628,0.263,0.529,0.62,0.62
+BANKSY 0.3 + Leiden,Tumor cells | T cell aggregates,1.0,289.0,8.004,38.201,0.059,0.723,0.711,0.553,0.728,0.72,0.72
+BANKSY 0.3 + Leiden,Vascular endothelium | Alveolar spaces,1.0,315.0,3.606,6.21,0.581,0.894,0.861,0.934,0.61,0.89,0.89
+BANKSY 0.3 + Leiden,Vascular endothelium | Vascular stroma,1.0,1007.0,1.462,1.938,0.834,0.926,0.904,0.909,0.912,0.93,0.93
+BANKSY 0.5 + Leiden,Basal epithelial cells | Airways,1.0,691.0,1.051,1.051,1.0,1.718,0.991,1.668,1.335,1.72,1.72
+BANKSY 0.5 + Leiden,Fibroblasts | Airways,1.0,762.0,10.779,19.426,0.537,0.887,0.835,0.815,1.065,0.89,0.89
+BANKSY 0.5 + Leiden,Fibroblasts | Alveolar spaces,1.0,435.0,18.719,34.062,0.556,0.824,0.804,0.775,0.627,0.82,0.82
+BANKSY 0.5 + Leiden,Fibroblasts | DC islands,1.0,99.0,27.593,150.847,0.101,1.119,1.059,1.121,1.207,1.12,1.12
+BANKSY 0.5 + Leiden,Fibroblasts | Smooth muscle structures,1.0,279.0,20.432,53.176,0.297,0.778,0.768,0.748,1.067,0.78,0.78
+BANKSY 0.5 + Leiden,Fibroblasts | Tumor core,1.0,1015.0,7.779,14.579,0.67,0.878,0.886,0.878,1.722,0.88,0.88
+BANKSY 0.5 + Leiden,Respiratory epithelium | Airways,1.0,2195.0,1.022,1.022,1.0,1.217,1.003,0.968,1.557,1.22,1.22
+BANKSY 0.5 + Leiden,Smooth muscle cells | Airways,1.0,220.0,3.619,5.571,0.823,1.009,0.794,1.044,1.602,1.01,1.01
+BANKSY 0.5 + Leiden,Smooth muscle cells | Desmoplastic stroma,1.0,104.0,8.101,11.845,0.865,1.2,0.92,-0.222,1.122,1.2,1.2
+BANKSY 0.5 + Leiden,Smooth muscle cells | T cell aggregates,1.0,42.0,8.796,29.756,0.571,1.511,0.771,1.551,1.469,1.51,1.51
+BANKSY 0.5 + Leiden,Smooth muscle cells | Tumor surface,1.0,33.0,21.549,38.125,0.727,1.575,0.948,1.575,1.826,1.57,1.57
+BANKSY 0.5 + Leiden,Tumor cells | Airways,1.0,44.0,91.315,255.86,0.5,0.811,0.821,0.312,0.529,0.81,0.81
+BANKSY 0.5 + Leiden,Tumor cells | T cell aggregates,1.0,289.0,9.454,38.201,0.152,0.705,0.644,0.494,0.728,0.71,0.71
+BANKSY 0.5 + Leiden,Vascular endothelium | Alveolar spaces,1.0,315.0,4.349,6.21,0.702,0.976,0.824,0.704,0.61,0.98,0.98
+BANKSY 0.5 + Leiden,Vascular endothelium | Vascular stroma,1.0,1007.0,1.528,1.938,0.828,0.944,0.909,0.948,0.912,0.94,0.94
