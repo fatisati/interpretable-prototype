@@ -56,10 +56,11 @@ Not supportable now: "scProto keeps more niche signal than expression-only metac
 
 Three things could still make a method paper, in order of how much evidence exists:
 - **A niche-aware objective inside scProto.** scVIVA shows that predicting the neighbourhood from
-  a cell's own latent works. scProto's cohesion on a kNN graph is a weaker version of the same
-  idea. A prototype model on top of a niche-predicting encoder, without needing cell-type
-  labels, would be new if it matches scVIVA; being label-free is the opening (a run of scVIVA
-  with unsupervised labels is in the README once finished).
+  a cell's own latent works, and it does not need cell-type labels: with unsupervised clusters
+  as labels it scores 0.94 / 0.81 on NSCLC (0.92 / 0.81 with the authors' labels; purity 0.88
+  against 0.93). So "label-free" is not an opening. What scVIVA lacks is metacells with
+  prototypes, and it fails on Zeng. A prototype model on a niche-predicting encoder would have
+  to add something over "scVIVA + Leiden" to be a paper.
 - **Assigning cells that have no coordinates** (dissociated scRNA-seq placed into niche-informed
   groups; Yates esophagus has the matched data). Untested; scVIVA can do it too.
 - **The batch / rare-cell application**, which this track has not touched.

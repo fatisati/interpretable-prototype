@@ -653,6 +653,9 @@ SEACells on Zeng: 0.20 / 0.33 unscaled, 0.38 / 0.67 with genes z-scored (purity 
   0.74 to 0.87 regional, 0.65 to 0.71 contact.
 - scVIVA: 0.92 / 0.81 on NSCLC (purity 0.93), 0.84 / 0.62 and 0.84 / 0.72 on the two Vannan
   samples, but 0.14 / 0.18 on Zeng, where it does worse than any expression grouping.
+  Given unsupervised clusters in place of the authors' cell types (`--labels-from-leiden 1.0`)
+  it scores 0.94 / 0.81 on NSCLC at purity 0.88, so it does not depend on the labels. Leiden on
+  the scVI latent of the same run (one sample): 0.84 / 0.70, purity 0.85.
 
 **scProto configurations tried overnight** (trainer worktree, `RUN_LOG.md`; all one seed unless said):
 
@@ -664,7 +667,7 @@ SEACells on Zeng: 0.20 / 0.33 unscaled, 0.38 / 0.67 with genes z-scored (purity 
 | 8-d, all prototypes from Leiden communities | 3.98 / 36% | | |
 | 32-d latent, BANKSY 0.8 graph | 4.94 / 50% | 0.86 / 0.73 / 0.78 | 0.38 / 0.49 / 0.73 |
 | 32-d latent, BANKSY 0.2 graph | | 0.82 / 0.75 / 0.84 | 0.39 / 0.53 / 0.81; seed 32: 0.39 / 0.51 / 0.82 |
-| 32-d, BANKSY 0.2 graph, gene-scaled input | | | 0.32 / 0.56 / 0.84 |
+| 32-d, BANKSY 0.2 graph, gene-scaled input | | 0.85 / 0.75 / 0.85 | 0.32 / 0.56 / 0.84 |
 | 32-d, expression-only graph, gene-scaled input | | | 0.26 / 0.56 / 0.84 |
 | For comparison: Leiden on scaled PCA | 4.38 / 45% (unscaled PCA: 5.70 / 64%) | 0.85 / 0.73 / 0.90 | 0.36 / 0.64 / 0.90 |
 | For comparison: BANKSY 0.1 + Leiden | 4.85 / 46% | 0.97 / 0.85 / 0.90 | 0.41 / 0.62 / 0.90 |
@@ -686,7 +689,8 @@ SEACells on Zeng: 0.20 / 0.33 unscaled, 0.38 / 0.67 with genes z-scored (purity 
 - With the heavy BANKSY 0.8 graph and the 8-d latent, scProto on Zeng is below every
   expression grouping: cohesion with neighbours of other cell types cannot be satisfied by an
   encoder that sees only the cell's own expression, and costs purity.
-- Gene-scaled input to the CVAE does not help on Zeng (0.32 against 0.39 for astrocytes).
+- Gene-scaled input to the CVAE does not help on Zeng (0.32 against 0.39 for astrocytes) and
+  changes little on NSCLC (0.85 / 0.75 against 0.82 / 0.75).
 - Two simple ideas tested as plain Leiden groupings, both negative on Zeng: letting space
   choose genes (0.30) and adding spatial edges between cells of the same coarse cluster
   (0.14; on NSCLC it helps: 0.89 / 0.75).
