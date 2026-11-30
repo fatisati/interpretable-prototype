@@ -51,6 +51,10 @@ Same-type spatial edges (alpha 3) + Leiden,Micro 0-10,8.0,589.0,1.135,2.997,0.41
 Same-type spatial edges (alpha 3) + Leiden,Micro1 0-10,6.0,78.0,1.424,8.988,0.205,0.036,0.238,0.037,0.936,-0.04,0.22
 Same-type spatial edges (alpha 3) + Leiden,Micro2 0-10,4.0,57.0,1.254,4.274,0.351,0.134,0.201,0.086,1.173,0.06,0.24
 Same-type spatial edges (alpha 3) + Leiden,Astro 10-30,9.0,314.0,1.26,9.626,0.064,0.134,0.132,0.06,1.012,-0.22,0.31
+Leiden on expression PCA (genes z-scored),Micro 0-10,8.0,589.0,1.576,2.997,0.735,0.644,0.651,0.613,0.999,0.3,0.77
+Leiden on expression PCA (genes z-scored),Micro1 0-10,6.0,78.0,1.512,8.988,0.218,0.256,0.275,0.236,0.936,-0.08,0.39
+Leiden on expression PCA (genes z-scored),Micro2 0-10,4.0,57.0,1.875,4.274,0.579,0.493,0.465,0.403,1.173,0.36,0.54
+Leiden on expression PCA (genes z-scored),Astro 10-30,9.0,314.0,1.247,9.626,0.045,0.357,0.381,0.278,1.012,0.01,0.68
 BANKSY 0 + Leiden,Micro 0-10,8.0,589.0,1.559,2.997,0.696,0.66,0.65,0.626,0.999,0.26,0.8
 BANKSY 0 + Leiden,Micro1 0-10,6.0,78.0,1.473,8.988,0.308,0.277,0.265,0.256,0.936,-0.1,0.45
 BANKSY 0 + Leiden,Micro2 0-10,4.0,57.0,1.922,4.274,0.544,0.515,0.501,0.426,1.173,0.27,0.58

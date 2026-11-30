@@ -75,6 +75,10 @@ Same-type spatial edges (alpha 1) + Leiden,Alveolar cells | near,1.0,115.0,1.404
 Same-type spatial edges (alpha 1) + Leiden,Fibroblasts | near,1.0,2843.0,1.396,1.501,0.947,0.771,0.803,0.7,0.951,0.77,0.77
 Same-type spatial edges (alpha 1) + Leiden,Macrophages | near,1.0,2569.0,1.208,1.299,0.93,0.698,0.729,0.691,1.167,0.7,0.7
 Same-type spatial edges (alpha 1) + Leiden,Monocytes | near,1.0,266.0,1.451,1.875,0.805,0.533,0.51,0.533,1.53,0.53,0.53
+Leiden on expression PCA (genes z-scored),Alveolar cells | near,1.0,115.0,1.248,1.789,0.835,0.816,0.809,0.85,1.639,0.82,0.82
+Leiden on expression PCA (genes z-scored),Fibroblasts | near,1.0,2843.0,1.213,1.501,0.891,0.73,0.724,0.749,0.951,0.73,0.73
+Leiden on expression PCA (genes z-scored),Macrophages | near,1.0,2569.0,1.09,1.299,0.934,0.624,0.631,0.621,1.167,0.62,0.62
+Leiden on expression PCA (genes z-scored),Monocytes | near,1.0,266.0,1.254,1.875,0.759,0.397,0.396,0.397,1.53,0.4,0.4
 BANKSY 0 + Leiden,Alveolar cells | near,1.0,115.0,1.195,1.789,0.87,0.835,0.841,0.931,1.639,0.84,0.84
 BANKSY 0 + Leiden,Fibroblasts | near,1.0,2843.0,1.211,1.501,0.889,0.721,0.72,0.74,0.951,0.72,0.72
 BANKSY 0 + Leiden,Macrophages | near,1.0,2569.0,1.09,1.299,0.944,0.595,0.615,0.591,1.167,0.59,0.59

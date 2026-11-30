@@ -56,6 +56,9 @@ scProto latent 32 BANKSY 0.2 graph seed 31,Tumor cells | near,1.0,905.0,1.795,3.
 Same-type spatial edges (alpha 1) + Leiden,Fibroblasts | near,1.0,4896.0,1.109,1.166,0.967,0.823,0.836,0.797,1.457,0.82,0.82
 Same-type spatial edges (alpha 1) + Leiden,Macrophages | near,1.0,3211.0,1.091,1.152,0.974,0.859,0.867,0.85,0.811,0.86,0.86
 Same-type spatial edges (alpha 1) + Leiden,Tumor cells | near,1.0,905.0,2.618,3.515,0.773,0.699,0.693,0.723,0.396,0.7,0.7
+Leiden on expression PCA (genes z-scored),Fibroblasts | near,1.0,4896.0,1.041,1.166,0.963,0.761,0.762,0.752,1.457,0.76,0.76
+Leiden on expression PCA (genes z-scored),Macrophages | near,1.0,3211.0,1.033,1.152,0.971,0.661,0.663,0.679,0.811,0.66,0.66
+Leiden on expression PCA (genes z-scored),Tumor cells | near,1.0,905.0,1.778,3.515,0.505,0.742,0.735,0.687,0.396,0.74,0.74
 BANKSY 0 + Leiden,Fibroblasts | near,1.0,4896.0,1.042,1.166,0.96,0.779,0.781,0.775,1.457,0.78,0.78
 BANKSY 0 + Leiden,Macrophages | near,1.0,3211.0,1.034,1.152,0.97,0.679,0.679,0.693,0.811,0.68,0.68
 BANKSY 0 + Leiden,Tumor cells | near,1.0,905.0,1.743,3.515,0.518,0.714,0.709,0.643,0.396,0.71,0.71
