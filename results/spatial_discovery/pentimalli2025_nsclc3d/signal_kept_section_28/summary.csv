@@ -284,6 +284,21 @@ scProto latent 32 BANKSY 0.2 graph seed 31,Tumor cells | Airways,1.0,44.0,26.978
 scProto latent 32 BANKSY 0.2 graph seed 31,Tumor cells | T cell aggregates,1.0,289.0,3.633,38.201,0.052,0.528,0.534,0.325,0.728,0.53,0.53
 scProto latent 32 BANKSY 0.2 graph seed 31,Vascular endothelium | Alveolar spaces,1.0,315.0,2.275,6.21,0.337,0.617,0.521,0.697,0.61,0.62,0.62
 scProto latent 32 BANKSY 0.2 graph seed 31,Vascular endothelium | Vascular stroma,1.0,1007.0,1.299,1.938,0.856,0.777,0.759,0.749,0.912,0.78,0.78
+scProto scaled input latent 32 BANKSY 0.2 graph seed 31,Basal epithelial cells | Airways,1.0,691.0,1.039,1.051,0.997,1.57,1.089,1.541,1.335,1.57,1.57
+scProto scaled input latent 32 BANKSY 0.2 graph seed 31,Fibroblasts | Airways,1.0,762.0,4.838,19.426,0.161,0.616,0.6,0.639,1.065,0.62,0.62
+scProto scaled input latent 32 BANKSY 0.2 graph seed 31,Fibroblasts | Alveolar spaces,1.0,435.0,4.099,34.062,0.016,0.616,0.595,0.602,0.627,0.62,0.62
+scProto scaled input latent 32 BANKSY 0.2 graph seed 31,Fibroblasts | DC islands,1.0,99.0,5.144,150.847,0.0,0.866,0.848,0.902,1.207,0.87,0.87
+scProto scaled input latent 32 BANKSY 0.2 graph seed 31,Fibroblasts | Smooth muscle structures,1.0,279.0,4.855,53.176,0.022,0.508,0.498,0.493,1.067,0.51,0.51
+scProto scaled input latent 32 BANKSY 0.2 graph seed 31,Fibroblasts | Tumor core,1.0,1015.0,3.36,14.579,0.001,0.695,0.695,0.695,1.722,0.69,0.69
+scProto scaled input latent 32 BANKSY 0.2 graph seed 31,Respiratory epithelium | Airways,1.0,2195.0,1.017,1.022,0.996,1.225,0.845,0.973,1.557,1.22,1.22
+scProto scaled input latent 32 BANKSY 0.2 graph seed 31,Smooth muscle cells | Airways,1.0,220.0,1.949,5.571,0.4,0.569,0.507,0.573,1.602,0.57,0.57
+scProto scaled input latent 32 BANKSY 0.2 graph seed 31,Smooth muscle cells | Desmoplastic stroma,1.0,104.0,3.354,11.845,0.385,1.045,0.963,0.217,1.122,1.05,1.05
+scProto scaled input latent 32 BANKSY 0.2 graph seed 31,Smooth muscle cells | T cell aggregates,1.0,42.0,2.57,29.756,0.143,1.056,0.906,1.054,1.469,1.06,1.06
+scProto scaled input latent 32 BANKSY 0.2 graph seed 31,Smooth muscle cells | Tumor surface,1.0,33.0,8.327,38.125,0.182,1.03,0.854,1.03,1.826,1.03,1.03
+scProto scaled input latent 32 BANKSY 0.2 graph seed 31,Tumor cells | Airways,1.0,44.0,46.155,255.86,0.318,0.92,0.927,0.597,0.529,0.92,0.92
+scProto scaled input latent 32 BANKSY 0.2 graph seed 31,Tumor cells | T cell aggregates,1.0,289.0,4.083,38.201,0.059,0.644,0.66,0.301,0.728,0.64,0.64
+scProto scaled input latent 32 BANKSY 0.2 graph seed 31,Vascular endothelium | Alveolar spaces,1.0,315.0,2.741,6.21,0.425,0.615,0.598,0.727,0.61,0.61,0.61
+scProto scaled input latent 32 BANKSY 0.2 graph seed 31,Vascular endothelium | Vascular stroma,1.0,1007.0,1.295,1.938,0.833,0.741,0.733,0.708,0.912,0.74,0.74
 Same-type spatial edges (alpha 1) + Leiden,Basal epithelial cells | Airways,1.0,691.0,1.037,1.051,0.994,1.487,0.919,1.454,1.335,1.49,1.49
 Same-type spatial edges (alpha 1) + Leiden,Fibroblasts | Airways,1.0,762.0,9.561,19.426,0.513,0.829,0.815,0.728,1.065,0.83,0.83
 Same-type spatial edges (alpha 1) + Leiden,Fibroblasts | Alveolar spaces,1.0,435.0,18.272,34.062,0.568,1.049,1.049,1.04,0.627,1.05,1.05

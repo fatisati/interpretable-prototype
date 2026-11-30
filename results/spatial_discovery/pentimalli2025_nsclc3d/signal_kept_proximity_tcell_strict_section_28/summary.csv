@@ -53,6 +53,9 @@ scProto latent 32 BANKSY 0.8 graph seed 31,Tumor cells | near,1.0,905.0,1.863,3.
 scProto latent 32 BANKSY 0.2 graph seed 31,Fibroblasts | near,1.0,4896.0,1.055,1.166,0.951,0.851,0.849,0.854,1.457,0.85,0.85
 scProto latent 32 BANKSY 0.2 graph seed 31,Macrophages | near,1.0,3211.0,1.041,1.152,0.964,0.715,0.737,0.706,0.811,0.71,0.71
 scProto latent 32 BANKSY 0.2 graph seed 31,Tumor cells | near,1.0,905.0,1.795,3.515,0.488,0.686,0.682,0.606,0.396,0.69,0.69
+scProto scaled input latent 32 BANKSY 0.2 graph seed 31,Fibroblasts | near,1.0,4896.0,1.043,1.166,0.961,0.791,0.79,0.8,1.457,0.79,0.79
+scProto scaled input latent 32 BANKSY 0.2 graph seed 31,Macrophages | near,1.0,3211.0,1.038,1.152,0.971,0.705,0.741,0.693,0.811,0.71,0.71
+scProto scaled input latent 32 BANKSY 0.2 graph seed 31,Tumor cells | near,1.0,905.0,1.85,3.515,0.568,0.752,0.742,0.668,0.396,0.75,0.75
 Same-type spatial edges (alpha 1) + Leiden,Fibroblasts | near,1.0,4896.0,1.109,1.166,0.967,0.823,0.836,0.797,1.457,0.82,0.82
 Same-type spatial edges (alpha 1) + Leiden,Macrophages | near,1.0,3211.0,1.091,1.152,0.974,0.859,0.867,0.85,0.811,0.86,0.86
 Same-type spatial edges (alpha 1) + Leiden,Tumor cells | near,1.0,905.0,2.618,3.515,0.773,0.699,0.693,0.723,0.396,0.7,0.7
