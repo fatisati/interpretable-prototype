@@ -1,0 +1,96 @@
+{
+  "params": {
+    "h5ad": "datasets/processed/vannan2025_xenium/vannan2025_xenium.h5ad",
+    "comparisons": "results/spatial_discovery/vannan2025_xenium/proximity_activated_fb/signal_kept_comparisons_strict.csv",
+    "genes": "results/spatial_discovery/vannan2025_xenium/proximity_activated_fb/signal_kept_genes_strict.csv",
+    "niche": "fb_proximity",
+    "niche_csv": "runs/spatial_discovery/vannan2025_xenium/proximity_activated_fb.csv",
+    "strata": [
+      "sample"
+    ],
+    "sample_col": "sample",
+    "purity_col": "final_CT",
+    "groups": [
+      "Leiden on expression PCA=runs/spatial_discovery/vannan2025_xenium/ref75_pca0_VUILD106MA/assignments.csv",
+      "Leiden on expression PCA (genes z-scored)=runs/spatial_discovery/vannan2025_xenium/ref75_pcascaled_VUILD106MA/assignments.csv",
+      "BANKSY 0 + Leiden=runs/spatial_discovery/vannan2025_xenium/ref75_banksy0_VUILD106MA/assignments.csv",
+      "BANKSY 0.1 + Leiden=runs/spatial_discovery/vannan2025_xenium/ref75_banksy0.1_VUILD106MA/assignments.csv",
+      "BANKSY 0.2 + Leiden=runs/spatial_discovery/vannan2025_xenium/ref75_banksy0.2_VUILD106MA/assignments.csv"
+    ],
+    "keep": [
+      "sample=VUILD106MA"
+    ],
+    "cells_per_group": 75,
+    "min_near": 30,
+    "min_far": 30,
+    "seed": 0,
+    "no_references": false,
+    "out": "results/spatial_discovery/vannan2025_xenium/replicate_contact_VUILD106MA"
+  },
+  "n_cells": 124717,
+  "comparisons": [
+    {
+      "name": "AT1 | near",
+      "genes": 4
+    },
+    {
+      "name": "AT2 | near",
+      "genes": 4
+    },
+    {
+      "name": "Alveolar FBs | near",
+      "genes": 4
+    },
+    {
+      "name": "B cells | near",
+      "genes": 3
+    },
+    {
+      "name": "Basal | near",
+      "genes": 9
+    },
+    {
+      "name": "CD8+ T-cells | near",
+      "genes": 5
+    },
+    {
+      "name": "Migratory DCs | near",
+      "genes": 16
+    },
+    {
+      "name": "Monocytes/MDMs | near",
+      "genes": 5
+    },
+    {
+      "name": "Myofibroblasts | near",
+      "genes": 7
+    },
+    {
+      "name": "Proliferating FBs | near",
+      "genes": 9
+    },
+    {
+      "name": "Venous | near",
+      "genes": 6
+    }
+  ],
+  "environment": {
+    "python": "3.11.18",
+    "anndata": "0.12.19",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1"
+  },
+  "run_history": [
+    {
+      "script": "discovery/signal_kept.py",
+      "command": "python discovery/signal_kept.py --h5ad datasets/processed/vannan2025_xenium/vannan2025_xenium.h5ad --keep sample=VUILD106MA --comparisons results/spatial_discovery/vannan2025_xenium/proximity_activated_fb/signal_kept_comparisons_strict.csv --genes results/spatial_discovery/vannan2025_xenium/proximity_activated_fb/signal_kept_genes_strict.csv --niche fb_proximity --niche-csv runs/spatial_discovery/vannan2025_xenium/proximity_activated_fb.csv --strata sample --sample-col sample --purity-col final_CT --min-near 30 --min-far 30 --groups 'Leiden on expression PCA=runs/spatial_discovery/vannan2025_xenium/ref75_pca0_VUILD106MA/assignments.csv' 'Leiden on expression PCA (genes z-scored)=runs/spatial_discovery/vannan2025_xenium/ref75_pcascaled_VUILD106MA/assignments.csv' 'BANKSY 0 + Leiden=runs/spatial_discovery/vannan2025_xenium/ref75_banksy0_VUILD106MA/assignments.csv' 'BANKSY 0.1 + Leiden=runs/spatial_discovery/vannan2025_xenium/ref75_banksy0.1_VUILD106MA/assignments.csv' 'BANKSY 0.2 + Leiden=runs/spatial_discovery/vannan2025_xenium/ref75_banksy0.2_VUILD106MA/assignments.csv' --out results/spatial_discovery/vannan2025_xenium/replicate_contact_VUILD106MA",
+      "git_commit": "5ffb7856324b39436aad785ef2dd90441f687de9",
+      "git_dirty": false,
+      "git_dirty_files": [],
+      "script_committed": true,
+      "started_at": "2026-11-30T05:09:47-05:00",
+      "finished_at": "2026-11-30T05:10:02-05:00"
+    }
+  ]
+}

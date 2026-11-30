@@ -1,0 +1,19 @@
+method,comparison,strata,near_cells,enrichment,max_possible,near_in_near_majority,signal_kept,signal_kept_same_type,signal_kept_list_norm,mean_abs_log2fc_cells,signal_kept_min_stratum,signal_kept_max_stratum
+reference: random groups (cell types mixed; floor),Macrophages | near,1.0,4211.0,1.0,1.053,0.999,0.1,0.123,0.133,0.798,0.1,0.1
+reference: random groups (cell types mixed; floor),Tumor cells | near,1.0,2418.0,0.999,1.106,0.981,0.043,0.069,0.044,0.978,0.04,0.04
+reference: random groups within cell type (floor),Macrophages | near,1.0,4211.0,1.0,1.053,1.0,0.025,0.025,0.032,0.798,0.02,0.02
+reference: random groups within cell type (floor),Tumor cells | near,1.0,2418.0,1.0,1.106,1.0,0.021,0.021,0.022,0.978,0.02,0.02
+reference: groups by the niche label (ceiling),Macrophages | near,1.0,4211.0,1.053,1.053,1.0,1.0,1.0,1.0,0.798,1.0,1.0
+reference: groups by the niche label (ceiling),Tumor cells | near,1.0,2418.0,1.106,1.106,1.0,1.0,1.0,1.0,0.978,1.0,1.0
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Macrophages | near,1.0,4211.0,1.005,1.053,0.999,0.95,0.95,0.817,0.798,0.95,0.95
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Tumor cells | near,1.0,2418.0,1.021,1.106,0.983,0.837,0.837,0.871,0.978,0.84,0.84
+Leiden on expression PCA,Macrophages | near,1.0,4211.0,1.009,1.053,0.992,0.744,0.726,0.739,0.798,0.74,0.74
+Leiden on expression PCA,Tumor cells | near,1.0,2418.0,1.022,1.106,0.983,0.569,0.57,0.58,0.978,0.57,0.57
+Leiden on expression PCA (genes z-scored),Macrophages | near,1.0,4211.0,1.011,1.053,0.994,0.797,0.787,0.847,0.798,0.8,0.8
+Leiden on expression PCA (genes z-scored),Tumor cells | near,1.0,2418.0,1.038,1.106,0.978,0.804,0.805,0.807,0.978,0.8,0.8
+BANKSY 0 + Leiden,Macrophages | near,1.0,4211.0,1.009,1.053,0.997,0.776,0.772,0.849,0.798,0.78,0.78
+BANKSY 0 + Leiden,Tumor cells | near,1.0,2418.0,1.038,1.106,0.977,0.808,0.81,0.817,0.978,0.81,0.81
+BANKSY 0.1 + Leiden,Macrophages | near,1.0,4211.0,1.027,1.053,0.985,1.03,1.013,1.025,0.798,1.03,1.03
+BANKSY 0.1 + Leiden,Tumor cells | near,1.0,2418.0,1.059,1.106,0.981,0.92,0.923,0.93,0.978,0.92,0.92
+BANKSY 0.2 + Leiden,Macrophages | near,1.0,4211.0,1.04,1.053,0.992,1.016,1.018,0.98,0.798,1.02,1.02
+BANKSY 0.2 + Leiden,Tumor cells | near,1.0,2418.0,1.071,1.106,0.982,0.872,0.87,0.883,0.978,0.87,0.87

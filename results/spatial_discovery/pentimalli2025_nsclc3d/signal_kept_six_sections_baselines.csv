@@ -1,0 +1,31 @@
+section,method,regional,contact,purity,n_reg,n_con
+section_4,Leiden on expression PCA,,0.627,0.769,0,6
+section_4,Leiden on expression PCA (genes z-scored),,0.707,0.864,0,6
+section_4,BANKSY 0 + Leiden,,0.687,0.865,0,6
+section_4,BANKSY 0.1 + Leiden,,0.835,0.861,0,6
+section_4,BANKSY 0.2 + Leiden,,0.842,0.851,0,6
+section_10,Leiden on expression PCA,0.872,0.616,0.787,15,6
+section_10,Leiden on expression PCA (genes z-scored),0.8,0.675,0.877,15,6
+section_10,BANKSY 0 + Leiden,0.784,0.673,0.876,15,6
+section_10,BANKSY 0.1 + Leiden,0.905,0.809,0.867,15,6
+section_10,BANKSY 0.2 + Leiden,1.011,0.833,0.861,15,6
+section_16,Leiden on expression PCA,0.768,0.63,0.772,15,7
+section_16,Leiden on expression PCA (genes z-scored),0.733,0.739,0.866,15,7
+section_16,BANKSY 0 + Leiden,0.74,0.749,0.87,15,7
+section_16,BANKSY 0.1 + Leiden,0.864,0.861,0.864,15,7
+section_16,BANKSY 0.2 + Leiden,0.921,0.88,0.854,15,7
+section_22,Leiden on expression PCA,0.791,0.648,0.806,15,7
+section_22,Leiden on expression PCA (genes z-scored),0.774,0.759,0.89,15,7
+section_22,BANKSY 0 + Leiden,0.778,0.751,0.894,15,7
+section_22,BANKSY 0.1 + Leiden,0.878,0.877,0.892,15,7
+section_22,BANKSY 0.2 + Leiden,0.938,0.894,0.876,15,7
+section_28,Leiden on expression PCA,0.811,0.682,0.818,15,7
+section_28,Leiden on expression PCA (genes z-scored),0.845,0.729,0.902,15,7
+section_28,BANKSY 0 + Leiden,0.817,0.72,0.897,15,7
+section_28,BANKSY 0.1 + Leiden,0.966,0.852,0.895,15,7
+section_28,BANKSY 0.2 + Leiden,0.992,0.861,0.885,15,7
+section_34,Leiden on expression PCA,,0.666,0.804,0,7
+section_34,Leiden on expression PCA (genes z-scored),,0.708,0.884,0,7
+section_34,BANKSY 0 + Leiden,,0.713,0.885,0,7
+section_34,BANKSY 0.1 + Leiden,,0.832,0.88,0,7
+section_34,BANKSY 0.2 + Leiden,,0.863,0.87,0,7

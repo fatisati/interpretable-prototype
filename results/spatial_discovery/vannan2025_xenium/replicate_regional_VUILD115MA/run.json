@@ -1,0 +1,112 @@
+{
+  "params": {
+    "h5ad": "datasets/processed/vannan2025_xenium/vannan2025_xenium.h5ad",
+    "comparisons": "results/spatial_discovery/vannan2025_xenium/pathologist_region/signal_kept_comparisons.csv",
+    "genes": "results/spatial_discovery/vannan2025_xenium/pathologist_region/signal_kept_genes.csv",
+    "niche": "path_region",
+    "niche_csv": null,
+    "strata": [
+      "sample"
+    ],
+    "sample_col": "sample",
+    "purity_col": "final_CT",
+    "groups": [
+      "Leiden on expression PCA=runs/spatial_discovery/vannan2025_xenium/ref75_pca0_VUILD115MA/assignments.csv",
+      "Leiden on expression PCA (genes z-scored)=runs/spatial_discovery/vannan2025_xenium/ref75_pcascaled_VUILD115MA/assignments.csv",
+      "BANKSY 0 + Leiden=runs/spatial_discovery/vannan2025_xenium/ref75_banksy0_VUILD115MA/assignments.csv",
+      "BANKSY 0.1 + Leiden=runs/spatial_discovery/vannan2025_xenium/ref75_banksy0.1_VUILD115MA/assignments.csv",
+      "BANKSY 0.2 + Leiden=runs/spatial_discovery/vannan2025_xenium/ref75_banksy0.2_VUILD115MA/assignments.csv"
+    ],
+    "keep": [
+      "sample=VUILD115MA"
+    ],
+    "cells_per_group": 75,
+    "min_near": 30,
+    "min_far": 30,
+    "seed": 0,
+    "no_references": false,
+    "out": "results/spatial_discovery/vannan2025_xenium/replicate_regional_VUILD115MA"
+  },
+  "n_cells": 94540,
+  "comparisons": [
+    {
+      "name": "Activated Fibrotic FBs | Fibrosis",
+      "genes": 3
+    },
+    {
+      "name": "Activated Fibrotic FBs | Minimally Remodeled Alveoli",
+      "genes": 4
+    },
+    {
+      "name": "Alveolar FBs | Artery",
+      "genes": 8
+    },
+    {
+      "name": "Alveolar FBs | Fibroblastic Focus",
+      "genes": 7
+    },
+    {
+      "name": "Alveolar FBs | Mixed Inflammation",
+      "genes": 5
+    },
+    {
+      "name": "Alveolar FBs | Muscularized Artery",
+      "genes": 8
+    },
+    {
+      "name": "Alveolar FBs | Venule",
+      "genes": 4
+    },
+    {
+      "name": "Basal | Small Airway",
+      "genes": 3
+    },
+    {
+      "name": "CD8+ T-cells | Small Airway",
+      "genes": 12
+    },
+    {
+      "name": "Interstitial Macrophages | Small Airway",
+      "genes": 7
+    },
+    {
+      "name": "NK/NKT | Mixed Inflammation",
+      "genes": 6
+    },
+    {
+      "name": "SMCs/Pericytes | Artery",
+      "genes": 9
+    },
+    {
+      "name": "SMCs/Pericytes | Minimally Remodeled Alveoli",
+      "genes": 5
+    },
+    {
+      "name": "SMCs/Pericytes | Muscularized Artery",
+      "genes": 8
+    },
+    {
+      "name": "Venous | Minimally Remodeled Alveoli",
+      "genes": 5
+    }
+  ],
+  "environment": {
+    "python": "3.11.18",
+    "anndata": "0.12.19",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1"
+  },
+  "run_history": [
+    {
+      "script": "discovery/signal_kept.py",
+      "command": "python discovery/signal_kept.py --h5ad datasets/processed/vannan2025_xenium/vannan2025_xenium.h5ad --keep sample=VUILD115MA --comparisons results/spatial_discovery/vannan2025_xenium/pathologist_region/signal_kept_comparisons.csv --genes results/spatial_discovery/vannan2025_xenium/pathologist_region/signal_kept_genes.csv --niche path_region --strata sample --sample-col sample --purity-col final_CT --min-near 30 --min-far 30 --groups 'Leiden on expression PCA=runs/spatial_discovery/vannan2025_xenium/ref75_pca0_VUILD115MA/assignments.csv' 'Leiden on expression PCA (genes z-scored)=runs/spatial_discovery/vannan2025_xenium/ref75_pcascaled_VUILD115MA/assignments.csv' 'BANKSY 0 + Leiden=runs/spatial_discovery/vannan2025_xenium/ref75_banksy0_VUILD115MA/assignments.csv' 'BANKSY 0.1 + Leiden=runs/spatial_discovery/vannan2025_xenium/ref75_banksy0.1_VUILD115MA/assignments.csv' 'BANKSY 0.2 + Leiden=runs/spatial_discovery/vannan2025_xenium/ref75_banksy0.2_VUILD115MA/assignments.csv' --out results/spatial_discovery/vannan2025_xenium/replicate_regional_VUILD115MA",
+      "git_commit": "5ffb7856324b39436aad785ef2dd90441f687de9",
+      "git_dirty": false,
+      "git_dirty_files": [],
+      "script_committed": true,
+      "started_at": "2026-11-30T05:12:13-05:00",
+      "finished_at": "2026-11-30T05:12:26-05:00"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "params": {
+    "h5ad": "datasets/raw/pentimalli2025_nsclc3d/preprocessed_objects/preprocessed_objects/cosmx.h5ad",
+    "comparisons": "results/spatial_discovery/pentimalli2025_nsclc3d/proximity_tcell/signal_kept_comparisons_strict.csv",
+    "genes": "results/spatial_discovery/pentimalli2025_nsclc3d/proximity_tcell/signal_kept_genes_strict.csv",
+    "niche": "tcell_proximity",
+    "niche_csv": "runs/spatial_discovery/pentimalli2025_nsclc3d/proximity_tcell.csv",
+    "strata": [
+      "section"
+    ],
+    "sample_col": "section",
+    "purity_col": "celltypes",
+    "groups": [
+      "Leiden on expression PCA=runs/spatial_discovery/pentimalli2025_nsclc3d/ref75_pca_section_22/assignments.csv",
+      "Leiden on expression PCA (genes z-scored)=runs/spatial_discovery/pentimalli2025_nsclc3d/ref75_pcascaled_section_22/assignments.csv",
+      "BANKSY 0 + Leiden=runs/spatial_discovery/pentimalli2025_nsclc3d/ref75_banksy0_section_22/assignments.csv",
+      "BANKSY 0.1 + Leiden=runs/spatial_discovery/pentimalli2025_nsclc3d/ref75_banksy0.1_section_22/assignments.csv",
+      "BANKSY 0.2 + Leiden=runs/spatial_discovery/pentimalli2025_nsclc3d/ref75_banksy0.2_section_22/assignments.csv"
+    ],
+    "keep": [
+      "section=section_22"
+    ],
+    "cells_per_group": 75,
+    "min_near": 30,
+    "min_far": 30,
+    "seed": 0,
+    "no_references": false,
+    "out": "results/spatial_discovery/pentimalli2025_nsclc3d/signal_kept_proximity_tcell_strict_section_22"
+  },
+  "n_cells": 57993,
+  "comparisons": [
+    {
+      "name": "Fibroblasts | near",
+      "genes": 4
+    },
+    {
+      "name": "Macrophages | near",
+      "genes": 6
+    },
+    {
+      "name": "Tumor cells | near",
+      "genes": 9
+    }
+  ],
+  "environment": {
+    "python": "3.11.18",
+    "anndata": "0.12.19",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1"
+  },
+  "run_history": [
+    {
+      "script": "discovery/signal_kept.py",
+      "command": "python discovery/signal_kept.py --h5ad datasets/raw/pentimalli2025_nsclc3d/preprocessed_objects/preprocessed_objects/cosmx.h5ad --keep section=section_22 --comparisons results/spatial_discovery/pentimalli2025_nsclc3d/proximity_tcell/signal_kept_comparisons_strict.csv --genes results/spatial_discovery/pentimalli2025_nsclc3d/proximity_tcell/signal_kept_genes_strict.csv --niche tcell_proximity --niche-csv runs/spatial_discovery/pentimalli2025_nsclc3d/proximity_tcell.csv --strata section --sample-col section --purity-col celltypes --min-near 30 --min-far 30 --groups 'Leiden on expression PCA=runs/spatial_discovery/pentimalli2025_nsclc3d/ref75_pca_section_22/assignments.csv' 'Leiden on expression PCA (genes z-scored)=runs/spatial_discovery/pentimalli2025_nsclc3d/ref75_pcascaled_section_22/assignments.csv' 'BANKSY 0 + Leiden=runs/spatial_discovery/pentimalli2025_nsclc3d/ref75_banksy0_section_22/assignments.csv' 'BANKSY 0.1 + Leiden=runs/spatial_discovery/pentimalli2025_nsclc3d/ref75_banksy0.1_section_22/assignments.csv' 'BANKSY 0.2 + Leiden=runs/spatial_discovery/pentimalli2025_nsclc3d/ref75_banksy0.2_section_22/assignments.csv' --out results/spatial_discovery/pentimalli2025_nsclc3d/signal_kept_proximity_tcell_strict_section_22",
+      "git_commit": "5ffb7856324b39436aad785ef2dd90441f687de9",
+      "git_dirty": false,
+      "git_dirty_files": [],
+      "script_committed": true,
+      "started_at": "2026-11-30T05:04:40-05:00",
+      "finished_at": "2026-11-30T05:04:44-05:00"
+    }
+  ]
+}

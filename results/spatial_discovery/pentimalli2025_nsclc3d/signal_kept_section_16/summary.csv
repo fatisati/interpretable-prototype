@@ -1,0 +1,136 @@
+method,comparison,strata,near_cells,enrichment,max_possible,near_in_near_majority,signal_kept,signal_kept_same_type,signal_kept_list_norm,mean_abs_log2fc_cells,signal_kept_min_stratum,signal_kept_max_stratum
+reference: random groups (cell types mixed; floor),Basal epithelial cells | Airways,1.0,1109.0,1.0,1.046,0.986,0.028,0.486,0.002,1.248,0.03,0.03
+reference: random groups (cell types mixed; floor),Fibroblasts | Airways,1.0,906.0,0.965,15.343,0.0,0.031,0.034,0.028,1.176,0.03,0.03
+reference: random groups (cell types mixed; floor),Fibroblasts | Alveolar spaces,1.0,481.0,0.836,28.927,0.0,0.043,0.06,0.038,0.732,0.04,0.04
+reference: random groups (cell types mixed; floor),Fibroblasts | DC islands,1.0,121.0,1.415,115.708,0.0,-0.005,0.039,-0.005,1.447,-0.01,-0.01
+reference: random groups (cell types mixed; floor),Fibroblasts | Smooth muscle structures,1.0,250.0,1.013,55.763,0.0,0.042,0.049,0.036,0.636,0.04,0.04
+reference: random groups (cell types mixed; floor),Fibroblasts | Tumor core,1.0,638.0,1.003,21.797,0.0,0.033,0.063,0.033,1.533,0.03,0.03
+reference: random groups (cell types mixed; floor),Respiratory epithelium | Airways,1.0,3120.0,1.0,1.018,0.999,0.023,0.034,0.041,1.801,0.02,0.02
+reference: random groups (cell types mixed; floor),Smooth muscle cells | Airways,1.0,188.0,1.204,5.877,0.41,0.091,0.552,0.096,1.258,0.09,0.09
+reference: random groups (cell types mixed; floor),Smooth muscle cells | Desmoplastic stroma,1.0,110.0,0.573,10.083,0.264,-0.004,0.507,-0.194,1.12,-0.0,-0.0
+reference: random groups (cell types mixed; floor),Smooth muscle cells | T cell aggregates,1.0,50.0,1.18,22.429,0.28,0.012,0.481,0.019,0.814,0.01,0.01
+reference: random groups (cell types mixed; floor),Smooth muscle cells | Tumor surface,1.0,50.0,1.212,22.429,0.3,0.013,0.398,0.013,1.952,0.01,0.01
+reference: random groups (cell types mixed; floor),Tumor cells | Airways,1.0,109.0,1.104,87.685,0.0,0.111,0.045,0.075,0.407,0.11,0.11
+reference: random groups (cell types mixed; floor),Tumor cells | T cell aggregates,1.0,261.0,1.001,36.423,0.0,-0.0,0.042,0.0,0.482,-0.0,-0.0
+reference: random groups (cell types mixed; floor),Vascular endothelium | Alveolar spaces,1.0,319.0,1.123,6.616,0.191,0.111,0.253,0.026,0.685,0.11,0.11
+reference: random groups (cell types mixed; floor),Vascular endothelium | Vascular stroma,1.0,942.0,0.982,2.236,0.552,0.068,0.297,0.077,0.859,0.07,0.07
+reference: random groups within cell type (floor),Basal epithelial cells | Airways,1.0,1109.0,1.0,1.046,1.0,0.044,0.044,0.057,1.248,0.04,0.04
+reference: random groups within cell type (floor),Fibroblasts | Airways,1.0,906.0,0.999,15.343,0.0,0.008,0.008,0.009,1.176,0.01,0.01
+reference: random groups within cell type (floor),Fibroblasts | Alveolar spaces,1.0,481.0,1.056,28.927,0.0,0.023,0.023,0.024,0.732,0.02,0.02
+reference: random groups within cell type (floor),Fibroblasts | DC islands,1.0,121.0,0.941,115.708,0.0,0.023,0.023,0.031,1.447,0.02,0.02
+reference: random groups within cell type (floor),Fibroblasts | Smooth muscle structures,1.0,250.0,0.984,55.763,0.0,0.012,0.012,0.011,0.636,0.01,0.01
+reference: random groups within cell type (floor),Fibroblasts | Tumor core,1.0,638.0,1.02,21.797,0.0,0.019,0.019,0.019,1.533,0.02,0.02
+reference: random groups within cell type (floor),Respiratory epithelium | Airways,1.0,3120.0,1.0,1.018,1.0,-0.003,-0.003,0.007,1.801,-0.0,-0.0
+reference: random groups within cell type (floor),Smooth muscle cells | Airways,1.0,188.0,1.035,5.877,0.0,0.017,0.017,0.021,1.258,0.02,0.02
+reference: random groups within cell type (floor),Smooth muscle cells | Desmoplastic stroma,1.0,110.0,0.986,10.083,0.0,0.069,0.069,1.463,1.12,0.07,0.07
+reference: random groups within cell type (floor),Smooth muscle cells | T cell aggregates,1.0,50.0,1.011,22.429,0.0,0.036,0.036,0.038,0.814,0.04,0.04
+reference: random groups within cell type (floor),Smooth muscle cells | Tumor surface,1.0,50.0,1.233,22.429,0.0,0.005,0.005,0.005,1.952,0.01,0.01
+reference: random groups within cell type (floor),Tumor cells | Airways,1.0,109.0,1.152,87.685,0.0,0.01,0.01,0.024,0.407,0.01,0.01
+reference: random groups within cell type (floor),Tumor cells | T cell aggregates,1.0,261.0,1.0,36.423,0.0,0.008,0.008,-0.012,0.482,0.01,0.01
+reference: random groups within cell type (floor),Vascular endothelium | Alveolar spaces,1.0,319.0,1.005,6.616,0.0,-0.01,-0.01,-0.054,0.685,-0.01,-0.01
+reference: random groups within cell type (floor),Vascular endothelium | Vascular stroma,1.0,942.0,1.001,2.236,0.202,-0.002,-0.002,-0.0,0.859,-0.0,-0.0
+reference: groups by the niche label (ceiling),Basal epithelial cells | Airways,1.0,1109.0,1.046,1.046,1.0,1.0,1.0,1.0,1.248,1.0,1.0
+reference: groups by the niche label (ceiling),Fibroblasts | Airways,1.0,906.0,15.343,15.343,1.0,1.0,1.0,1.0,1.176,1.0,1.0
+reference: groups by the niche label (ceiling),Fibroblasts | Alveolar spaces,1.0,481.0,28.927,28.927,1.0,1.0,1.0,1.0,0.732,1.0,1.0
+reference: groups by the niche label (ceiling),Fibroblasts | DC islands,1.0,121.0,115.708,115.708,1.0,1.0,1.0,1.0,1.447,1.0,1.0
+reference: groups by the niche label (ceiling),Fibroblasts | Smooth muscle structures,1.0,250.0,55.763,55.763,1.0,1.0,1.0,1.0,0.636,1.0,1.0
+reference: groups by the niche label (ceiling),Fibroblasts | Tumor core,1.0,638.0,21.797,21.797,1.0,1.0,1.0,1.0,1.533,1.0,1.0
+reference: groups by the niche label (ceiling),Respiratory epithelium | Airways,1.0,3120.0,1.018,1.018,1.0,1.0,1.0,1.0,1.801,1.0,1.0
+reference: groups by the niche label (ceiling),Smooth muscle cells | Airways,1.0,188.0,5.877,5.877,1.0,1.0,1.0,1.0,1.258,1.0,1.0
+reference: groups by the niche label (ceiling),Smooth muscle cells | Desmoplastic stroma,1.0,110.0,10.083,10.083,1.0,1.0,1.0,1.0,1.12,1.0,1.0
+reference: groups by the niche label (ceiling),Smooth muscle cells | T cell aggregates,1.0,50.0,22.429,22.429,1.0,1.0,1.0,1.0,0.814,1.0,1.0
+reference: groups by the niche label (ceiling),Smooth muscle cells | Tumor surface,1.0,50.0,22.429,22.429,1.0,1.0,1.0,1.0,1.952,1.0,1.0
+reference: groups by the niche label (ceiling),Tumor cells | Airways,1.0,109.0,87.685,87.685,1.0,1.0,1.0,1.0,0.407,1.0,1.0
+reference: groups by the niche label (ceiling),Tumor cells | T cell aggregates,1.0,261.0,36.423,36.423,1.0,1.0,1.0,1.0,0.482,1.0,1.0
+reference: groups by the niche label (ceiling),Vascular endothelium | Alveolar spaces,1.0,319.0,6.616,6.616,1.0,1.0,1.0,1.0,0.685,1.0,1.0
+reference: groups by the niche label (ceiling),Vascular endothelium | Vascular stroma,1.0,942.0,2.236,2.236,1.0,1.0,1.0,1.0,0.859,1.0,1.0
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Basal epithelial cells | Airways,1.0,1109.0,1.007,1.046,1.0,0.831,0.831,0.285,1.248,0.83,0.83
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Fibroblasts | Airways,1.0,906.0,3.181,15.343,0.0,0.826,0.826,0.779,1.176,0.83,0.83
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Fibroblasts | Alveolar spaces,1.0,481.0,2.2,28.927,0.0,0.875,0.875,0.845,0.732,0.88,0.88
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Fibroblasts | DC islands,1.0,121.0,4.074,115.708,0.0,1.016,1.016,0.955,1.447,1.02,1.02
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Fibroblasts | Smooth muscle structures,1.0,250.0,2.186,55.763,0.0,0.954,0.954,0.925,0.636,0.95,0.95
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Fibroblasts | Tumor core,1.0,638.0,2.578,21.797,0.0,0.827,0.827,0.827,1.533,0.83,0.83
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Respiratory epithelium | Airways,1.0,3120.0,1.005,1.018,1.0,0.651,0.651,0.232,1.801,0.65,0.65
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Smooth muscle cells | Airways,1.0,188.0,1.542,5.877,0.0,0.808,0.808,0.798,1.258,0.81,0.81
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Smooth muscle cells | Desmoplastic stroma,1.0,110.0,1.657,10.083,0.0,0.97,0.97,3.039,1.12,0.97,0.97
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Smooth muscle cells | T cell aggregates,1.0,50.0,1.336,22.429,0.0,1.206,1.206,1.005,0.814,1.21,1.21
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Smooth muscle cells | Tumor surface,1.0,50.0,2.079,22.429,0.0,0.771,0.771,0.771,1.952,0.77,0.77
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Tumor cells | Airways,1.0,109.0,4.238,87.685,0.0,0.509,0.509,0.53,0.407,0.51,0.51
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Tumor cells | T cell aggregates,1.0,261.0,1.413,36.423,0.0,0.928,0.928,-0.121,0.482,0.93,0.93
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Vascular endothelium | Alveolar spaces,1.0,319.0,1.615,6.616,0.113,0.918,0.918,0.647,0.685,0.92,0.92
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Vascular endothelium | Vascular stroma,1.0,942.0,1.135,2.236,0.567,0.802,0.802,0.704,0.859,0.8,0.8
+Leiden on expression PCA,Basal epithelial cells | Airways,1.0,1109.0,1.022,1.046,0.995,1.066,0.864,0.781,1.248,1.07,1.07
+Leiden on expression PCA,Fibroblasts | Airways,1.0,906.0,3.307,15.343,0.108,0.643,0.628,0.566,1.176,0.64,0.64
+Leiden on expression PCA,Fibroblasts | Alveolar spaces,1.0,481.0,4.549,28.927,0.148,0.762,0.755,0.738,0.732,0.76,0.76
+Leiden on expression PCA,Fibroblasts | DC islands,1.0,121.0,4.32,115.708,0.0,0.593,0.592,0.636,1.447,0.59,0.59
+Leiden on expression PCA,Fibroblasts | Smooth muscle structures,1.0,250.0,2.421,55.763,0.016,0.745,0.732,0.728,0.636,0.74,0.74
+Leiden on expression PCA,Fibroblasts | Tumor core,1.0,638.0,2.896,21.797,0.006,0.608,0.61,0.608,1.533,0.61,0.61
+Leiden on expression PCA,Respiratory epithelium | Airways,1.0,3120.0,1.01,1.018,0.996,0.862,0.561,0.744,1.801,0.86,0.86
+Leiden on expression PCA,Smooth muscle cells | Airways,1.0,188.0,1.267,5.877,0.053,0.495,0.418,0.513,1.258,0.49,0.49
+Leiden on expression PCA,Smooth muscle cells | Desmoplastic stroma,1.0,110.0,2.075,10.083,0.327,0.866,0.842,-1.56,1.12,0.87,0.87
+Leiden on expression PCA,Smooth muscle cells | T cell aggregates,1.0,50.0,1.44,22.429,0.14,1.307,0.879,1.107,0.814,1.31,1.31
+Leiden on expression PCA,Smooth muscle cells | Tumor surface,1.0,50.0,1.545,22.429,0.12,0.809,0.53,0.809,1.952,0.81,0.81
+Leiden on expression PCA,Tumor cells | Airways,1.0,109.0,8.255,87.685,0.165,0.725,0.639,0.667,0.407,0.73,0.73
+Leiden on expression PCA,Tumor cells | T cell aggregates,1.0,261.0,2.062,36.423,0.046,0.578,0.558,0.172,0.482,0.58,0.58
+Leiden on expression PCA,Vascular endothelium | Alveolar spaces,1.0,319.0,2.164,6.616,0.376,0.764,0.69,0.079,0.685,0.76,0.76
+Leiden on expression PCA,Vascular endothelium | Vascular stroma,1.0,942.0,1.156,2.236,0.699,0.697,0.645,0.695,0.859,0.7,0.7
+Leiden on expression PCA (genes z-scored),Basal epithelial cells | Airways,1.0,1109.0,1.022,1.046,0.997,1.011,0.876,0.684,1.248,1.01,1.01
+Leiden on expression PCA (genes z-scored),Fibroblasts | Airways,1.0,906.0,2.91,15.343,0.032,0.551,0.545,0.541,1.176,0.55,0.55
+Leiden on expression PCA (genes z-scored),Fibroblasts | Alveolar spaces,1.0,481.0,3.574,28.927,0.048,0.545,0.532,0.535,0.732,0.55,0.55
+Leiden on expression PCA (genes z-scored),Fibroblasts | DC islands,1.0,121.0,4.267,115.708,0.0,0.692,0.705,0.804,1.447,0.69,0.69
+Leiden on expression PCA (genes z-scored),Fibroblasts | Smooth muscle structures,1.0,250.0,2.393,55.763,0.004,0.585,0.587,0.576,0.636,0.58,0.58
+Leiden on expression PCA (genes z-scored),Fibroblasts | Tumor core,1.0,638.0,3.453,21.797,0.003,0.665,0.663,0.665,1.533,0.66,0.66
+Leiden on expression PCA (genes z-scored),Respiratory epithelium | Airways,1.0,3120.0,1.011,1.018,0.998,0.971,0.675,0.832,1.801,0.97,0.97
+Leiden on expression PCA (genes z-scored),Smooth muscle cells | Airways,1.0,188.0,1.395,5.877,0.059,0.62,0.594,0.613,1.258,0.62,0.62
+Leiden on expression PCA (genes z-scored),Smooth muscle cells | Desmoplastic stroma,1.0,110.0,2.067,10.083,0.218,0.689,0.618,0.028,1.12,0.69,0.69
+Leiden on expression PCA (genes z-scored),Smooth muscle cells | T cell aggregates,1.0,50.0,1.135,22.429,0.12,1.03,0.814,0.862,0.814,1.03,1.03
+Leiden on expression PCA (genes z-scored),Smooth muscle cells | Tumor surface,1.0,50.0,2.47,22.429,0.06,0.756,0.695,0.756,1.952,0.76,0.76
+Leiden on expression PCA (genes z-scored),Tumor cells | Airways,1.0,109.0,6.998,87.685,0.147,0.709,0.683,0.851,0.407,0.71,0.71
+Leiden on expression PCA (genes z-scored),Tumor cells | T cell aggregates,1.0,261.0,2.195,36.423,0.042,0.766,0.775,0.186,0.482,0.77,0.77
+Leiden on expression PCA (genes z-scored),Vascular endothelium | Alveolar spaces,1.0,319.0,2.061,6.616,0.354,0.736,0.721,0.733,0.685,0.74,0.74
+Leiden on expression PCA (genes z-scored),Vascular endothelium | Vascular stroma,1.0,942.0,1.18,2.236,0.607,0.662,0.653,0.604,0.859,0.66,0.66
+BANKSY 0 + Leiden,Basal epithelial cells | Airways,1.0,1109.0,1.017,1.046,0.997,1.105,0.899,0.721,1.248,1.1,1.1
+BANKSY 0 + Leiden,Fibroblasts | Airways,1.0,906.0,2.62,15.343,0.009,0.531,0.519,0.531,1.176,0.53,0.53
+BANKSY 0 + Leiden,Fibroblasts | Alveolar spaces,1.0,481.0,3.597,28.927,0.114,0.567,0.555,0.557,0.732,0.57,0.57
+BANKSY 0 + Leiden,Fibroblasts | DC islands,1.0,121.0,5.709,115.708,0.0,0.708,0.73,0.805,1.447,0.71,0.71
+BANKSY 0 + Leiden,Fibroblasts | Smooth muscle structures,1.0,250.0,1.585,55.763,0.004,0.547,0.543,0.536,0.636,0.55,0.55
+BANKSY 0 + Leiden,Fibroblasts | Tumor core,1.0,638.0,3.447,21.797,0.003,0.68,0.675,0.68,1.533,0.68,0.68
+BANKSY 0 + Leiden,Respiratory epithelium | Airways,1.0,3120.0,1.01,1.018,0.999,0.87,0.573,0.755,1.801,0.87,0.87
+BANKSY 0 + Leiden,Smooth muscle cells | Airways,1.0,188.0,1.432,5.877,0.043,0.599,0.572,0.596,1.258,0.6,0.6
+BANKSY 0 + Leiden,Smooth muscle cells | Desmoplastic stroma,1.0,110.0,1.659,10.083,0.136,0.777,0.655,-0.55,1.12,0.78,0.78
+BANKSY 0 + Leiden,Smooth muscle cells | T cell aggregates,1.0,50.0,1.074,22.429,0.04,1.075,0.84,0.923,0.814,1.07,1.07
+BANKSY 0 + Leiden,Smooth muscle cells | Tumor surface,1.0,50.0,2.273,22.429,0.08,0.842,0.674,0.842,1.952,0.84,0.84
+BANKSY 0 + Leiden,Tumor cells | Airways,1.0,109.0,6.52,87.685,0.165,0.665,0.649,0.858,0.407,0.66,0.66
+BANKSY 0 + Leiden,Tumor cells | T cell aggregates,1.0,261.0,2.483,36.423,0.019,0.811,0.806,0.273,0.482,0.81,0.81
+BANKSY 0 + Leiden,Vascular endothelium | Alveolar spaces,1.0,319.0,2.035,6.616,0.144,0.671,0.687,0.539,0.685,0.67,0.67
+BANKSY 0 + Leiden,Vascular endothelium | Vascular stroma,1.0,942.0,1.172,2.236,0.666,0.653,0.641,0.593,0.859,0.65,0.65
+BANKSY 0.1 + Leiden,Basal epithelial cells | Airways,1.0,1109.0,1.027,1.046,0.992,1.209,0.969,0.766,1.248,1.21,1.21
+BANKSY 0.1 + Leiden,Fibroblasts | Airways,1.0,906.0,4.761,15.343,0.192,0.685,0.679,0.668,1.176,0.69,0.69
+BANKSY 0.1 + Leiden,Fibroblasts | Alveolar spaces,1.0,481.0,6.109,28.927,0.123,0.716,0.698,0.69,0.732,0.72,0.72
+BANKSY 0.1 + Leiden,Fibroblasts | DC islands,1.0,121.0,10.647,115.708,0.0,0.693,0.696,0.784,1.447,0.69,0.69
+BANKSY 0.1 + Leiden,Fibroblasts | Smooth muscle structures,1.0,250.0,4.111,55.763,0.072,0.727,0.731,0.71,0.636,0.73,0.73
+BANKSY 0.1 + Leiden,Fibroblasts | Tumor core,1.0,638.0,5.131,21.797,0.014,0.804,0.798,0.804,1.533,0.8,0.8
+BANKSY 0.1 + Leiden,Respiratory epithelium | Airways,1.0,3120.0,1.015,1.018,0.998,0.976,0.9,0.791,1.801,0.98,0.98
+BANKSY 0.1 + Leiden,Smooth muscle cells | Airways,1.0,188.0,2.014,5.877,0.25,0.694,0.63,0.71,1.258,0.69,0.69
+BANKSY 0.1 + Leiden,Smooth muscle cells | Desmoplastic stroma,1.0,110.0,3.256,10.083,0.445,1.1,0.859,-0.037,1.12,1.1,1.1
+BANKSY 0.1 + Leiden,Smooth muscle cells | T cell aggregates,1.0,50.0,0.291,22.429,0.2,1.394,1.02,1.248,0.814,1.39,1.39
+BANKSY 0.1 + Leiden,Smooth muscle cells | Tumor surface,1.0,50.0,4.806,22.429,0.38,0.885,0.742,0.885,1.952,0.89,0.89
+BANKSY 0.1 + Leiden,Tumor cells | Airways,1.0,109.0,34.109,87.685,0.459,0.647,0.611,0.733,0.407,0.65,0.65
+BANKSY 0.1 + Leiden,Tumor cells | T cell aggregates,1.0,261.0,3.857,36.423,0.046,0.823,0.823,0.469,0.482,0.82,0.82
+BANKSY 0.1 + Leiden,Vascular endothelium | Alveolar spaces,1.0,319.0,2.557,6.616,0.502,0.88,0.882,1.15,0.685,0.88,0.88
+BANKSY 0.1 + Leiden,Vascular endothelium | Vascular stroma,1.0,942.0,1.226,2.236,0.657,0.728,0.723,0.672,0.859,0.73,0.73
+BANKSY 0.2 + Leiden,Basal epithelial cells | Airways,1.0,1109.0,1.032,1.046,0.995,1.375,1.036,0.831,1.248,1.37,1.37
+BANKSY 0.2 + Leiden,Fibroblasts | Airways,1.0,906.0,6.503,15.343,0.406,0.783,0.764,0.759,1.176,0.78,0.78
+BANKSY 0.2 + Leiden,Fibroblasts | Alveolar spaces,1.0,481.0,8.434,28.927,0.368,0.829,0.817,0.797,0.732,0.83,0.83
+BANKSY 0.2 + Leiden,Fibroblasts | DC islands,1.0,121.0,20.082,115.708,0.008,0.681,0.68,0.757,1.447,0.68,0.68
+BANKSY 0.2 + Leiden,Fibroblasts | Smooth muscle structures,1.0,250.0,7.496,55.763,0.1,0.773,0.8,0.765,0.636,0.77,0.77
+BANKSY 0.2 + Leiden,Fibroblasts | Tumor core,1.0,638.0,7.86,21.797,0.335,0.877,0.875,0.877,1.533,0.88,0.88
+BANKSY 0.2 + Leiden,Respiratory epithelium | Airways,1.0,3120.0,1.017,1.018,1.0,1.159,0.991,1.143,1.801,1.16,1.16
+BANKSY 0.2 + Leiden,Smooth muscle cells | Airways,1.0,188.0,2.483,5.877,0.277,0.788,0.744,0.811,1.258,0.79,0.79
+BANKSY 0.2 + Leiden,Smooth muscle cells | Desmoplastic stroma,1.0,110.0,4.2,10.083,0.527,1.147,0.916,2.28,1.12,1.15,1.15
+BANKSY 0.2 + Leiden,Smooth muscle cells | T cell aggregates,1.0,50.0,2.157,22.429,0.26,1.274,0.972,1.079,0.814,1.27,1.27
+BANKSY 0.2 + Leiden,Smooth muscle cells | Tumor surface,1.0,50.0,6.469,22.429,0.5,0.979,0.8,0.979,1.952,0.98,0.98
+BANKSY 0.2 + Leiden,Tumor cells | Airways,1.0,109.0,42.702,87.685,0.514,0.717,0.648,0.775,0.407,0.72,0.72
+BANKSY 0.2 + Leiden,Tumor cells | T cell aggregates,1.0,261.0,5.819,36.423,0.069,0.819,0.832,0.602,0.482,0.82,0.82
+BANKSY 0.2 + Leiden,Vascular endothelium | Alveolar spaces,1.0,319.0,3.47,6.616,0.539,0.86,0.881,0.87,0.685,0.86,0.86
+BANKSY 0.2 + Leiden,Vascular endothelium | Vascular stroma,1.0,942.0,1.379,2.236,0.677,0.754,0.753,0.712,0.859,0.75,0.75

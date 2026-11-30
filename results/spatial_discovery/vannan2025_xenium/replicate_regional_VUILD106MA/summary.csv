@@ -1,0 +1,82 @@
+method,comparison,strata,near_cells,enrichment,max_possible,near_in_near_majority,signal_kept,signal_kept_same_type,signal_kept_list_norm,mean_abs_log2fc_cells,signal_kept_min_stratum,signal_kept_max_stratum
+reference: random groups (cell types mixed; floor),Activated Fibrotic FBs | Fibrosis,1.0,2854.0,1.0,1.108,0.958,0.008,0.348,-0.056,0.741,0.01,0.01
+reference: random groups (cell types mixed; floor),Alveolar FBs | Artery,1.0,41.0,0.0,368.2,0.0,-0.023,0.053,-0.015,0.877,-0.02,-0.02
+reference: random groups (cell types mixed; floor),Alveolar FBs | Muscularized Artery,1.0,333.0,1.306,44.361,0.0,0.017,0.065,0.013,1.726,0.02,0.02
+reference: random groups (cell types mixed; floor),Alveolar FBs | Venule,1.0,60.0,0.693,249.627,0.0,0.026,0.109,0.026,1.116,0.03,0.03
+reference: random groups (cell types mixed; floor),Basal | Small Airway,1.0,482.0,1.042,2.516,0.726,0.057,0.599,0.063,1.145,0.06,0.06
+reference: random groups (cell types mixed; floor),CD8+ T-cells | Small Airway,1.0,50.0,1.848,85.02,0.12,0.019,0.428,0.021,2.886,0.02,0.02
+reference: random groups (cell types mixed; floor),Interstitial Macrophages | Small Airway,1.0,104.0,2.14,45.204,0.067,0.03,0.378,0.029,2.507,0.03,0.03
+reference: random groups (cell types mixed; floor),SMCs/Pericytes | Artery,1.0,143.0,0.658,78.711,0.0,0.01,0.046,0.014,0.936,0.01,0.01
+reference: random groups (cell types mixed; floor),SMCs/Pericytes | Muscularized Artery,1.0,4442.0,1.007,2.517,0.386,0.004,0.054,0.003,2.194,0.0,0.0
+reference: random groups within cell type (floor),Activated Fibrotic FBs | Fibrosis,1.0,2854.0,1.0,1.108,1.0,0.008,0.008,0.009,0.741,0.01,0.01
+reference: random groups within cell type (floor),Alveolar FBs | Artery,1.0,41.0,0.665,368.2,0.0,0.011,0.011,0.012,0.877,0.01,0.01
+reference: random groups within cell type (floor),Alveolar FBs | Muscularized Artery,1.0,333.0,1.033,44.361,0.0,0.012,0.012,0.01,1.726,0.01,0.01
+reference: random groups within cell type (floor),Alveolar FBs | Venule,1.0,60.0,0.835,249.627,0.0,0.018,0.018,0.018,1.116,0.02,0.02
+reference: random groups within cell type (floor),Basal | Small Airway,1.0,482.0,0.995,2.516,0.05,0.002,0.002,-0.0,1.145,0.0,0.0
+reference: random groups within cell type (floor),CD8+ T-cells | Small Airway,1.0,50.0,1.006,85.02,0.0,0.095,0.095,0.095,2.886,0.1,0.1
+reference: random groups within cell type (floor),Interstitial Macrophages | Small Airway,1.0,104.0,1.185,45.204,0.0,0.055,0.055,0.055,2.507,0.06,0.06
+reference: random groups within cell type (floor),SMCs/Pericytes | Artery,1.0,143.0,0.88,78.711,0.0,0.003,0.003,0.005,0.936,0.0,0.0
+reference: random groups within cell type (floor),SMCs/Pericytes | Muscularized Artery,1.0,4442.0,0.998,2.517,0.058,0.006,0.006,0.006,2.194,0.01,0.01
+reference: groups by the niche label (ceiling),Activated Fibrotic FBs | Fibrosis,1.0,2854.0,1.108,1.108,1.0,1.0,1.0,1.0,0.741,1.0,1.0
+reference: groups by the niche label (ceiling),Alveolar FBs | Artery,1.0,41.0,368.2,368.2,1.0,1.0,1.0,1.0,0.877,1.0,1.0
+reference: groups by the niche label (ceiling),Alveolar FBs | Muscularized Artery,1.0,333.0,44.361,44.361,1.0,1.0,1.0,1.0,1.726,1.0,1.0
+reference: groups by the niche label (ceiling),Alveolar FBs | Venule,1.0,60.0,249.627,249.627,1.0,1.0,1.0,1.0,1.116,1.0,1.0
+reference: groups by the niche label (ceiling),Basal | Small Airway,1.0,482.0,2.516,2.516,1.0,1.0,1.0,1.0,1.145,1.0,1.0
+reference: groups by the niche label (ceiling),CD8+ T-cells | Small Airway,1.0,50.0,85.02,85.02,1.0,1.0,1.0,1.0,2.886,1.0,1.0
+reference: groups by the niche label (ceiling),Interstitial Macrophages | Small Airway,1.0,104.0,45.204,45.204,1.0,1.0,1.0,1.0,2.507,1.0,1.0
+reference: groups by the niche label (ceiling),SMCs/Pericytes | Artery,1.0,143.0,78.711,78.711,1.0,1.0,1.0,1.0,0.936,1.0,1.0
+reference: groups by the niche label (ceiling),SMCs/Pericytes | Muscularized Artery,1.0,4442.0,2.517,2.517,1.0,1.0,1.0,1.0,2.194,1.0,1.0
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Activated Fibrotic FBs | Fibrosis,1.0,2854.0,1.003,1.108,1.0,0.978,0.978,1.185,0.741,0.98,0.98
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Alveolar FBs | Artery,1.0,41.0,1.524,368.2,0.0,0.469,0.469,0.319,0.877,0.47,0.47
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Alveolar FBs | Muscularized Artery,1.0,333.0,12.291,44.361,0.237,0.956,0.956,0.9,1.726,0.96,0.96
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Alveolar FBs | Venule,1.0,60.0,1.517,249.627,0.0,0.871,0.871,0.871,1.116,0.87,0.87
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Basal | Small Airway,1.0,482.0,1.316,2.516,0.6,0.895,0.895,0.904,1.145,0.89,0.89
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),CD8+ T-cells | Small Airway,1.0,50.0,25.547,85.02,0.54,0.965,0.965,0.973,2.886,0.97,0.97
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Interstitial Macrophages | Small Airway,1.0,104.0,10.029,45.204,0.24,0.929,0.929,0.935,2.507,0.93,0.93
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),SMCs/Pericytes | Artery,1.0,143.0,1.023,78.711,0.0,0.842,0.842,0.832,0.936,0.84,0.84
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),SMCs/Pericytes | Muscularized Artery,1.0,4442.0,1.57,2.517,0.801,0.813,0.813,0.764,2.194,0.81,0.81
+Leiden on expression PCA,Activated Fibrotic FBs | Fibrosis,1.0,2854.0,1.006,1.108,0.999,0.798,0.814,0.867,0.741,0.8,0.8
+Leiden on expression PCA,Alveolar FBs | Artery,1.0,41.0,1.382,368.2,0.0,0.497,0.485,0.533,0.877,0.5,0.5
+Leiden on expression PCA,Alveolar FBs | Muscularized Artery,1.0,333.0,12.626,44.361,0.267,0.84,0.797,0.83,1.726,0.84,0.84
+Leiden on expression PCA,Alveolar FBs | Venule,1.0,60.0,5.958,249.627,0.017,0.849,0.809,0.849,1.116,0.85,0.85
+Leiden on expression PCA,Basal | Small Airway,1.0,482.0,1.352,2.516,0.515,0.474,0.486,0.398,1.145,0.47,0.47
+Leiden on expression PCA,CD8+ T-cells | Small Airway,1.0,50.0,20.03,85.02,0.08,0.835,0.851,0.841,2.886,0.83,0.83
+Leiden on expression PCA,Interstitial Macrophages | Small Airway,1.0,104.0,10.214,45.204,0.096,0.732,0.79,0.75,2.507,0.73,0.73
+Leiden on expression PCA,SMCs/Pericytes | Artery,1.0,143.0,1.729,78.711,0.0,0.794,0.786,0.767,0.936,0.79,0.79
+Leiden on expression PCA,SMCs/Pericytes | Muscularized Artery,1.0,4442.0,1.66,2.517,0.824,0.634,0.643,0.614,2.194,0.63,0.63
+Leiden on expression PCA (genes z-scored),Activated Fibrotic FBs | Fibrosis,1.0,2854.0,1.007,1.108,0.998,0.916,0.933,1.191,0.741,0.92,0.92
+Leiden on expression PCA (genes z-scored),Alveolar FBs | Artery,1.0,41.0,1.534,368.2,0.024,0.548,0.602,0.604,0.877,0.55,0.55
+Leiden on expression PCA (genes z-scored),Alveolar FBs | Muscularized Artery,1.0,333.0,18.485,44.361,0.429,0.821,0.793,0.848,1.726,0.82,0.82
+Leiden on expression PCA (genes z-scored),Alveolar FBs | Venule,1.0,60.0,2.393,249.627,0.017,0.633,0.665,0.633,1.116,0.63,0.63
+Leiden on expression PCA (genes z-scored),Basal | Small Airway,1.0,482.0,1.568,2.516,0.716,0.654,0.694,0.645,1.145,0.65,0.65
+Leiden on expression PCA (genes z-scored),CD8+ T-cells | Small Airway,1.0,50.0,20.015,85.02,0.04,0.804,0.81,0.817,2.886,0.8,0.8
+Leiden on expression PCA (genes z-scored),Interstitial Macrophages | Small Airway,1.0,104.0,9.251,45.204,0.231,0.679,0.706,0.691,2.507,0.68,0.68
+Leiden on expression PCA (genes z-scored),SMCs/Pericytes | Artery,1.0,143.0,2.055,78.711,0.007,0.589,0.615,0.578,0.936,0.59,0.59
+Leiden on expression PCA (genes z-scored),SMCs/Pericytes | Muscularized Artery,1.0,4442.0,1.837,2.517,0.844,0.628,0.623,0.629,2.194,0.63,0.63
+BANKSY 0 + Leiden,Activated Fibrotic FBs | Fibrosis,1.0,2854.0,1.005,1.108,0.998,0.774,0.809,0.995,0.741,0.77,0.77
+BANKSY 0 + Leiden,Alveolar FBs | Artery,1.0,41.0,4.811,368.2,0.0,0.488,0.511,0.557,0.877,0.49,0.49
+BANKSY 0 + Leiden,Alveolar FBs | Muscularized Artery,1.0,333.0,17.376,44.361,0.417,0.794,0.729,0.82,1.726,0.79,0.79
+BANKSY 0 + Leiden,Alveolar FBs | Venule,1.0,60.0,4.867,249.627,0.017,0.652,0.694,0.652,1.116,0.65,0.65
+BANKSY 0 + Leiden,Basal | Small Airway,1.0,482.0,1.503,2.516,0.68,0.641,0.658,0.643,1.145,0.64,0.64
+BANKSY 0 + Leiden,CD8+ T-cells | Small Airway,1.0,50.0,20.489,85.02,0.1,0.822,0.817,0.83,2.886,0.82,0.82
+BANKSY 0 + Leiden,Interstitial Macrophages | Small Airway,1.0,104.0,8.439,45.204,0.135,0.632,0.7,0.647,2.507,0.63,0.63
+BANKSY 0 + Leiden,SMCs/Pericytes | Artery,1.0,143.0,1.623,78.711,0.0,0.546,0.54,0.542,0.936,0.55,0.55
+BANKSY 0 + Leiden,SMCs/Pericytes | Muscularized Artery,1.0,4442.0,1.823,2.517,0.819,0.603,0.6,0.604,2.194,0.6,0.6
+BANKSY 0.1 + Leiden,Activated Fibrotic FBs | Fibrosis,1.0,2854.0,1.016,1.108,0.995,0.978,1.006,1.162,0.741,0.98,0.98
+BANKSY 0.1 + Leiden,Alveolar FBs | Artery,1.0,41.0,8.425,368.2,0.024,0.532,0.608,0.614,0.877,0.53,0.53
+BANKSY 0.1 + Leiden,Alveolar FBs | Muscularized Artery,1.0,333.0,24.556,44.361,0.637,0.951,0.865,0.991,1.726,0.95,0.95
+BANKSY 0.1 + Leiden,Alveolar FBs | Venule,1.0,60.0,11.69,249.627,0.033,0.768,0.793,0.768,1.116,0.77,0.77
+BANKSY 0.1 + Leiden,Basal | Small Airway,1.0,482.0,1.669,2.516,0.757,0.754,0.769,0.741,1.145,0.75,0.75
+BANKSY 0.1 + Leiden,CD8+ T-cells | Small Airway,1.0,50.0,27.057,85.02,0.14,0.862,0.852,0.868,2.886,0.86,0.86
+BANKSY 0.1 + Leiden,Interstitial Macrophages | Small Airway,1.0,104.0,13.647,45.204,0.26,0.74,0.783,0.747,2.507,0.74,0.74
+BANKSY 0.1 + Leiden,SMCs/Pericytes | Artery,1.0,143.0,2.345,78.711,0.0,0.763,0.731,0.754,0.936,0.76,0.76
+BANKSY 0.1 + Leiden,SMCs/Pericytes | Muscularized Artery,1.0,4442.0,2.071,2.517,0.9,0.772,0.755,0.773,2.194,0.77,0.77
+BANKSY 0.2 + Leiden,Activated Fibrotic FBs | Fibrosis,1.0,2854.0,1.027,1.108,0.98,1.005,1.032,1.167,0.741,1.01,1.01
+BANKSY 0.2 + Leiden,Alveolar FBs | Artery,1.0,41.0,8.13,368.2,0.0,0.605,0.671,0.679,0.877,0.6,0.6
+BANKSY 0.2 + Leiden,Alveolar FBs | Muscularized Artery,1.0,333.0,29.024,44.361,0.661,0.998,0.96,1.049,1.726,1.0,1.0
+BANKSY 0.2 + Leiden,Alveolar FBs | Venule,1.0,60.0,8.418,249.627,0.033,0.775,0.744,0.775,1.116,0.78,0.78
+BANKSY 0.2 + Leiden,Basal | Small Airway,1.0,482.0,1.725,2.516,0.795,0.795,0.822,0.762,1.145,0.79,0.79
+BANKSY 0.2 + Leiden,CD8+ T-cells | Small Airway,1.0,50.0,24.513,85.02,0.16,0.91,0.881,0.915,2.886,0.91,0.91
+BANKSY 0.2 + Leiden,Interstitial Macrophages | Small Airway,1.0,104.0,18.828,45.204,0.471,0.86,0.905,0.865,2.507,0.86,0.86
+BANKSY 0.2 + Leiden,SMCs/Pericytes | Artery,1.0,143.0,3.437,78.711,0.0,0.786,0.738,0.768,0.936,0.79,0.79
+BANKSY 0.2 + Leiden,SMCs/Pericytes | Muscularized Artery,1.0,4442.0,2.242,2.517,0.923,0.899,0.87,0.899,2.194,0.9,0.9

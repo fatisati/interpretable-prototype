@@ -643,6 +643,20 @@ genes dominate. With every gene z-scored (`--scale`; the BANKSY pipeline does th
 
 SEACells on Zeng: 0.20 / 0.33 unscaled, 0.38 / 0.67 with genes z-scored (purity 0.81, 0.89).
 
+Replication of the baselines on all NSCLC sections (regional labels exist on 4 sections, contact
+niches on all 6; `pentimalli2025_nsclc3d/signal_kept_six_sections_baselines.csv`), mean and range:
+
+| Grouping | Regional (4 sections) | Contact (6 sections) | Purity |
+|---|---|---|---|
+| Leiden, unscaled PCA | 0.81 (0.77 to 0.87) | 0.64 (0.62 to 0.68) | 0.79 |
+| Leiden, genes z-scored | 0.79 (0.73 to 0.85) | 0.72 (0.67 to 0.76) | 0.88 |
+| BANKSY weight 0 | 0.78 (0.74 to 0.82) | 0.72 (0.67 to 0.75) | 0.88 |
+| BANKSY 0.1 | 0.90 (0.86 to 0.97) | 0.84 (0.81 to 0.88) | 0.88 |
+| BANKSY 0.2 | 0.97 (0.92 to 1.01) | 0.86 (0.83 to 0.89) | 0.87 |
+
+So on NSCLC the gain from space (about +0.12 at weight 0.1) holds on every section, and scaling
+genes helps contact niches and purity but not the regional score.
+
 - **On Zeng, space adds nothing once genes are scaled**: BANKSY at weight 0 equals weights 0.05
   to 0.2, and equals Leiden on scaled PCA and Leiden on scVI (0.40 / 0.53). The earlier
   reading "BANKSY 0.2 doubles what expression keeps" (section 11) compared against an unscaled

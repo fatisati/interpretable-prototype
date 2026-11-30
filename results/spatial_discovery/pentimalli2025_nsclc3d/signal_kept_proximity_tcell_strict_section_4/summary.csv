@@ -1,0 +1,28 @@
+method,comparison,strata,near_cells,enrichment,max_possible,near_in_near_majority,signal_kept,signal_kept_same_type,signal_kept_list_norm,mean_abs_log2fc_cells,signal_kept_min_stratum,signal_kept_max_stratum
+reference: random groups (cell types mixed; floor),Fibroblasts | near,1.0,4550.0,1.002,1.116,0.994,0.012,0.045,0.009,1.078,0.01,0.01
+reference: random groups (cell types mixed; floor),Macrophages | near,1.0,3155.0,1.0,1.098,0.988,0.055,0.142,0.056,0.764,0.05,0.05
+reference: random groups (cell types mixed; floor),Tumor cells | near,1.0,785.0,1.059,2.259,0.581,0.059,0.092,0.06,0.45,0.06,0.06
+reference: random groups within cell type (floor),Fibroblasts | near,1.0,4550.0,1.0,1.116,1.0,0.007,0.007,0.006,1.078,0.01,0.01
+reference: random groups within cell type (floor),Macrophages | near,1.0,3155.0,1.0,1.098,1.0,-0.003,-0.003,-0.002,0.764,-0.0,-0.0
+reference: random groups within cell type (floor),Tumor cells | near,1.0,785.0,1.018,2.259,0.385,0.025,0.025,0.027,0.45,0.02,0.02
+reference: groups by the niche label (ceiling),Fibroblasts | near,1.0,4550.0,1.116,1.116,1.0,1.0,1.0,1.0,1.078,1.0,1.0
+reference: groups by the niche label (ceiling),Macrophages | near,1.0,3155.0,1.098,1.098,1.0,1.0,1.0,1.0,0.764,1.0,1.0
+reference: groups by the niche label (ceiling),Tumor cells | near,1.0,785.0,2.259,2.259,1.0,1.0,1.0,1.0,0.45,1.0,1.0
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Fibroblasts | near,1.0,4550.0,1.008,1.116,0.999,0.819,0.819,0.821,1.078,0.82,0.82
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Macrophages | near,1.0,3155.0,1.007,1.098,0.995,0.887,0.887,0.88,0.764,0.89,0.89
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Tumor cells | near,1.0,785.0,1.229,2.259,0.583,0.876,0.876,0.784,0.45,0.88,0.88
+Leiden on expression PCA,Fibroblasts | near,1.0,4550.0,1.015,1.116,0.989,0.66,0.666,0.615,1.078,0.66,0.66
+Leiden on expression PCA,Macrophages | near,1.0,3155.0,1.013,1.098,0.983,0.59,0.617,0.614,0.764,0.59,0.59
+Leiden on expression PCA,Tumor cells | near,1.0,785.0,1.343,2.259,0.673,0.808,0.796,0.815,0.45,0.81,0.81
+Leiden on expression PCA (genes z-scored),Fibroblasts | near,1.0,4550.0,1.018,1.116,0.988,0.706,0.707,0.676,1.078,0.71,0.71
+Leiden on expression PCA (genes z-scored),Macrophages | near,1.0,3155.0,1.017,1.098,0.989,0.727,0.739,0.738,0.764,0.73,0.73
+Leiden on expression PCA (genes z-scored),Tumor cells | near,1.0,785.0,1.485,2.259,0.726,0.862,0.854,0.871,0.45,0.86,0.86
+BANKSY 0 + Leiden,Fibroblasts | near,1.0,4550.0,1.014,1.116,0.992,0.629,0.633,0.588,1.078,0.63,0.63
+BANKSY 0 + Leiden,Macrophages | near,1.0,3155.0,1.017,1.098,0.981,0.744,0.754,0.758,0.764,0.74,0.74
+BANKSY 0 + Leiden,Tumor cells | near,1.0,785.0,1.447,2.259,0.702,0.813,0.809,0.823,0.45,0.81,0.81
+BANKSY 0.1 + Leiden,Fibroblasts | near,1.0,4550.0,1.032,1.116,0.985,0.862,0.872,0.822,1.078,0.86,0.86
+BANKSY 0.1 + Leiden,Macrophages | near,1.0,3155.0,1.029,1.098,0.979,0.897,0.906,0.897,0.764,0.9,0.9
+BANKSY 0.1 + Leiden,Tumor cells | near,1.0,785.0,1.602,2.259,0.78,0.979,0.971,0.977,0.45,0.98,0.98
+BANKSY 0.2 + Leiden,Fibroblasts | near,1.0,4550.0,1.05,1.116,0.977,0.895,0.893,0.879,1.078,0.89,0.89
+BANKSY 0.2 + Leiden,Macrophages | near,1.0,3155.0,1.038,1.098,0.97,0.826,0.858,0.839,0.764,0.83,0.83
+BANKSY 0.2 + Leiden,Tumor cells | near,1.0,785.0,1.734,2.259,0.831,0.985,0.988,0.971,0.45,0.99,0.99

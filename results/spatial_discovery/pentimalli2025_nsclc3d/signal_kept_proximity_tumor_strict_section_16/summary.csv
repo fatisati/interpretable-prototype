@@ -1,0 +1,37 @@
+method,comparison,strata,near_cells,enrichment,max_possible,near_in_near_majority,signal_kept,signal_kept_same_type,signal_kept_list_norm,mean_abs_log2fc_cells,signal_kept_min_stratum,signal_kept_max_stratum
+reference: random groups (cell types mixed; floor),Alveolar cells | near,1.0,124.0,1.218,1.74,0.944,0.148,0.62,0.165,2.075,0.15,0.15
+reference: random groups (cell types mixed; floor),Fibroblasts | near,1.0,2646.0,0.992,1.398,0.89,0.029,0.029,0.015,0.738,0.03,0.03
+reference: random groups (cell types mixed; floor),Macrophages | near,1.0,2233.0,1.002,1.228,0.954,0.018,0.084,0.017,1.067,0.02,0.02
+reference: random groups (cell types mixed; floor),Monocytes | near,1.0,190.0,0.981,1.894,0.821,0.007,0.29,0.007,1.339,0.01,0.01
+reference: random groups within cell type (floor),Alveolar cells | near,1.0,124.0,1.001,1.74,0.815,0.018,0.018,0.022,2.075,0.02,0.02
+reference: random groups within cell type (floor),Fibroblasts | near,1.0,2646.0,0.996,1.398,0.987,0.01,0.01,0.01,0.738,0.01,0.01
+reference: random groups within cell type (floor),Macrophages | near,1.0,2233.0,1.0,1.228,1.0,0.009,0.009,0.009,1.067,0.01,0.01
+reference: random groups within cell type (floor),Monocytes | near,1.0,190.0,1.005,1.894,0.632,0.009,0.009,0.009,1.339,0.01,0.01
+reference: groups by the niche label (ceiling),Alveolar cells | near,1.0,124.0,1.74,1.74,1.0,1.0,1.0,1.0,2.075,1.0,1.0
+reference: groups by the niche label (ceiling),Fibroblasts | near,1.0,2646.0,1.398,1.398,1.0,1.0,1.0,1.0,0.738,1.0,1.0
+reference: groups by the niche label (ceiling),Macrophages | near,1.0,2233.0,1.228,1.228,1.0,1.0,1.0,1.0,1.067,1.0,1.0
+reference: groups by the niche label (ceiling),Monocytes | near,1.0,190.0,1.894,1.894,1.0,1.0,1.0,1.0,1.339,1.0,1.0
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Alveolar cells | near,1.0,124.0,1.241,1.74,0.815,0.85,0.85,0.848,2.075,0.85,0.85
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Fibroblasts | near,1.0,2646.0,1.091,1.398,0.927,0.744,0.744,0.452,0.738,0.74,0.74
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Macrophages | near,1.0,2233.0,1.032,1.228,0.961,0.693,0.693,0.681,1.067,0.69,0.69
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Monocytes | near,1.0,190.0,1.143,1.894,0.663,0.881,0.881,0.881,1.339,0.88,0.88
+Leiden on expression PCA,Alveolar cells | near,1.0,124.0,1.279,1.74,0.839,0.641,0.718,0.522,2.075,0.64,0.64
+Leiden on expression PCA,Fibroblasts | near,1.0,2646.0,1.126,1.398,0.916,0.679,0.684,0.568,0.738,0.68,0.68
+Leiden on expression PCA,Macrophages | near,1.0,2233.0,1.048,1.228,0.954,0.445,0.456,0.435,1.067,0.44,0.44
+Leiden on expression PCA,Monocytes | near,1.0,190.0,1.191,1.894,0.674,0.605,0.552,0.605,1.339,0.6,0.6
+Leiden on expression PCA (genes z-scored),Alveolar cells | near,1.0,124.0,1.373,1.74,0.847,0.909,0.905,0.956,2.075,0.91,0.91
+Leiden on expression PCA (genes z-scored),Fibroblasts | near,1.0,2646.0,1.124,1.398,0.897,0.731,0.739,0.737,0.738,0.73,0.73
+Leiden on expression PCA (genes z-scored),Macrophages | near,1.0,2233.0,1.062,1.228,0.948,0.629,0.637,0.629,1.067,0.63,0.63
+Leiden on expression PCA (genes z-scored),Monocytes | near,1.0,190.0,1.151,1.894,0.637,0.433,0.393,0.433,1.339,0.43,0.43
+BANKSY 0 + Leiden,Alveolar cells | near,1.0,124.0,1.288,1.74,0.677,0.878,0.867,0.919,2.075,0.88,0.88
+BANKSY 0 + Leiden,Fibroblasts | near,1.0,2646.0,1.126,1.398,0.881,0.74,0.744,0.722,0.738,0.74,0.74
+BANKSY 0 + Leiden,Macrophages | near,1.0,2233.0,1.056,1.228,0.948,0.63,0.637,0.629,1.067,0.63,0.63
+BANKSY 0 + Leiden,Monocytes | near,1.0,190.0,1.145,1.894,0.695,0.404,0.401,0.404,1.339,0.4,0.4
+BANKSY 0.1 + Leiden,Alveolar cells | near,1.0,124.0,1.536,1.74,0.903,0.956,0.935,0.987,2.075,0.96,0.96
+BANKSY 0.1 + Leiden,Fibroblasts | near,1.0,2646.0,1.168,1.398,0.889,0.831,0.838,0.822,0.738,0.83,0.83
+BANKSY 0.1 + Leiden,Macrophages | near,1.0,2233.0,1.091,1.228,0.936,0.784,0.81,0.78,1.067,0.78,0.78
+BANKSY 0.1 + Leiden,Monocytes | near,1.0,190.0,1.209,1.894,0.647,0.596,0.53,0.596,1.339,0.6,0.6
+BANKSY 0.2 + Leiden,Alveolar cells | near,1.0,124.0,1.446,1.74,0.879,0.915,0.878,0.945,2.075,0.91,0.91
+BANKSY 0.2 + Leiden,Fibroblasts | near,1.0,2646.0,1.223,1.398,0.92,0.868,0.872,0.873,0.738,0.87,0.87
+BANKSY 0.2 + Leiden,Macrophages | near,1.0,2233.0,1.124,1.228,0.944,0.778,0.8,0.777,1.067,0.78,0.78
+BANKSY 0.2 + Leiden,Monocytes | near,1.0,190.0,1.369,1.894,0.758,0.624,0.539,0.624,1.339,0.62,0.62
