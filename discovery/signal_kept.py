@@ -64,7 +64,7 @@ p.add_argument("--strata", nargs="+", required=True)
 p.add_argument("--sample-col", required=True, help="reference groupings are built inside each sample")
 p.add_argument("--purity-col", required=True)
 p.add_argument("--groups", nargs="*", default=[], help='NAME=assignments.csv (columns cell_id and group or metacell); join one file per sample with +')
-p.add_argument("--keep", default=None, help='restrict cells, as COLUMN=VALUE (e.g. group=disease)')
+p.add_argument("--keep", nargs="*", default=None, help='restrict cells: one or more COLUMN=VALUE or COLUMN=V1|V2 (all must hold)')
 p.add_argument("--cells-per-group", type=int, default=75)
 p.add_argument("--min-near", type=int, default=5)
 p.add_argument("--min-far", type=int, default=20)
@@ -77,8 +77,9 @@ out.mkdir(parents=True, exist_ok=True)
 
 a = ad.read_h5ad(args.h5ad)
 if args.keep:
-    col, val = args.keep.split("=", 1)
-    a = a[a.obs[col].astype(str).values == val].copy()
+    for cond in args.keep:                       # every condition must hold; values separated by |
+        col, val = cond.split("=", 1)
+        a = a[a.obs[col].astype(str).isin(val.split("|")).values].copy()
 a.obs_names = a.obs_names.astype(str)
 if args.niche_csv:
     _g = pd.read_csv(args.niche_csv, dtype=str, keep_default_na=False).set_index("cell_id")["group"]
