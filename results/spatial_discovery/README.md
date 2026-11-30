@@ -593,6 +593,23 @@ NSCLC, next to a tumor cell, section 28 (ground truth across the 4 sections;
   115 near; monocytes, 266 near and 2 genes, where scProto is below Leiden: 0.44 to 0.53 against 0.61).
 - One section.
 
+NSCLC section 28, all seven contact comparisons with at least 900 near cells (next to a tumor
+cell: fibroblasts, macrophages; next to a cytotoxic T cell: fibroblasts, macrophages, tumor
+cells; next to a fibroblast: macrophages, tumor cells; folders `signal_kept_proximity_*_strict_section_28/`):
+
+| Grouping | Mean signal kept over the 7 | Range |
+|---|---|---|
+| scProto v0, expression-only graph (mean of 2 seeds) | 0.67 | 0.57 to 0.78 |
+| Leiden on expression | 0.68 | 0.52 to 0.73 |
+| SEACells on expression | 0.69 | 0.54 to 0.76 |
+| **scProto v0, BANKSY 0.8 graph (mean of 3 seeds)** | **0.75** | 0.68 to 0.84 |
+| scVIVA + Leiden | 0.81 | 0.71 to 0.90 |
+| BANKSY 0.2 + Leiden | 0.86 | 0.76 to 0.93 |
+
+scProto with the spatial graph is above the three expression-only groupings in 5 of 7
+comparisons and level in 2 (next to a fibroblast). The gain is modest (about +0.07), and
+scVIVA and BANKSY 0.2 keep more.
+
 Vannan, next to an activated fibrotic fibroblast, 11 cell types, two samples
 (`vannan2025_xenium/signal_kept_proximity_fb_strict_*/`; ground truth across 35 patients):
 

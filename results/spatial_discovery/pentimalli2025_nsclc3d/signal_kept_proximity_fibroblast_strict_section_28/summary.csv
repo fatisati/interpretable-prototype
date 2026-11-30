@@ -1,0 +1,33 @@
+method,comparison,strata,near_cells,enrichment,max_possible,near_in_near_majority,signal_kept,signal_kept_same_type,signal_kept_list_norm,mean_abs_log2fc_cells,signal_kept_min_stratum,signal_kept_max_stratum
+reference: random groups (cell types mixed; floor),Macrophages | near,1.0,4636.0,1.001,1.053,0.997,0.069,0.129,0.089,0.887,0.07,0.07
+reference: random groups (cell types mixed; floor),Tumor cells | near,1.0,2652.0,0.999,1.095,0.981,0.061,0.059,0.051,1.059,0.06,0.06
+reference: random groups within cell type (floor),Macrophages | near,1.0,4636.0,1.0,1.053,1.0,0.028,0.028,0.042,0.887,0.03,0.03
+reference: random groups within cell type (floor),Tumor cells | near,1.0,2652.0,1.0,1.095,1.0,0.01,0.01,0.009,1.059,0.01,0.01
+reference: groups by the niche label (ceiling),Macrophages | near,1.0,4636.0,1.053,1.053,1.0,1.0,1.0,1.0,0.887,1.0,1.0
+reference: groups by the niche label (ceiling),Tumor cells | near,1.0,2652.0,1.095,1.095,1.0,1.0,1.0,1.0,1.059,1.0,1.0
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Macrophages | near,1.0,4636.0,1.007,1.053,0.995,0.97,0.97,1.019,0.887,0.97,0.97
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Tumor cells | near,1.0,2652.0,1.021,1.095,0.986,0.838,0.838,0.857,1.059,0.84,0.84
+Leiden on expression PCA,Macrophages | near,1.0,4636.0,1.008,1.053,0.996,0.719,0.71,0.854,0.887,0.72,0.72
+Leiden on expression PCA,Tumor cells | near,1.0,2652.0,1.025,1.095,0.973,0.641,0.639,0.66,1.059,0.64,0.64
+SEACells on expression,Macrophages | near,1.0,4636.0,1.007,1.053,1.0,0.678,0.66,0.758,0.887,0.68,0.68
+SEACells on expression,Tumor cells | near,1.0,2652.0,1.027,1.095,0.982,0.685,0.677,0.699,1.059,0.69,0.69
+scProto v0 expression-only graph seed 31,Macrophages | near,1.0,4636.0,1.008,1.053,0.996,0.724,0.718,0.881,0.887,0.72,0.72
+scProto v0 expression-only graph seed 31,Tumor cells | near,1.0,2652.0,1.031,1.095,0.971,0.695,0.696,0.716,1.059,0.7,0.7
+scProto v0 expression-only graph seed 32,Macrophages | near,1.0,4636.0,1.009,1.053,0.997,0.742,0.74,0.917,0.887,0.74,0.74
+scProto v0 expression-only graph seed 32,Tumor cells | near,1.0,2652.0,1.034,1.095,0.98,0.693,0.697,0.705,1.059,0.69,0.69
+scProto v0 BANKSY 0.2 graph seed 31,Macrophages | near,1.0,4636.0,1.009,1.053,0.994,0.733,0.748,0.936,0.887,0.73,0.73
+scProto v0 BANKSY 0.2 graph seed 31,Tumor cells | near,1.0,2652.0,1.035,1.095,0.981,0.707,0.715,0.72,1.059,0.71,0.71
+scProto v0 BANKSY 0.8 graph seed 31,Macrophages | near,1.0,4636.0,1.013,1.053,0.995,0.725,0.745,0.894,0.887,0.73,0.73
+scProto v0 BANKSY 0.8 graph seed 31,Tumor cells | near,1.0,2652.0,1.036,1.095,0.979,0.695,0.702,0.703,1.059,0.69,0.69
+scProto v0 BANKSY 0.8 graph seed 32,Macrophages | near,1.0,4636.0,1.012,1.053,0.993,0.727,0.746,0.909,0.887,0.73,0.73
+scProto v0 BANKSY 0.8 graph seed 32,Tumor cells | near,1.0,2652.0,1.037,1.095,0.977,0.723,0.726,0.731,1.059,0.72,0.72
+scProto v0 BANKSY 0.8 graph seed 33,Macrophages | near,1.0,4636.0,1.013,1.053,0.991,0.729,0.746,0.871,0.887,0.73,0.73
+scProto v0 BANKSY 0.8 graph seed 33,Tumor cells | near,1.0,2652.0,1.034,1.095,0.981,0.726,0.729,0.735,1.059,0.73,0.73
+scVIVA + Leiden,Macrophages | near,1.0,4636.0,1.022,1.053,0.991,0.808,0.805,0.927,0.887,0.81,0.81
+scVIVA + Leiden,Tumor cells | near,1.0,2652.0,1.043,1.095,0.974,0.711,0.71,0.73,1.059,0.71,0.71
+scVIVA coordinates shuffled,Macrophages | near,1.0,4636.0,1.007,1.053,0.995,0.546,0.539,0.579,0.887,0.55,0.55
+scVIVA coordinates shuffled,Tumor cells | near,1.0,2652.0,1.025,1.095,0.975,0.576,0.576,0.599,1.059,0.58,0.58
+BANKSY 0.2 + Leiden,Macrophages | near,1.0,4636.0,1.037,1.053,0.989,0.895,0.91,1.018,0.887,0.9,0.9
+BANKSY 0.2 + Leiden,Tumor cells | near,1.0,2652.0,1.062,1.095,0.974,0.837,0.835,0.842,1.059,0.84,0.84
+BANKSY 0.8 + Leiden,Macrophages | near,1.0,4636.0,1.052,1.053,1.0,1.186,0.9,1.126,0.887,1.19,1.19
+BANKSY 0.8 + Leiden,Tumor cells | near,1.0,2652.0,1.078,1.095,0.983,0.7,0.807,0.682,1.059,0.7,0.7
