@@ -95,3 +95,15 @@ scProto 32-d BANKSY 0.2 graph,Micro 0-10,8.0,589.0,1.555,2.997,0.689,0.534,0.528
 scProto 32-d BANKSY 0.2 graph,Micro1 0-10,6.0,78.0,2.211,8.988,0.436,0.258,0.315,0.226,0.936,-0.09,0.67
 scProto 32-d BANKSY 0.2 graph,Micro2 0-10,4.0,57.0,1.955,4.274,0.667,0.464,0.533,0.384,1.173,0.26,0.52
 scProto 32-d BANKSY 0.2 graph,Astro 10-30,9.0,314.0,1.616,9.626,0.073,0.387,0.38,0.35,1.012,-0.0,0.73
+scProto 32-d BANKSY 0.2 graph seed 32,Micro 0-10,8.0,589.0,1.518,2.997,0.705,0.506,0.51,0.468,0.999,0.02,0.69
+scProto 32-d BANKSY 0.2 graph seed 32,Micro1 0-10,6.0,78.0,2.41,8.988,0.385,0.258,0.368,0.241,0.936,-0.05,0.75
+scProto 32-d BANKSY 0.2 graph seed 32,Micro2 0-10,4.0,57.0,1.642,4.274,0.596,0.408,0.442,0.337,1.173,0.2,0.45
+scProto 32-d BANKSY 0.2 graph seed 32,Astro 10-30,9.0,314.0,1.73,9.626,0.092,0.39,0.382,0.354,1.012,0.05,0.69
+scProto scaled input 32-d BANKSY 0.2 graph,Micro 0-10,8.0,589.0,1.542,2.997,0.699,0.563,0.554,0.521,0.999,0.16,0.74
+scProto scaled input 32-d BANKSY 0.2 graph,Micro1 0-10,6.0,78.0,2.117,8.988,0.269,0.278,0.334,0.242,0.936,-0.09,0.67
+scProto scaled input 32-d BANKSY 0.2 graph,Micro2 0-10,4.0,57.0,1.872,4.274,0.632,0.491,0.512,0.391,1.173,0.24,0.62
+scProto scaled input 32-d BANKSY 0.2 graph,Astro 10-30,9.0,314.0,1.678,9.626,0.067,0.32,0.323,0.336,1.012,-0.01,0.62
+scProto scaled input 32-d expression-only graph,Micro 0-10,8.0,589.0,1.458,2.997,0.615,0.56,0.558,0.539,0.999,0.18,0.68
+scProto scaled input 32-d expression-only graph,Micro1 0-10,6.0,78.0,1.676,8.988,0.308,0.25,0.303,0.224,0.936,-0.06,0.47
+scProto scaled input 32-d expression-only graph,Micro2 0-10,4.0,57.0,1.61,4.274,0.579,0.406,0.413,0.329,1.173,0.15,0.5
+scProto scaled input 32-d expression-only graph,Astro 10-30,9.0,314.0,1.24,9.626,0.051,0.256,0.299,0.232,1.012,-0.19,0.42
