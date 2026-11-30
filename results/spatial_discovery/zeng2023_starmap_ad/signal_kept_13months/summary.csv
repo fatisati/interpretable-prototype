@@ -1,0 +1,57 @@
+method,comparison,strata,near_cells,enrichment,max_possible,near_in_near_majority,signal_kept,signal_kept_same_type,signal_kept_list_norm,mean_abs_log2fc_cells,signal_kept_min_stratum,signal_kept_max_stratum
+reference: random groups (cell types mixed; floor),Micro 0-10,5.0,494.0,0.992,2.479,0.581,0.03,0.148,0.033,1.033,-0.01,0.06
+reference: random groups (cell types mixed; floor),Micro1 0-10,4.0,53.0,0.372,9.391,0.566,0.07,0.318,0.042,0.94,-0.11,0.27
+reference: random groups (cell types mixed; floor),Micro2 0-10,3.0,49.0,1.057,4.016,0.714,0.046,0.536,0.017,1.249,0.03,0.08
+reference: random groups (cell types mixed; floor),Astro 10-30,5.0,212.0,1.139,7.94,0.231,0.092,0.134,0.017,1.069,0.02,0.35
+reference: random groups within cell type (floor),Micro 0-10,5.0,494.0,1.023,2.479,0.431,0.007,0.007,0.003,1.033,-0.0,0.02
+reference: random groups within cell type (floor),Micro1 0-10,4.0,53.0,1.047,9.391,0.113,0.028,0.055,0.008,0.94,-0.09,0.16
+reference: random groups within cell type (floor),Micro2 0-10,3.0,49.0,0.991,4.016,0.286,0.014,0.074,-0.008,1.249,-0.03,0.03
+reference: random groups within cell type (floor),Astro 10-30,5.0,212.0,1.134,7.94,0.0,0.036,0.036,-0.013,1.069,-0.0,0.23
+reference: groups by the niche label (ceiling),Micro 0-10,5.0,494.0,2.479,2.479,1.0,0.984,0.984,0.95,1.033,0.69,1.14
+reference: groups by the niche label (ceiling),Micro1 0-10,4.0,53.0,9.391,9.391,1.0,0.612,0.612,0.582,0.94,0.44,0.76
+reference: groups by the niche label (ceiling),Micro2 0-10,3.0,49.0,4.016,4.016,1.0,0.72,0.72,0.693,1.249,0.67,0.79
+reference: groups by the niche label (ceiling),Astro 10-30,5.0,212.0,7.94,7.94,1.0,0.935,0.935,0.853,1.069,0.46,1.67
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Micro 0-10,5.0,494.0,1.61,2.479,0.771,0.898,0.898,0.856,1.033,0.63,0.97
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Micro1 0-10,4.0,53.0,2.024,9.391,0.189,0.318,0.318,0.291,0.94,-0.09,0.54
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Micro2 0-10,3.0,49.0,2.12,4.016,0.673,0.518,0.518,0.463,1.249,0.48,0.61
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),Astro 10-30,5.0,212.0,1.622,7.94,0.033,0.948,0.948,0.838,1.069,0.37,1.1
+Leiden on expression PCA,Micro 0-10,5.0,494.0,1.341,2.479,0.575,0.467,0.467,0.421,1.033,0.26,0.6
+Leiden on expression PCA,Micro1 0-10,4.0,53.0,1.443,9.391,0.17,0.169,0.183,0.139,0.94,-0.07,0.36
+Leiden on expression PCA,Micro2 0-10,3.0,49.0,1.26,4.016,0.327,0.256,0.287,0.196,1.249,0.08,0.39
+Leiden on expression PCA,Astro 10-30,5.0,212.0,1.219,7.94,0.028,0.418,0.404,0.364,1.069,0.19,0.5
+SEACells on expression (Mac rerun),Micro 0-10,5.0,494.0,1.259,2.479,0.658,0.375,0.37,0.342,1.033,0.21,0.51
+SEACells on expression (Mac rerun),Micro1 0-10,4.0,53.0,1.015,9.391,0.208,0.134,0.247,0.111,0.94,-0.07,0.39
+SEACells on expression (Mac rerun),Micro2 0-10,3.0,49.0,1.243,4.016,0.408,0.231,0.299,0.189,1.249,0.19,0.32
+SEACells on expression (Mac rerun),Astro 10-30,5.0,212.0,1.104,7.94,0.024,0.292,0.286,0.233,1.069,0.03,0.42
+Leiden on scVI (Mac rerun),Micro 0-10,5.0,494.0,1.461,2.479,0.741,0.573,0.593,0.549,1.033,0.4,0.6
+Leiden on scVI (Mac rerun),Micro1 0-10,4.0,53.0,1.1,9.391,0.132,0.134,0.189,0.126,0.94,-0.07,0.35
+Leiden on scVI (Mac rerun),Micro2 0-10,3.0,49.0,1.793,4.016,0.673,0.455,0.456,0.371,1.249,0.41,0.5
+Leiden on scVI (Mac rerun),Astro 10-30,5.0,212.0,1.539,7.94,0.118,0.52,0.478,0.457,1.069,0.33,0.95
+Spatially chosen genes (200; alpha 1) + Leiden,Micro 0-10,5.0,494.0,1.309,2.479,0.613,0.408,0.416,0.365,1.033,0.22,0.57
+Spatially chosen genes (200; alpha 1) + Leiden,Micro1 0-10,4.0,53.0,1.811,9.391,0.34,0.174,0.286,0.17,0.94,-0.05,0.39
+Spatially chosen genes (200; alpha 1) + Leiden,Micro2 0-10,3.0,49.0,1.253,4.016,0.469,0.223,0.279,0.172,1.249,0.08,0.34
+Spatially chosen genes (200; alpha 1) + Leiden,Astro 10-30,5.0,212.0,1.168,7.94,0.009,0.422,0.399,0.356,1.069,0.3,0.59
+scVIVA + Leiden,Micro 0-10,5.0,494.0,1.324,2.479,0.589,0.174,0.174,0.153,1.033,0.03,0.44
+scVIVA + Leiden,Micro1 0-10,4.0,53.0,1.565,9.391,0.038,0.159,0.195,0.111,0.94,-0.08,0.42
+scVIVA + Leiden,Micro2 0-10,3.0,49.0,1.63,4.016,0.469,0.157,0.213,0.133,1.249,0.05,0.27
+scVIVA + Leiden,Astro 10-30,5.0,212.0,1.546,7.94,0.028,0.228,0.216,0.181,1.069,0.0,0.37
+BANKSY 0.2 + Leiden,Micro 0-10,5.0,494.0,1.592,2.479,0.854,0.608,0.636,0.566,1.033,0.03,0.72
+BANKSY 0.2 + Leiden,Micro1 0-10,4.0,53.0,3.31,9.391,0.321,0.323,0.388,0.283,0.94,-0.07,0.7
+BANKSY 0.2 + Leiden,Micro2 0-10,3.0,49.0,2.098,4.016,0.633,0.514,0.611,0.424,1.249,0.36,0.61
+BANKSY 0.2 + Leiden,Astro 10-30,5.0,212.0,2.277,7.94,0.179,0.585,0.551,0.543,1.069,0.09,0.63
+BANKSY 0.8 + Leiden,Micro 0-10,5.0,494.0,1.675,2.479,0.802,0.309,0.467,0.237,1.033,0.06,0.52
+BANKSY 0.8 + Leiden,Micro1 0-10,4.0,53.0,4.06,9.391,0.604,0.253,0.508,0.131,0.94,-0.08,0.6
+BANKSY 0.8 + Leiden,Micro2 0-10,3.0,49.0,2.752,4.016,0.776,0.199,0.719,0.137,1.249,0.11,0.29
+BANKSY 0.8 + Leiden,Astro 10-30,5.0,212.0,3.089,7.94,0.439,0.564,0.646,0.439,1.069,0.18,0.73
+scProto v0 8-d expression-only graph,Micro 0-10,5.0,494.0,1.357,2.479,0.656,0.489,0.491,0.456,1.033,0.36,0.55
+scProto v0 8-d expression-only graph,Micro1 0-10,4.0,53.0,1.029,9.391,0.189,0.173,0.293,0.154,0.94,-0.1,0.35
+scProto v0 8-d expression-only graph,Micro2 0-10,3.0,49.0,1.935,4.016,0.714,0.398,0.439,0.324,1.249,0.3,0.47
+scProto v0 8-d expression-only graph,Astro 10-30,5.0,212.0,1.444,7.94,0.099,0.444,0.404,0.421,1.069,0.1,0.56
+scProto v0 8-d BANKSY 0.8 graph,Micro 0-10,5.0,494.0,1.442,2.479,0.666,0.276,0.294,0.242,1.033,0.08,0.48
+scProto v0 8-d BANKSY 0.8 graph,Micro1 0-10,4.0,53.0,2.389,9.391,0.358,0.131,0.281,0.127,0.94,-0.02,0.39
+scProto v0 8-d BANKSY 0.8 graph,Micro2 0-10,3.0,49.0,1.901,4.016,0.653,0.317,0.322,0.238,1.249,0.17,0.39
+scProto v0 8-d BANKSY 0.8 graph,Astro 10-30,5.0,212.0,1.648,7.94,0.175,0.314,0.379,0.296,1.069,0.13,0.49
+scProto 32-d BANKSY 0.8 graph,Micro 0-10,5.0,494.0,1.572,2.479,0.802,0.559,0.555,0.495,1.033,0.43,0.64
+scProto 32-d BANKSY 0.8 graph,Micro1 0-10,4.0,53.0,2.702,9.391,0.509,0.272,0.43,0.21,0.94,-0.09,0.47
+scProto 32-d BANKSY 0.8 graph,Micro2 0-10,3.0,49.0,2.076,4.016,0.633,0.354,0.488,0.284,1.249,0.26,0.41
+scProto 32-d BANKSY 0.8 graph,Astro 10-30,5.0,212.0,2.334,7.94,0.335,0.491,0.606,0.482,1.069,0.15,0.66

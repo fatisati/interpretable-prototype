@@ -1,0 +1,15 @@
+method,groups,median_group_size,largest_group_share,purity,purity_cell_weighted,note
+reference: random groups (cell types mixed; floor),266,75.0,0.0038,0.2177,0.2177,
+reference: random groups within cell type (floor),267,75.0,0.005,1.0,1.0,
+reference: groups by the niche label (ceiling),268,75.0,0.005,1.0,1.0,one grouping per comparison; these numbers are for the last one
+reference: cells sorted by niche-gene score (expression only; optimistic ceiling),267,75.0,0.005,1.0,1.0,one grouping per comparison; these numbers are for the last one
+Leiden on expression PCA,263,62.0,0.0134,0.8324,0.8585,
+SEACells on expression (Mac rerun),266,69.5,0.0183,0.8256,0.8391,
+Leiden on scVI (Mac rerun),267,70.0,0.0112,0.9135,0.9258,
+Spatially chosen genes (200; alpha 1) + Leiden,262,73.0,0.01,0.7964,0.8224,
+scVIVA + Leiden,261,73.0,0.0099,0.9342,0.9462,
+BANKSY 0.2 + Leiden,274,67.0,0.01,0.8973,0.9165,
+BANKSY 0.8 + Leiden,271,71.0,0.0103,0.5893,0.6073,
+scProto v0 8-d expression-only graph,266,70.0,0.0125,0.8636,0.8852,
+scProto v0 8-d BANKSY 0.8 graph,264,60.5,0.0234,0.7918,0.8019,
+scProto 32-d BANKSY 0.8 graph,266,67.5,0.0112,0.7483,0.7722,
