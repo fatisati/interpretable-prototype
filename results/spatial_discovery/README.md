@@ -666,8 +666,8 @@ SEACells on Zeng: 0.20 / 0.33 unscaled, 0.38 / 0.67 with genes z-scored (purity 
 | 32-d latent, BANKSY 0.2 graph | | 0.82 / 0.75 / 0.84 | 0.39 / 0.53 / 0.81; seed 32: 0.39 / 0.51 / 0.82 |
 | 32-d, BANKSY 0.2 graph, gene-scaled input | | | 0.32 / 0.56 / 0.84 |
 | 32-d, expression-only graph, gene-scaled input | | | 0.26 / 0.56 / 0.84 |
-| For comparison: Leiden on scaled PCA | 5.70 / 64% (unscaled PCA) | 0.85 / 0.73 / 0.90 | 0.36 / 0.64 / 0.90 |
-| For comparison: BANKSY 0.1 + Leiden | | 0.97 / 0.85 / 0.90 | 0.41 / 0.62 / 0.90 |
+| For comparison: Leiden on scaled PCA | 4.38 / 45% (unscaled PCA: 5.70 / 64%) | 0.85 / 0.73 / 0.90 | 0.36 / 0.64 / 0.90 |
+| For comparison: BANKSY 0.1 + Leiden | 4.85 / 46% | 0.97 / 0.85 / 0.90 | 0.41 / 0.62 / 0.90 |
 
 - **Against the fair expression baseline scProto has no advantage yet.** NSCLC contact niches:
   0.73 to 0.76 for the scProto runs with a spatial graph against 0.73 for Leiden on scaled
@@ -676,6 +676,10 @@ SEACells on Zeng: 0.20 / 0.33 unscaled, 0.38 / 0.67 with genes z-scored (purity 
 - **The spatial graph does help scProto relative to its own expression-graph control**
   (NSCLC contact 0.75 against 0.67; Zeng astrocytes with scaled input 0.32 against 0.26), so
   the mechanism works; it starts from a weaker expression model than plain scaled PCA.
+- The planted test depends on the same preprocessing choice, in the other direction: scaling
+  genes lowers Leiden's planted score (4.38 against 5.70), because the planted genes are
+  expressed genes and scaling removes their head start. scProto with a 32-d latent (4.94) is
+  between the two (`pentimalli2025_nsclc3d/planted_reference_scaled_lfc1.5.csv`).
 - **Model capacity matters.** The CVAE is 960 genes to one hidden layer of 31 units to an 8-d
   latent (scPoli defaults). A 32-d latent raises the planted score from 3.95 to 4.94 and
   rescues Zeng with a spatial graph (0.22 to 0.38), but 5.6% of prototypes die on NSCLC.

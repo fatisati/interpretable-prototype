@@ -1,0 +1,4 @@
+method,lift,recall_majority,groups,planted_cells
+Leiden scaled PCA,4.375,0.449,807,1531
+"Leiden unscaled PCA (make_groups, 30 PCs)",5.622,0.606,768,1531
+BANKSY 0.1,4.847,0.455,789,1531
